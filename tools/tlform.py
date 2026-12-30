@@ -35,6 +35,7 @@ SPEAKERS = {
     '田沼': 'Tanuma', '山代？': 'Yamashiro?', '穂高': 'Hodaka', '留守電': 'Machine'}
 MOVED = {'GA_12_0042'}  # the original has Ayumi call the player by her own name: the name goes to his reply instead
 STRAY = {'OH_13_0019': '遥', 'ON_11_0435': '菜々子'}  # a speaker's name typed into the text, left out of the English
+UNOPENED = {'OH_16_0136', 'OR_13_0043'}  # the original forgot a 「 before a speech; the English may open it
 PLATES = {'亜弓冠': 'Ayumi', '由美子冠': 'Yumiko', '菜々子冠': 'Nanako'}
 
 VARS = {
@@ -172,6 +173,8 @@ def problems(row, en):
             if not re.fullmatch('"[^"]*"[^"]+', new):
                 bad.append(f'part {n}: speech and then a thought: "..." (...)')
             continue
+        if row['id'] in UNOPENED and jp.endswith('」') and new.startswith('"'):
+            jp = '「' + jp.removeprefix('「')
         if new.startswith('"') != jp.startswith('「'):
             bad.append(f'part {n}: opening double quote ' + ('missing' if jp.startswith('「') else 'not in the JP'))
         if new.endswith('"') != jp.endswith('」'):

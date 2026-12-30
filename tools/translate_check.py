@@ -46,7 +46,8 @@ def chapters_current():
 def reviews():
     """Every script file with translated rows has an accuracy report, and no finding is left open."""
     files = {e['_row']['id'].rsplit('_', 1)[0] for e in batches.index().values()}
-    missing = sorted(f for f in files if not (ROOT / f'work/review/{f}.md').exists())
+    missing = sorted(f for f in files if not (p := ROOT / f'work/review/{f}.md').exists()
+                     or '### Assessment' not in p.read_text('utf8'))
     path = ROOT / 'docs/review-rulings.tsv'
     ruled = {line.split('\t')[0] for line in path.read_text('utf8').splitlines()[1:]} if path.exists() else set()
     entries, open_ = batches.index(), []

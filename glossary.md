@@ -43,7 +43,7 @@ Readings from the Japanese Wikipedia article on the game.
 | 大貫 | Onuki | | surname | Oonuki, Ohnuki |
 | 吉村 | Yoshimura | | surname | |
 | 高坂 | Kosaka | | Takeshi Kosaka, drinking friend with niche hobbies | Kousaka |
-| 山本 | Yamamoto | | Yorihisa Yamamoto, shogi club intellectual | |
+| 山本 | Yamamoto | | Yorihisa Yamamoto, always looking for a mahjong player | |
 | 仲居 | Nakai | | Mitsuya Nakai, playboy who runs the mixers and lends his car | |
 | 松田 | Matsuda | | Akira Matsuda, eighth-year senior who lectures the player at night | |
 | 真鍋 | Manabe | | default surname of the player | |
@@ -152,6 +152,7 @@ Full names in dialogue; menus may shorten to "Tojo, Science" where 24 cells don'
 | 義理チョコ | courtesy chocolate / courtesy chocolates | | the picture card reads Courtesy | |
 | お年玉 | New Year's money | |  | |
 | 章子 | Akiko | | Yuki's mother, reading guessed | |
+| 新歓コンパ | welcome party for new members | |  | |
 
 ## Songs (the same words as the karaoke pages, gfx/songs.tsv)
 | JP | EN | max | notes | Avoid |
@@ -221,7 +222,7 @@ Chosen in the system text (wave 0); use the same words when dialogue names these
 - [MEET_TIME] reads "6 o'clock", [LESSON_TIME] reads "18:00", [FREE_DAYS] reads "Sunday, Tuesday".
 - Restaurants: Ramen Shop, Set-Meal Diner, Fast Food, Western Restaurant, Pasta House, All-You-Can-Eat, Family Restaurant,
   Chinese Food, Yakiniku Grill, Conveyor-Belt Sushi, Sushi Restaurant, French Cuisine, Kaiseki Cuisine.
-- Cars: Letstar, Gloric, BWM 512, CBZ400 (a motorbike), Dajero, Heinlein GTR, Carmy, リベンジャー Revenger, スカイライトＧＴＲ Skylight GTR.
+- Cars: Letstar, Gloric, BWM 512, CBZ400 (a motorbike), Dajero, Heinlein GTR, Carmy, リベンジャー Revenger, スカイライトＧＴＲ Skylight GTR, スカーレット Scarlet, セドロック Cedrock, ＢＷＭ５３５ BWM 535, カムイ Kamui, ＶＲＴアイスストーム VRT Ice Storm (Kosaka's motorbike).
 - Profile card (O?_11_0000 to 0006): label, then the value from column 11: `Birthday  12/15`, `Blood     Type AB`,
   `Height    162 cm`, `Sizes     It's a secret`, `School    Private Mainichi High`, `Club      Track`, `Hobby     Karaoke`.
 - Answers the player picks from a list (their questions in IM.json) come back as quoted rows in the pupils' banks: use the

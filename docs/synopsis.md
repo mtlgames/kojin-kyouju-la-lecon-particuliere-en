@@ -21,7 +21,7 @@ high-school seniors facing entrance exams in February. Each has first to fourth 
 - Sae Sumeragi: prankster, rhythmic gymnast, lives with her elder sister Saya, a university student. Wants Saya to see her as grown up.
 
 He may also have a girlfriend at his own university, Ayumi Onuki (quiet, watches the stars) or Yumiko Yoshimura (sporty, teasing). His
-friends are Nakai (mixers, cars), Yamamoto (shogi, computers), Kosaka (mahjong) and the eighth-year student Matsuda, who
+friends are Nakai (mixers, cars), Yamamoto (mahjong), Kosaka (long talks about his hobbies) and the eighth-year student Matsuda, who
 phones or drops in at night with advice.
 
 The year: lessons from April, dates and outings, midterms and finals, summer pool and sea, school festivals in autumn,

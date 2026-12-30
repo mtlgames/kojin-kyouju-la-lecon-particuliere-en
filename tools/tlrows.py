@@ -15,6 +15,10 @@ SONGS = 5657  # object whose slots are the karaoke songs
 FRAGMENTS = {f'PL_12_{n:04}' for n in (*range(1, 15), *range(43, 47), 64, 65)}  # half of a card message each
 # Choice lists of five or six options are drawn in two columns.
 TWO_COLUMNS = {*(f'PL_15_{n:04}' for n in range(237, 243)), *(f'PL_19_{n:04}' for n in range(318, 323))}
+# The player thinking aloud in the message window, which wraps: birthdays, a missed date, a look at her studying.
+NARRATION = re.compile('そうい.*(誕生日|すっぽかした)|勉強を見に行くんだったな|^(OC_14_0160|OR_12_0395|OS_14_009[01]|OY_14_0061)')
+# Longest text the game puts in, in cells: the price is "(12000 yen)...", the other costs "(6000 yen)", names 9.
+INSERTS = {'PRICE': 14, 'DATE_COST': 12, 'TALK_COST': 12, 'MAHJONG_COST': 12, 'MIXER_COST': 12}
 _songs = None
 
 
@@ -40,7 +44,9 @@ def is_choice(row):
     """An answer the player picks that also changes a value: one short unquoted line, no wait in it."""
     notes = set(row['notes'].split('|'))
     text = tlform.INLINE.sub('', row['jp'])
-    return '「' not in text and len(text) <= 27 and not notes & (tlform.PAGE | tlform.PAUSES | {'newLine'})
+    if '「' in text or len(text) > 30 or notes & (tlform.PAGE | {'newLine'}) or '[E]' in tlform.view(row):
+        return False
+    return not notes & tlform.PAUSES or row['id'][0] in 'GO' and not NARRATION.search(row['id'] + text)
 
 
 def budget(row, kind):
@@ -101,6 +107,11 @@ def problems(entry, en):
             order = [x for x in commands(row['jp']) if names[x] not in tlform.PAUSES | {'newLine'}]
             if order != [x for x in commands(made) if names[x] not in tlform.PAUSES | {'newLine'}]:
                 bad.append('command order changed by compile')
+    if kind == 'choice' and row['box'] == 'dialogue':
+        tags = tlform.TAG.findall(en)
+        n = len(tlform.TAG.sub('', en)) + sum(INSERTS.get(t.strip('[]'), 9) for t in tags)
+        if tags and n > entry['max']:
+            bad.append(f"{n} cells with its inserted text, over the {entry['max']} limit")
     if kind == 'quiz':
         if en.count('!') != 3:
             bad.append('a quiz row is question!answer!answer!answer: exactly three !')

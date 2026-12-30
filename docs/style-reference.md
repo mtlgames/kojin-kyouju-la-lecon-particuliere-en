@@ -21,8 +21,8 @@ everywhere, no slang newer than the 1990s. A line any character could have said 
 | Saya | 〜わ/〜のよ, calm | Grown-up elder sister, smooth, faintly mischievous |
 | Wataru | お前, 姉貴, 〜な | Hostile little brother, sneering: "Back off my sister." |
 | Nakai | 〜さぁ/〜じゃん, 俺 | Smooth-talking playboy |
-| Yamamoto | おっとり, exact terms | Mild, pedantic, rambles about shogi and computers |
-| Kosaka | 〜だよ, hobby jargon | Laid-back gambler and gearhead |
+| Yamamoto | 〜ぜ/〜だろ, よぉ | Breezy, blunt buddy, always one player short for mahjong |
+| Kosaka | おっとり, 〜だよぉ/んー | Mild and slow, drags his vowels, can't stop once he is on a pet subject |
 | Matsuda | お前, 青年よ, 〜のだ | Pompous big-brother lecturer: "Listen well, young man." |
 
 ## Example pairs
