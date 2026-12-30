@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 3. Identity build is next; debug tool (phase 2) is done. Last build: the unedited disc, byte-identical to the dump (2026-12-31).
+- **Phase:** 4. Extract is next. The phase 3 identity build passed on 2026-12-31.
 - **Done:**
   - Phase 0 (Setup): repo wired (`tools/skill.py`, hooks, `rom.sha1`), tools fetched (PCSX-Redux qa-3, armips, xdelta3, mkpsxiso 2.30), `tools/disc.py` unpacks/repacks byte-identical (`tests/test_identity.py`), emulator selfcheck passes on OpenBIOS.
   - Phase 1 (Research and recon): all subsystems reverse-engineered and documented in `docs/re/` (`disc-and-archive.md`, `smalltalk-image.md`, `text.md`, `font-and-rendering.md`, `graphics.md`):
@@ -16,8 +16,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - Save editor (`tools/debug/save.py`, `tools/debug/save_layout.md`, `tests/test_save.py`): verified exact 2,735-byte `Tutor>>composeSave` layout + mirrored IEEE-802.3 CRC32 (`0x801F1588`) + SC header title update; real game-written base save `work/saves/base.mcd` and edited test saves `work/saves/test_rich.mcd` / `work/saves/test_late.mcd` pass cold-boot `scene_states.py regen --sav-cases` (Title → Continue → Slot 1 → Schedule).
     - String viewer (`tools/debug/viewer.lua`): cold-boots and displays any range of `.T_` block IDs across all 9 character classes (`Haruka..Ayumi`, `Player`) through `Screen>>conversation:with:`, shooting every page on `MySTATOK` (`hitAnyKey`) and logging `TEXT <hex_id>` for `textcover.py`.
     - `scene_states.py regen` passed **52/52** (50 scenes + 2 edited saves), 0 misses, 0 duplicate pictures; states + proof shots in `work/states/`.
-- **Next (phase 3 — Identity build):**
-  - Confirm `tests/test_identity.py` (whole-disc unpack + repack byte-identical to `rom/Kojin Kyouju - La Lecon Particuliere (Japan).bin`) plus identity roundtrip for `KOJIN10.IM` (`PstI` unpack/repack + CRC32) and `KOJIN11.DAT` (`Pcfl` + `PLZ` unpack/repack) so `build.py` and the phase-3 check prove byte-identical rebuilds across disc + archive + image.
+  - Phase 3 (Identity build) passed all 11 tests in `tests/test_identity.py`. `build.py` now rebuilds both the Smalltalk image and the archive, including all 3,835 PLZ streams. The unedited BIN matches the dump (SHA-1 `070ee165143235d0101596950bd8eeb87523600c`, built 2026-12-31 02:15:41 local). PCSX-Redux cold boot reached the Japanese title menu (`work/qa/smoke/final.png`). Edited containers have roundtrip tests. In-game testing of changed content starts with the marker build.
+- **Next (phase 4 — Extract):**
+  - Use `tools/pcfl.py`, `tools/plz.py` and `tools/psti.py` with the inventory in `docs/re/text.md`. Extract the 44 active script files, audit display references to Smalltalk strings and symbols, and include the five EXE messages. Prove byte roundtrips and range coverage, accounting for excluded commands and unused scripts.
 - **Content note:** all-ages console dating sim (1998); the player is 2 years older than the pupils he tutors, who are high-school seniors. A 2019 Game*Spark review says nothing explicit happens. If the script has a scene that sexualises a pupil, flag it here instead of writing it up.
 - **Open bugs:** none.
 - **Not checked:** keyboard input in the emulator's GUI window (setup's last manual step); real SCPH-5500 BIOS compatibility on another emulator before release; `OPENING.STR` audio track (whether it has sung Japanese lyrics requiring subtitles).

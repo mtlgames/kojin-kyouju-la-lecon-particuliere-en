@@ -12,13 +12,17 @@ sys.path.append(str(ROOT / "tools"))
 
 import check_rom  # noqa: E402
 import disc  # noqa: E402
+import pcfl  # noqa: E402
+import psti  # noqa: E402
 
 OUT = ROOT / "build" / "kojin_en.bin"
 
 
-def changes():
-    """{file on disc: new bytes}. Nothing is translated yet, so the build is the original disc."""
-    return {}
+def changes(objects=None, streams=None):
+    """Rebuild both containers, optionally replacing object bodies and decoded PLZ streams."""
+    image = psti.unpack(disc.read("KOJIN10.IM"))
+    archive = pcfl.unpack(disc.read("KOJIN11.DAT"))
+    return {"KOJIN10.IM": image.pack(objects), "KOJIN11.DAT": archive.rebuild(streams)}
 
 
 if __name__ == "__main__":

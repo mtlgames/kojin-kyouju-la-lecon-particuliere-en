@@ -68,7 +68,7 @@ Each entry is **14 bytes** (`<HHHHHHBB`):
 | `0x09` | `uint8[3]` | `FF 55 AA` (verified alongside mode byte at `0x801B5810`: `(word8 & 0xFFFFFF00) == 0xAA55FF00`) |
 | `0x0C` | `uint32` | Uncompressed size in bytes |
 | `0x10` | `uint32` | Compressed payload size (excluding the 24-byte header); used by `#separateAdditional` (`0x801B5F08`) to find the next stream at `(cur + 0x18 + comp_len + 3) & ~3` |
-| `0x14` | `uint32` | Buffer hint (`uncompressed_size + 2` in observed files; unused by decompressor) |
+| `0x14` | `uint32` | Maximum of bytes already decoded plus bytes still to read from the payload at any token boundary, including EOF. Equals raw size for mode 0. Verified across all 3,835 streams. |
 
 ### Stream Format
 - **Mode 0**: raw uncompressed copy (`memcpy` of `out_size` bytes from `+0x18`). Very handy for fast prototyping and guaranteed roundtrip!
@@ -80,3 +80,11 @@ Each entry is **14 bytes** (`<HHHHHHBB`):
      - `b == 0x3F` (escaped delta / EOF): `d = *src++`. If `d == 0`, return `len(out)`. Else emit `(out[-1] + d) & 0xFF`.
      - `0x00 <= b <= 0x3E` (short delta): emit `(out[-1] + b - 0x1F) & 0xFF`.
 - **Multi-stream files (`.SP`)**: multiple `PLZ\x1a` blocks concatenated at 4-byte-aligned offsets (`#separateAdditional` at `0x801B5E08`).
+
+## Rebuilding (verified by `tests/test_identity.py`)
+
+`pcfl.unpack(blob).files` maps names to packed bytes. Use `plz.unpack(data, aligned=True)` for sprites, including final zero padding. `COMMON.SP` has four streams and the other 968 sprite packs have three each. For other compressed files use `plz.unpack(data)[0]`.
+
+`Archive.rebuild({filename: {stream_index: new_bytes}})` decodes and re-encodes every stream. Unchanged streams retain their original LZ match positions, lengths and distances. The writer regenerates delta literals, match codes, EOF, sizes and the buffer hint. Changed streams use greedy longest-nearest matches in their original mode and fall back to raw mode if compression saves no space.
+
+`Archive.pack` takes already packed replacements. It preserves physical file order, assigns empty entries the next file's sector, keeps aliases together while their contents match, then sorts the directory by encoded name and recalculates its checksum.

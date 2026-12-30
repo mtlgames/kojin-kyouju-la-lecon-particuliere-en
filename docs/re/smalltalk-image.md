@@ -47,6 +47,7 @@ Each 8-byte entry (`<IBBH`):
   - `0x0183`: `ByteArray`
 
 ### Repacking Notes (**verified** from loader)
+- `tools/psti.py` reconstructs both regions in object index order. On this dump the bodies and extended word counts occupy each region consecutively with no gaps. Unused bytes in the last word can be nonzero. Preserve them and the value field of empty entries for byte identity. `psti.unpack(blob).pack({index: new_bytes})` updates body locations, the split-region offsets and sizes, and the CRC without changing object indices. Tested with inline, empty, ordinary and extended bodies.
 - Growing `String` or `Symbol` objects in `KOJIN10.IM` is clean and safe: append new 4-byte-aligned object bodies to Region 2 (prepending a 4-byte word count if `words >= 0xFF`), update `val`/`b4`/`b5` in the Object Table entry (keeping the exact same `idx`/`oop` so all `==` references remain valid!), update header `0x94` (file size), `0xA4` (total mem), `0xC4` (Region 2 size), and recompute CRC32 at `0x84`.
 - **Caution on `Symbol`s**: if runtime code ever hashes/interns a translated `Symbol` via `String>>#asSymbol`, its bucket in `SymbolTable`/`OtherSymbolTable` would need updating; however, display `Symbol`s referenced as literal oops are compared by `==` and printed via their bytes directly. Verify during Phase 5 marker build whether any display `Symbol` is looked up by string content.
 
