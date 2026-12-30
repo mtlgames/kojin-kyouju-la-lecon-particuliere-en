@@ -33,6 +33,8 @@ SPEAKERS = {
     'ちひろ＆遥': 'Both Girls', '子供': 'Child', 'ちひろの姉？': 'Her Sister?', '千葉？': 'Chiba?', '沙耶？': 'Saya?',
     '怖そうな男': 'Scary Man', '倒れてる男': 'Fallen Man', '心配してる男': 'Worried Man', 'やろうども': 'The Boys',
     '田沼': 'Tanuma', '山代？': 'Yamashiro?', '穂高': 'Hodaka', '留守電': 'Machine'}
+MOVED = {'GA_12_0042'}  # the original has Ayumi call the player by her own name: the name goes to his reply instead
+STRAY = {'OH_13_0019': '遥', 'ON_11_0435': '菜々子'}  # a speaker's name typed into the text, left out of the English
 PLATES = {'亜弓冠': 'Ayumi', '由美子冠': 'Yumiko', '菜々子冠': 'Nanako'}
 
 VARS = {
@@ -138,7 +140,7 @@ def view(row):
     out = ''
     for item in runs(row):
         if item[0] == 'text':
-            out += item[1]
+            out += item[1].removeprefix(STRAY.get(row['id'], ''))
         elif item[0] == 'var':
             out += f'[{VARS[item[2]]}]'
         else:
@@ -158,7 +160,7 @@ def problems(row, en):
     split = re.compile('|'.join(map(re.escape, BREAKS)))
     for n, (jp, new) in enumerate(zip(split.split(source), split.split(en), strict=True), 1):
         jp, new = jp.strip(' 　'), new.strip()
-        if sorted(TAG.findall(jp)) != sorted(TAG.findall(new)):
+        if row['id'] not in MOVED and sorted(TAG.findall(jp)) != sorted(TAG.findall(new)):
             bad.append(f'part {n}: inserted text differs: JP {TAG.findall(jp)} EN {TAG.findall(new)}')
         if jp and not new:
             bad.append(f'part {n} is empty')
@@ -210,6 +212,8 @@ def compile(row, en):
             pending.append([])
         elif item[0] == 'var':
             pending[-1].append(item)
+    if row['id'] in MOVED:
+        pending = [sum(pending, [])] * len(pending)
     pending = iter(pending)
     speaking = False
 

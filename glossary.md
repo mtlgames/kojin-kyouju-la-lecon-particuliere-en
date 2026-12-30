@@ -142,6 +142,16 @@ Full names in dialogue; menus may shorten to "Tojo, Science" where 24 cells don'
 | ミスリル | Mithril | | a band | |
 | カラスの仮面 | Grass Mask | | a manga, parody of Glass Mask | |
 | ＭＨＫ | MHK | |  | |
+| 私立祥艶女子校 | Shoen Girls' High / Private Shoen Girls' High | | Remi's school, reading guessed | |
+| カナちゃん | Cana-chan | | Nanako's canary | |
+| トロちゃん | Slowpoke | | Nanako's nickname at school | |
+| 悪魔の内臓 | The Devil's Innards | | a film | |
+| 大恐竜博 | Great Dinosaur Expo | |  | |
+| 丸星商事 | Maruboshi Trading | |  | |
+| アンディ | Andy | | Remi's iguana | |
+| 義理チョコ | courtesy chocolate / courtesy chocolates | | the picture card reads Courtesy | |
+| お年玉 | New Year's money | |  | |
+| 章子 | Akiko | | Yuki's mother, reading guessed | |
 
 ## Songs (the same words as the karaoke pages, gfx/songs.tsv)
 | JP | EN | max | notes | Avoid |

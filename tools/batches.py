@@ -684,15 +684,17 @@ def main(argv):
         return check_all(entries, terms_, cmd == "lint")
     if cmd not in ("check", "merge") or not names:
         sys.exit(__doc__)
-    failed = 0
+    failed, passed = 0, {}
     for batch in names:
         bad, rows = check_batch(batch, entries, terms_)
         failed += bool(bad)
         print(f"{batch}: " + ("OK" if not bad else f"{len(bad)} problems"))
         for line in bad:
             print("  " + line)
-        if cmd == "merge" and not bad:
-            merge(rows, overwrite)
+        if not bad:
+            passed.update(rows)
+    if cmd == "merge" and passed:  # one write for all of them: the script is loaded and stored once
+        merge(passed, overwrite)
     return 1 if failed else 0
 
 

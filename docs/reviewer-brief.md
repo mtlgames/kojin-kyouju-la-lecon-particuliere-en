@@ -29,6 +29,7 @@ often alternatives.
 #### Important (clear mistranslation, glossary inconsistency, abbreviation, voice flattened, joke dead)
 #### Minor (style: deferred to one polish pass; at most the 15 that matter most)
 One line each, ready to apply: `id<TAB>problem in a few words<TAB>the whole corrected English row`, copying every code and
-quote mark of the row. In Minor, a dash instead of the row is fine.
+quote mark of the row, in Minor too: a finding without its row can't be applied. The number and order of [P], [E] and [N]
+must stay. An answer of the player (one short unquoted line) and a menu row hold at most 54 characters.
 ### Assessment
 Approved | Needs fixes - one sentence why.
