@@ -29,3 +29,6 @@ button wait, `[E]` a face change, `[SURNAME]`, `[GF]`... inserted text.
 One line each: `- id - JP gist - problem - the whole corrected English row`, copying every code and quote mark.
 ### Assessment
 `ok` (no Critical/Important) | `issue` - one sentence why.
+
+A player's answer (one short unquoted line) holds 54 characters, 40 when `[PRICE]` follows. Report an issue only when
+you can name the fault; a line that is merely one of several good wordings is no issue.

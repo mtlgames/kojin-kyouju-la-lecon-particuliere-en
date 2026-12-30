@@ -17,7 +17,7 @@ SHOP5	14	しゅうまい	Shumai
 SHOP5	15	ごま団子	Sesame Dumplings
 SHOP5	16	アイスクリーム	Ice Cream
 SHOP5	17	テディ・ベア	Teddy Bear
-SHOP5	18	ピアノ型オルゴール	Piano Music Box
+SHOP5	18	ピアノ型オルゴール	Piano-Shaped Music Box
 SHOP5	19	室内用プラネタリウム	Home Planetarium
 SHOP5	20	トーキング・ウォッチ	Talking Watch
 SHOP5	21	キャラクター手帳	Character Planner
@@ -51,14 +51,14 @@ SHOP5	48	レアもののスニーカー	Rare Sneakers
 SHOP5	49	青竹ふみ	Bamboo Foot Massager
 SHOP5	50	ティーガーＩのプラモデル	Tiger I Model Kit
 SHOP5	51	ベレッタのモデルガン	Beretta Model Gun
-SHOP5	52	英構文読解	English Syntax Reading
-SHOP6	0	国語入試問題・必勝虎の巻	Japanese Exam Secret Guide
+SHOP5	52	英構文読解	Reading English Syntax
+SHOP6	0	国語入試問題・必勝虎の巻	Ace the Japanese Exam
 SHOP6	1	マンガで読む名作	Classics in Manga Form
 SHOP6	2	数学・実践例題９９	Math: 99 Practice Problems
 SHOP6	3	かんたんすうがく	Easy-Peasy Math
-SHOP6	4	オールカラー・ベスト理科	Full-Color Best Science
+SHOP6	4	オールカラー・ベスト理科	Best of Science in Color
 SHOP6	5	正しい理科実験	Proper Science Experiments
-SHOP6	6	社会・過去問題集２０００	Social Studies Exams 2000
+SHOP6	6	社会・過去問題集２０００	Past Social Studies Exams
 SHOP6	7	これでバッチリ！社会編	Nailed It! Social Studies
 SHOP6	8	歌って覚える英単語	Sing-Along English Words
 SHOP6	9	スーパーエリクサーＺ	Super Elixir Z
@@ -78,13 +78,13 @@ SHOP6	22	ターコイズのブローチ	Turquoise Brooch
 SHOP6	23	ダイヤのイヤリング	Diamond Earrings
 SHOP6	24	文意理解の技術	Text Comprehension Skills
 SHOP6	25	数学応用公式集	Applied Math Formulas
-SHOP6	26	理科・必ず出る例題集	Science Exam Sure Bets
+SHOP6	26	理科・必ず出る例題集	Sure-Bet Science Problems
 SHOP6	27	社会・重要キーワード事典	Social Studies Key Terms
 SHOP6	28	英長文解答法	English Passage Strategies
 SHOP6	29	有名文系大合格への道	Road to Top Arts Colleges
 SHOP6	30	憧れのキャンパス・文系編	Dream Campuses: Arts
-SHOP6	31	難関理系大過去問題集	Tough Science Past Exams
+SHOP6	31	難関理系大過去問題集	Top Science School Exams
 SHOP6	32	理系的思考のススメ	Think Like a Scientist
 SHOP6	33	出題者の意図を読む	Read the Examiner's Mind
-SHOP6	34	マークシートのぬり方	How to Fill Answer Sheets
+SHOP6	34	マークシートのぬり方	Filling In Answer Sheets
 SHOP6	35	濃縮メランジ２００％	200% Concentrated Melange

@@ -913,7 +913,7 @@
   "id": "OY_15_0058",
   "ptr": 4155,
   "jp": "{cmd0}{cmd1}「２４日って、{cmd2}あんた、{cmd2}ヒマかな？」{cmd3}「えっ？{cmd4}　なんで？」{cmd5}{cmd0}{cmd6}「せっかくのイブだし一緒に車で{var:07}に行かないか？{cmd4}　ドライブも兼ねて」{cmd8}{cmd9}{cmd10}",
-  "en": "\"Hey, you free on the 24th?\"[P]\"Huh? Why?\"[P]\"It's Christmas Eve and all, so you wanna drive out to [DATE_SPOT] with me? We could go for a nice drive on the way.\"",
+  "en": "\"Hey, you free on the 24th?\"[P]\"Huh? Why?\"[P]\"It's Christmas Eve and all, so you wanna go to [DATE_SPOT] with me? We could take the car and go for a spin, too.\"",
   "max": null,
   "box": "dialogue",
   "status": "todo",

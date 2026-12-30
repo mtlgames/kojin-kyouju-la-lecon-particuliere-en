@@ -663,7 +663,7 @@
   "id": "PL_11_0066",
   "ptr": 13944,
   "jp": "{cmd0}それでは最終問題、{cmd1}第１１問{cmd2}",
-  "en": "And now, the final question: question 11.",
+  "en": "And now for the 11th and final question.",
   "max": null,
   "box": "dialogue",
   "status": "todo",

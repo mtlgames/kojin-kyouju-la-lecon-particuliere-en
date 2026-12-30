@@ -7,6 +7,7 @@ story pass (a current ok/fixed verdict for every chapter as it reads today), an 
 Critical and Important lines are all answered in docs/review-rulings.tsv or fixed, and each sprite sheet of the graphics
 survey redrawn from the original disc.
 """
+import json
 import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
@@ -19,6 +20,7 @@ from skill import SKILL
 
 ROOT = Path(__file__).resolve().parents[1]
 PY = [sys.executable, '-X', 'utf8']
+PLATE = 14  # cells in the name plate (docs/re/markers.md)
 SURVEY = {'SHOP1', 'SHOP5', 'SHOP6', 'SHOP7', 'SHOP9', 'COMMON', *(f'STAT{n}' for n in range(1, 7)),
           *(f'ALT{n}' for n in range(4, 15)), *(f'PAGE{n}' for n in range(1, 9))}  # docs/re/graphics.md
 
@@ -60,6 +62,22 @@ def reviews():
         f'{len(files)} files, no report: {missing[:9]}, findings neither fixed nor ruled: {len(open_)} {open_[:12]}'
 
 
+def plates():
+    """The rows no batch holds: every speaker plate is English, spelled one way and fits; no other text row is empty."""
+    names, bad, count, keys = {}, [], 0, set(batches.index())
+    for p in sorted((ROOT / 'script').glob('*.json')):
+        for r in json.loads(p.read_text('utf8')):
+            if r['status'] == 'data' or r['id'] in keys:
+                continue
+            count += 1
+            if r['box'] == 'speaker':
+                names.setdefault(r['jp'], r['en'])
+            if not r['en'].isascii() or not r['en'].strip() or r['box'] == 'speaker' and (
+                    len(r['en']) > PLATE or names[r['jp']] != r['en']):
+                bad.append(r['id'])
+    return 'name plates', int(bool(bad) or not names), f'{len(names)} names; {count} rows outside the batches, bad: {bad[:12]}'
+
+
 def shown(name):
     path = ROOT / f'work/review/{name}.txt.hashes'
     return dict(line.split('\t')[:2] for line in path.read_text('utf8').splitlines())
@@ -76,7 +94,7 @@ def main():
     gate = f'{SKILL}/scripts/qa_gate.py'
     jobs = [lambda: run('lint', 'tools/batches.py', 'lint'), lambda: run('grids', 'tools/grids.py', '--check'),
             lambda: run('story pass', gate, 'check', 'work/qa/story/manifest.tsv', 'work/qa/story/verdicts'),
-            chapters_current, reviews, *(lambda n=n: sheet(n) for n in sorted(SURVEY))]
+            chapters_current, reviews, plates, *(lambda n=n: sheet(n) for n in sorted(SURVEY))]
     with ThreadPoolExecutor(max_workers=8) as pool:
         results = list(pool.map(lambda job: job(), jobs))
     bad = 0

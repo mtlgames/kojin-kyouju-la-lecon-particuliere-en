@@ -123,7 +123,7 @@
   "id": "GA_12_0012",
   "ptr": 1391,
   "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}{cmd7}「味はどうだった？」{cmd8}",
-  "en": "\"How was the food?\"",
+  "en": "\"Did you like the food?\"",
   "max": null,
   "box": "dialogue",
   "status": "todo",

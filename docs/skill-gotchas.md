@@ -16,3 +16,8 @@ One line each: the reference file it belongs in, then the fact.
 - `graphics.md`: lettering drawn glyph by glyph on whole pixels lets a tile deduplicator share letters. A 512×1024 credits page in English fits the texture its Japanese used.
 - `translation.md` (batches.py): `split` writes `build/terms_bNNN.txt` once. After a first wave fills the glossary, the terms files of batches not yet sent out are stale and need a refresh command.
 - `translation.md` (batches.py): copying one translation to identical rows is wrong for one-character rows (日 is a date suffix and Sunday). Check rows of one or two characters by use.
+- `translation.md` §Review: a player answer can carry typing pauses and look like dialogue to the classifier. Check the width of every row the game draws in the answer menu, with inserts at their longest.
+- `translation.md` §Story pass: codex sometimes writes `## Issues` where the parser wants `### Issues`. Normalise the headings before reading the verdict.
+- `translation.md` §Story pass: apply only Critical and Important fixes after the first round. Each Minor fix changes the chapter, voids its verdict and brings new Minors in the next round.
+- `graphics.md` §Parallel redraws: item names drawn in a sprite sheet and typed in the script drift apart when a review changes the script. Test that both spell them the same (`test_drawn_names_match_the_script`).
+- `batches.py fix` applies nothing when one row of the file fails. Read its last line, or good fixes are lost without a sound.

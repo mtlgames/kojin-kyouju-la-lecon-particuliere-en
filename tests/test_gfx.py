@@ -6,6 +6,7 @@ import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
+import batches  # noqa: E402
 import disc  # noqa: E402
 import gfx  # noqa: E402
 import pcfl  # noqa: E402
@@ -53,6 +54,17 @@ def test_tables_cover_the_survey():
     for name in ('films', 'items', 'plates', 'credits', 'songs', 'menus', 'labels'):
         for r in gfx.table(name):
             assert all(v.isascii() for k, v in r.items() if k != 'jp'), r
+
+
+def test_drawn_names_match_the_script():
+    entries = batches.index()
+    shop = {e['jp'].replace('\u3000', ''): e['en'] for k, e in entries.items() if k.startswith('IM_') and e['box'] == 'item'}
+    differ = [(r['file'], r['sprite'], r['en'], shop.get(r['jp'])) for r in gfx.table('items') if shop.get(r['jp']) != r['en']]
+    sung = ' '.join(e['en'] for k, e in entries.items() if k.startswith('PL_12'))
+    differ += [r[k] for r in gfx.table('songs') for k in ('song1', 'song2', 'song3') if r[k] and r[k] not in sung]
+    films = ' '.join(e['en'] for k, e in entries.items() if k.startswith(('PL_19', 'IM_')))
+    differ += [r['en'] for r in gfx.table('films') if r['en'].replace('/', ' ') not in films]
+    assert not differ
 
 
 @pytest.mark.slow
