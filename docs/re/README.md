@@ -1,15 +1,17 @@
 # Reverse-engineering notes
 
-One file per subsystem (text engine, pointers, compression, font, graphics). Mark every finding with how far it is
-proven, so a later session doesn't build on a guess:
+One file per subsystem (disc/archive, Smalltalk image, text, font/rendering, graphics). Every finding is marked with
+its verification state:
 
-- **verified** - and how: a decoded known string, a corrupt-and-boot test, a breakpoint hit on the drawing path, a
-  passing roundtrip test. Name the test or savestate.
-- **guess** - and why it seems likely (byte pattern, another game, an earlier patch's notes). Promote it to verified
-  before code depends on it.
+- **verified** — proven by disassembly, checksum/CRC match, 100% decode/decompress test, or emulator observation.
+- **guess** — inferred from patterns; promote to verified before code depends on it.
 
-Addresses are for the dump in `rom.sha1` unless a note says otherwise.
+Addresses are for the dump in `rom.sha1` (`SLPS_013.54`, loaded at `0x801AC000`).
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| [disc-and-archive.md](disc-and-archive.md) | Disc layout, `SLPS_013.54` header/RAM/free space, `Pcfl` (`KOJIN11.DAT`) archive, `PLZ\x1a` compression | verified |
+| [smalltalk-image.md](smalltalk-image.md) | `PstI` (`KOJIN10.IM`) Smalltalk Virtual Image, Object Table, CRC32, primitives, `.T_` dispatch | verified |
+| [text.md](text.md) | Text ranges (`.T_`, `KOJIN10.IM` String/Symbol, EXE), `.T_` binary/dictionary codec, control codes, limits | verified |
+| [font-and-rendering.md](font-and-rendering.md) | `A8X16RK.FN` 8×16 font, BIOS `Krom2RawAdd`, `PsxFontWindow` 64×16 cell engine, wrapping | verified |
+| [graphics.md](graphics.md) | `PTI\x1a` / `Ptx` formats and full graphics-text survey (`.SP`, `.BG`, `SVICONS.BI`, `OPENING.STR`) | verified (survey complete; runtime re-check in phase 5/8) |
