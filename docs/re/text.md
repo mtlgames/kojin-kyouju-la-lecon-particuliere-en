@@ -4,11 +4,11 @@
 
 | Source | Location | Encoding | Scope / Count |
 |---|---|---|---|
-| **Scenario & UI scripts (`.T_`)** | `KOJIN11.DAT` (44 active `.T_` files) | `PLZ` → uint16 BE offset table → `unpackText` dictionary + Shift-JIS | **13,872 blocks** (~1.05 MB decoded JP text): 6 pupil routes (`OH_11..16`, `ON_11..15`, `OY_11..15`, `OS_11..15`, `OR_11..15`, `OC_11..15`), 2 GF routes (`GY_11..12`, `GA_11..12`), player/UI/name-entry/epilogues (`PL_11..19`). Note: `PL_13.T_` (64 blocks) is BG/FG macro commands with no prose; `PL_11.T_[5..9]` are name-entry character tables. |
-| **Unused debug `.T_` files** | `KOJIN11.DAT` (`BM_11`, `SE_11`, `XA_11..21`) + 19 empty `.T_` files | Same `.T_` format (4 blocks in `SE_11.T_` reference out-of-range selectors `303..306`) | 12,198 blocks (not referenced anywhere in `KOJIN10.IM`; sound-test leftovers — exclude from translation, confirm in Phase 4/5). |
-| **Smalltalk `String` objects** | `KOJIN10.IM`, `cls=0x000A` | Raw Shift-JIS (CP932) | 278 JP `String` objects total. Mix of **display UI text** (schedule descriptions, memory card/save/load messages, menus, default player name `'真鍋'`/`'学'`, friends' names `'仲居  満哉'`, `'山本  順久'`, `'高坂  武'`, `'松田  章'`, prompts) and **non-text** (instance variable names, kinsoku `'、。」）？'` at `idx=2520`). |
-| **Smalltalk `Symbol` objects** | `KOJIN10.IM`, `cls=0x017C` | Raw Shift-JIS (CP932) | 466 JP `Symbol`s not used as method selectors or class names. Includes **directly drawn display text** (verified in `#教え子共通クラス>>#showInfo` & `#プレイヤーのクラス>>#ScR:`): universities, zodiac signs, blood types, clubs, shop/gift item names, UI labels (`#家庭教師代`, `#円`, `#回`, `#デート回数`, `#ｽﾛｯﾄ1:`, `#オート`, etc.). Must be audited per-reference in Phase 4 so internal keys/flags are never translated. |
-| **EXE disc error messages** | `SLPS_013.54`, `0x801F16CC..0x801F174B` (file `0x45ECC..0x45F4B`) | NUL-terminated Shift-JIS (CP932) | 5 strings (`ディスクホルダーを閉じてください`, `ディスク読み込みエラー`, `ディスクが認識できません`, `ディスクが違います`, `ディスクをチェック中`). |
+| **Scenario & UI** | 44 active `.T_` files in `KOJIN11.DAT` | 13,862 blocks, 1,091,897 bytes after PLZ. Six pupil routes, two girlfriend routes and Player. Includes 30 names in `PL_13`. |
+| **Unused scripts** | `BM_11`, `SE_11`, `XA_11..21` | 12,208 blocks, absent from all nine class tables. Four commands in `SE_11` have selectors 303..306. Another 19 files are empty. |
+| **Smalltalk Strings** | `KOJIN10.IM`, class 10, raw bytes | 746 objects, 277 with non-ASCII text. 136 display candidates after removing instance variables, parser strings and numeric comparison data. The extra class 10 entry counted during recon is a compiled method. |
+| **Smalltalk Symbols** | `KOJIN10.IM`, class 380, raw bytes | 3,304 objects, 1,771 with non-ASCII text. 467 outside method selectors and class names. The 482 display candidates include shared selectors. See the reference audit below. |
+| **Disc errors** | `SLPS_013.54`, file `0x45ECC..0x45F4F`, RAM `0x801F16CC..0x801F174F` | Five NUL-terminated CP932 strings on word boundaries. Final text ends at file byte `0x45F4B` inclusive, followed by four zero bytes. |
 
 ## `.T_` Binary Format (**verified** from `0x801BA888`, `0x801BA674`, and 26,066/26,070 blocks decoded)
 
@@ -54,14 +54,35 @@ Uses `encodedBy` (`Obj[5373]`, 224 entries for bytes `0x20..0xFF`) and the Shift
   - `0x0A` (`\n`): newline (`0x801AE0C4`).
   - `0x0C` (`\x0c`): clear window & reset cursor to `(0, 0)` (`0x801ADF6C`).
   - `0x08` (BS), `0x09` (TAB, 8-cell stops), `0x0D` (CR): handled in `0x801ADF44..0x801AE0F8`.
-  - `/` (in `PL_12.T_` prompts, e.g. `で原因不明の/エラーが発生しました。`): line-break delimiter parsed by Smalltalk UI helpers (**guess** on exact callers — verify in Phase 4/5).
-  - `~` (e.g. `KOJIN10.IM[8149]` `'あれ？~空いている枠がないぞ'`): wait/line marker (**guess** — verify in Phase 4/5).
+  - `msgShow:` (method 7636) copies the message and replaces `/` (Character 97) with LF (Character 60). In `quizAns:` (7915), `/` becomes LF and `~` becomes a space (Character 82). Don't generalize that rule to IM[8149], which goes through `addString:`. Verify its tilde on the marker build.
 
 ## Non-Text Exclusions (DO NOT TRANSLATE)
 
-1. `KOJIN10.IM` `String` objects referenced by Class `instanceVariables` arrays (79+ objects).
-2. `KOJIN10.IM` `Symbol` objects used as method selectors, class names, or internal state/dictionary keys.
+1. Class instance variable names (115 non-ASCII Strings).
+2. Class names, state keys, selector-only references and the expansion dictionary. Keep lookup identities intact even where a display label is needed.
 3. `KOJIN10.IM` `String[2520]` = `'、。」）？'` (kinsoku line-break table — update deliberately if changing wrapping, never translate as prose).
 4. `KOJIN10.IM` file/asset name strings (`'kojin11.dat'`, `'A8X16RK.FN'`, `'COMMON'`, `'SHOP1'`, `'OH_11.T_'`, etc.).
-5. `PL_13.T_` (BG/FG macro blocks) and command arguments (`#BG:`, `#FG:`, `#BGM:`, `#FG2:`, etc.) inside `.T_` blocks.
+5. Command-only blocks and command parameters except for `girlName:` and `parentName:`. In particular, `ZIC:`, `ZEN:` and `ZKL:` pass their Japanese arguments through `asSymbol` and `zMap indexOf:` in methods 5713, 5715 and 5716. Arrows in stat commands are numbers for `asInteger`.
 6. `BM_11.T_`, `SE_11.T_`, `XA_11..21.T_` (unreferenced debug sound-test tables).
+
+## Reproducing the extraction
+
+Run `python -X utf8 tools/extract.py` at the repo root. It verifies the dump and creates missing JSON files only. Run `python -X utf8 -m pytest -q tests/test_extract.py` to compare the checked-in Japanese to the original. The tests check the hashes of the unpacked files as well as the disc, then reconstruct the complete decompressed banks, IM and EXE error region. They also parse and rebuild unused banks without dispatching their commands.
+
+Each class's slot 13 lists associations of exclusive upper limit to filename. `Source.viewer[filename]` gives the route number, first ID and exclusive limit. Add the zero-based block number to the first ID to get `VIEW_FROM`. For example, `OH_12_0000` is Haruka 339. Every table span matches the offset count, including zero-length blocks.
+
+### Script format
+
+- Each bank has one row per block. The ID ends in the zero-based decimal block number. `ptr` is the original decompressed block offset. Nameplate rows carry an additional `_cN` suffix and point at the argument bytes. IM pointers are object indices. EXE pointers are file offsets.
+- Use `jp` for reconstruction and `en` for English. `rebuild_bank(..., lang='en')` falls back to Japanese for empty translations. `max` is a byte budget where known. Nameplates have 15 packed bytes in short form. Extended lengths need testing in the VM. The 36 result templates across PL_14 and PL_15 expand to exactly 280 bytes each. Measure the actual boxes and field positions in phase 5.
+- `notes` lists selectors in command-index order separated by pipes. `{cmdN}` uses decimal N. `{call:XX}` and `{var:XX}` use hex. Only `{sep}` is a zero-byte hint for Japanese dictionary encoding. Omit it from English. Raw strings use `{nl}`, `{clear}`, `{bs}`, `{tab}` and `{cr}`. Both codecs are generated from objects 317 and 5373 using `tools/tbl.py`.
+- The 984 quiz rows keep their initial A/B/C code in `prefix`. Preserve the three `!` separators and answer order. The 38 film titles in PL_19 keep five leading metadata characters in `prefix`. Encode the prefix with the text. Spaces in both fields matter.
+- The 2,939 data rows comprise 1,479 empty blocks, 1,412 command-only blocks and the 48 name-entry tables in PL_11[5..52]. Handle those tables in the keyboard patch. PL_11[53..54] holds calendar grids. PL_13[27..35,42..62] holds names even though the same bank contains graphics commands.
+
+### Smalltalk reference audit
+
+`python -X utf8 tools/extract.py --audit` prints all 4,050 strings and symbols, classification and incoming object:slot references, omitting the ubiquitous intern arrays 2500 and 9749. A method reference records whether the bytecode pushes that literal as a value. IM.json abbreviates long reference lists. See `tools/st_refs.py` for table membership and specific literal slots checked.
+
+Use marker tests to distinguish labels from state. For example, 5206 (家庭教師代) is pushed in showInfo and sent in method 8128. Object 5152 (デート回数) is pushed in both showInfo and ScR:. Objects 2584..2607 include the eight name symbols that also expand dictionary codes. Prefer a display lookup or separate display strings for shared identities. Avoid changing interned keys or numeric comparisons. The 136 topic candidates in the six zMap arrays may only be dispatch keys. Verify their display paths before marking or translating them.
+
+An unmasked scan for CP932 kana runs and full names across archive streams, other IM bodies and the EXE found hits in scenario text, BG/SP graphics data and the known EXE messages. All seven EXE kana runs fell inside the error region. Static coverage cannot prove which labels are actually drawn, detect every code-built string, or read lettering in pixels. The marker tour and graphics survey cover those separately.

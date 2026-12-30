@@ -6,3 +6,5 @@ One line each: the reference file it belongs in, then the fact.
 - `emulator-qa.md`: `emu.py --selfcheck` presses at frame 900, still inside this game's logos: `--frames 2000 --mash-key circle` passes.
 - `setup.md`: run `doctor.py` and `pytest` one after the other: doctor drops a failing canary test into `tests/` for a moment, and a pytest beside it collects it.
 - `pipeline.md` (Identity build) — PLZ's buffer hint can exceed decoded size plus two. Take the peak of decoded bytes plus unread payload across token boundaries. Smalltalk object padding can contain nonzero bytes.
+- `pipeline.md` (Extract) — A greedy table encoder can join adjacent literal characters into a dictionary word even when neither code has an alias. A zero-byte `{sep}` preserves those boundaries in 18 Kojin blocks.
+- `platform-ps1.md` — In the Play VM, check flags before class IDs. A CompiledMethod with primitive number 10 looks like a String. Selectors can also be pushed as display labels.

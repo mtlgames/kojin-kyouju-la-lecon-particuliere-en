@@ -1,0 +1,4712 @@
+[
+ {
+  "id": "OY_14_0000",
+  "ptr": 572,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0001",
+  "ptr": 572,
+  "jp": "「誕生日おめでとう。{cmd0}はい、{cmd1}これ」{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0002",
+  "ptr": 598,
+  "jp": "「はい、{cmd0}これ。{cmd1}{cmd2}ちょっと遅れたけど誕生日プレゼント」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|KCWAIT|newLine|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0003_c4",
+  "ptr": 673,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0003",
+  "ptr": 641,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「えっ、{cmd6}あたしにプレゼント？{cmd7}　{cmd8}誕生日、{cmd6}覚えてたんだ？」{cmd9}「まあ、{cmd6}かわいい教え子の誕生日なんだからね」{cmd9}{cmd10}{cmd4}{cmd11}「ありがとう。{cmd7}見てもいいかな？」{cmd12}「どうぞ、{cmd6}どうぞ」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "誕プ貢いだ|ラブラブ度＋:|友好度＋:|FG:|girlName:|XA:|TCWAIT|KCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0004_c1",
+  "ptr": 823,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0004",
+  "ptr": 812,
+  "jp": "{cmd0}{cmd1}{cmd2}「先生にしちゃ、{cmd3}結構まともだね」{cmd4}「気に入った？」{cmd4}{cmd5}{cmd1}{cmd6}「うん、{cmd3}まあね。{cmd7}嫌いじゃないよ」{cmd8}「はは、{cmd3}喜んでもらえて俺も嬉しいよ」{cmd8}{cmd9}{cmd1}{cmd10}「ありがとう・・・大事にするよ」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0005_c6",
+  "ptr": 994,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0005",
+  "ptr": 960,
+  "jp": "「はい、{cmd0}これ」{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}{cmd7}「えっ、{cmd0}もしかして誕生日プレゼント？{cmd8}{cmd9}{cmd10}誕生日って知ってたっけ？」{cmd11}「え？{cmd8}　いや・・・ま、{cmd0}まあね」{cmd9}（いつだったっけ・・・？）{cmd11}{cmd12}{cmd6}{cmd13}「とりあえず、{cmd0}ありがとう。{cmd8}開けるよ」{cmd14}「どうぞ、{cmd0}どうぞ」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|hitAnyKey|誕プ貢いだ|ラブラブ度＋:|友好度＋:|FG:|girlName:|XA:|KCWAIT|newLine|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0006_c1",
+  "ptr": 1170,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0006",
+  "ptr": 1159,
+  "jp": "{cmd0}{cmd1}{cmd2}「へえ・・・。{cmd3}高かったんじゃないか？」{cmd4}「そんなことないよ。{cmd3}気に入った？」{cmd4}{cmd5}{cmd1}{cmd6}「うん」{cmd7}「はは、{cmd8}喜んでもらえて良かった」{cmd9}{cmd10}{cmd1}{cmd11}「ありがとう・・・大事にするよ」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0007",
+  "ptr": 1303,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0008_c2",
+  "ptr": 1321,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0008",
+  "ptr": 1303,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「ありがとう。{cmd4}{cmd5}うまそうだな」{cmd6}「どうかな？」{cmd6}{cmd7}{cmd2}{cmd8}「わりと好きなんだ」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "友好度＋:|FG:|girlName:|XA:|KCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0009_c2",
+  "ptr": 1413,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0009",
+  "ptr": 1395,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「いつも、{cmd4}悪いね」{cmd5}「好きだろう？」{cmd5}{cmd6}{cmd2}{cmd7}「うん。{cmd8}ありがと」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "友好度＋:|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0010_c2",
+  "ptr": 1494,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0010",
+  "ptr": 1475,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「悪いけど、{cmd4}これ嫌いなんだよね・・・」{cmd5}「あっ、{cmd4}そうなの？」{cmd5}{cmd6}{cmd2}{cmd7}「うん。{cmd8}見るのもイヤ・・・」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "友好度＋:|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0011_c2",
+  "ptr": 1597,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0011",
+  "ptr": 1577,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「また買ってきたのか？{cmd4}　{cmd5}嫌いなんだけど」{cmd6}「えっ？{cmd4}　そうだったっけ？」{cmd6}{cmd7}{cmd2}{cmd8}「・・・親父にくれてやるか」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "友好度＋:|FG:|girlName:|XA:|KCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0012_c2",
+  "ptr": 1713,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0012",
+  "ptr": 1695,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「ありがとう」{cmd4}「こういうの好きかな？」{cmd4}{cmd5}{cmd2}{cmd6}「別に・・・」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "友好度＋:|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0013",
+  "ptr": 1771,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0014_c2",
+  "ptr": 1790,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0014",
+  "ptr": 1771,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あたしに何をさせたいんだ？」{cmd4}「そろそろ体がバテてきてるんじゃないかな？{cmd5}　と思って」{cmd6}{cmd7}{cmd2}{cmd8}「こういうのは好きじゃないんだけどなぁ・・・」{cmd9}「気休めだけど、{cmd10}飲んでみなよ」{cmd11}{cmd12}{cmd2}{cmd13}「とりあえず、{cmd10}お礼は言っとくよ。{cmd5}ありがとう」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "信頼度＋:|FG:|girlName:|XA:|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0015",
+  "ptr": 1959,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0016_c5",
+  "ptr": 2000,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0016",
+  "ptr": 1959,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}「わっ、{cmd7}参考書ぉ？」{cmd8}「自習するとき、{cmd7}役に立つだろ？」{cmd8}{cmd9}{cmd5}{cmd10}「皮肉か、{cmd7}そりゃ？」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ラブラブ度＋:|友好度＋:|信頼度＋:|保護者信頼度＋:|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0017",
+  "ptr": 2083,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0018_c2",
+  "ptr": 2101,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0018",
+  "ptr": 2083,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「へぇ・・・ありがとう」{cmd4}「気に入ってもらえたかな？」{cmd4}{cmd5}{cmd2}{cmd6}「うん、{cmd7}まあね」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ラブラブ度＋:|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0019_c2",
+  "ptr": 2187,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0019",
+  "ptr": 2169,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「サンキュー」{cmd4}「あんまり喜んでないね」{cmd4}{cmd5}{cmd2}{cmd6}「そんな風に見える？{cmd7}・・・{cmd8}そうでもないけどなぁ」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ラブラブ度＋:|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|KCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0020_c2",
+  "ptr": 2299,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0020",
+  "ptr": 2279,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「なんだい、{cmd4}こりゃ？」{cmd5}「気に入らなかったかな？」{cmd5}{cmd6}{cmd2}{cmd7}「あんまり趣味じゃないなぁ・・・」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ラブラブ度＋:|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0021_c2",
+  "ptr": 2396,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0021",
+  "ptr": 2376,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「・・・わざわざ、{cmd4}ゴミを持ってこなくても{cmd5}いいんじゃないの？」{cmd6}「あっ、{cmd4}こういうのはあんまり{cmd5}好きじゃなかったんだっけ？」{cmd6}{cmd7}{cmd2}{cmd8}「そう言ったはずだけどな」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ラブラブ度＋:|FG:|girlName:|XA:|TCWAIT|newLine|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0022_c3",
+  "ptr": 2531,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0022",
+  "ptr": 2508,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「サンキュー」{cmd5}「あんまり喜んでないね」{cmd5}{cmd6}{cmd3}{cmd7}「そんな風に見える？{cmd8}・・・そうでもないけどなぁ」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ラブラブ度＋:|友好度＋:|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0023",
+  "ptr": 2614,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0024_c1",
+  "ptr": 2627,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0024",
+  "ptr": 2614,
+  "jp": "{cmd0}{cmd1}{cmd2}「国語を教えてもらいたいんだけどなぁ・・・」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0025_c1",
+  "ptr": 2675,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0025",
+  "ptr": 2662,
+  "jp": "{cmd0}{cmd1}{cmd2}「国語なんかどうかな？」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0026_c1",
+  "ptr": 2711,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0026",
+  "ptr": 2699,
+  "jp": "{cmd0}{cmd1}{cmd2}「国語がいいかなぁ・・・」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0027",
+  "ptr": 2736,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0028_c1",
+  "ptr": 2749,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0028",
+  "ptr": 2736,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「数学を教えてもらいたいんだけどなぁ・・・」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0029_c1",
+  "ptr": 2809,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0029",
+  "ptr": 2796,
+  "jp": "{cmd0}{cmd1}{cmd2}「数学なんかどうかな？」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0030_c1",
+  "ptr": 2845,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0030",
+  "ptr": 2833,
+  "jp": "{cmd0}{cmd1}{cmd2}「数学がいいかなぁ・・・」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0031",
+  "ptr": 2870,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0032_c1",
+  "ptr": 2883,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0032",
+  "ptr": 2870,
+  "jp": "{cmd0}{cmd1}{cmd2}「英語を教えてもらいたいんだけどなぁ・・・」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0033_c1",
+  "ptr": 2931,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0033",
+  "ptr": 2918,
+  "jp": "{cmd0}{cmd1}{cmd2}「英語なんかどうかな？」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0034_c1",
+  "ptr": 2967,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0034",
+  "ptr": 2955,
+  "jp": "{cmd0}{cmd1}{cmd2}「英語がいいかなぁ・・・」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0035",
+  "ptr": 2992,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0036_c1",
+  "ptr": 3005,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0036",
+  "ptr": 2992,
+  "jp": "{cmd0}{cmd1}{cmd2}「理科を教えてもらいたいんだけどなぁ・・・」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0037_c1",
+  "ptr": 3053,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0037",
+  "ptr": 3040,
+  "jp": "{cmd0}{cmd1}{cmd2}「理科なんかどうかな？」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0038_c1",
+  "ptr": 3089,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0038",
+  "ptr": 3077,
+  "jp": "{cmd0}{cmd1}{cmd2}「理科がいいかなぁ・・・」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0039",
+  "ptr": 3114,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0040_c1",
+  "ptr": 3127,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0040",
+  "ptr": 3114,
+  "jp": "{cmd0}{cmd1}{cmd2}「社会を教えてもらいたいんだけどなぁ・・・」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0041_c1",
+  "ptr": 3175,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0041",
+  "ptr": 3162,
+  "jp": "{cmd0}{cmd1}{cmd2}「社会なんかどうかな？」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0042_c1",
+  "ptr": 3211,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0042",
+  "ptr": 3199,
+  "jp": "{cmd0}{cmd1}{cmd2}「社会がいいかなぁ・・・」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0043",
+  "ptr": 3236,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0044",
+  "ptr": 3236,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd0}{cmd5}{cmd6}{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "clearAll|BG:|HIDEDODAI|BGM:|BG:|FG:|FG2:|SHOWDODAI"
+ },
+ {
+  "id": "OY_14_0045",
+  "ptr": 3290,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd0}{cmd5}{cmd6}{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "clearAll|BG:|HIDEDODAI|BGM:|BG:|FG:|FG2:|SHOWDODAI"
+ },
+ {
+  "id": "OY_14_0046",
+  "ptr": 3344,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd0}{cmd5}{cmd6}{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "clearAll|BG:|HIDEDODAI|BGM:|BG:|FG:|FG2:|SHOWDODAI"
+ },
+ {
+  "id": "OY_14_0047",
+  "ptr": 3398,
+  "jp": "{cmd0}そうか、{cmd1}それじゃあ今日はどうしようか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|TCWAIT"
+ },
+ {
+  "id": "OY_14_0048_c5",
+  "ptr": 3451,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0048",
+  "ptr": 3426,
+  "jp": "「よし、{cmd0}今日は{var:01}を徹底的にやろう」{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}「うん、{cmd0}よろしく」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|悪い教科|hitAnyKey|信頼度＋:|FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0049_c5",
+  "ptr": 3522,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0049",
+  "ptr": 3497,
+  "jp": "「うん、{cmd0}今日は{var:01}をやろうか」{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}「ああ、{cmd0}頼むわ」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|悪い教科|hitAnyKey|信頼度＋:|FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0050_c5",
+  "ptr": 3586,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0050",
+  "ptr": 3562,
+  "jp": "「そうだね、{cmd0}じゃあ今日は{var:01}にしようか」{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}「ああ」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|悪い教科|hitAnyKey|信頼度＋:|FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0051_c8",
+  "ptr": 3655,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0051",
+  "ptr": 3625,
+  "jp": "「なーに、{cmd0}{var:01}はまだまだ大丈夫だよ。{cmd2}{cmd3}それより今日は{var:04}をやろう」{cmd5}{cmd6}{cmd7}{cmd8}{cmd9}「まぁ、{cmd0}いいけどさぁ、{cmd0}別に・・・」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|悪い教科|KCWAIT|newLine|選択教科|hitAnyKey|信頼度＋:|FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0052_c7",
+  "ptr": 3754,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0052",
+  "ptr": 3727,
+  "jp": "「そうだなぁ・・・いや、{cmd0}大丈夫。{cmd1}{cmd2}とりあえず今日は{var:03}をやろう」{cmd4}{cmd5}{cmd6}{cmd7}{cmd8}「まぁ、{cmd0}いいけどね・・・」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|KCWAIT|newLine|選択教科|hitAnyKey|信頼度＋:|FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0053_c6",
+  "ptr": 3843,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0053",
+  "ptr": 3819,
+  "jp": "「うーん、{cmd0}でも{var:01}も気になるしなぁ・・・{cmd2}よし、{cmd0}今日のところは{var:01}にしよう」{cmd3}{cmd4}{cmd5}{cmd6}{cmd7}「いいけど、{cmd0}{cmd8}いざとなったら責任取ってくれよ」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|選択教科|newLine|hitAnyKey|信頼度＋:|FG:|girlName:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0054",
+  "ptr": 3935,
+  "jp": "{cmd0}今日は何を教えようかな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll"
+ },
+ {
+  "id": "OY_14_0055_c5",
+  "ptr": 3980,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0055",
+  "ptr": 3956,
+  "jp": "「よし、{cmd0}今日は{var:01}をやろう！」{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}「ああ、{cmd0}じゃあ頼むわ」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|選択教科|hitAnyKey|信頼度＋:|FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0056_c5",
+  "ptr": 4048,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0056",
+  "ptr": 4024,
+  "jp": "「そうだなぁ。{cmd0}今日のところは{var:01}をやるか」{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}「ああ、{cmd7}いいよ」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|選択教科|hitAnyKey|信頼度＋:|FG:|girlName:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0057_c5",
+  "ptr": 4118,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0057",
+  "ptr": 4094,
+  "jp": "「うーん、{cmd0}じゃあ今日は{var:01}にしようか」{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}「いいけどね・・・」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|選択教科|hitAnyKey|信頼度＋:|FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0058",
+  "ptr": 4162,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0059",
+  "ptr": 4162,
+  "jp": "{cmd0}{cmd1}{cmd2}おぉっ、{cmd3}合気の奥義を見るようだ・・・{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|FG:|FG2:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0060",
+  "ptr": 4213,
+  "jp": "{cmd0}{cmd1}{cmd2}うん、{cmd3}理解できているようだな・・・{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|FG:|FG2:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0061",
+  "ptr": 4260,
+  "jp": "{cmd0}{cmd1}{cmd2}うわっ、{cmd3}ノート落書きだらけだ・・・頼むよ・・・！{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|FG:|FG2:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0062",
+  "ptr": 4318,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0063",
+  "ptr": 4318,
+  "jp": "「何か質問はあるかな？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "OY_14_0064_c1",
+  "ptr": 4348,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0064",
+  "ptr": 4336,
+  "jp": "{cmd0}{cmd1}{cmd2}「うーん、{cmd3}{cmd4}いや、{cmd3}特にないよ」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0065_c1",
+  "ptr": 4399,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0065",
+  "ptr": 4387,
+  "jp": "{cmd0}{cmd1}{cmd2}「うーん、{cmd3}{cmd4}ないかな・・・」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0066_c1",
+  "ptr": 4448,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0066",
+  "ptr": 4436,
+  "jp": "{cmd0}{cmd1}{cmd2}「ないなぁ・・・」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0067_c1",
+  "ptr": 4480,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0067",
+  "ptr": 4467,
+  "jp": "{cmd0}{cmd1}{cmd2}「ここがわからないんだけどさぁ・・・」{cmd3}「えーと、{cmd4}なになに・・・」{cmd5}{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|質問"
+ },
+ {
+  "id": "OY_14_0068_c1",
+  "ptr": 4542,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0068",
+  "ptr": 4530,
+  "jp": "{cmd0}{cmd1}{cmd2}「ここなんだけどさぁ・・・」{cmd3}「えーと、{cmd4}なになに・・・」{cmd5}{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|質問"
+ },
+ {
+  "id": "OY_14_0069_c1",
+  "ptr": 4599,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0069",
+  "ptr": 4587,
+  "jp": "{cmd0}{cmd1}{cmd2}「ここって・・・」{cmd3}「えーと、{cmd4}なになに・・・」{cmd5}{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|質問"
+ },
+ {
+  "id": "OY_14_0070",
+  "ptr": 4639,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0071_c1",
+  "ptr": 4651,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0071",
+  "ptr": 4639,
+  "jp": "{cmd0}{cmd1}{cmd2}「へえ、{cmd3}さすがだね」{cmd4}「まっかせなさいぃ！！」{cmd4}{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|hitAnyKey|クイズ信頼度＋"
+ },
+ {
+  "id": "OY_14_0072_c1",
+  "ptr": 4704,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0072",
+  "ptr": 4692,
+  "jp": "{cmd0}{cmd1}{cmd2}「なるほどね・・・」{cmd3}「ふふん、{cmd4}おまかせおまかせ」{cmd5}{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|クイズ信頼度＋"
+ },
+ {
+  "id": "OY_14_0073_c1",
+  "ptr": 4758,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0073",
+  "ptr": 4746,
+  "jp": "{cmd0}{cmd1}{cmd2}「へえ・・・そうなのか・・・」{cmd3}「ははっ、{cmd4}まかせてよ」{cmd5}{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|クイズ信頼度＋"
+ },
+ {
+  "id": "OY_14_0074",
+  "ptr": 4802,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0075_c1",
+  "ptr": 4814,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0075",
+  "ptr": 4802,
+  "jp": "{cmd0}{cmd1}{cmd2}「えっ、{cmd3}そうかなぁ？」{cmd4}「合ってると思うんだけど・・・」{cmd4}{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|hitAnyKey|クイズ信頼度－"
+ },
+ {
+  "id": "OY_14_0076_c1",
+  "ptr": 4872,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0076",
+  "ptr": 4860,
+  "jp": "{cmd0}{cmd1}{cmd2}「そうかあ？」{cmd3}「うっ・・・そう言われると違うような・・・」{cmd3}{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey|クイズ信頼度－"
+ },
+ {
+  "id": "OY_14_0077_c1",
+  "ptr": 4930,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0077",
+  "ptr": 4918,
+  "jp": "{cmd0}{cmd1}{cmd2}「・・・違ってないか？」{cmd3}「あれっ？{cmd4}　違ったっけ？」{cmd5}{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey|KCWAIT|hitAnyKey|クイズ信頼度－"
+ },
+ {
+  "id": "OY_14_0078",
+  "ptr": 4976,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0079",
+  "ptr": 4976,
+  "jp": "{cmd0}どの教科をやってもらおうか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll"
+ },
+ {
+  "id": "OY_14_0080_c6",
+  "ptr": 5028,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0080",
+  "ptr": 4997,
+  "jp": "「じゃあ、{cmd0}次回までは{var:01}をしっかりやってよ」{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}{cmd7}「ああ、{cmd0}わかったよ」{cmd8}「うん、{cmd0}じゃあ頑張ってね」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|予習教科|hitAnyKey|友好度＋:|信頼度＋:|FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0081_c6",
+  "ptr": 5123,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0081",
+  "ptr": 5094,
+  "jp": "「じゃあ、{cmd0}次回までは{var:01}をしっかりやってよ」{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}{cmd7}「やってみるけど、{cmd0}自信ないなぁ」{cmd8}「うん、{cmd0}じゃあ頑張ってね」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|予習教科|hitAnyKey|友好度＋:|信頼度＋:|FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0082_c6",
+  "ptr": 5229,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0082",
+  "ptr": 5197,
+  "jp": "「じゃあ、{cmd0}次回までは{var:01}をしっかりやってよ」{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}{cmd7}「ああ、{cmd0}いいよ」{cmd8}「じゃあよろしくね」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|予習教科|hitAnyKey|友好度＋:|信頼度＋:|FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0083_c6",
+  "ptr": 5317,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0083",
+  "ptr": 5287,
+  "jp": "「じゃあ、{cmd0}次回までは{var:01}をしっかりやってよ」{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}{cmd7}「やりたくないなぁ・・・」{cmd8}「じゃあよろしくね」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|予習教科|hitAnyKey|友好度＋:|信頼度＋:|FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0084_c6",
+  "ptr": 5410,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0084",
+  "ptr": 5379,
+  "jp": "「じゃあ、{cmd0}次回までは{var:01}をしっかりやってよ」{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}{cmd7}「気が向いたらやっとくよ」{cmd8}「はは、{cmd0}頑張ろうね」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|予習教科|hitAnyKey|友好度＋:|信頼度＋:|FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0085_c6",
+  "ptr": 5507,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0085",
+  "ptr": 5477,
+  "jp": "「じゃあ、{cmd0}次回までは{var:01}をしっかりやってよ」{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}{cmd7}「・・・なんで、{cmd0}やらなきゃいけないんだ？」{cmd8}「はは、{cmd0}頑張ろうね」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|予習教科|hitAnyKey|友好度＋:|信頼度＋:|FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0086",
+  "ptr": 5581,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0087",
+  "ptr": 5581,
+  "jp": "「そういえばテストがあるんだっけ。{cmd0}{cmd1}もう少し頑張ってヤマでもはっとこうか」{cmd2}{cmd3}{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|newLine|hitAnyKey|信頼度＋:|保護者信頼度＋:"
+ },
+ {
+  "id": "OY_14_0088_c1",
+  "ptr": 5660,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0088",
+  "ptr": 5648,
+  "jp": "{cmd0}{cmd1}{cmd2}「ああ、{cmd3}頼むよ」{cmd4}{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|hitAnyKey|ヤマはり中"
+ },
+ {
+  "id": "OY_14_0089_c1",
+  "ptr": 5698,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0089",
+  "ptr": 5685,
+  "jp": "{cmd0}{cmd1}{cmd2}「ああ、{cmd3}いいよ」{cmd4}{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|hitAnyKey|ヤマはり中"
+ },
+ {
+  "id": "OY_14_0090_c1",
+  "ptr": 5734,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0090",
+  "ptr": 5722,
+  "jp": "{cmd0}{cmd1}{cmd2}「勝手にどうぞ」{cmd3}{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey|ヤマはり中"
+ },
+ {
+  "id": "OY_14_0091",
+  "ptr": 5758,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0092",
+  "ptr": 5758,
+  "jp": "「よかったら{var:00}に{var:01}にでも行かない？{cmd2}{cmd3}気晴らしついでにさ」{cmd4}{cmd5}{cmd6}{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "デート曜日|デート先|KCWAIT|newLine|ラブラブ度＋:|友好度＋:|デート曜日のスケジュール見せる|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0093_c4",
+  "ptr": 5844,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0093",
+  "ptr": 5823,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「そうだなぁ・・・{cmd6}行ってもいいよ」{cmd7}「{var:08}に{var:09}でどう？」{cmd10}{cmd11}{cmd4}{cmd12}「ああ、{cmd13}わかった。{cmd14}{cmd15}遅れンなよ」{cmd16}「当たり前じゃん。{cmd14}有希こそちゃんと来いよ？」{cmd16}{cmd17}{cmd4}{cmd18}「誰にモノ言ってんの？」{cmd19}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "通常デート誘われてＯＫ|スケジュール更新|スケジュール隠す|FG:|girlName:|XA:|FG:|hitAnyKey|デート待ち合わせ時間|デート待ち合わせ場所|hitAnyKey|FG:|XA:|TCWAIT|KCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0094_c4",
+  "ptr": 6040,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0094",
+  "ptr": 6018,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「まぁ、{cmd6}いいよ。{cmd7}ヒマだし」{cmd8}「じゃあ{var:09}に{var:0A}で待ってるよ」{cmd11}{cmd12}{cmd4}{cmd13}「ああ、{cmd6}わかったよ」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "通常デート誘われてＯＫ|スケジュール更新|スケジュール隠す|FG:|girlName:|XA:|TCWAIT|KCWAIT|hitAnyKey|デート待ち合わせ時間|デート待ち合わせ場所|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0095_c4",
+  "ptr": 6149,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0095",
+  "ptr": 6128,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「まあ、{cmd6}いいかなぁ・・・」{cmd7}「じゃあ{var:08}に{var:09}でいいかな？」{cmd10}{cmd11}{cmd4}{cmd12}「ああ」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "通常デート誘われてＯＫ|スケジュール更新|スケジュール隠す|FG:|girlName:|XA:|TCWAIT|hitAnyKey|デート待ち合わせ時間|デート待ち合わせ場所|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0096_c3",
+  "ptr": 6242,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0096",
+  "ptr": 6224,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「悪いけど、{cmd5}遊んでなんかいたら親父に殴られちまうよ」{cmd6}「えっ・・・、{cmd5}じゃ、{cmd5}しょうがないか」{cmd6}{cmd7}{cmd3}{cmd8}「あたしは行ってもいいんだけどね・・・」{cmd9}「・・・じゃあ、{cmd5}また誘うよ」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "通常デート誘われてＮＯ|スケジュール隠す|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0097_c3",
+  "ptr": 6381,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0097",
+  "ptr": 6363,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「その日は用事があるからダメだなぁ・・・」{cmd5}「あっ、{cmd6}そうなんだ。{cmd7}じゃ、{cmd6}しょうがないね」{cmd8}{cmd9}{cmd3}{cmd10}「すまないね・・・」{cmd11}「いや、{cmd6}またの機会に誘うよ」{cmd11}{cmd12}{cmd3}{cmd13}「そうしてくれると助かるよ」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "通常デート誘われてＮＯ|スケジュール隠す|FG:|girlName:|XA:|hitAnyKey|TCWAIT|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0098_c3",
+  "ptr": 6549,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0098",
+  "ptr": 6531,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「その日は用事があるんだ」{cmd5}「あっ、{cmd6}そうなのか。{cmd7}じゃ、{cmd6}しょうがないな・・・」{cmd8}{cmd9}{cmd3}{cmd10}「悪いね・・・」{cmd11}「ま、{cmd6}また今度の時にでも・・・」{cmd11}{cmd12}{cmd3}{cmd13}「ああ、{cmd6}そうしてよ」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "通常デート誘われてＮＯ|スケジュール隠す|FG:|girlName:|XA:|hitAnyKey|TCWAIT|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0099_c3",
+  "ptr": 6706,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0099",
+  "ptr": 6688,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「ちょっと都合が悪いかなぁ」{cmd5}「あっ、{cmd6}用事があるんだ・・・？」{cmd7}{cmd8}{cmd3}{cmd9}「まあね・・・」{cmd10}「じゃ、{cmd6}しょうがないね。{cmd11}また誘うよ」{cmd12}{cmd13}{cmd3}{cmd14}「うん・・・よろしく」{cmd15}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "通常デート誘われてＮＯ|スケジュール隠す|FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0100",
+  "ptr": 6838,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0101",
+  "ptr": 6838,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0102_c1",
+  "ptr": 6850,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0102",
+  "ptr": 6838,
+  "jp": "{cmd0}{cmd1}{cmd2}「今度の日曜日、{cmd3}あんた、{cmd3}ヒマかな？」{cmd4}「えっ？{cmd5}　なんで？」{cmd6}{cmd7}{cmd1}{cmd8}「一緒に車で{var:09}にでも行かないか？{cmd5}{cmd10}ドライブも兼ねてさ・・・」{cmd10}{cmd11}{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|デート先|newLine|WAITXA|車デート曜日のスケジュール見せる"
+ },
+ {
+  "id": "OY_14_0103",
+  "ptr": 6973,
+  "jp": "大丈夫かな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0104_c4",
+  "ptr": 7004,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0104",
+  "ptr": 6982,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「待ち合わせの時間は任せるけど・・・」{cmd6}「{var:07}に迎えに来るよ。{cmd8}車でさ」{cmd9}{cmd10}{cmd4}{cmd11}「ああ、{cmd12}わかった。{cmd8}じゃあ、{cmd12}待ってるから・・・」{cmd13}「ああ」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "車デート誘ってＯＫ|スケジュール更新|スケジュール隠す|FG:|girlName:|XA:|hitAnyKey|デート待ち合わせ時間|KCWAIT|hitAnyKey|FG:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0105",
+  "ptr": 7118,
+  "jp": "無理かなぁ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0106_c5",
+  "ptr": 7146,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0106",
+  "ptr": 7126,
+  "jp": "{cmd0}{cmd1}「ごめん、{cmd2}その日はちょっとダメだなぁ・・・」{cmd3}{cmd4}{cmd5}{cmd6}「ああ、{cmd2}そう・・・まぁ、{cmd2}いいけど」{cmd7}「ごめんな」{cmd7}{cmd8}{cmd5}{cmd9}「いいよ、{cmd2}別に・・・気にしてないから」{cmd10}「今度、{cmd2}ヒマ作っておくからさ・・・」{cmd10}{cmd11}{cmd5}{cmd12}「今度があるとは限らないけどね」{cmd13}「なら、{cmd2}こっちから誘うよ」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "車デート誘ってＮＯ|スケジュール隠す|TCWAIT|hitAnyKey|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0107_c1",
+  "ptr": 7344,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0107",
+  "ptr": 7332,
+  "jp": "{cmd0}{cmd1}{cmd2}「なあ、{cmd3}今度の日曜日、{cmd3}あんたヒマ？」{cmd4}「えっ？{cmd5}　なんで？」{cmd6}{cmd7}{cmd1}{cmd8}「一緒に{var:09}に行かないか？」{cmd10}{cmd11}{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|デート先|WAITXA|newLine|デート曜日のスケジュール見せる"
+ },
+ {
+  "id": "OY_14_0108",
+  "ptr": 7443,
+  "jp": "いいよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0109_c4",
+  "ptr": 7469,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0109",
+  "ptr": 7447,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「じゃあ、{cmd6}待ち合わせはどうしようか？」{cmd7}「{var:08}に{var:09}に待ち合わせでどうかな」{cmd10}{cmd11}{cmd4}{cmd12}「うん、{cmd6}いいよ」{cmd13}「忘れるなよ？」{cmd13}{cmd14}{cmd4}{cmd15}「あんたもな」{cmd16}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "通常デート誘ってＯＫ|スケジュール更新|スケジュール隠す|FG:|girlName:|XA:|TCWAIT|hitAnyKey|デート待ち合わせ場所|デート待ち合わせ時間|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0110",
+  "ptr": 7597,
+  "jp": "ダメかな・・・",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0111_c5",
+  "ptr": 7627,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0111",
+  "ptr": 7607,
+  "jp": "{cmd0}{cmd1}「ごめん、{cmd2}ちょっとその日は用事があって・・・」{cmd3}{cmd4}{cmd5}{cmd6}「そうか・・・いいよ、{cmd2}別に・・・」{cmd7}「ごめん」{cmd7}{cmd8}{cmd5}{cmd9}「気にしなくていいよ。{cmd10}しょうがないもんな」{cmd11}「また今度誘ってよ」{cmd11}{cmd12}{cmd5}{cmd13}「・・・それは約束できないな」{cmd14}「じゃ、{cmd2}俺の方から誘うよ」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "通常デート誘ってＮＯ|スケジュール隠す|TCWAIT|hitAnyKey|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0112",
+  "ptr": 7804,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0113_c1",
+  "ptr": 7816,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0113",
+  "ptr": 7804,
+  "jp": "{cmd0}{cmd1}{cmd2}「じゃあ、{cmd3}次も、{cmd3}よろしくな」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0114_c1",
+  "ptr": 7856,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0114",
+  "ptr": 7844,
+  "jp": "{cmd0}{cmd1}{cmd2}「それじゃ、{cmd3}また」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0115_c1",
+  "ptr": 7890,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0115",
+  "ptr": 7877,
+  "jp": "{cmd0}{cmd1}{cmd2}「それじゃ、{cmd3}また」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0116_c1",
+  "ptr": 7923,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0116",
+  "ptr": 7911,
+  "jp": "{cmd0}{cmd1}{cmd2}「じゃあ、{cmd3}また・・・」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0117",
+  "ptr": 7946,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0118_c1",
+  "ptr": 7958,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0118",
+  "ptr": 7946,
+  "jp": "{cmd0}{cmd1}{cmd2}「そういや先生、{cmd3}親父があんたに話があるってよ」{cmd4}「え？{cmd5}　俺に・・・？{cmd5}　なんだろう・・・」{cmd6}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|hitAnyKey|KCWAIT|hitAnyKey|BG:|BGM:|BG:|clearAll"
+ },
+ {
+  "id": "OY_14_0119",
+  "ptr": 8049,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0120_c2",
+  "ptr": 8063,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0120",
+  "ptr": 8049,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「先生に折り入って頼みがあるんですが・・・。{cmd4}夏休みの間だけでも、{cmd5}もう１日、{cmd5}家庭教師の時間を作ってはもらえませんかな？」{cmd6}{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "保護者の呼び出し・前振り|FG:|parentName:|XA:|KCWAIT|TCWAIT|WAITXA|newLine"
+ },
+ {
+  "id": "OY_14_0121",
+  "ptr": 8150,
+  "jp": "いいですよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0122_c1",
+  "ptr": 8167,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0122",
+  "ptr": 8156,
+  "jp": "{cmd0}{cmd1}{cmd2}「すいませんな、{cmd3}先生にも都合があるでしょうが・・・」{cmd4}{cmd5}{cmd6}「構いませんよ。{cmd7}じゃあ、{cmd3}{var:08}{var:09}からで」{cmd10}{cmd11}{cmd1}{cmd12}「ええ、{cmd3}ぜひよろしく頼みます」{cmd13}「はい」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|parentName:|XA:|TCWAIT|hitAnyKey|家庭教師枠２決定|reset|KCWAIT|増加枠曜日|増加枠時間|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0123",
+  "ptr": 8289,
+  "jp": "無理ですね・・・",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0124_c1",
+  "ptr": 8311,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0124",
+  "ptr": 8300,
+  "jp": "{cmd0}{cmd1}{cmd2}「そうかですか・・・{cmd3}残念だが仕方ありませんなぁ・・・」{cmd4}「すみません・・・」{cmd4}{cmd5}{cmd1}{cmd6}「いや、{cmd7}構いませんよ。{cmd8}{cmd3}先生の都合を優先させてもらって・・・{cmd3}それでは、{cmd7}今まで通り、{cmd7}{var:09}よろしくお願いしますよ」{cmd10}「はい」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|parentName:|XA:|newLine|hitAnyKey|FG:|XA:|TCWAIT|KCWAIT|教える曜日|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0125_c2",
+  "ptr": 8477,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0125",
+  "ptr": 8463,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「夏休みの間、{cmd4}ご苦労様でした」{cmd5}「いえ」{cmd5}{cmd6}{cmd2}{cmd7}「それでは、{cmd4}来週から元通りの時間でよろしくお願いします」{cmd8}「ええ、{cmd4}わかりました」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "保護者の呼び出し・前振り|FG:|parentName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0126_c2",
+  "ptr": 8600,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0126",
+  "ptr": 8586,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「先生、{cmd4}せっかくの冬休みに申しわけありませんが、{cmd4}家庭教師をもう一日増やしていただけませんかな？」{cmd5}「そうですねぇ・・・」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "保護者の呼び出し・前振り|FG:|parentName:|XA:|TCWAIT|hitAnyKey|newLine"
+ },
+ {
+  "id": "OY_14_0127",
+  "ptr": 8680,
+  "jp": "いいですよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0128_c1",
+  "ptr": 8697,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0128",
+  "ptr": 8686,
+  "jp": "{cmd0}{cmd1}{cmd2}「よろしいですか？{cmd3}　すいませんな」{cmd4}{cmd5}{cmd6}「じゃあ、{cmd7}{var:08}{var:09}からで」{cmd10}{cmd11}{cmd1}{cmd12}「結構です。{cmd3}では、{cmd7}よろしくお願いします」{cmd13}「はい」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|parentName:|XA:|KCWAIT|hitAnyKey|家庭教師枠２決定|reset|TCWAIT|増加枠曜日|増加枠時間|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0129",
+  "ptr": 8809,
+  "jp": "無理ですね・・・",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0130_c1",
+  "ptr": 8831,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0130",
+  "ptr": 8820,
+  "jp": "{cmd0}{cmd1}{cmd2}「そうですか・・・」{cmd3}「すみません・・・」{cmd3}{cmd4}{cmd1}{cmd5}「いやいや、{cmd6}こちらの無理なお願いですから構いませんよ。{cmd7}{cmd8}それでは今まで通り、{cmd6}{var:09}ということで・・・」{cmd10}「はい」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|parentName:|XA:|hitAnyKey|FG:|XA:|TCWAIT|KCWAIT|hitAnyKey|教える曜日|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0131_c2",
+  "ptr": 8967,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0131",
+  "ptr": 8953,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「いやぁ、{cmd4}先生。{cmd5}お疲れさまです」{cmd6}「いえ」{cmd6}{cmd7}{cmd2}{cmd8}「ところで正月ですが、{cmd4}どうでしょう{cmd9}{cmd10}お休みにしませんか？」{cmd11}「いいんですか？」{cmd11}{cmd12}{cmd2}{cmd13}「正月ですからなぁ。{cmd5}{cmd9}日本人としてはしっかり休みを取りたいところでしょう。{cmd5}{cmd9}先生もゆっくりと休養をとってください。{cmd5}{cmd14}{cmd15}なに、{cmd4}どうせやったところで有希の頭には何も入りませんよ」{cmd16}「・・・わかりました。{cmd5}{cmd9}では、{cmd4}お言葉に甘えさせていただきます」{cmd16}{cmd17}{cmd2}{cmd18}「ええ、{cmd4}ではそのようにいたしましょう」{cmd19}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "保護者の呼び出し・前振り|FG:|parentName:|XA:|TCWAIT|KCWAIT|hitAnyKey|FG:|XA:|newLine|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKeyIfNoXA|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0132_c2",
+  "ptr": 9290,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0132",
+  "ptr": 9276,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「先生、{cmd4}どうもお疲れさまですな」{cmd5}「いえ。{cmd6}ただ、{cmd4}有希の学校の方も始まるようなので、{cmd4}週２回はスケジュール的にきついかもしれません」{cmd7}{cmd8}{cmd2}{cmd9}「それでは、{cmd4}来週から元通りの時間でよろしくお願いします」{cmd10}「すみません。{cmd6}その代わり、{cmd4}みっちりしごきますから」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "保護者の呼び出し・前振り|FG:|parentName:|XA:|TCWAIT|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0133_c2",
+  "ptr": 9484,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0133",
+  "ptr": 9470,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「先生、{cmd4}どうもお疲れさまですな」{cmd5}「いやぁ、{cmd4}たいしたことないですよ」{cmd5}{cmd6}{cmd2}{cmd7}「さて・・・いよいよ、{cmd4}本番間近なんですが・・・」{cmd8}「ええ・・・」{cmd8}{cmd9}{cmd2}{cmd10}「どんなもんでしょう、{cmd4}先生、{cmd4}有希の具合は？」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "保護者の呼び出し・前振り|FG:|parentName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0134",
+  "ptr": 9632,
+  "jp": "「大丈夫。{cmd0}間違いなく合格できますよ」{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0135",
+  "ptr": 9662,
+  "jp": "「難しいところですが・・・{cmd0}大丈夫、{cmd1}有希の本来の実力が出せれば受かりますよ」{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "newLine|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0136",
+  "ptr": 9715,
+  "jp": "「・・・実のところ、{cmd0}第一志望校に受かるのは{cmd1}厳しいかもしれませんね・・・」{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|newLine|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0137_c1",
+  "ptr": 9777,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0137",
+  "ptr": 9766,
+  "jp": "{cmd0}{cmd1}{cmd2}「・・・そうですかぁ・・・{cmd3}{cmd4}あとは天命を待つ、{cmd5}というところですなぁ」{cmd6}「そうですね・・・」{cmd6}{cmd7}{cmd1}{cmd8}「では約束通り、{cmd5}今月で家庭教師は終わりにしてください。{cmd9}{cmd3}{cmd10}今まで本当にありがとうございました」{cmd11}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|parentName:|XA:|newLine|FG:|TCWAIT|hitAnyKey|FG:|XA:|KCWAIT|FG:|WAITXA"
+ },
+ {
+  "id": "OY_14_0138",
+  "ptr": 9935,
+  "jp": "いえ、{cmd0}こちらこそ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT"
+ },
+ {
+  "id": "OY_14_0139_c1",
+  "ptr": 9957,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0139",
+  "ptr": 9946,
+  "jp": "{cmd0}{cmd1}{cmd2}「ここまで来れたのも先生のおかげです」{cmd3}「いやぁそんな・・・  有希もよく頑張りましたよ」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|parentName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0140",
+  "ptr": 10016,
+  "jp": "もっと続けますよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0141_c1",
+  "ptr": 10037,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0141",
+  "ptr": 10026,
+  "jp": "{cmd0}{cmd1}{cmd2}「いやしかし、{cmd3}あとは有希に任せようと思っておるんです」{cmd4}「そうですか・・・。{cmd5}{cmd6}まあ、{cmd3}俺にはもう、{cmd3}応援することしかできませんからね」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|parentName:|XA:|TCWAIT|hitAnyKey|KCWAIT|newLine|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0142_c1",
+  "ptr": 10138,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0142",
+  "ptr": 10127,
+  "jp": "{cmd0}{cmd1}{cmd2}「では、{cmd3}来週いっぱい、{cmd3}よろしくお願いしますよ」{cmd4}「ええ。{cmd5}もしヒマができたらその後も様子を見に来ますから」{cmd6}{cmd7}{cmd1}{cmd8}「何から何まですいませんなぁ・・・」{cmd9}「それでは、{cmd3}また」{cmd9}{cmd10}{cmd1}{cmd11}「はい、{cmd3}ありがとうございました」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|parentName:|XA:|TCWAIT|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0143_c2",
+  "ptr": 10317,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0143",
+  "ptr": 10303,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「どぉも、{cmd4}先生。{cmd5}お疲れさまでした。{cmd5}{cmd6}{cmd7}今日で家庭教師は終了でしたな」{cmd8}「はい・・・」{cmd8}{cmd9}{cmd2}{cmd10}「先生のおかげで、{cmd4}有希も勉強が習慣になったようですよ」{cmd11}「はぁ・・・」{cmd11}{cmd12}{cmd2}{cmd13}「よかったら、{cmd4}これからも遊びに来てください。{cmd5}{cmd6}{cmd14}先生なら、{cmd4}いつでも大歓迎ですぞ」{cmd15}「はい、{cmd4}ぜひ寄らせていただきます」{cmd15}{cmd16}{cmd2}{cmd17}「それでは、{cmd4}また近いうちにお会いしましょう」{cmd18}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "保護者の呼び出し・前振り|FG:|parentName:|XA:|TCWAIT|KCWAIT|newLine|FG:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0144_c2",
+  "ptr": 10596,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0144",
+  "ptr": 10582,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「模試の結果が出たんですが・・・{cmd4}{cmd5}ちょっと成績が下がってしまったみたいなんですよ」{cmd6}「そのようですね・・・」{cmd6}{cmd7}{cmd2}{cmd8}「申しわけないんだが、{cmd9}もう少し先生にも{cmd4}頑張ってもらわないといけませんかなぁ・・・」{cmd10}「ええ、{cmd9}なんとか・・・」{cmd10}{cmd11}{cmd2}{cmd12}「有希のアタマでは難しいとは思いますが・・・」{cmd13}「いえ、{cmd9}僕の方ももっとしっかりしないとなっ、{cmd9}て思ってたところですから」{cmd13}{cmd14}{cmd2}{cmd15}「すいませんが、{cmd9}よろしく頼みますよ」{cmd16}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "保護者の呼び出し・前振り|FG:|parentName:|XA:|newLine|FG:|hitAnyKey|FG:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0145",
+  "ptr": 10886,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0146_c4",
+  "ptr": 10910,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0146",
+  "ptr": 10886,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}「おお、{cmd7}先生。{cmd8}お疲れさまでした。{cmd8}{cmd9}{cmd10}よろしかったら食事でもいかがですか」{cmd11}{cmd9}{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BG:|BGM:|BG:|clearAll|parentName:|XA:|FG:|TCWAIT|KCWAIT|newLine|FG:|WAITXA|スケジュール見せる:"
+ },
+ {
+  "id": "OY_14_0147",
+  "ptr": 10998,
+  "jp": "お言葉に甘えて",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0148_c6",
+  "ptr": 11027,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0148",
+  "ptr": 11009,
+  "jp": "{cmd0}「そうですか？{cmd1}・・・{cmd2}それじゃ、{cmd3}お言葉に甘えて・・・」{cmd4}{cmd5}{cmd6}{cmd7}「大したものはありませんが・・・。{cmd1}{cmd2}{cmd8}よかったら一本つけましょう」{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "お呼ばれＯＫ|KCWAIT|newLine|TCWAIT|hitAnyKey|FG:|parentName:|XA:|FG:|hitAnyKey|SLOWBG:"
+ },
+ {
+  "id": "OY_14_0149",
+  "ptr": 11124,
+  "jp": "いえ、{cmd0}結構です",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT"
+ },
+ {
+  "id": "OY_14_0150_c5",
+  "ptr": 11153,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0150",
+  "ptr": 11136,
+  "jp": "{cmd0}「いえ、{cmd1}すみません・・・{cmd2}このあとちょっと約束があって・・・」{cmd3}{cmd4}{cmd5}{cmd6}「・・・そうですか。{cmd7}{cmd2}{cmd8}では、{cmd1}今度また、{cmd1}一緒に飲みましょう」{cmd9}「ええ、{cmd1}楽しみにしてます」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "スケジュール隠す|TCWAIT|newLine|hitAnyKey|FG:|parentName:|XA:|KCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0151_c5",
+  "ptr": 11299,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0151",
+  "ptr": 11266,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd0}{cmd4}{cmd5}{cmd6}「おお、{cmd7}先生。{cmd8}お疲れさまでした。{cmd8}{cmd9}{cmd10}よかったらちょっと休んでいかれませんか？」{cmd11}{cmd9}{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|BG:|BGM:|BG:|FG:|parentName:|XA:|TCWAIT|KCWAIT|newLine|FG:|WAITXA|スケジュール見せる:"
+ },
+ {
+  "id": "OY_14_0152",
+  "ptr": 11381,
+  "jp": "お言葉に甘えて",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0153_c3",
+  "ptr": 11407,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0153",
+  "ptr": 11392,
+  "jp": "{cmd0}「そうですね・・・じゃあ・・・」{cmd1}{cmd2}{cmd3}{cmd4}「それでは、{cmd5}お茶でもご用意いたしましょう」{cmd6}{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "お呼ばれＯＫ|hitAnyKey|FG:|parentName:|XA:|TCWAIT|hitAnyKey|SLOWBG:"
+ },
+ {
+  "id": "OY_14_0154",
+  "ptr": 11468,
+  "jp": "いえ、{cmd0}結構です",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT"
+ },
+ {
+  "id": "OY_14_0155_c5",
+  "ptr": 11497,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0155",
+  "ptr": 11480,
+  "jp": "{cmd0}「いえ、{cmd1}ちょっと・・・{cmd2}すいません、{cmd1}このあと用事が入っていて・・・」{cmd3}{cmd4}{cmd5}{cmd6}「そうですか。{cmd7}{cmd8}まあ無理にとは申しませんが・・・」{cmd9}「ええ、{cmd1}また今度お願いします」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "スケジュール隠す|TCWAIT|newLine|hitAnyKey|FG:|parentName:|XA:|KCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0156_c5",
+  "ptr": 11643,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0156",
+  "ptr": 11610,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}「おお、{cmd7}先生。{cmd8}お疲れさまでした。{cmd8}{cmd9}{cmd10}よかったら一杯いかがですかな」{cmd11}「いえ・・・もうこんな時間ですから・・・」{cmd11}{cmd5}{cmd12}{cmd13}「・・・ああ、{cmd7}そういえばそうですなぁ。{cmd8}{cmd9}{cmd14}ではまた、{cmd7}近いうちに・・・」{cmd15}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BG:|BGM:|BG:|clearAll|FG:|parentName:|XA:|TCWAIT|KCWAIT|newLine|FG:|hitAnyKey|XA:|FG:|FG:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0157",
+  "ptr": 11800,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0158",
+  "ptr": 11800,
+  "jp": "{cmd0}「おっ、{cmd1}電話だ・・・」{cmd2}{cmd3}「はい、{cmd1}{var:04}ですが・・・」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "SE電話呼ばれる|TCWAIT|hitAnyKey|SE受話器取る|プレイヤーの名字|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0159_c1",
+  "ptr": 11850,
+  "jp": "？？？",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0159_c7",
+  "ptr": 11862,
+  "jp": "山代",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0159",
+  "ptr": 11845,
+  "jp": "{cmd0}{cmd1}{cmd2}「おお、{cmd3}突然の電話、{cmd3}失礼いたします。{cmd4}{cmd5}私、{cmd3}山代と申します」{cmd6}「はい。{cmd4}・・・どういったご用件で？」{cmd6}{cmd7}{cmd8}「実は、{cmd3}家庭教師をしていただける方を捜しているのですが・・・知人に伺いましたところ、{cmd3}あなた様がやってらっしゃるとのことでしたので、{cmd3}もしよろしければやっていただけないかと思いましてな」{cmd9}「はぁ・・・どなたのですか？{cmd4}・・・まさかあなたのじゃないですよね？」{cmd9}{cmd7}{cmd10}「はっはっはっ、{cmd3}当然です。{cmd4}{cmd5}教えていただきたいのは娘の有希なんですよ。{cmd4}{cmd5}今年高校３年で、{cmd3}進学したいと申してまして・・・あなたならきっとやってくれると知人が申しておりましてな。{cmd4}・・・いかがですかな？」{cmd5}{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "家庭教師依頼|parentName:|XA:|TCWAIT|KCWAIT|newLine|hitAnyKey|parentName:|XA:|hitAnyKey|XA:|WAITXA"
+ },
+ {
+  "id": "OY_14_0160_c1",
+  "ptr": 12211,
+  "jp": "山代？",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0160_c8",
+  "ptr": 12226,
+  "jp": "山代",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0160",
+  "ptr": 12206,
+  "jp": "{cmd0}{cmd1}{cmd2}「おお、{cmd3}どうも、{cmd3}山代と申しますが・・・」{cmd4}「山代さん・・・？{cmd5}{cmd6}・・・あっ、{cmd3}この間はどうも」{cmd7}{cmd8}{cmd9}「たびたびすいませんな。{cmd5}・・・実は、{cmd3}あの後、{cmd3}別の方にあたってみたんですが、{cmd3}なかなかよい方が見つかりませんでなぁ・・・どうでしょう、{cmd3}もう一度、{cmd3}よく考えていただけませんか？{cmd5}　有希の家庭教師をすることを・・・」{cmd6}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "家庭教師依頼|parentName:|XA:|TCWAIT|hitAnyKey|KCWAIT|newLine|hitAnyKey|parentName:|XA:|WAITXA"
+ },
+ {
+  "id": "OY_14_0161",
+  "ptr": 12413,
+  "jp": "わかりました",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0162_c0",
+  "ptr": 12422,
+  "jp": "山代",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0162",
+  "ptr": 12420,
+  "jp": "{cmd0}{cmd1}「おお、{cmd2}それは助かります。{cmd3}{cmd4}・・・では、{cmd2}いつからがよろしいですかな？」{cmd5}{cmd6}{cmd7}{cmd8}{cmd9}「{var:0A}の{var:0B}からでどうでしょうか？」{cmd12}{cmd0}{cmd13}「結構です。{cmd3}では今週から、{cmd2}早速お願いできますかな？」{cmd14}「ええ、{cmd2}じゃあ、{cmd2}伺います・・・{cmd4}ところで、{cmd2}僕を紹介した知人て・・・どなたですか？」{cmd14}{cmd0}{cmd15}「おお、{cmd2}松田君と申しましてな。{cmd3}ご存じですかな？{cmd3}・・・彼はなかなか信頼のできる男ですな、{cmd2}はっはっはっ・・・」{cmd16}「・・・」{cmd16}{cmd0}{cmd17}「では、{cmd2}よろしくお願いしますぞ」{cmd18}「あ、{cmd2}はい。{cmd3}それでは・・・」{cmd18}{cmd19}「山代有希さんね・・・覚えておかないとな」{cmd20}{cmd21}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "parentName:|XA:|TCWAIT|KCWAIT|newLine|WAITXA|家庭教師枠決定|reset|clearAll|依頼了承|教える曜日|教える時間|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|SE受話器置く|hitAnyKey|教え子だ"
+ },
+ {
+  "id": "OY_14_0163",
+  "ptr": 12766,
+  "jp": "・・・無理ですね",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0164_c0",
+  "ptr": 12779,
+  "jp": "山代",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0164",
+  "ptr": 12777,
+  "jp": "{cmd0}{cmd1}「・・・そうですか。{cmd2}{cmd3}残念ですが仕方ありませんなぁ・・・」{cmd4}「・・・申しわけありません」{cmd4}{cmd0}{cmd5}「・・・いや、{cmd6}気にせんでください。{cmd2}{cmd3}もう少し他の方にも当たってみることにしますよ」{cmd7}「そうですか・・・それでは・・・」{cmd7}{cmd0}{cmd8}「ええ、{cmd6}失礼いたしました。{cmd2}それでは」{cmd9}{cmd10}「今はちょっとなぁ・・・」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "parentName:|XA:|KCWAIT|newLine|hitAnyKey|XA:|TCWAIT|hitAnyKey|XA:|hitAnyKey|SE受話器置く|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0165",
+  "ptr": 12968,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0166_c5",
+  "ptr": 12981,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0166",
+  "ptr": 12968,
+  "jp": "{cmd0}{cmd1}「はい、{cmd2}{var:03}ですが」{cmd4}{cmd5}{cmd6}「ああ、{cmd2}どぉも、{cmd2}先生。{cmd7}山代です。{cmd7}{cmd8}家庭教師のことで電話を差し上げたんですが・・・{cmd9}なんというか、{cmd2}有希の成績が一向に{cmd9}よくなりませんでなぁ・・・」{cmd10}「はぁ・・・」{cmd10}{cmd5}{cmd11}「それでまことに申し上げにくいんですが、{cmd2}{cmd9}これ以上見てもらっても無駄なような気がしましてな・・・」{cmd12}「・・・そうですか。{cmd7}ええ、{cmd2}わかりました」{cmd12}{cmd5}{cmd13}「いや、{cmd2}先生はよくやってくれたと思っているんですよ。{cmd7}{cmd9}だが、{cmd2}有希があの調子では・・・」{cmd14}「いえ、{cmd2}有希のせいばかりじゃありませんよ。{cmd7}{cmd9}私にも非はあると思いますから・・・」{cmd14}{cmd5}{cmd15}「・・・申しわけありませんなぁ」{cmd16}「いえ・・・それじゃ、{cmd2}今までありがとうございました」{cmd16}{cmd5}{cmd17}「いやいや、{cmd2}こちらこそ。{cmd7}{cmd9}・・・またお願いすることがあるかもしれませんが{cmd9}その時はぜひお願いします」{cmd18}「・・・そうですね・・・考えておきます」{cmd18}{cmd5}{cmd19}「では、{cmd2}失礼します・・・」{cmd20}{cmd21}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "SE電話呼ばれる|SE受話器取る|TCWAIT|プレイヤーの名字|hitAnyKey|parentName:|XA:|KCWAIT|hitAnyKeyIfNoXA|newLine|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|SE相手電話切る"
+ },
+ {
+  "id": "OY_14_0167",
+  "ptr": 13458,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0168_c6",
+  "ptr": 13474,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0168",
+  "ptr": 13458,
+  "jp": "{cmd0}{cmd1}{cmd2}「はい、{cmd3}{var:04}ですが」{cmd5}{cmd6}{cmd7}「もしもし？{cmd8}　ああ、{cmd3}先生ですか？{cmd8}{cmd9}どうも、{cmd3}山代です」{cmd10}「あっ、{cmd3}どうも・・・」{cmd10}{cmd6}{cmd11}「実は先生に折り入って頼みがあるんですが・・・」{cmd12}「はぁ・・・」{cmd12}{cmd6}{cmd13}「単刀直入に申しますと、{cmd3}もう一度、{cmd3}{cmd9}有希の家庭教師をやってもらいたいんですよ。{cmd8}{cmd9}いかがですかな？」{cmd14}{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "家庭教師依頼|SE電話呼ばれる|SE受話器取る|TCWAIT|プレイヤーの名字|hitAnyKey|parentName:|XA:|KCWAIT|newLine|hitAnyKey|XA:|hitAnyKey|XA:|WAITXA"
+ },
+ {
+  "id": "OY_14_0169",
+  "ptr": 13655,
+  "jp": "いいですよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0170_c0",
+  "ptr": 13663,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0170",
+  "ptr": 13661,
+  "jp": "{cmd0}{cmd1}「そうですか。{cmd2}・・・いやあ、{cmd3}よかった。{cmd2}{cmd4}助かります、{cmd3}先生」{cmd5}「いえ、{cmd3}俺も気にはしていたんです。{cmd2}{cmd4}今度は頑張りますから」{cmd5}{cmd0}{cmd6}「では、{cmd3}日時なんですが・・・」{cmd7}{cmd8}{cmd9}{cmd10}「{var:0B}{var:0C}でどうでしょう？」{cmd13}{cmd0}{cmd14}「ええ、{cmd3}結構ですよ。{cmd2}よろしく頼みますぞ。{cmd2}では」{cmd15}{cmd16}「よ～し、{cmd3}今度こそしっかりやらないとな」{cmd17}{cmd18}{cmd19}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "parentName:|XA:|KCWAIT|TCWAIT|newLine|hitAnyKey|XA:|WAITXA|家庭教師枠決定|reset|clearAll|教える曜日|教える時間|hitAnyKey|XA:|hitAnyKey|SE相手電話切る|hitAnyKey|依頼了承|再任だ"
+ },
+ {
+  "id": "OY_14_0171",
+  "ptr": 13882,
+  "jp": "すみませんが",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0172_c0",
+  "ptr": 13891,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0172",
+  "ptr": 13889,
+  "jp": "{cmd0}{cmd1}「そうですかぁ・・・、{cmd2}仕方がありませんなぁ・・・」{cmd3}「すみません、{cmd2}他のことが忙しくなっちゃて・・・」{cmd3}{cmd0}{cmd4}「いや、{cmd2}いいんですよ。{cmd5}気にせんでください」{cmd6}「ずっと忙しい訳じゃないんで・・・」{cmd6}{cmd0}{cmd7}「そうですか？{cmd5}　では、{cmd2}また日をあらためて{cmd8}お願いさせていただきましょう。{cmd5}{cmd8}それでは、{cmd2}いずれまた・・・」{cmd9}{cmd10}「・・・悪かったかなあ」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "parentName:|XA:|TCWAIT|hitAnyKey|XA:|KCWAIT|hitAnyKey|XA:|newLine|hitAnyKey|SE相手電話切る|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0173_c5",
+  "ptr": 14113,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0173",
+  "ptr": 14100,
+  "jp": "{cmd0}{cmd1}「はい、{cmd2}{var:03}ですが」{cmd4}{cmd5}{cmd6}「もしもし、{cmd2}先生ですかな？{cmd7}　どぉも、{cmd2}山代です」{cmd8}「あっ、{cmd2}どうも」{cmd8}{cmd5}{cmd9}「突然で申しわけありませんが、{cmd2}{cmd10}有希の家庭教師の件なのですが・・・{cmd10}もう一度考えていただけませんか？」{cmd11}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "SE電話呼ばれる|SE受話器取る|TCWAIT|プレイヤーの名字|hitAnyKey|parentName:|XA:|KCWAIT|hitAnyKey|XA:|newLine|WAITXA"
+ },
+ {
+  "id": "OY_14_0174",
+  "ptr": 14243,
+  "jp": "わかりました",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0175_c0",
+  "ptr": 14252,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0175",
+  "ptr": 14250,
+  "jp": "{cmd0}{cmd1}「おお、{cmd2}そうですか。{cmd3}勉強をみていただけますか？{cmd3}{cmd4}いやあ、{cmd2}すいませんなぁ」{cmd5}「いえいえ、{cmd2}俺も是非、{cmd2}もう一度やりたいと思っていたんです」{cmd5}{cmd0}{cmd6}「それは頼もしい限りですな。{cmd3}では、{cmd2}日時ですが・・・」{cmd7}{cmd8}{cmd9}{cmd10}「{var:0B}{var:0C}に伺いますね」{cmd13}{cmd0}{cmd14}「はい、{cmd2}よろしく頼みますよ。{cmd3}それでは、{cmd2}また・・・」{cmd15}{cmd16}「よ～し、{cmd2}今度こそしっかりやらないとな」{cmd17}{cmd18}{cmd19}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "parentName:|XA:|TCWAIT|KCWAIT|newLine|hitAnyKey|XA:|WAITXA|家庭教師枠決定|reset|clearAll|教える曜日|教える時間|hitAnyKey|XA:|hitAnyKey|SE相手電話切る|hitAnyKey|依頼了承|再任だ"
+ },
+ {
+  "id": "OY_14_0176",
+  "ptr": 14493,
+  "jp": "すみません・・・",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0177_c0",
+  "ptr": 14504,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0177",
+  "ptr": 14502,
+  "jp": "{cmd0}{cmd1}「そうですか・・・、{cmd2}仕方ありませんなぁ・・・」{cmd3}「すみません、{cmd2}やっぱりできそうもなくて・・・{cmd4}しばらくは忙しくなりそうなんで・・・」{cmd5}{cmd0}{cmd6}「いや、{cmd2}いいんですよ。{cmd7}気にせんでください。{cmd7}{cmd4}こちらの一方的な頼みなんですから・・・」{cmd8}「また、{cmd2}何かありましたら・・・」{cmd8}{cmd0}{cmd9}「ええ、{cmd2}その時はぜひお願いしますよ。{cmd7}では・・・」{cmd10}{cmd11}「・・・悪かったかなあ。{cmd7}でもしょうがないしなぁ・・・」{cmd12}{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "parentName:|XA:|TCWAIT|hitAnyKey|newLine|hitAnyKey|XA:|KCWAIT|hitAnyKey|XA:|hitAnyKey|SE相手電話切る|hitAnyKey|もう頼まない"
+ },
+ {
+  "id": "OY_14_0178",
+  "ptr": 14743,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0179",
+  "ptr": 14743,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0180_c4",
+  "ptr": 14757,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0180",
+  "ptr": 14743,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「はい、{cmd6}山代ですが」{cmd7}「もしもし、{cmd6}{var:08}ですけど」{cmd9}{cmd4}{cmd10}「ああ、{cmd6}先生ですか？{cmd11}　今日はどうされましたかな？」{cmd12}「実は{var:0D}、{cmd6}ちょっと用事があって・・・」{cmd14}{cmd4}{cmd15}「そうですか、{cmd6}それでは家庭教師はお休みですなぁ」{cmd16}「すいません・・・」{cmd16}{cmd4}{cmd17}「いやいや、{cmd6}先生にもご都合がおありでしょうからな。{cmd11}{cmd18}有希にも私から伝えておきますよ」{cmd19}「ええ、{cmd6}よろしく」{cmd19}{cmd4}{cmd20}「ところで、{cmd6}今月で家庭教師は終わりということに{cmd18}なってますがよろしいですかな？」{cmd21}「ええ、{cmd6}そういうお話でしたから・・・」{cmd21}{cmd4}{cmd22}「では、{cmd6}残りの授業、{cmd6}よろしく頼みますよ」{cmd23}「はい、{cmd6}それじゃあ・・・」{cmd23}{cmd24}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "家庭教師前日キャンセル|SE電話ダイヤル|SE電話呼び出す|SE相手受話器取る|parentName:|XA:|TCWAIT|hitAnyKey|プレイヤーの名字|hitAnyKey|XA:|KCWAIT|hitAnyKey|キャンセルする日|hitAnyKey|XA:|hitAnyKey|XA:|newLine|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|SE受話器置く"
+ },
+ {
+  "id": "OY_14_0181_c4",
+  "ptr": 15119,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0181",
+  "ptr": 15105,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「はい、{cmd6}山代ですが」{cmd7}「もしもし、{cmd6}{var:08}ですけど」{cmd9}{cmd4}{cmd10}「ああ、{cmd6}先生ですか？{cmd11}　今日はどうされましたかな？」{cmd12}「実は{var:0D}、{cmd6}ちょっと用事があって・・・」{cmd14}{cmd4}{cmd15}「そうですか、{cmd6}それでは家庭教師はお休みですなぁ」{cmd16}「最後だっていうのにすいません・・・」{cmd16}{cmd4}{cmd17}「いやいや、{cmd6}先生にもご都合がおありでしょうからな。{cmd11}{cmd18}有希にも私から伝えておきますよ」{cmd19}「ええ、{cmd6}よろしく」{cmd19}{cmd4}{cmd20}「今までお疲れさまでしたな。{cmd11}{cmd18}たまには遊びに来てください。{cmd11}有希も喜ぶでしょう」{cmd21}「ええ、{cmd6}身体が空いたら、{cmd6}有希の様子でも{cmd18}見に行かせてもらいますよ」{cmd21}{cmd4}{cmd22}「そうですか。{cmd11}では、{cmd6}楽しみに待ってますよ」{cmd23}「はい、{cmd6}それじゃあ近いうちにまた・・・」{cmd23}{cmd4}{cmd24}「ええ、{cmd6}では・・・」{cmd25}{cmd26}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "家庭教師前日キャンセル|SE電話ダイヤル|SE電話呼び出す|SE相手受話器取る|parentName:|XA:|TCWAIT|hitAnyKey|プレイヤーの名字|hitAnyKey|XA:|KCWAIT|hitAnyKey|キャンセルする日|hitAnyKey|XA:|hitAnyKey|XA:|newLine|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|SE受話器置く"
+ },
+ {
+  "id": "OY_14_0182_c4",
+  "ptr": 15542,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0182",
+  "ptr": 15528,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「はい、{cmd6}山代ですが」{cmd7}「もしもし、{cmd6}{var:08}ですけど」{cmd9}{cmd4}{cmd10}「ああ、{cmd6}先生ですか。{cmd11}どうかしましたかな？」{cmd12}「実は{var:0D}、{cmd6}ちょっと用事があって・・・」{cmd14}{cmd4}{cmd15}「そうですか。{cmd11}まあ、{cmd6}タマには休むのもいいでしょう」{cmd16}「すいません・・・」{cmd16}{cmd4}{cmd17}「構いませんよ。{cmd11}先生にもご都合がおありでしょうから。{cmd11}{cmd18}有希には私から伝えておきます」{cmd19}「ええ、{cmd6}よろしく」{cmd19}{cmd4}{cmd20}「では、{cmd6}また次回からお願いします」{cmd21}「はい、{cmd6}それじゃあ・・・」{cmd21}{cmd22}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "家庭教師前日キャンセル|SE電話ダイヤル|SE電話呼び出す|SE相手受話器取る|parentName:|XA:|TCWAIT|hitAnyKey|プレイヤーの名字|hitAnyKey|XA:|KCWAIT|hitAnyKey|キャンセルする日|hitAnyKey|XA:|hitAnyKey|XA:|newLine|hitAnyKey|XA:|hitAnyKey|SE受話器置く"
+ },
+ {
+  "id": "OY_14_0183_c4",
+  "ptr": 15829,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0183",
+  "ptr": 15815,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「はい、{cmd6}山代です」{cmd7}「あっ、{cmd6}有希？{cmd8}　{var:09}だけど・・・」{cmd10}{cmd4}{cmd11}「ああ、{cmd6}あんたか。{cmd8}なんか用？」{cmd12}「実はね、{cmd6}{var:0D}に用事が入っちゃって・・・{cmd14}それで、{cmd6}家庭教師を休ませてもらいたいんだけど・・・」{cmd15}{cmd4}{cmd16}「そうかぁ・・・うん、{cmd6}わかった。{cmd8}いいよ」{cmd17}「ごめん」{cmd17}{cmd4}{cmd18}「まぁ、{cmd6}あたしは別にどっちでもいいからね」{cmd19}「それじゃ申し訳ないけど、{cmd6}{cmd14}お父さんにもよろしく伝えておいてくれ」{cmd19}{cmd4}{cmd20}「うん、{cmd6}わかった」{cmd21}{cmd22}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "家庭教師前日キャンセル|SE電話ダイヤル|SE電話呼び出す|SE相手受話器取る|girlName:|XA:|TCWAIT|hitAnyKey|KCWAIT|プレイヤーの名字|hitAnyKey|XA:|hitAnyKey|キャンセルする日|newLine|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|SE受話器置く"
+ },
+ {
+  "id": "OY_14_0184_c4",
+  "ptr": 16103,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0184",
+  "ptr": 16089,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「はい、{cmd6}山代です」{cmd7}「あっ、{cmd6}有希？{cmd8}　{var:09}だけど・・・」{cmd10}{cmd4}{cmd11}「ああ、{cmd6}あんたか。{cmd8}なんか急用？」{cmd12}「実は{var:0D}、{cmd6}用事が入っちゃって・・・{cmd14}家庭教師を休ませてもらいたいんだけど・・・」{cmd15}{cmd4}{cmd16}「ああ、{cmd6}そう。{cmd8}あたしは別に構わないよ」{cmd17}「よろしく。{cmd8}それじゃ」{cmd17}{cmd4}{cmd18}「ああ、{cmd6}またね・・・」{cmd19}{cmd20}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "家庭教師前日キャンセル|SE電話ダイヤル|SE電話呼び出す|SE相手受話器取る|girlName:|XA:|TCWAIT|hitAnyKey|KCWAIT|プレイヤーの名字|hitAnyKey|XA:|hitAnyKey|キャンセルする日|newLine|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|SE受話器置く"
+ },
+ {
+  "id": "OY_14_0185_c4",
+  "ptr": 16312,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0185",
+  "ptr": 16298,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「はい、{cmd6}山代ですが」{cmd7}「もしもし、{cmd6}{var:08}ですけど」{cmd9}{cmd4}{cmd10}「ああ、{cmd6}先生ですか。{cmd11}どうかしましたかな？」{cmd12}「実は{var:0D}、{cmd6}ちょっと用事があって・・・」{cmd14}{cmd4}{cmd15}「そうですか。{cmd11}まあ、{cmd6}タマには休むのもいいでしょう」{cmd16}「すいません・・・」{cmd16}{cmd4}{cmd17}「構いませんよ。{cmd11}先生にもご都合がおありでしょうから。{cmd11}{cmd18}有希には私から伝えておきます」{cmd19}「ええ、{cmd6}よろしく」{cmd19}{cmd4}{cmd20}「では、{cmd6}また次回からお願いします」{cmd21}「はい、{cmd6}それじゃあ・・・」{cmd21}{cmd22}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "家庭教師前日キャンセル|SE電話ダイヤル|SE電話呼び出す|SE相手受話器取る|parentName:|XA:|TCWAIT|hitAnyKey|プレイヤーの名字|hitAnyKey|XA:|KCWAIT|hitAnyKey|キャンセルする日|hitAnyKey|XA:|hitAnyKey|XA:|newLine|hitAnyKey|XA:|hitAnyKey|SE受話器置く"
+ },
+ {
+  "id": "OY_14_0186",
+  "ptr": 16585,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0187_c4",
+  "ptr": 16599,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0187",
+  "ptr": 16585,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「はい、{cmd6}山代ですが」{cmd7}「もしもし、{cmd6}{var:08}ですけど」{cmd9}{cmd4}{cmd10}「ああ、{cmd6}先生ですか？{cmd11}　今日はどうされましたかな？」{cmd12}「実は体調崩してしまって・・・{cmd13}{var:0E}はまだ無理そうなんですよ・・・」{cmd15}{cmd4}{cmd16}「それはいけませんなぁ。{cmd11}{cmd13}どうぞ家庭教師は休んで体調を整えてください」{cmd17}「すいません・・・」{cmd17}{cmd4}{cmd18}「いやいや、{cmd6}かまいませんよ。{cmd11}{cmd13}有希には私から伝えておきますから」{cmd19}「ええ、{cmd6}よろしく」{cmd19}{cmd4}{cmd20}「ところで、{cmd6}今月で家庭教師は終わりということに{cmd13}なってますがよろしいですかな？」{cmd21}「ええ、{cmd6}そういうお話でしたから・・・」{cmd21}{cmd4}{cmd22}「では、{cmd6}残りの授業、{cmd6}よろしく頼みますよ」{cmd23}「はい、{cmd6}それじゃあ・・・」{cmd23}{cmd24}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "家庭教師病気キャンセル|SE電話ダイヤル|SE電話呼び出す|SE相手受話器取る|parentName:|XA:|TCWAIT|hitAnyKey|プレイヤーの名字|hitAnyKey|XA:|KCWAIT|hitAnyKey|newLine|キャンセルする日|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|SE受話器置く"
+ },
+ {
+  "id": "OY_14_0188_c4",
+  "ptr": 16980,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0188",
+  "ptr": 16966,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「はい、{cmd6}山代ですが」{cmd7}「もしもし、{cmd6}{var:08}ですけど」{cmd9}{cmd4}{cmd10}「ああ、{cmd6}先生ですか？{cmd11}　今日はどうされましたかな？」{cmd12}「実は体調崩してしまって・・・{cmd13}{var:0E}はまだ無理そうなんですよ・・・」{cmd15}{cmd4}{cmd16}「それはいけませんなぁ。{cmd11}{cmd13}どうぞ家庭教師は休んでください」{cmd17}「最後だっていうのにすいません・・・」{cmd17}{cmd4}{cmd18}「いやいや、{cmd6}身体の方が大事ですからな、{cmd6}{cmd13}ゆっくり静養なさってください。{cmd11}{cmd13}有希には私からそう言っておきますから」{cmd19}「ええ、{cmd6}よろしく」{cmd19}{cmd4}{cmd20}「今までお疲れさまでしたな。{cmd11}{cmd13}たまには遊びに来てください。{cmd11}有希も喜ぶでしょう」{cmd21}「ええ、{cmd6}身体が空いたら、{cmd6}有希の様子でも{cmd13}見に行かせてもらいますよ」{cmd21}{cmd4}{cmd22}「そうですか。{cmd11}では、{cmd6}楽しみに待ってますよ」{cmd23}「はい、{cmd6}それじゃあ近いうちにまた・・・」{cmd23}{cmd4}{cmd24}「ええ、{cmd6}では・・・」{cmd25}{cmd26}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "家庭教師病気キャンセル|SE電話ダイヤル|SE電話呼び出す|SE相手受話器取る|parentName:|XA:|TCWAIT|hitAnyKey|プレイヤーの名字|hitAnyKey|XA:|KCWAIT|hitAnyKey|newLine|キャンセルする日|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|SE受話器置く"
+ },
+ {
+  "id": "OY_14_0189_c4",
+  "ptr": 17444,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0189",
+  "ptr": 17430,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「はい、{cmd6}山代ですが」{cmd7}「もしもし、{cmd6}{var:08}ですけど」{cmd9}{cmd4}{cmd10}「ああ、{cmd6}先生ですか。{cmd11}どうかされましたかな？」{cmd12}「実は体調崩してしまって・・・{cmd13}{var:0E}は無理そうなんですよ・・・」{cmd15}{cmd4}{cmd16}「それはいけませんなぁ。{cmd11}{cmd13}そういうことなら、{cmd6}家庭教師は休みにしてください」{cmd17}「すいません・・・」{cmd17}{cmd4}{cmd18}「いやいや、{cmd6}何よりも身体の方が大事ですからな」{cmd19}「それじゃ、{cmd6}そういうことで・・・」{cmd19}{cmd4}{cmd20}「ええ。{cmd11}では、{cmd6}ゆっくり静養なさってください」{cmd21}「はい、{cmd6}失礼します」{cmd21}{cmd22}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "家庭教師病気キャンセル|SE電話ダイヤル|SE電話呼び出す|SE相手受話器取る|parentName:|XA:|TCWAIT|hitAnyKey|プレイヤーの名字|hitAnyKey|XA:|KCWAIT|hitAnyKey|newLine|キャンセルする日|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|SE受話器置く"
+ },
+ {
+  "id": "OY_14_0190_c4",
+  "ptr": 17748,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0190",
+  "ptr": 17734,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「はい、{cmd6}山代です」{cmd7}「あっ、{cmd6}有希？{cmd8}　{var:09}だけど・・・」{cmd10}{cmd4}{cmd11}「ああ、{cmd6}あんたか？{cmd8}　どうしたの？」{cmd12}「実は、{cmd6}体調崩しちゃって、{cmd6}{cmd13}回復するのにもうしばらくかかりそうなんだ・・・{cmd14}それで{var:0F}の家庭教師を休ませてもらいたいんだけど・・・」{cmd16}{cmd4}{cmd17}「そうかぁ・・・うん、{cmd6}わかった。{cmd8}{cmd13}しょうがないからね」{cmd18}「ごめん」{cmd18}{cmd4}{cmd19}「まぁ、{cmd6}あたしは別にどっちでもいいからね」{cmd20}「それじゃ申し訳ないけど、{cmd6}{cmd13}お父さんにもよろしく伝えておいてくれ」{cmd20}{cmd4}{cmd21}「うん、{cmd6}わかった」{cmd22}{cmd23}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "家庭教師病気キャンセル|SE電話ダイヤル|SE電話呼び出す|SE相手受話器取る|girlName:|XA:|TCWAIT|hitAnyKey|KCWAIT|プレイヤーの名字|hitAnyKey|XA:|hitAnyKey|newLine|hitAnyKey|キャンセルする日|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|SE受話器置く"
+ },
+ {
+  "id": "OY_14_0191_c4",
+  "ptr": 18053,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0191",
+  "ptr": 18039,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「はい、{cmd6}山代です」{cmd7}「あっ、{cmd6}有希？{cmd8}　{var:09}だけど・・・」{cmd10}{cmd4}{cmd11}「ああ、{cmd6}あんたか。{cmd8}どうしたの？」{cmd12}「実は体調崩しちゃって・・・{cmd13}家庭教師を休ませてもらいたいんだけど・・・」{cmd14}{cmd4}{cmd15}「そう・・・。{cmd8}別に構わないよ」{cmd16}「悪いな。{cmd8}それじゃ・・・」{cmd16}{cmd4}{cmd17}「ああ、{cmd6}またね・・・」{cmd18}{cmd19}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "家庭教師病気キャンセル|SE電話ダイヤル|SE電話呼び出す|SE相手受話器取る|girlName:|XA:|TCWAIT|hitAnyKey|KCWAIT|プレイヤーの名字|hitAnyKey|XA:|hitAnyKey|newLine|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|SE受話器置く"
+ },
+ {
+  "id": "OY_14_0192_c4",
+  "ptr": 18252,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0192",
+  "ptr": 18238,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「はい、{cmd6}山代ですが」{cmd7}「もしもし、{cmd6}{var:08}ですけど」{cmd9}{cmd4}{cmd10}「ああ、{cmd6}先生ですか。{cmd11}どうかされましたかな？」{cmd12}「実は体調崩してしまって・・・{cmd13}{var:0E}は無理そうなんですよ・・・」{cmd15}{cmd4}{cmd16}「それはいけませんなぁ。{cmd11}{cmd13}そういうことなら、{cmd6}家庭教師は休みにしてください」{cmd17}「すいません・・・」{cmd17}{cmd4}{cmd18}「いやいや、{cmd6}何よりも身体の方が大事ですからな」{cmd19}「それじゃ、{cmd6}そういうことで・・・」{cmd19}{cmd4}{cmd20}「ええ。{cmd11}では、{cmd6}ゆっくり静養なさってください」{cmd21}「はい、{cmd6}失礼します」{cmd21}{cmd22}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "家庭教師病気キャンセル|SE電話ダイヤル|SE電話呼び出す|SE相手受話器取る|parentName:|XA:|TCWAIT|hitAnyKey|プレイヤーの名字|hitAnyKey|XA:|KCWAIT|hitAnyKey|newLine|キャンセルする日|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|SE受話器置く"
+ },
+ {
+  "id": "OY_14_0193",
+  "ptr": 18542,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0194_c4",
+  "ptr": 18556,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0194",
+  "ptr": 18542,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「はい、{cmd6}山代ですが」{cmd7}「もしもし、{cmd6}{var:08}ですけど」{cmd9}{cmd4}{cmd10}「ああ、{cmd6}先生ですか。{cmd11}どうかしましたかな、{cmd6}今日は？」{cmd12}「実は{var:0D}、{cmd6}用事ができちゃって・・・。{cmd11}{cmd14}有希との約束、{cmd6}ちょっと無理そうなんですよ」{cmd15}{cmd4}{cmd16}「そうですか。{cmd11}わかりました、{cmd6}{cmd14}有希にはそのように伝えておきますよ」{cmd17}「ええ、{cmd6}すみませんがよろしく・・・」{cmd17}{cmd4}{cmd18}「ええ、{cmd6}では、{cmd6}また・・・」{cmd19}「はい、{cmd6}よろしくお願いします」{cmd19}{cmd20}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "デート前日キャンセル|SE電話ダイヤル|SE電話呼び出す|SE相手受話器取る|parentName:|XA:|TCWAIT|hitAnyKey|プレイヤーの名字|hitAnyKey|XA:|KCWAIT|hitAnyKey|デート曜日|newLine|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|SE受話器置く"
+ },
+ {
+  "id": "OY_14_0195_c4",
+  "ptr": 18821,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0195",
+  "ptr": 18807,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「はい、{cmd6}山代です」{cmd7}「あっ、{cmd6}有希？{cmd8}　{var:09}だけど・・・」{cmd10}{cmd4}{cmd11}「ああ、{cmd6}先生？{cmd8}　何か用？」{cmd12}「実は、{cmd6}{var:0D}、{cmd6}用事が入っちゃって・・・」{cmd14}{cmd4}{cmd15}「・・・そうなんだ。{cmd8}わかった。{cmd8}しょうがないね」{cmd16}「申しわけない」{cmd16}{cmd4}{cmd17}「そんなに気にしてないから・・・{cmd18}それじゃ、{cmd6}ね・・・」{cmd19}{cmd20}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "デート前日キャンセル|SE電話ダイヤル|SE電話呼び出す|SE相手受話器取る|girlName:|XA:|TCWAIT|hitAnyKey|KCWAIT|プレイヤーの名字|hitAnyKey|XA:|hitAnyKey|デート曜日|hitAnyKey|XA:|hitAnyKey|XA:|newLine|hitAnyKey|SE受話器置く"
+ },
+ {
+  "id": "OY_14_0196_c4",
+  "ptr": 19027,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0196",
+  "ptr": 19013,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「はい、{cmd6}山代です」{cmd7}「あっ、{cmd6}有希？{cmd8}　{var:09}だけど・・・」{cmd10}{cmd4}{cmd11}「ああ、{cmd6}あんたか。{cmd8}どうかしたの？」{cmd12}「実は{var:0D}、{cmd6}用事が入っちゃって・・・」{cmd14}{cmd4}{cmd15}「要するに遊びに行けないってこと？」{cmd16}「うん、{cmd6}すまないけど・・・」{cmd16}{cmd4}{cmd17}「ああ、{cmd6}そう・・・まぁ、{cmd6}別にいいけどね・・・」{cmd18}「じゃぁ・・・」{cmd18}{cmd19}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "デート前日キャンセル|SE電話ダイヤル|SE電話呼び出す|SE相手受話器取る|girlName:|XA:|TCWAIT|hitAnyKey|KCWAIT|プレイヤーの名字|hitAnyKey|XA:|hitAnyKey|デート曜日|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|SE受話器置く"
+ },
+ {
+  "id": "OY_14_0197_c4",
+  "ptr": 19240,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0197",
+  "ptr": 19226,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「はい、{cmd6}山代ですが」{cmd7}「もしもし、{cmd6}{var:08}ですけど」{cmd9}{cmd4}{cmd10}「ああ、{cmd6}先生ですか。{cmd11}どうかしましたかな、{cmd6}今日は？」{cmd12}「実は{var:0D}、{cmd6}用事ができちゃって・・・。{cmd11}{cmd14}有希との約束、{cmd6}ちょっと無理そうなんですよ」{cmd15}{cmd4}{cmd16}「そうですか。{cmd11}わかりました、{cmd6}{cmd14}有希にはそのように伝えておきますよ」{cmd17}「ええ、{cmd6}すみませんがよろしく・・・」{cmd17}{cmd4}{cmd18}「ええ、{cmd6}では、{cmd6}また・・・」{cmd19}「はい、{cmd6}よろしくお願いします」{cmd19}{cmd20}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "デート前日キャンセル|SE電話ダイヤル|SE電話呼び出す|SE相手受話器取る|parentName:|XA:|TCWAIT|hitAnyKey|プレイヤーの名字|hitAnyKey|XA:|KCWAIT|hitAnyKey|デート曜日|newLine|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|SE受話器置く"
+ },
+ {
+  "id": "OY_14_0198",
+  "ptr": 19491,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0199_c4",
+  "ptr": 19505,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0199",
+  "ptr": 19491,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「はい、{cmd6}山代ですが」{cmd7}「もしもし、{cmd6}{var:08}ですけど」{cmd9}{cmd4}{cmd10}「ああ、{cmd6}先生ですか。{cmd11}{cmd12}どうかしましたかな、{cmd6}今日は？」{cmd13}「実は体調崩してしまって・・・。{cmd11}{cmd12}{var:0E}の有希との約束、{cmd6}ちょっと無理そうなんですよ・・・」{cmd15}{cmd4}{cmd16}「そうですか。{cmd11}わかりました、{cmd6}{cmd12}有希にはそのように伝えておきましょう」{cmd17}「すいません・・・」{cmd17}{cmd4}{cmd18}「いやいや、{cmd6}身体が基本ですからな。{cmd11}{cmd12}ゆっくり静養なさってください」{cmd19}「ええ、{cmd6}ありがとうございます」{cmd19}{cmd4}{cmd20}「では、{cmd6}お大事に・・・」{cmd21}「はい、{cmd6}それじゃあ・・・」{cmd21}{cmd22}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "デート病気キャンセル|SE電話ダイヤル|SE電話呼び出す|SE相手受話器取る|parentName:|XA:|TCWAIT|hitAnyKey|プレイヤーの名字|hitAnyKey|XA:|KCWAIT|newLine|hitAnyKey|デート曜日|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|SE受話器置く"
+ },
+ {
+  "id": "OY_14_0200_c4",
+  "ptr": 19829,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0200",
+  "ptr": 19815,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「はい、{cmd6}山代です」{cmd7}「あっ、{cmd6}有希？{cmd8}　{var:09}だけど・・・」{cmd10}{cmd4}{cmd11}「ああ、{cmd6}先生。{cmd8}なに？」{cmd12}「実は体調崩しちゃって、{cmd6}回復するのにもうしばらくかかりそうなんだ・・・それで{var:0D}の約束、{cmd6}無理そうなんだけど・・・」{cmd14}{cmd4}{cmd15}「・・・ふーん、{cmd6}そうなんだ・・・・・・うん、{cmd6}いいよ」{cmd16}「ごめん」{cmd16}{cmd4}{cmd17}「しょうがないからね。{cmd8}まぁゆっくり直してよ」{cmd18}「いずれ近いうちに、{cmd6}また誘うから・・・」{cmd18}{cmd4}{cmd19}「ああ、{cmd6}期待してるよ」{cmd20}{cmd21}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "デート病気キャンセル|SE電話ダイヤル|SE電話呼び出す|SE相手受話器取る|girlName:|XA:|TCWAIT|hitAnyKey|KCWAIT|プレイヤーの名字|hitAnyKey|XA:|hitAnyKey|デート曜日|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|SE受話器置く"
+ },
+ {
+  "id": "OY_14_0201_c4",
+  "ptr": 20112,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0201",
+  "ptr": 20098,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「はい、{cmd6}山代です」{cmd7}「あっ、{cmd6}有希？{cmd8}　{var:09}だけど・・・」{cmd10}{cmd4}{cmd11}「なんだ、{cmd6}あんたか。{cmd8}今日は何？」{cmd12}「実は体調崩しちゃって・・・{cmd13}{var:0E}、{cmd6}出掛けられそうにないんだ・・・」{cmd15}{cmd4}{cmd16}「そうかぁ・・・まぁ、{cmd6}しかたないね」{cmd17}「本当にごめん。{cmd8}{cmd13}それじゃ、{cmd6}そういうことで・・・」{cmd17}{cmd4}{cmd18}「ああ。{cmd8}お大事に」{cmd19}{cmd20}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "デート病気キャンセル|SE電話ダイヤル|SE電話呼び出す|SE相手受話器取る|girlName:|XA:|TCWAIT|hitAnyKey|KCWAIT|プレイヤーの名字|hitAnyKey|XA:|hitAnyKey|newLine|デート曜日|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|SE受話器置く"
+ },
+ {
+  "id": "OY_14_0202_c4",
+  "ptr": 20334,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0202",
+  "ptr": 20320,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「はい、{cmd6}山代ですが」{cmd7}「もしもし、{cmd6}{var:08}ですけど」{cmd9}{cmd4}{cmd10}「ああ、{cmd6}先生ですか。{cmd11}{cmd12}どうかしましたかな、{cmd6}今日は？」{cmd13}「実は体調崩してしまって・・・。{cmd11}{cmd12}{var:0E}の有希との約束、{cmd6}ちょっと無理そうなんですよ・・・」{cmd15}{cmd4}{cmd16}「そうですか。{cmd11}わかりました、{cmd6}{cmd12}有希にはそのように伝えておきましょう」{cmd17}「すいません・・・」{cmd17}{cmd4}{cmd18}「いやいや、{cmd6}身体が基本ですからな。{cmd11}{cmd12}ゆっくり静養なさってください」{cmd19}「ええ、{cmd6}ありがとうございます」{cmd19}{cmd4}{cmd20}「では、{cmd6}お大事に・・・」{cmd21}「はい、{cmd6}それじゃあ・・・」{cmd21}{cmd22}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "デート病気キャンセル|SE電話ダイヤル|SE電話呼び出す|SE相手受話器取る|parentName:|XA:|TCWAIT|hitAnyKey|プレイヤーの名字|hitAnyKey|XA:|KCWAIT|newLine|hitAnyKey|デート曜日|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|SE受話器置く"
+ },
+ {
+  "id": "OY_14_0203",
+  "ptr": 20644,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0204_c2",
+  "ptr": 20652,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0204",
+  "ptr": 20644,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あー、{cmd4}もしもし？{cmd5}　山代ですが・・・、{cmd4}{cmd6}今日は都合でも悪かったのですかな？{cmd5}{cmd6}休むのは構いませんが、{cmd4}連絡ぐらいはしていただきたいものですな。{cmd5}{cmd7}ところで、{cmd4}家庭教師は前にもお話ししましたが{cmd6}今月いっぱいで終わりですからよろしくお願いしますよ。{cmd5}{cmd6}では、{cmd4}失礼いたします」{cmd8}{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "家庭教師すっぽかし|SE留守電開始|parentName:|XA:|TCWAIT|KCWAIT|newLine|hitAnyKeyIfNoXA|hitAnyKey|SE留守電終了"
+ },
+ {
+  "id": "OY_14_0205_c2",
+  "ptr": 20840,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0205",
+  "ptr": 20832,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あー、{cmd4}もしもし？{cmd5}　山代ですが・・・、{cmd4}今日は都合でも悪かったのですかな？{cmd5}{cmd6}有希も心配していたようですが・・・{cmd7}ところで、{cmd4}今日で家庭教師は終わりでしたな。{cmd5}{cmd6}今までいろいろとご苦労様でした。{cmd5}{cmd6}気が向いたら、{cmd4}有希の顔でも見に来てやってください。{cmd5}{cmd7}では、{cmd4}失礼いたします」{cmd8}{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "家庭教師すっぽかし|SE留守電開始|parentName:|XA:|TCWAIT|KCWAIT|newLine|hitAnyKeyIfNoXA|hitAnyKey|SE留守電終了"
+ },
+ {
+  "id": "OY_14_0206_c2",
+  "ptr": 21032,
+  "jp": "有希の父",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "OY_14_0206",
+  "ptr": 21024,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あー、{cmd4}もしもし？{cmd5}　山代ですが・・・{cmd6}今日は都合でも悪かったのですかな？{cmd5}{cmd7}休みにするのは構わんのですが、{cmd4}来れないときは連絡ぐらいしていただきたいものですな。{cmd5}{cmd6}では、{cmd4}失礼いたします」{cmd8}{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "家庭教師すっぽかし|SE留守電開始|parentName:|XA:|TCWAIT|KCWAIT|newLine|hitAnyKeyIfNoXA|hitAnyKey|SE留守電終了"
+ },
+ {
+  "id": "OY_14_0207",
+  "ptr": 21167,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0208_c2",
+  "ptr": 21175,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0208",
+  "ptr": 21167,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「もしもし、{cmd4}有希だけど。{cmd5}今日はどういうつもり？{cmd5}{cmd6}来れないなら電話くらいしてほしいんだけどなぁ。{cmd5}{cmd7}それだけ。{cmd5}じゃ・・・」{cmd8}{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "デートすっぽかし|SE留守電開始|girlName:|XA:|TCWAIT|KCWAIT|newLine|hitAnyKeyIfNoXA|hitAnyKey|SE留守電終了"
+ },
+ {
+  "id": "OY_14_0209_c2",
+  "ptr": 21272,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0209",
+  "ptr": 21264,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「もしもし、{cmd4}有希だけど。{cmd5}{cmd6}来れないなら電話くらいしろって・・・{cmd6}それじゃ・・・」{cmd7}{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "デートすっぽかし|SE留守電開始|girlName:|XA:|TCWAIT|KCWAIT|newLine|hitAnyKey|SE留守電終了"
+ },
+ {
+  "id": "OY_14_0210_c2",
+  "ptr": 21342,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0210",
+  "ptr": 21334,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「もしもし、{cmd4}有希だけど。{cmd5}{cmd6}・・・次に会ったとき、{cmd4}覚悟してろよ。{cmd5}{cmd6}それじゃ」{cmd7}{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "デートすっぽかし|SE留守電開始|girlName:|XA:|TCWAIT|KCWAIT|newLine|hitAnyKey|SE留守電終了"
+ },
+ {
+  "id": "OY_14_0211",
+  "ptr": 21404,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0212",
+  "ptr": 21404,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0213_c3",
+  "ptr": 21427,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0213",
+  "ptr": 21404,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「おーい！」{cmd5}「あっ、{cmd6}有希」{cmd7}{cmd8}{cmd3}{cmd9}「よぉ。{cmd10}{cmd11}ここでバイト？」{cmd12}「まあね」{cmd12}{cmd13}{cmd3}{cmd14}「かけ持ちで家庭教師の方、{cmd6}手ェ抜くなよ」{cmd15}「もちろん」{cmd15}{cmd16}{cmd3}{cmd17}「それじゃ、{cmd6}な」{cmd18}{cmd19}{cmd20}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BG:|BOKE|FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|KCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|NOBOKE"
+ },
+ {
+  "id": "OY_14_0214_c3",
+  "ptr": 21611,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0214",
+  "ptr": 21588,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「おーい」{cmd5}「あっ、{cmd6}有希」{cmd7}{cmd8}{cmd3}{cmd9}「家庭教師の後はコンビニのバイトか・・・」{cmd10}「まあね」{cmd10}{cmd11}{cmd3}{cmd12}「まあ、{cmd6}頑張ってよ」{cmd13}「うん、{cmd6}ありがと。{cmd14}有希も勉強頑張れよ」{cmd15}{cmd16}{cmd3}{cmd17}「・・・大きなお世話だ。{cmd14}{cmd18}それじゃ・・・」{cmd19}{cmd20}{cmd21}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BG:|BOKE|FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|FG:|hitAnyKey|FG:|NOBOKE"
+ },
+ {
+  "id": "OY_14_0215_c3",
+  "ptr": 21827,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0215",
+  "ptr": 21804,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「おーい」{cmd5}「あれっ、{cmd6}有希。{cmd7}今日はどうしたんだ？」{cmd8}{cmd9}{cmd3}{cmd10}「近くまで来たからさ。{cmd7}真面目にやってるかと思って」{cmd11}「なんだって真面目にしてるよ、{cmd6}俺は」{cmd11}{cmd12}{cmd3}{cmd13}「はは、{cmd6}そう？{cmd7}{cmd14}・・・ま、{cmd6}そういうことにしとこうか。{cmd7}{cmd15}{cmd16}それじゃ、{cmd6}帰るから」{cmd17}{cmd18}{cmd19}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BG:|BOKE|FG:|girlName:|XA:|hitAnyKey|TCWAIT|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|FG:|newLine|FG:|hitAnyKey|FG:|NOBOKE"
+ },
+ {
+  "id": "OY_14_0216_c3",
+  "ptr": 22054,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0216",
+  "ptr": 22031,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「おーい」{cmd5}「あれっ、{cmd6}有希。{cmd7}今日はどうしたんだ？」{cmd8}{cmd9}{cmd3}{cmd10}「タマには顔でも見ようと思ってさ・・・」{cmd11}「わざわざ来たの？」{cmd11}{cmd12}{cmd3}{cmd13}「悪い？」{cmd14}「そんなことはないけど・・・。{cmd7}{cmd15}それより勉強の方、{cmd6}頑張れよ」{cmd16}{cmd17}{cmd3}{cmd18}「・・・あんたに言われたくないなぁ」{cmd19}{cmd20}{cmd21}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BG:|BOKE|FG:|girlName:|XA:|hitAnyKey|TCWAIT|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|newLine|hitAnyKey|FG:|XA:|hitAnyKey|FG:|NOBOKE"
+ },
+ {
+  "id": "OY_14_0217",
+  "ptr": 22259,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0218",
+  "ptr": 22259,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0219_c5",
+  "ptr": 22276,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0219",
+  "ptr": 22259,
+  "jp": "おっ、{cmd0}あんなところに有希がいるぞ。{cmd1}{cmd2}「おーい、{cmd0}有希」{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}「なんだ、{cmd0}あんたか。{cmd1}{cmd7}何やってんだ、{cmd0}こんなところで」{cmd8}{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|KCWAIT|hitAnyKey|BOKE|FG:|girlName:|XA:|newLine|WAITXA"
+ },
+ {
+  "id": "OY_14_0220",
+  "ptr": 22347,
+  "jp": "・・・ちょっとね",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0221_c1",
+  "ptr": 22367,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0221",
+  "ptr": 22356,
+  "jp": "{cmd0}{cmd1}{cmd2}「人に勉強させといて、{cmd3}自分は遊びかぁ・・・」{cmd4}「有希だって、{cmd3}今は勉強中には見えないぞ」{cmd4}{cmd5}{cmd1}{cmd6}「あたしは、{cmd3}大事な用があるんだよ」{cmd7}「俺もだよ。{cmd8}それじゃ、{cmd3}な・・・」{cmd9}{cmd10}{cmd1}{cmd11}「ああ、{cmd3}それじゃ・・・」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0222_c1",
+  "ptr": 22534,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0222",
+  "ptr": 22523,
+  "jp": "{cmd0}{cmd1}{cmd2}「ふうん・・・」{cmd3}「有希こそ何してるんだ？」{cmd3}{cmd4}{cmd1}{cmd5}「待ち合わせ・・・」{cmd6}「そう・・・。{cmd7}じゃあ、{cmd8}またな」{cmd9}{cmd10}{cmd1}{cmd11}「ああ」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|KCWAIT|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0223_c1",
+  "ptr": 22650,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0223",
+  "ptr": 22639,
+  "jp": "{cmd0}{cmd1}{cmd2}「大学生は勉強しなくていいのか？」{cmd3}「普段はちゃんとやってるんだ」{cmd3}{cmd4}{cmd1}{cmd5}「へえ・・・そういうもんなの？」{cmd6}「まぁね。{cmd7}・・・じゃぁ、{cmd8}またな」{cmd9}{cmd10}{cmd1}{cmd11}「ああ」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|KCWAIT|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0224",
+  "ptr": 22778,
+  "jp": "{cmd0}{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "FG:|NOBOKE"
+ },
+ {
+  "id": "OY_14_0225",
+  "ptr": 22785,
+  "jp": "途中までどうかな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0226",
+  "ptr": 22796,
+  "jp": "「ちょっとそこまで行くんだけど、{cmd0}{cmd1}途中まで一緒にいかない？」{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|newLine|スケジュール見せる:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0227_c2",
+  "ptr": 22860,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0227",
+  "ptr": 22846,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「うーん、{cmd4}{cmd5}いいよ。{cmd6}{cmd7}今のところ、{cmd4}まだ時間はあるし」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "通常出会ってＯＫ|FG:|girlName:|XA:|TCWAIT|FG:|KCWAIT|newLine|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0228_c2",
+  "ptr": 22929,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0228",
+  "ptr": 22915,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そうだなぁ・・・{cmd4}{cmd5}まぁ、{cmd6}いいけど・・・」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "通常出会ってＯＫ|FG:|girlName:|XA:|newLine|FG:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0229_c2",
+  "ptr": 22988,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0229",
+  "ptr": 22974,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「まぁ、{cmd4}いいかな・・・」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "通常出会ってＯＫ|FG:|girlName:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0230_c3",
+  "ptr": 23026,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0230",
+  "ptr": 23013,
+  "jp": "「じゃあ、{cmd0}行こうか」{cmd1}{cmd2}{cmd3}{cmd4}「ああ」{cmd5}{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|hitAnyKey|FG:|girlName:|XA:|hitAnyKey|BG:"
+ },
+ {
+  "id": "OY_14_0231_c2",
+  "ptr": 23069,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0231",
+  "ptr": 23055,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「ごめん、{cmd4}{cmd5}待ち合わせしてるもんだからさ・・・」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "スケジュール隠す|FG:|girlName:|XA:|TCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0232_c2",
+  "ptr": 23131,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0232",
+  "ptr": 23117,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「うーん、{cmd4}ちょっと行くところがあってさぁ・・・」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "スケジュール隠す|FG:|girlName:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0233_c2",
+  "ptr": 23183,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0233",
+  "ptr": 23169,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「やだ。{cmd4}行かない。{cmd4}{cmd5}これでも忙しいんだ」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "スケジュール隠す|FG:|girlName:|XA:|KCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0234_c4",
+  "ptr": 23242,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0234",
+  "ptr": 23228,
+  "jp": "「あっ、{cmd0}そう。{cmd1}じゃあしょうがないね」{cmd2}{cmd3}{cmd4}{cmd5}「悪いね」{cmd6}「いや、{cmd0}いいよ。{cmd1}それじゃ、{cmd0}また」{cmd6}{cmd7}{cmd4}{cmd8}「ああ」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|KCWAIT|hitAnyKey|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0235",
+  "ptr": 23321,
+  "jp": "{cmd0}{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "FG:|NOBOKE"
+ },
+ {
+  "id": "OY_14_0236",
+  "ptr": 23328,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0237_c1",
+  "ptr": 23331,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0237",
+  "ptr": 23328,
+  "jp": "{cmd0}{cmd1}{cmd2}「おーい！」{cmd3}{cmd4}{cmd5}「おっ、{cmd6}有希。{cmd7}どうしたんだ、{cmd6}こんなところで」{cmd8}{cmd9}{cmd1}{cmd10}「本屋さんに行く途中なんだけど・・・{cmd3}{cmd11}一緒に行かないか？」{cmd12}{cmd13}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|girlName:|XA:|newLine|BOKE|FG:|TCWAIT|KCWAIT|hitAnyKey|FG:|XA:|FG:|WAITXA|スケジュール見せる:"
+ },
+ {
+  "id": "OY_14_0238",
+  "ptr": 23464,
+  "jp": "いいよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0239_c3",
+  "ptr": 23483,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0239",
+  "ptr": 23468,
+  "jp": "{cmd0}「そうだなぁ・・・別にいいよ」{cmd1}{cmd2}{cmd3}{cmd4}「・・・イヤなら、{cmd5}別にいいんだけど」{cmd6}「嫌じゃないよ。{cmd7}じゃ、{cmd5}行こうか」{cmd8}{cmd9}{cmd3}{cmd10}「ああ」{cmd11}{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "通常出会ってＯＫ２|hitAnyKey|FG:|girlName:|XA:|TCWAIT|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|BG:"
+ },
+ {
+  "id": "OY_14_0240",
+  "ptr": 23581,
+  "jp": "ダメかな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0241",
+  "ptr": 23588,
+  "jp": "「ごめん、{cmd0}ちょっとこれから人と会う用事があって{cmd1}・・・ダメかな・・・」{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|newLine|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0242_c2",
+  "ptr": 23649,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0242",
+  "ptr": 23635,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「・・・適当な言い訳をするんじゃない。{cmd4}{cmd5}さ、{cmd6}行くよ」{cmd7}{cmd8}{cmd9}「えっ、{cmd6}いや・・・」{cmd10}（参ったな・・・トホホ）{cmd11}{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "スケジュール隠す|FG:|girlName:|XA:|KCWAIT|FG:|TCWAIT|hitAnyKey|スケジュール見せる:|通常出会ってＯＫ２|newLine|hitAnyKey|BG:"
+ },
+ {
+  "id": "OY_14_0243_c2",
+  "ptr": 23765,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0243",
+  "ptr": 23751,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あっ、{cmd4}そう・・・{cmd5}{cmd6}じゃ、{cmd4}しょうがないか」{cmd7}「悪いな」{cmd7}{cmd8}{cmd2}{cmd9}「いいよ、{cmd4}別に・・・」{cmd10}「じゃあ、{cmd4}またな」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "スケジュール隠す|FG:|girlName:|XA:|TCWAIT|newLine|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0244",
+  "ptr": 23860,
+  "jp": "{cmd0}{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "FG:|NOBOKE"
+ },
+ {
+  "id": "OY_14_0245",
+  "ptr": 23867,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0246_c3",
+  "ptr": 23882,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0246",
+  "ptr": 23867,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「おーい！」{cmd5}「おっ、{cmd6}有希。{cmd7}{cmd8}どうしたんだ、{cmd6}こんなところで」{cmd9}{cmd10}{cmd3}{cmd11}「ボクシングジムに行く途中なんだけど、{cmd6}{cmd8}{cmd12}よかったら途中まで一緒に行かない？」{cmd13}{cmd14}{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|BOKE|FG:|girlName:|XA:|hitAnyKey|TCWAIT|KCWAIT|newLine|hitAnyKey|FG:|XA:|FG:|WAITXA|スケジュール見せる:"
+ },
+ {
+  "id": "OY_14_0247",
+  "ptr": 24023,
+  "jp": "いいよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0248_c5",
+  "ptr": 24044,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0248",
+  "ptr": 24027,
+  "jp": "{cmd0}「いいとも。{cmd1}{cmd2}どうせそっちの方に行くところだったんだ」{cmd3}{cmd4}{cmd5}{cmd6}「そうか。{cmd1}ならよかった」{cmd7}「じゃ、{cmd8}行こうか？」{cmd9}{cmd10}{cmd5}{cmd11}「ああ」{cmd12}{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "通常出会ってＯＫ|KCWAIT|newLine|hitAnyKey|FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|BG:"
+ },
+ {
+  "id": "OY_14_0249",
+  "ptr": 24138,
+  "jp": "ダメかな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0250",
+  "ptr": 24145,
+  "jp": "「ごめん、{cmd0}俺の行きたいところ逆方向なんだ」{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0251_c2",
+  "ptr": 24190,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0251",
+  "ptr": 24176,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そんなに急いだってしょうがないだろう？{cmd4}{cmd5}{cmd6}途中までって言ってんだからさぁ・・・{cmd5}{cmd7}行こう！」{cmd8}{cmd9}{cmd10}「えっ、{cmd11}いや・・・」{cmd5}（参ったな・・・トホホ）{cmd12}{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "スケジュール隠す|FG:|girlName:|XA:|KCWAIT|newLine|FG:|FG:|hitAnyKey|スケジュール見せる:|通常出会ってＯＫ|TCWAIT|hitAnyKey|BG:"
+ },
+ {
+  "id": "OY_14_0252_c2",
+  "ptr": 24337,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0252",
+  "ptr": 24323,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そうか・・・{cmd4}{cmd5}まあしょうがないね」{cmd6}「ごめんね」{cmd6}{cmd7}{cmd2}{cmd8}「いいよ、{cmd9}別に」{cmd10}「じゃ、{cmd9}また今度ね・・・」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "スケジュール隠す|FG:|girlName:|XA:|newLine|FG:|hitAnyKey|FG:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0253",
+  "ptr": 24430,
+  "jp": "{cmd0}{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "FG:|NOBOKE"
+ },
+ {
+  "id": "OY_14_0254",
+  "ptr": 24437,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0255_c3",
+  "ptr": 24452,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0255",
+  "ptr": 24437,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「おーい！」{cmd5}「おっ、{cmd6}有希。{cmd7}今帰りか？」{cmd8}{cmd9}{cmd3}{cmd10}「ああ、{cmd6}ちょっとゴタゴタがあってね。{cmd7}{cmd11}{cmd12}一緒に帰る？」{cmd13}{cmd14}{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|BOKE|FG:|girlName:|XA:|hitAnyKey|TCWAIT|KCWAIT|hitAnyKey|FG:|XA:|newLine|FG:|WAITXA|スケジュール見せる:"
+ },
+ {
+  "id": "OY_14_0256",
+  "ptr": 24565,
+  "jp": "いいよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0257_c3",
+  "ptr": 24584,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0257",
+  "ptr": 24569,
+  "jp": "{cmd0}「そうだなぁ・・・いいよ」{cmd1}{cmd2}{cmd3}{cmd4}「じゃ、{cmd5}行こう」{cmd6}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "通常出会ってＯＫ|hitAnyKey|FG:|girlName:|XA:|TCWAIT|hitAnyKey|BG:|BGM:|BG:|clearAll"
+ },
+ {
+  "id": "OY_14_0258",
+  "ptr": 24646,
+  "jp": "ダメかな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0259",
+  "ptr": 24653,
+  "jp": "「ごめん、{cmd0}これからちょっと寄るところがあるから・・・」{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0260_c2",
+  "ptr": 24700,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0260",
+  "ptr": 24686,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「今からドコに行こうってんだ？{cmd4}{cmd5}{cmd6}目的地はこっちだろ？{cmd4}{cmd5}{cmd7}どうせ来るコトになるんだから行こう！」{cmd8}{cmd9}{cmd10}「えっ、{cmd11}いや・・・」{cmd5}（参ったな・・・トホホ）{cmd12}{cmd13}{cmd14}{cmd15}{cmd16}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "スケジュール隠す|FG:|girlName:|XA:|KCWAIT|newLine|FG:|FG:|hitAnyKey|スケジュール見せる:|通常出会ってＯＫ|TCWAIT|hitAnyKey|BG:|BGM:|BG:|clearAll"
+ },
+ {
+  "id": "OY_14_0261_c2",
+  "ptr": 24879,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0261",
+  "ptr": 24865,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「ふーん・・・まぁ、{cmd4}いいけど。{cmd5}{cmd6}{cmd7}あたしの家庭教師、{cmd4}忘れんなよ」{cmd8}「もちろん。{cmd5}時間通りに行くよ」{cmd8}{cmd9}{cmd2}{cmd10}「ああ、{cmd4}じゃあ待ってるよ」{cmd11}「それじゃ、{cmd4}また・・・」{cmd11}{cmd12}{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "スケジュール隠す|FG:|girlName:|XA:|TCWAIT|KCWAIT|newLine|FG:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|NOBOKE"
+ },
+ {
+  "id": "OY_14_0262",
+  "ptr": 25007,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0263_c8",
+  "ptr": 25047,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0263",
+  "ptr": 25007,
+  "jp": "{cmd0}{cmd1}{cmd2}「ん？{cmd3}　誰だろう・・・」{cmd4}{cmd5}{cmd6}{cmd7}{cmd8}{cmd9}「やぁ、{cmd10}先生」{cmd11}「あれ？{cmd3}　どうしたんだ有希？」{cmd11}{cmd12}{cmd8}{cmd13}「病気してるんだって？{cmd3}　どうなんだ、{cmd10}身体の方？」{cmd14}「だいぶよくなった・・・。{cmd3}でも誰に聞いたんだ？」{cmd14}{cmd15}{cmd8}{cmd16}「あんたの先輩だっていう、{cmd10}おっさんから・・・」{cmd17}（先輩でおっさん・・・？{cmd3}　松田さんか）{cmd17}{cmd18}{cmd8}{cmd19}「起き上がっていいのか？」{cmd20}「まだちょっとフラつくけどな。{cmd3}{cmd21}まあ、{cmd10}今日一日寝てれば治るよ」{cmd22}{cmd23}{cmd8}{cmd24}「ふうん・・・。{cmd3}{cmd25}そりゃ良かった」{cmd26}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BG:|clearAll|SEDOOR|KCWAIT|hitAnyKey|BG:|BOKE|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|newLine|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0264_c4",
+  "ptr": 25392,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0264",
+  "ptr": 25376,
+  "jp": "{cmd0}「・・・今日、{cmd1}家庭教師に行けなくてごめんな」{cmd2}{cmd3}{cmd4}{cmd5}「いいよ、{cmd1}そんなこと。{cmd6}ゆっくり寝てなよ」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "家庭教師病気すっぽかし|TCWAIT|hitAnyKey|FG:|girlName:|XA:|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0265_c4",
+  "ptr": 25467,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0265",
+  "ptr": 25451,
+  "jp": "{cmd0}「・・・今日、{cmd1}出かける約束してたのに行けなくてごめん」{cmd2}{cmd3}{cmd4}{cmd5}「また行けばいいじゃん。{cmd6}それより、{cmd1}ゆっくり寝てなって」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "デート病気すっぽかし|TCWAIT|hitAnyKey|FG:|girlName:|XA:|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0266_c3",
+  "ptr": 25558,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0266",
+  "ptr": 25545,
+  "jp": "「ああ、{cmd0}わかった」{cmd1}{cmd2}{cmd3}{cmd4}「じゃあ、{cmd0}そろそろ帰るから・・・」{cmd5}「あ、{cmd0}有希・・・」{cmd5}{cmd6}{cmd3}{cmd7}「なに？」{cmd8}「お見舞い、{cmd0}ありがとうな」{cmd8}{cmd9}{cmd3}{cmd10}「いいよ、{cmd0}気にしなくて。{cmd11}{cmd12}早く良くなって家庭教師、{cmd0}頼むよ」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|hitAnyKey|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|KCWAIT|newLine|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0267",
+  "ptr": 25701,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0268_c4",
+  "ptr": 25725,
+  "jp": "看護婦",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0268_c13",
+  "ptr": 25755,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0268",
+  "ptr": 25701,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「可愛い彼女がお見舞いに来ましたよ」{cmd6}{cmd7}{cmd8}「えっ？{cmd9}　誰だろう・・・」{cmd10}{cmd11}{cmd12}{cmd13}{cmd14}「やぁ、{cmd15}先生」{cmd16}「あれ？{cmd9}　どうしたんだ有希？」{cmd16}{cmd17}{cmd13}{cmd18}「病気してるんだって？{cmd9}　どうなんだ、{cmd15}身体の方？」{cmd19}「だいぶよくなった・・・。{cmd9}でも誰に聞いたんだ？」{cmd19}{cmd20}{cmd13}{cmd21}「あんたの先輩だっていう、{cmd15}おっさんから・・・」{cmd22}（先輩でおっさん・・・？{cmd9}　松田さんか）{cmd22}{cmd23}{cmd13}{cmd24}「起き上がっていいのか？」{cmd25}「まだちょっとフラつくけどな。{cmd9}{cmd26}まあ、{cmd15}今日一日ゆっくりしてれば治るそうだから」{cmd27}{cmd28}{cmd13}{call:1D}「ふうん・・・。{cmd9}{call:1E}そりゃ良かった」{call:1F}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BG:|clearAll|BOKE|FG:|girlName:|XA:|hitAnyKey|FG:|NOBOKE|KCWAIT|hitAnyKey|BOKE|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|newLine|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0269_c4",
+  "ptr": 26141,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0269",
+  "ptr": 26125,
+  "jp": "{cmd0}「・・・今日、{cmd1}家庭教師に行けなくてごめんな」{cmd2}{cmd3}{cmd4}{cmd5}「いいよ、{cmd1}そんなこと。{cmd6}ゆっくり寝てなよ」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "家庭教師病気すっぽかし|TCWAIT|hitAnyKey|FG:|girlName:|XA:|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0270_c4",
+  "ptr": 26216,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0270",
+  "ptr": 26200,
+  "jp": "{cmd0}「・・・今日、{cmd1}出かける約束してたのに行けなくてごめん」{cmd2}{cmd3}{cmd4}{cmd5}「また行けばいいじゃん。{cmd6}それより、{cmd1}ゆっくり寝てなって」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "デート病気すっぽかし|TCWAIT|hitAnyKey|FG:|girlName:|XA:|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0271_c3",
+  "ptr": 26307,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0271",
+  "ptr": 26294,
+  "jp": "「ああ、{cmd0}わかった」{cmd1}{cmd2}{cmd3}{cmd4}「じゃあ、{cmd0}そろそろ帰るから・・・」{cmd5}「あ、{cmd0}有希・・・」{cmd5}{cmd6}{cmd3}{cmd7}「なに？」{cmd8}「お見舞い、{cmd0}ありがとうな」{cmd8}{cmd9}{cmd3}{cmd10}「いいよ、{cmd0}気にしなくて。{cmd11}{cmd12}早く良くなって家庭教師、{cmd0}頼むよ」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|hitAnyKey|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|KCWAIT|newLine|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0272",
+  "ptr": 26450,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0273_c4",
+  "ptr": 26474,
+  "jp": "看護婦",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0273_c13",
+  "ptr": 26504,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0273",
+  "ptr": 26450,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「可愛い彼女がお見舞いに来ましたよ」{cmd6}{cmd7}{cmd8}「えっ？{cmd9}　誰だろう・・・」{cmd10}{cmd11}{cmd12}{cmd13}{cmd14}「やあ、{cmd15}具合はどう？」{cmd16}「なんだ、{cmd15}有希か・・・」{cmd16}{cmd17}{cmd13}{cmd18}「なんだ、{cmd15}じゃないって。{cmd9}{cmd19}人に心配かけさせて・・・」{cmd20}「ははは、{cmd15}ごめん。{cmd9}まあ日曜日まで寝てれば治るそうだから」{cmd20}{cmd21}{cmd13}{cmd22}「そうか・・・。{cmd9}{cmd23}まぁ、{cmd15}元気そうでよかったよ。{cmd9}じゃあ、{cmd15}顔見たから、{cmd15}そろそろ帰るわ」{cmd24}「あ、{cmd15}有希・・・」{cmd24}{cmd25}{cmd13}{cmd26}「なに？」{cmd27}「お見舞い、{cmd15}ありがとうな」{cmd27}{cmd28}{cmd13}{call:1D}「ああ・・・{call:1E}早く元気になれよ」{call:1F}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BG:|clearAll|BOKE|FG:|girlName:|XA:|hitAnyKey|FG:|NOBOKE|KCWAIT|hitAnyKey|BOKE|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|FG:|hitAnyKey|FG:|XA:|FG:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0274",
+  "ptr": 26865,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0275_c1",
+  "ptr": 26876,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0275",
+  "ptr": 26865,
+  "jp": "{cmd0}{cmd1}{cmd2}「はい、{cmd3}これ。{cmd4}{cmd5}・・・あんたに渡そうと思って」{cmd6}「えっ？」{cmd6}{cmd7}{cmd1}{cmd8}「今日、{cmd3}誕生日なんでしょ？」{cmd9}「そうだけど・・・俺、{cmd3}教えてたっけ？」{cmd9}{cmd10}{cmd1}{cmd11}「親父から聞き出したんだ・・・{cmd12}{cmd13}まぁ、{cmd3}たいしたもんじゃないけどさ・・・」{cmd14}「そうか・・・ありがとう{cmd15}」{cmd16}{cmd17}{cmd1}{cmd18}「大切に使ってやってよ」{cmd19}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|KCWAIT|PRESENT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|newLine|FG:|hitAnyKey|NOPRESENT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0276",
+  "ptr": 27107,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0277_c2",
+  "ptr": 27119,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0277",
+  "ptr": 27107,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「はい、{cmd4}これ。{cmd5}{cmd6}・・・{cmd7}あんたに渡そうと思って」{cmd8}「えっ？」{cmd8}{cmd9}{cmd2}{cmd10}「今日、{cmd4}誕生日なんでしょ？」{cmd11}「そうだけど・・・俺、{cmd4}教えてたっけ？」{cmd11}{cmd12}{cmd2}{cmd13}「親父から聞き出したんだ・・・{cmd14}{cmd15}まぁ、{cmd4}たいしたもんじゃないけどさ・・・」{cmd16}「そうか・・・ありがとう{cmd17}」{cmd18}{cmd19}{cmd2}{cmd20}「大切に使ってやってよ」{cmd21}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|FG:|girlName:|XA:|TCWAIT|KCWAIT|PRESENT|FG:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|newLine|FG:|hitAnyKey|NOPRESENT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0278",
+  "ptr": 27361,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0279_c7",
+  "ptr": 27400,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0279",
+  "ptr": 27361,
+  "jp": "{cmd0}{cmd1}{cmd2}「はーい・・・」{cmd3}{cmd4}{cmd5}{cmd6}{cmd7}{cmd8}「よっ、{cmd9}先生」{cmd10}「あれ、{cmd9}有希。{cmd11}どうしたんだ？」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BG:|clearAll|SEDOOR|hitAnyKey|BG:|BOKE|FG:|girlName:|XA:|TCWAIT|hitAnyKey|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0280_c3",
+  "ptr": 27464,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0280",
+  "ptr": 27451,
+  "jp": "「ひょっとして、{cmd0}このためにわざわざ？」{cmd1}{cmd2}{cmd3}{cmd4}「ああ。{cmd5}恩に着せようと思ってさ。{cmd5}{cmd6}じゃ、{cmd0}すぐ帰らないと親父がうるさいから・・・」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|hitAnyKey|FG:|girlName:|XA:|KCWAIT|newLine|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0281",
+  "ptr": 27546,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0282_c0",
+  "ptr": 27548,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0282",
+  "ptr": 27546,
+  "jp": "{cmd0}{cmd1}「もしもし、{cmd2}有希だけど。{cmd3}{cmd4}いないならいいや。{cmd3}じゃあ・・・」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "girlName:|XA:|TCWAIT|KCWAIT|newLine|hitAnyKey"
+ },
+ {
+  "id": "OY_14_0283",
+  "ptr": 27591,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OY_14_0284_c6",
+  "ptr": 27618,
+  "jp": "有希",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OY_14_0284",
+  "ptr": 27591,
+  "jp": "{cmd0}{cmd1}あっ、{cmd2}有希だ{cmd3}{cmd4}{cmd5}{cmd6}{cmd7}「やあ、{cmd2}先生」{cmd8}「どうしたんだ、{cmd2}今日は」{cmd8}{cmd9}{cmd6}{cmd10}「ついでの用事があったから、{cmd2}寄ってみたんだ。{cmd11}{cmd12}けっこう、{cmd2}テキパキやってるね」{cmd13}「一応、{cmd2}後輩のいる身だからね」{cmd13}{cmd14}{cmd6}{cmd15}「ふうん、{cmd2}見直したよ」{cmd16}「まぁ、{cmd2}ゆっくりしていきなよ」{cmd16}{cmd17}{cmd6}{cmd18}「そうしたいとこなんだけど・・・{cmd12}このあと行くところがあるから。{cmd11}それじゃ、{cmd2}また・・・」{cmd19}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BG:|clearAll|TCWAIT|hitAnyKey|BOKE|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|KCWAIT|newLine|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ }
+]

@@ -1,0 +1,52 @@
+[
+ {
+  "id": "EXE_45ECC",
+  "ptr": 286412,
+  "jp": "ディスクホルダーを閉じてください",
+  "en": "",
+  "max": 35,
+  "box": "disc",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "EXE_45EF0",
+  "ptr": 286448,
+  "jp": "ディスク読み込みエラー",
+  "en": "",
+  "max": 23,
+  "box": "disc",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "EXE_45F08",
+  "ptr": 286472,
+  "jp": "ディスクが認識できません",
+  "en": "",
+  "max": 27,
+  "box": "disc",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "EXE_45F24",
+  "ptr": 286500,
+  "jp": "ディスクが違います",
+  "en": "",
+  "max": 19,
+  "box": "disc",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "EXE_45F38",
+  "ptr": 286520,
+  "jp": "ディスクをチェック中",
+  "en": "",
+  "max": 23,
+  "box": "disc",
+  "status": "todo",
+  "notes": ""
+ }
+]

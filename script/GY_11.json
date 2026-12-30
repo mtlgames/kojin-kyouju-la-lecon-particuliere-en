@@ -1,0 +1,4092 @@
+[
+ {
+  "id": "GY_11_0000",
+  "ptr": 820,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0001",
+  "ptr": 820,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0002",
+  "ptr": 820,
+  "jp": "おっ、{cmd0}あんな所に{var:01}がいるぞ。{cmd2}{cmd3}「おーい、{cmd0}{var:01}」{cmd4}{cmd5}{cmd6}{cmd7}{cmd8}「あら、{cmd0}{var:09}。{cmd2}何してるの？{cmd2}　こんな所で」{cmd10}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|ＧＦの呼び方|KCWAIT|newLine|hitAnyKey|BOKE|FG:|由美子冠|XA:|ＧＦからの呼び名|WAITXA"
+ },
+ {
+  "id": "GY_11_0003",
+  "ptr": 909,
+  "jp": "・・・ちょっとね",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0004",
+  "ptr": 918,
+  "jp": "{cmd0}{cmd1}{cmd2}「へぇ、{cmd3}忙しそうね」{cmd4}「そういうわけでもないんだけど。{cmd5}・・・そういう{var:06}は？」{cmd7}{cmd8}{cmd1}{cmd9}「この先で亜弓と待ち合わせしてるの」{cmd10}「そうか・・・じゃあまたな」{cmd10}{cmd11}{cmd1}{cmd12}「ええ、{cmd3}じゃあね」{cmd13}{cmd14}{cmd15}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|TCWAIT|hitAnyKey|KCWAIT|ＧＦの呼び方|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|NOBOKE"
+ },
+ {
+  "id": "GY_11_0005",
+  "ptr": 1066,
+  "jp": "{cmd0}{cmd1}{cmd2}「そうなんだ」{cmd3}「{var:04}こそ何してるんだ？」{cmd5}{cmd6}{cmd1}{cmd7}「私もちょっと用事があってね」{cmd8}「そうか・・・じゃあまた」{cmd8}{cmd9}{cmd1}{cmd10}「ええ」{cmd11}{cmd12}{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|hitAnyKey|ＧＦの呼び方|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|NOBOKE"
+ },
+ {
+  "id": "GY_11_0006",
+  "ptr": 1183,
+  "jp": "途中までどうかな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0007",
+  "ptr": 1194,
+  "jp": "「ちょっとそこまで行くんだけど、{cmd0}途中まで一緒に行かない？」{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|スケジュール見せる:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0008",
+  "ptr": 1243,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「ええ、{cmd4}ちょうどそっちの方に行こうと思っていたから、{cmd4}{cmd5}いいわよ」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "通常出会ってＯＫ|FG:|由美子冠|XA:|TCWAIT|newLine|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0009",
+  "ptr": 1305,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「えっ？{cmd4}　そうね・・・{cmd5}{cmd6}いいわよ。{cmd4}{cmd7}行きましょう」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "通常出会ってＯＫ|FG:|由美子冠|XA:|KCWAIT|WAIT:|FG:|newLine|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0010",
+  "ptr": 1369,
+  "jp": "「じゃあ、{cmd0}行こうか」{cmd1}{cmd2}{cmd3}{cmd4}「ええ」{cmd5}{cmd6}{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|hitAnyKey|FG:|由美子冠|XA:|hitAnyKey|BG:|遊んだ回数＋"
+ },
+ {
+  "id": "GY_11_0011",
+  "ptr": 1413,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「ごめーん、{cmd4}そこで亜弓と待ち合わせしてるのよ・・・」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "スケジュール隠す|FG:|由美子冠|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0012",
+  "ptr": 1465,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「ちょっと急ぎの用事があるの・・・」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "スケジュール隠す|FG:|由美子冠|XA:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0013",
+  "ptr": 1509,
+  "jp": "「あっ、{cmd0}そうなんだ。{cmd1}じゃあしょうがないね」{cmd2}{cmd3}{cmd4}{cmd5}「ごめんね」{cmd6}「それじゃまた」{cmd6}{cmd7}{cmd4}{cmd8}「ええ」{cmd9}{cmd10}{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|KCWAIT|hitAnyKey|FG:|由美子冠|XA:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|NOBOKE"
+ },
+ {
+  "id": "GY_11_0014",
+  "ptr": 1595,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0015",
+  "ptr": 1595,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あら、{cmd4}{var:05}」{cmd6}「あれっ、{cmd4}{var:07}。{cmd8}どうしたんだ、{cmd4}こんな所で」{cmd9}{cmd10}{cmd2}{cmd11}「もしかして・・・{cmd12}{cmd13}いまヒマ？{cmd8}{cmd14}{cmd15}ブティックに行く所なんだけど、{cmd4}{cmd14}よかったら一緒に行かない？」{cmd16}{cmd14}{cmd17}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BOKE|FG:|由美子冠|XA:|TCWAIT|ＧＦからの呼び名|hitAnyKey|ＧＦの呼び方|KCWAIT|hitAnyKey|FG:|XA:|WAIT:|FG:|newLine|WAIT:|WAITXA|スケジュール見せる:"
+ },
+ {
+  "id": "GY_11_0016",
+  "ptr": 1761,
+  "jp": "いいよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0017",
+  "ptr": 1765,
+  "jp": "{cmd0}「そうだなぁ・・・別にヒマって訳じゃないけど、{cmd1}いいよ」{cmd2}{cmd3}{cmd4}{cmd5}「よかった。{cmd6}{cmd7}{cmd8}{cmd9}一人で行くのもなんだしなぁって思ってたの」{cmd10}「じゃ、{cmd1}行こうか？」{cmd10}{cmd11}{cmd4}{cmd12}「ええ、{cmd1}行きましょう」{cmd13}{cmd14}{cmd15}{cmd16}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "１６時まで出会ってＯＫ|TCWAIT|hitAnyKey|FG:|由美子冠|XA:|KCWAIT|WAIT:|FG:|newLine|hitAnyKey|FG:|XA:|hitAnyKey|BG:|１６時まで|遊んだ回数＋"
+ },
+ {
+  "id": "GY_11_0018",
+  "ptr": 1920,
+  "jp": "ダメかな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0019",
+  "ptr": 1927,
+  "jp": "「ごめん、{cmd0}ちょっとこれから人と会う用事があって・・・{cmd1}ダメかな・・・」{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|newLine|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0020",
+  "ptr": 1974,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あら、{cmd4}いいじゃない。{cmd5}そんな人なんて待たせておけば。{cmd5}{cmd6}{cmd7}ね、{cmd4}行きましょう」{cmd8}{cmd9}{cmd10}「えっ、{cmd4}いや・・・」{cmd6}（参ったな・・・トホホ）{cmd11}{cmd12}{cmd13}{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "スケジュール隠す|FG:|由美子冠|XA:|TCWAIT|KCWAIT|newLine|FG:|hitAnyKey|スケジュール見せる:|１６時まで出会ってＯＫ|hitAnyKey|BG:|１６時まで|遊んだ回数＋"
+ },
+ {
+  "id": "GY_11_0021",
+  "ptr": 2105,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あら、{cmd4}そういうこと言うわけ？{cmd5}{cmd6}かわいい彼女のお願いが聞けないってこと？」{cmd7}「いや、{cmd4}そういうわけじゃ・・・」{cmd7}{cmd8}{cmd2}{cmd9}「フフ、{cmd4}冗談よ。{cmd5}まっ、{cmd4}{cmd10}しょうがないわね。{cmd5}{cmd6}それじゃあまた」{cmd11}「ああ」{cmd11}{cmd12}{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "スケジュール隠す|FG:|由美子冠|XA:|TCWAIT|KCWAIT|newLine|hitAnyKey|FG:|XA:|FG:|hitAnyKey|FG:|NOBOKE"
+ },
+ {
+  "id": "GY_11_0022",
+  "ptr": 2263,
+  "jp": "いいよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0023",
+  "ptr": 2267,
+  "jp": "{cmd0}「ああ、{cmd1}ちょうどヒマだし、{cmd1}いいよ」{cmd2}{cmd3}{cmd4}{cmd5}「よかったわ。{cmd6}{cmd7}{cmd8}じゃあ行きましょう」{cmd9}「ああ」{cmd9}{cmd10}{cmd11}{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "１６時まで出会ってＯＫ|TCWAIT|hitAnyKey|FG:|由美子冠|XA:|KCWAIT|WAIT:|FG:|hitAnyKey|BG:|１６時まで|遊んだ回数＋"
+ },
+ {
+  "id": "GY_11_0024",
+  "ptr": 2360,
+  "jp": "ダメかな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0025",
+  "ptr": 2367,
+  "jp": "「ごめん、{cmd0}ちょっと用事があって・・・ダメかな・・・」{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0026",
+  "ptr": 2402,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あら、{cmd4}そうなの？{cmd5}{cmd6}{cmd7}{cmd8}でもどうせたいした用事じゃないんでしょ？{cmd5}{cmd8}そんなの後回しにしておいて行きましょうよ」{cmd9}{cmd10}{cmd11}「えっ、{cmd4}いや・・・」{cmd8}（参ったな・・・トホホ）{cmd12}{cmd13}{cmd14}{cmd15}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "スケジュール隠す|FG:|由美子冠|XA:|TCWAIT|KCWAIT|WAIT:|FG:|newLine|hitAnyKey|スケジュール見せる:|１６時まで出会ってＯＫ|hitAnyKey|BG:|１６時まで|遊んだ回数＋"
+ },
+ {
+  "id": "GY_11_0027",
+  "ptr": 2554,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そうなの・・・{cmd4}{cmd5}じゃあ、{cmd6}しかたないわね」{cmd7}「ごめんね。{cmd8}またの機会にでも・・・」{cmd9}{cmd10}{cmd2}{cmd11}「ええ、{cmd6}それじゃあ」{cmd12}「ああ」{cmd12}{cmd13}{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "スケジュール隠す|FG:|由美子冠|XA:|WAIT:|FG:|TCWAIT|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|NOBOKE"
+ },
+ {
+  "id": "GY_11_0028",
+  "ptr": 2671,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0029",
+  "ptr": 2671,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あら、{cmd4}{var:05}」{cmd6}「あれっ、{cmd4}{var:07}。{cmd8}どうしたんだ、{cmd4}こんな所で」{cmd9}{cmd10}{cmd2}{cmd11}「ねぇ、{cmd4}お腹すいてない？{cmd8}{cmd12}よかったら食事にでも行かない？」{cmd13}{cmd12}{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BOKE|FG:|由美子冠|XA:|TCWAIT|ＧＦからの呼び名|hitAnyKey|ＧＦの呼び方|KCWAIT|hitAnyKey|FG:|XA:|newLine|WAITXA|スケジュール見せる:"
+ },
+ {
+  "id": "GY_11_0030",
+  "ptr": 2798,
+  "jp": "いいよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0031",
+  "ptr": 2802,
+  "jp": "{cmd0}「そうだなぁ・・・結構減ってるから、{cmd1}行こうかな」{cmd2}{cmd3}{cmd4}{cmd5}「よかった。{cmd6}{cmd7}{cmd8}一人で行くのもなんだしなぁって思ってたの」{cmd9}「じゃ、{cmd1}行こうか？」{cmd9}{cmd10}{cmd4}{cmd11}「ええ、{cmd1}行きましょう」{cmd12}{cmd13}{cmd14}{cmd15}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "２０時まで出会ってＯＫ|TCWAIT|hitAnyKey|FG:|由美子冠|XA:|KCWAIT|newLine|FG:|hitAnyKey|FG:|XA:|hitAnyKey|BG:|２０時まで|遊んだ回数＋"
+ },
+ {
+  "id": "GY_11_0032",
+  "ptr": 2950,
+  "jp": "ダメかな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0033",
+  "ptr": 2957,
+  "jp": "「ごめん、{cmd0}ちょっとこれから人と会う用事があって・・・ダメかな・・・」{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0034",
+  "ptr": 3002,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あら、{cmd4}いいじゃない。{cmd5}そんな人なんて待たせておけば。{cmd5}{cmd6}{cmd7}ね、{cmd4}行きましょう」{cmd8}{cmd9}{cmd10}「えっ、{cmd4}いや・・・」{cmd6}（参ったな・・・トホホ）{cmd11}{cmd12}{cmd13}{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "スケジュール隠す|FG:|由美子冠|XA:|TCWAIT|KCWAIT|newLine|FG:|hitAnyKey|スケジュール見せる:|２０時まで出会ってＯＫ|hitAnyKey|BG:|２０時まで|遊んだ回数＋"
+ },
+ {
+  "id": "GY_11_0035",
+  "ptr": 3133,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あら、{cmd4}そういうこと言うわけ？{cmd5}{cmd6}かわいい彼女のお願いが聞けないってこと？」{cmd7}「いや、{cmd4}そういうわけじゃ・・・」{cmd7}{cmd8}{cmd2}{cmd9}「フフ、{cmd4}冗談よ。{cmd5}{cmd10}まっ、{cmd4}しょうがないわね。{cmd5}{cmd6}それじゃあまた」{cmd11}「ああ」{cmd11}{cmd12}{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "スケジュール隠す|FG:|由美子冠|XA:|TCWAIT|KCWAIT|newLine|hitAnyKey|FG:|XA:|FG:|hitAnyKey|FG:|NOBOKE"
+ },
+ {
+  "id": "GY_11_0036",
+  "ptr": 3291,
+  "jp": "いいよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0037",
+  "ptr": 3295,
+  "jp": "{cmd0}「ああ、{cmd1}ちょうど減ってたし、{cmd1}いいよ」{cmd2}{cmd3}{cmd4}{cmd5}「よかったわ。{cmd6}{cmd7}じゃあ行きましょう」{cmd8}「ああ」{cmd8}{cmd9}{cmd10}{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "２０時まで出会ってＯＫ|TCWAIT|hitAnyKey|FG:|由美子冠|XA:|KCWAIT|FG:|hitAnyKey|BG:|２０時まで|遊んだ回数＋"
+ },
+ {
+  "id": "GY_11_0038",
+  "ptr": 3384,
+  "jp": "ダメかな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0039",
+  "ptr": 3391,
+  "jp": "「ごめん、{cmd0}ちょっとこれから用事があって・・・ダメかな・・・」{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0040",
+  "ptr": 3430,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あら、{cmd4}そうなの？{cmd5}{cmd6}{cmd7}でもどうせたいした用事じゃないんでしょ？{cmd5}{cmd7}そんなの後回しにしておいて行きましょうよ」{cmd8}{cmd9}{cmd10}「えっ、{cmd4}いや・・・」{cmd7}（参ったな・・・トホホ）{cmd11}{cmd12}{cmd13}{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "スケジュール隠す|FG:|由美子冠|XA:|TCWAIT|KCWAIT|FG:|newLine|hitAnyKey|スケジュール見せる:|２０時まで出会ってＯＫ|hitAnyKey|BG:|２０時まで|遊んだ回数＋"
+ },
+ {
+  "id": "GY_11_0041",
+  "ptr": 3578,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そうなの・・・{cmd4}じゃあ、{cmd5}しかたないわね」{cmd6}「ごめんね。{cmd7}またの機会にでも・・・」{cmd8}{cmd9}{cmd2}{cmd10}「ええ、{cmd5}それじゃあ」{cmd11}「ああ」{cmd11}{cmd12}{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "スケジュール隠す|FG:|由美子冠|XA:|FG:|TCWAIT|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|NOBOKE"
+ },
+ {
+  "id": "GY_11_0042",
+  "ptr": 3691,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0043",
+  "ptr": 3691,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0044",
+  "ptr": 3691,
+  "jp": "おっ、{cmd0}{var:01}がいるぞ。{cmd2}{cmd3}「おーい、{cmd0}{var:01}」{cmd3}{cmd4}{cmd5}{cmd6}{cmd7}「あら、{cmd0}{var:08}。{cmd2}ちゃんと学校に来てるんだ」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|ＧＦの呼び方|KCWAIT|hitAnyKey|BOKE|FG:|由美子冠|XA:|ＧＦからの呼び名|WAITXA"
+ },
+ {
+  "id": "GY_11_0045",
+  "ptr": 3771,
+  "jp": "あたりまえだ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0046",
+  "ptr": 3778,
+  "jp": "{cmd0}「俺はいつもちゃんと来てるぞ」{cmd1}{cmd2}{cmd3}{cmd4}「あーら、{cmd5}本当に？{cmd6}{cmd0}その割には学校であんまり見かけないけど？」{cmd7}「そりゃ{var:08}が学校に来てないからじゃないの？」{cmd9}{cmd10}{cmd3}{cmd11}「あーっ、{cmd5}言ってくれるわねぇ・・・{cmd12}でも確かにあんまり来てないんだけどね」{cmd13}「だろ？{cmd6}　そうなれば見かける機会も当然減るよな」{cmd13}{cmd14}{cmd3}{cmd15}「そうねぇ・・・もうちょっと真面目に来ようかしら{cmd0}{cmd16}{cmd17}あっ、{cmd5}いけない、{cmd5}急いでたんだったわ、{cmd5}それじゃぁまたね」{cmd18}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "newLine|hitAnyKey|FG:|由美子冠|XA:|TCWAIT|KCWAIT|hitAnyKey|ＧＦの呼び方|hitAnyKey|FG:|XA:|FG:|hitAnyKey|FG:|XA:|WAIT:|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0047",
+  "ptr": 4070,
+  "jp": "{cmd0}「俺はいつもちゃんと来てるぞ」{cmd1}{cmd2}{cmd3}{cmd4}「そうだっけ？」{cmd5}「{var:06}こそちゃんと来ないと単位やばくなるぞ」{cmd7}{cmd8}{cmd3}{cmd9}「まあね。{cmd10}留年なんてしたくないものねぇ」{cmd11}「お互いにね・・・それじゃあまた」{cmd11}{cmd12}{cmd3}{cmd13}「ええ」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "newLine|hitAnyKey|FG:|由美子冠|XA:|hitAnyKey|ＧＦの呼び方|hitAnyKey|FG:|XA:|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0048",
+  "ptr": 4225,
+  "jp": "{var:00}に行かない？{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "プレイヤーの誘い先|KCWAIT"
+ },
+ {
+  "id": "GY_11_0049",
+  "ptr": 4240,
+  "jp": "{cmd0}「{var:01}にでも行かない？」{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "newLine|選んだ値表示|スケジュール見せる:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0050",
+  "ptr": 4270,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「ええ、{cmd4}ちょうどそっちの方に行こうと思っていたから、{cmd4}いいわよ」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "通常出会ってＯＫ|FG:|由美子冠|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0051",
+  "ptr": 4330,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「えっ？{cmd4}　そうね・・・{cmd5}{cmd6}いいわよ。{cmd4}行きましょう」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "通常出会ってＯＫ|FG:|由美子冠|XA:|KCWAIT|WAIT:|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0052",
+  "ptr": 4392,
+  "jp": "「じゃあ、{cmd0}行こうか」{cmd1}{cmd2}{cmd3}{cmd4}「ええ」{cmd5}{cmd6}{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|hitAnyKey|FG:|由美子冠|XA:|hitAnyKey|BG:|遊んだ回数＋"
+ },
+ {
+  "id": "GY_11_0053",
+  "ptr": 4436,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「ごめーん、{cmd4}学食で亜弓と待ち合わせしてるのよ・・・」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "スケジュール隠す|FG:|由美子冠|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0054",
+  "ptr": 4490,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「ちょっと急ぎの用事があって・・・」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "スケジュール隠す|FG:|由美子冠|XA:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0055",
+  "ptr": 4534,
+  "jp": "「あっ、{cmd0}そうなんだ。{cmd1}じゃあしょうがないね」{cmd2}{cmd3}{cmd4}{cmd5}「ごめんね」{cmd6}「それじゃまた」{cmd6}{cmd7}{cmd4}{cmd8}「ええ」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|KCWAIT|hitAnyKey|FG:|由美子冠|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0056",
+  "ptr": 4614,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0057",
+  "ptr": 4614,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0058",
+  "ptr": 4614,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0059",
+  "ptr": 4614,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「あっ、{cmd6}{var:07}、{cmd6}これから？」{cmd8}「ああ。{cmd9}由美子も？」{cmd10}{cmd11}{cmd4}{cmd12}「うん。{cmd9}学祭なんて年に一度のお祭りなんだから、{cmd6}こういうときぐらい真面目に来なきゃね」{cmd13}「ああ」{cmd13}{cmd14}{cmd4}{cmd15}「さ、{cmd6}頑張ってこ！」{cmd16}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BOKE|clearAll|傷心度＋:|FG:|由美子冠|XA:|TCWAIT|ＧＦからの呼び名|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0060",
+  "ptr": 4782,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「あっ、{cmd6}{var:07}、{cmd6}これから？」{cmd8}「ああ。{cmd9}{var:0A}は？」{cmd11}{cmd12}{cmd4}{cmd13}「うん。{cmd9}ちょうど今、{cmd6}帰ろうかなって思ってたの」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BOKE|clearAll|傷心度＋:|FG:|由美子冠|XA:|TCWAIT|ＧＦからの呼び名|hitAnyKey|KCWAIT|ＧＦの呼び方|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0061",
+  "ptr": 4894,
+  "jp": "もう少しいない？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "GY_11_0062",
+  "ptr": 4906,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "スケジュール見せる:|hitAnyKey|通常出会ってＯＫ"
+ },
+ {
+  "id": "GY_11_0063",
+  "ptr": 4922,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「うーん、{cmd4}そうねぇ・・・{cmd5}まぁもうちょっとならいてもいいかな」{cmd6}{cmd7}{cmd8}・・・ちょっとだけ、{cmd4}{var:09}とおしゃべりをした。{cmd10}{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|TCWAIT|newLine|hitAnyKey|BG:|遊んだ回数＋|ＧＦの呼び方|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0064",
+  "ptr": 5020,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「うーん、{cmd4}そうだなぁ・・・{cmd5}特に用事もないし、{cmd4}もうちょっといようかな」{cmd6}{cmd7}{cmd8}・・・少しの間、{cmd4}{var:09}と楽しく過ごした。{cmd10}{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|TCWAIT|newLine|hitAnyKey|BG:|遊んだ回数＋|ＧＦの呼び方|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0065",
+  "ptr": 5126,
+  "jp": "そう？{cmd0}　じゃあまた",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "GY_11_0066",
+  "ptr": 5139,
+  "jp": "{cmd0}{cmd1}{cmd2}「ええ、{cmd3}お先にぃ」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0067",
+  "ptr": 5170,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「うん、{cmd4}じゃあまたね」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0068",
+  "ptr": 5210,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0069",
+  "ptr": 5210,
+  "jp": "{cmd0}{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|clearAll"
+ },
+ {
+  "id": "GY_11_0070",
+  "ptr": 5224,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0071",
+  "ptr": 5224,
+  "jp": "{cmd0}{cmd1}{cmd2}「やあ、{cmd3}お待たせ」{cmd4}{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "車の説明|BG:|clearAll|TCWAIT|hitAnyKey|BOKE"
+ },
+ {
+  "id": "GY_11_0072",
+  "ptr": 5260,
+  "jp": "{cmd0}{cmd1}{cmd2}「あら、{cmd3}バイクなんだ。{cmd4}{cmd5}{cmd6}この時期は風が気持ちいいから最高よね」{cmd7}{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|TCWAIT|KCWAIT|newLine|FG:|hitAnyKey|傷心度＋:"
+ },
+ {
+  "id": "GY_11_0073",
+  "ptr": 5342,
+  "jp": "{cmd0}{cmd1}{cmd2}「あら、{cmd3}バイクなの？{cmd4}・・・あのさぁ、{cmd3}この時期、{cmd3}ちょっと寒くない？{cmd4}　{cmd5}まあ好きだからいいけど・・・」{cmd6}{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|TCWAIT|KCWAIT|FG:|hitAnyKey|傷心度＋:"
+ },
+ {
+  "id": "GY_11_0074",
+  "ptr": 5439,
+  "jp": "{cmd0}{cmd1}{cmd2}「この手の車って、{cmd3}ちょっと苦手なのよね、{cmd3}私」{cmd4}{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|TCWAIT|hitAnyKey|傷心度＋:"
+ },
+ {
+  "id": "GY_11_0075",
+  "ptr": 5496,
+  "jp": "{cmd0}{cmd1}{cmd2}「へぇ、{cmd3}かっこいいので来たわねぇ。{cmd4}{cmd5}結構気合い入ってるのかな？」{cmd6}{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|TCWAIT|KCWAIT|newLine|hitAnyKey|傷心度＋:"
+ },
+ {
+  "id": "GY_11_0076",
+  "ptr": 5568,
+  "jp": "{cmd0}{cmd1}{cmd2}「同じレンタカーでも、{cmd3}もうちょっと高めのにしない？{cmd4}{cmd5}今度からさ」{cmd6}{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|TCWAIT|KCWAIT|newLine|hitAnyKey|傷心度＋:"
+ },
+ {
+  "id": "GY_11_0077",
+  "ptr": 5642,
+  "jp": "{cmd0}{cmd1}{cmd2}「まぁ、{cmd3}レンタカーだったらこのクラスくらいで来てもらわないとね」{cmd4}{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|TCWAIT|hitAnyKey|傷心度＋:"
+ },
+ {
+  "id": "GY_11_0078",
+  "ptr": 5709,
+  "jp": "{cmd0}{cmd1}{cmd2}「へぇ、{cmd3}今回は結構奮発したわねぇ・・・{cmd4}お金の方、{cmd3}大丈夫？」{cmd5}{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|TCWAIT|FG:|hitAnyKey|傷心度＋:"
+ },
+ {
+  "id": "GY_11_0079",
+  "ptr": 5786,
+  "jp": "{cmd0}{cmd1}{cmd2}「お疲れさま」{cmd3}{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|hitAnyKey|傷心度＋:"
+ },
+ {
+  "id": "GY_11_0080",
+  "ptr": 5819,
+  "jp": "「さ、{cmd0}行こうか」{cmd1}{cmd2}{cmd3}{cmd4}「ええ」{cmd5}{cmd6}{cmd7}{cmd8}{cmd9}{cmd10}{cmd3}{cmd11}「さ、{cmd0}着いたわね。{cmd12}早く行きましょ」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|hitAnyKey|FG:|由美子冠|XA:|hitAnyKey|車で移動|デート場入り口ＢＧ|clearAll|BOKE|FG:|XA:|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0081",
+  "ptr": 5907,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0082",
+  "ptr": 5907,
+  "jp": "{cmd0}{cmd1}「えーと、{cmd2}確かここだよな」{cmd3}{cmd4}{cmd5}{cmd6}{cmd7}「お待ちどおさま。{cmd8}{cmd9}ちょっと遅れちゃったかな？」{cmd10}「そんなことないよ」{cmd10}{cmd11}{cmd6}{cmd12}「よかった。{cmd8}じゃあ、{cmd2}行きましょうか？」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "デート場入り口ＢＧ|clearAll|TCWAIT|hitAnyKey|BOKE|FG:|由美子冠|XA:|KCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0083",
+  "ptr": 6036,
+  "jp": "{cmd0}{cmd1}「おっ、{cmd2}いたいた」{cmd3}{cmd4}{cmd5}{cmd1}{cmd6}{cmd7}{cmd8}「遅ーい、{cmd2}遅刻だぞーっ」{cmd9}「えっ？{cmd10}　そんなに遅れてる？」{cmd11}{cmd12}{cmd7}{cmd13}「まぁね。{cmd10}１分ぐらいだけど。{cmd10}{cmd14}{cmd15}さ、{cmd2}遅れを取り戻すためにも早く行きましょ」{cmd16}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BG:|clearAll|TCWAIT|hitAnyKey|デート場入り口ＢＧ|BOKE|FG:|由美子冠|XA:|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|FG:|newLine|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0084",
+  "ptr": 6187,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0085",
+  "ptr": 6187,
+  "jp": "「あ・・・いけね・・・金が足りないや」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "GY_11_0086",
+  "ptr": 6211,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「えーっ、{cmd4}信じらんない・・・{cmd5}まぁ、{cmd4}しょうがないから私が半分持ってあげるわよ」{cmd6}「申しわけない」{cmd6}{cmd7}{cmd2}{cmd8}「この次はしっかりしてよ？」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|TCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0087",
+  "ptr": 6328,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「全然持ってないの？{cmd4}　{cmd5}うーん、{cmd6}ここまで来て帰るのもなんだし・・・{cmd7}{cmd8}しょうがないから私が出してあげるわよ」{cmd9}「申しわけない」{cmd9}{cmd10}{cmd2}{cmd11}「次はもうないわよ」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|KCWAIT|FG:|TCWAIT|newLine|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0088",
+  "ptr": 6469,
+  "jp": "{cmd0}{cmd1}{cmd2}「えっ・・・全然持ってないの？{cmd3}{cmd4}{cmd5}うーん、{cmd6}私もそんなに持ち合わせてないし・・・」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|KCWAIT|newLine|FG:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0089",
+  "ptr": 6545,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「しょうがないから、{cmd4}今日はあきらめて帰りましょ」{cmd5}「申しわけない」{cmd5}{cmd6}{cmd2}{cmd7}「今度はちゃんと稼いできてよ。{cmd8}それじゃぁね」{cmd9}{cmd10}「トホホ・・・しっかり働かないとなぁ・・・」{cmd11}{cmd12}「しかたない、{cmd4}街でも行くか・・・」{cmd13}{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|TCWAIT|hitAnyKey|FG:|XA:|KCWAIT|hitAnyKey|FG:|hitAnyKey|BG:|hitAnyKey|このあとぶらつく"
+ },
+ {
+  "id": "GY_11_0090",
+  "ptr": 6713,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「・・・とはいえこのまま帰るのもねぇ{cmd4}・・・そうだ、{cmd5}公園に行きましょうよ。{cmd6}あそこならお金はかからないから」{cmd7}「そうだなぁ・・・」{cmd7}{cmd8}{cmd2}{cmd9}「お金がないんだから他にどうしようもないでしょ？{cmd6}　{cmd10}あきらめなさいよ。{cmd6}ね？」{cmd11}{cmd12}{cmd13}{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|FG:|TCWAIT|KCWAIT|hitAnyKey|FG:|XA:|FG:|hitAnyKey|近所の公園|HOUR16|このあとぶらつく"
+ },
+ {
+  "id": "GY_11_0091",
+  "ptr": 6895,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0092",
+  "ptr": 6895,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "デート時間経過|BG:|clearAll|BOKE"
+ },
+ {
+  "id": "GY_11_0093",
+  "ptr": 6919,
+  "jp": "{cmd0}{cmd1}{cmd2}「公園に来るの久しぶりだなぁ」{cmd3}{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|hitAnyKey|近所の公園で１６時まで"
+ },
+ {
+  "id": "GY_11_0094",
+  "ptr": 6961,
+  "jp": "{cmd0}{cmd1}{cmd2}「一人で来ると退屈だけど、{cmd3}二人でだったらまだ楽しめるわね」{cmd4}{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|TCWAIT|hitAnyKey|近所の公園で１６時まで"
+ },
+ {
+  "id": "GY_11_0095",
+  "ptr": 7023,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「一人だとまず来ないのよね、{cmd4}公園てさ。{cmd5}{cmd6}相手でもいないと退屈でさぁ」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BOKE|FG:|由美子冠|XA:|TCWAIT|KCWAIT|newLine|WAITXA"
+ },
+ {
+  "id": "GY_11_0096",
+  "ptr": 7094,
+  "jp": "落ち着きないんじゃない？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "GY_11_0097",
+  "ptr": 7111,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そんなことないわよ。{cmd4}{cmd5}なんて言うのかなぁ{cmd5}・・・ほら、{cmd6}やることがなくてじっとしてるっていうのがダメなのよ」{cmd7}「・・・そういうのを落ち着きがないって言うんじゃないのか」{cmd7}{cmd8}{cmd2}{cmd9}「えっ？{cmd4}　そうなの？{cmd4}・・・じゃあ普通の人って我慢できるってこと？{cmd4}　{cmd10}信じられない話ねぇ・・・」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|KCWAIT|FG:|TCWAIT|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0098",
+  "ptr": 7317,
+  "jp": "俺は結構好きだけどなぁ・・・",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0099",
+  "ptr": 7336,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「えーっ？{cmd4}・・・もうおじいちゃんの仲間入りって感じねぇ・・・」{cmd5}「そうかなぁ？{cmd4}　でも最近はよく若い人がたたずんでるのも見かけるよ」{cmd5}{cmd6}{cmd2}{cmd7}「それはねぇ、{cmd8}今の私たちのようにお金がないからしょうがなくいるのよ。{cmd4}お金があったらもっと遊べる所に行くわよ、{cmd8}普通」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|KCWAIT|hitAnyKey|FG:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0100",
+  "ptr": 7523,
+  "jp": "俺もそうかな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0101",
+  "ptr": 7531,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「でしょう？{cmd4}　なんとなく来ようかなって思って来ても１０分もしないうちに飽きて別の所に行っちゃうのよねぇ」{cmd5}「・・・さすがにそこまで早くはないけどなぁ」{cmd5}{cmd6}{cmd2}{cmd7}「そぉ？{cmd4}　でも似たようなものでしょ？{cmd4}　{cmd8}結局たいした時間つぶしにもならないのよねぇ」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|KCWAIT|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0102",
+  "ptr": 7717,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}「なんか久しぶりにボーッとしちゃったわ。{cmd7}今度はちゃんとした所に行きましょうね」{cmd8}「本当、{cmd9}申しわけない」{cmd10}{cmd11}{cmd5}{cmd12}「まぁ、{cmd9}反省しているみたいだから今日は許してあげるわ」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "デート時間経過|デート場出口ＢＧ|clearAll|BOKE|FG:|由美子冠|XA:|KCWAIT|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0103",
+  "ptr": 7864,
+  "jp": "{cmd0}{cmd1}{cmd2}「それじゃあまたね」{cmd3}「あっ、{cmd4}車だから家まで送って行くよ」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|hitAnyKey|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0104",
+  "ptr": 7919,
+  "jp": "{cmd0}{cmd1}{cmd2}「本当？{cmd3}　お願いしようかな。{cmd3}{cmd4}・・・実はちょっと期待してたの」{cmd5}{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|KCWAIT|FG:|hitAnyKey|BG:"
+ },
+ {
+  "id": "GY_11_0105",
+  "ptr": 7986,
+  "jp": "{cmd0}{cmd1}{cmd2}「えっ？{cmd3}　あら、{cmd4}いいわよ。{cmd3}私の家、{cmd4}すぐそこだし。{cmd3}{cmd5}また今度よろしくね」{cmd6}{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|KCWAIT|TCWAIT|FG:|hitAnyKey|BG:"
+ },
+ {
+  "id": "GY_11_0106",
+  "ptr": 8060,
+  "jp": "{cmd0}{cmd1}{cmd2}「ねぇ、{cmd3}途中まで一緒に帰らない？」{cmd4}「ああ、{cmd3}いいよ」{cmd4}{cmd5}{cmd1}{cmd6}「ま、{cmd3}今日のところは私には逆らえないわよね。{cmd7}さぁ、{cmd3}帰りましょ」{cmd8}{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|TCWAIT|hitAnyKey|FG:|XA:|KCWAIT|hitAnyKey|BG:"
+ },
+ {
+  "id": "GY_11_0107",
+  "ptr": 8170,
+  "jp": "{cmd0}{cmd1}{cmd2}「今度はちゃんとお金を貯めといてよ」{cmd3}「ああ」{cmd3}{cmd4}{cmd1}{cmd5}「それじゃあまた」{cmd6}{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|hitAnyKey|FG:|XA:|hitAnyKey|BG:"
+ },
+ {
+  "id": "GY_11_0108",
+  "ptr": 8242,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0109",
+  "ptr": 8242,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "HOUR14|BG:|clearAll|BOKE"
+ },
+ {
+  "id": "GY_11_0110",
+  "ptr": 8265,
+  "jp": "{cmd0}{cmd1}{cmd2}「いい眺めね。{cmd3}公園とかって苦手だけど、{cmd4}ここだったら結構我慢できそうかなぁ」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|KCWAIT|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0111",
+  "ptr": 8334,
+  "jp": "{cmd0}{cmd1}{cmd2}「何度か来てるけどここって雰囲気いいわよね」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0112",
+  "ptr": 8381,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "デート費用－|デート時間経過|HOUR16|デート時間経過|BOKE"
+ },
+ {
+  "id": "GY_11_0113",
+  "ptr": 8402,
+  "jp": "{cmd0}{cmd1}{cmd2}「初めてきたけど、{cmd3}この公園て結構いいわね。{cmd4}{cmd5}なんにもないけど・・・」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|TCWAIT|KCWAIT|newLine|WAITXA"
+ },
+ {
+  "id": "GY_11_0114",
+  "ptr": 8465,
+  "jp": "夜は街の明かりやイルミネーションが遠くに見えてキレイだよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0115",
+  "ptr": 8509,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「へぇ{var:04}って結構ロマンチストなのねぇ。{cmd5}ちょっと驚いちゃった」{cmd6}「そうかな？」{cmd6}{cmd7}{cmd2}{cmd8}「ええ。{cmd5}{cmd9}でも言わせてもらうとあなたのキャラクターには合ってないような気がするけど」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|ＧＦからの呼び名|KCWAIT|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0116",
+  "ptr": 8659,
+  "jp": "何もなくても君がいればいいんだ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0117",
+  "ptr": 8677,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「・・・時々わからなくなるのよねぇ、{cmd4}{cmd5}あなたがどこまでが本気なのか・・・」{cmd6}「俺はいつだって本気さ」{cmd6}{cmd7}{cmd2}{cmd8}「・・・そう？{cmd9}　じゃあ{cmd10}・・・うれしいわ、{cmd4}お願い、{cmd4}思いっ切り私を抱き締めてそしてずっとはなさないでいて！・・・{cmd11}とかって言ってほしいのかな？」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|TCWAIT|FG:|hitAnyKey|FG:|XA:|KCWAIT|FG:|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0118",
+  "ptr": 8879,
+  "jp": "あんまり俺は好きじゃないけどね",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0119",
+  "ptr": 8897,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そうなの？{cmd4}　じゃあなんで来たのよ」{cmd5}「・・・なんとなく」{cmd5}{cmd6}{cmd2}{cmd7}「・・・そういう行動に付き合わされる人の身にもなってよね。{cmd4}{cmd8}そんなのじゃあ一緒にいても楽しくないじゃない」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|KCWAIT|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0120",
+  "ptr": 9040,
+  "jp": "{cmd0}{cmd1}{cmd2}「いつ来ても人多いわよね、{cmd3}ここって」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|TCWAIT|WAITXA"
+ },
+ {
+  "id": "GY_11_0121",
+  "ptr": 9082,
+  "jp": "みんなヒマなんだろうなぁ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0122",
+  "ptr": 9097,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そういう言い方をするとまるで私たちもヒマだから来てるみたいじゃない」{cmd4}「ある種、{cmd5}当たってるような気もするけど・・・実際ヒマじゃなかったら来てないわけだし」{cmd6}{cmd7}{cmd2}{cmd8}「まぁ、{cmd5}そうかもしれないけど、{cmd5}一応はデートみたいなものなんだからもうちょっと言いようがあると思うんだけど・・・」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0123",
+  "ptr": 9297,
+  "jp": "俺の目には{var:00}しかはいらないよ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ＧＦの呼び方"
+ },
+ {
+  "id": "GY_11_0124",
+  "ptr": 9318,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「・・・前にもここでそんなようなこと言ってたわよねぇ」{cmd4}「海が俺を素直にさせるんだよ」{cmd4}{cmd5}{cmd2}{cmd6}「・・・じゃあ、{cmd7}{cmd8}他の人なんか見ないで！　私だけを見て、{cmd7}そして強く抱き締めて{cmd9}・・・とか言ってほしい？」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|hitAnyKey|FG:|XA:|TCWAIT|FG:|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0125",
+  "ptr": 9485,
+  "jp": "雰囲気がいいから人気があるんだろうね",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0126",
+  "ptr": 9509,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そうね。{cmd4}結構広いし、{cmd5}都心もすぐそこだしまさに都会の中のオアシスってヤツよね」{cmd6}「こういう所ならいても楽しい？」{cmd6}{cmd7}{cmd2}{cmd8}「そうね、{cmd5}特にあなたと一緒なら・・・{cmd9}なーんてね。{cmd4}フフフ・・・」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|KCWAIT|TCWAIT|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0127",
+  "ptr": 9670,
+  "jp": "{cmd0}{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "デート時間経過|デート夜景"
+ },
+ {
+  "id": "GY_11_0128",
+  "ptr": 9679,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0129",
+  "ptr": 9679,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}「へぇ、{cmd7}こんな所にまで公園があるのね」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "HOUR14|BG:|clearAll|BOKE|FG:|由美子冠|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0130",
+  "ptr": 9744,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}{cmd7}「さすがに山の中にある公園だけあって歩くだけでもいい運動になるわねぇ」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "デート費用－|デート時間経過|HOUR16|デート時間経過|BOKE|FG:|由美子冠|XA:|WAITXA"
+ },
+ {
+  "id": "GY_11_0131",
+  "ptr": 9825,
+  "jp": "少し休もうか？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "GY_11_0132",
+  "ptr": 9837,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そうね・・・{cmd4}でもどうせだからちょっと先の展望台まで頑張ろうかな」{cmd5}「あんまり無理はしない方がいいんじゃない？」{cmd5}{cmd6}{cmd2}{cmd7}「大丈夫よ、{cmd8}これくらい。{cmd9}・・・{cmd10}でもちょっとつらいからやっぱりここで少し休んでいこうかなぁ・・・」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|FG:|hitAnyKey|FG:|XA:|TCWAIT|KCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0133",
+  "ptr": 10013,
+  "jp": "坂ばっかりだからなぁ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0134",
+  "ptr": 10025,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「山なんだから当たり前と言えば当たり前よね。{cmd4}でも普通の山道と違って道が整地されてるのは助かるけど」{cmd5}「山道なんかだともっと気合いいるよな」{cmd5}{cmd6}{cmd2}{cmd7}「そう、{cmd8}もう運動しているっていうより過酷な労働を強いられてるって感じよね」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|KCWAIT|hitAnyKey|FG:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0135",
+  "ptr": 10202,
+  "jp": "たまにはいいよな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0136",
+  "ptr": 10211,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そうねぇ・・・{cmd4}でも、{cmd5}なんだか無意味に運動させられてるような気分になるのよね」{cmd6}「そうかな？」{cmd6}{cmd7}{cmd2}{cmd8}「だって、{cmd5}どこに行くにも遠いし・・・もっと近くに集めて造ってくれたら楽だったのになぁ」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|FG:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0137",
+  "ptr": 10365,
+  "jp": "{cmd0}{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "デート時間経過|デート夜景"
+ },
+ {
+  "id": "GY_11_0138",
+  "ptr": 10374,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0139",
+  "ptr": 10374,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}「どの映画、{cmd7}見ようか？」{cmd8}{cmd9}{cmd10}{cmd11}{cmd12}{cmd13}{cmd14}{cmd5}{cmd15}「やっぱりいい席は全部埋まってるわねぇ・・・」{cmd16}{cmd17}{cmd18}{cmd19}{cmd20}{cmd21}{cmd22}{cmd2}{cmd23}{cmd24}{cmd25}{cmd26}{cmd27}{cmd28}{call:1D}{call:1E}「どうだった？」{call:1F}{call:20}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "HOUR12|BG:|clearAll|BOKE|FG:|由美子冠|XA:|TCWAIT|hitAnyKey|映画選択|デート費用－|HOUR14|デート時間経過|BOKE|FG:|XA:|hitAnyKey|SAVEBGM|BGM:|映画開場SE|SAVEBG|BG:|HIDEMSG|映画のSHOT|WAIT:|RESTOREBGM|SHOWMSG|映画モノローグ|RESTOREBGNAME|HOUR16|デート時間経過|hitAnyKey|BOKE"
+ },
+ {
+  "id": "GY_11_0140",
+  "ptr": 10567,
+  "jp": "{cmd0}{cmd1}{cmd2}「すっごくよかったわ。{cmd3}{cmd4}これこそ私の求めていた映画っていう感じね」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|KCWAIT|newLine|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0141",
+  "ptr": 10627,
+  "jp": "{cmd0}{cmd1}{cmd2}「面白かったわ。{cmd3}{cmd4}最初から最後まで目が離せなかったもの」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|KCWAIT|newLine|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0142",
+  "ptr": 10685,
+  "jp": "{cmd0}{cmd1}{cmd2}「意外と面白かったわ。{cmd3}{cmd4}特に最後がああなるとは思わなかったからびっくりしちゃったわ」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|KCWAIT|newLine|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0143",
+  "ptr": 10757,
+  "jp": "{cmd0}{cmd1}{cmd2}「まぁこんなものかなぁ。{cmd3}{cmd4}あんまり期待してなかったからそこそこ楽しめたけど」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|KCWAIT|newLine|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0144",
+  "ptr": 10820,
+  "jp": "{cmd0}{cmd1}{cmd2}「うーん、{cmd3}いまいちかなぁ。{cmd4}{cmd5}最初のうちは結構いけるかなって期待してたんだけど・・・」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|TCWAIT|KCWAIT|newLine|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0145",
+  "ptr": 10892,
+  "jp": "{cmd0}{cmd1}{cmd2}「うーん、{cmd3}悪くはないんだけど・・・{cmd4}もうちょっとっていう感じかなぁ」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|TCWAIT|newLine|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0146",
+  "ptr": 10950,
+  "jp": "{cmd0}{cmd1}{cmd2}「つまんなかったぁ・・・{cmd3}やっぱりこういう映画って私には向いてないみたい」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|newLine|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0147",
+  "ptr": 11011,
+  "jp": "{cmd0}{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "デート時間経過|デート夜景"
+ },
+ {
+  "id": "GY_11_0148",
+  "ptr": 11020,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0149",
+  "ptr": 11020,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「本当？！{cmd4}　じゃあ・・・{cmd5}おねだりしちゃおうかなぁ・・・」{cmd6}「ああ、{cmd7}いいよ」{cmd8}{cmd9}{cmd2}{cmd10}「ありがとう。{cmd4}大切にするわね」{cmd11}{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|KCWAIT|FG:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|買ってもらった"
+ },
+ {
+  "id": "GY_11_0150",
+  "ptr": 11139,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0151",
+  "ptr": 11139,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "HOUR12|BG:|clearAll"
+ },
+ {
+  "id": "GY_11_0152",
+  "ptr": 11158,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「ブティックに行きましょうよ」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BOKE|clearAll|FG:|由美子冠|XA:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0153",
+  "ptr": 11204,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「アクセサリーショップに行きましょうよ」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BOKE|clearAll|FG:|由美子冠|XA:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0154",
+  "ptr": 11259,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「ＣＤ屋さんに行きましょうよ」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BOKE|clearAll|FG:|由美子冠|XA:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0155",
+  "ptr": 11303,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「本屋さんに行きましょうよ」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BOKE|clearAll|FG:|由美子冠|XA:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0156",
+  "ptr": 11345,
+  "jp": "「じゃあ、{cmd0}どこに行こうか？」{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0157",
+  "ptr": 11365,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "HOUR14|BG:|clearAll"
+ },
+ {
+  "id": "GY_11_0158",
+  "ptr": 11384,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「さてと、{cmd5}次はブティック行きましょ」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BOKE|clearAll|FG:|由美子冠|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0159",
+  "ptr": 11436,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「さてと、{cmd5}次はアクセサリーショップに行きましょ」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BOKE|clearAll|FG:|由美子冠|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0160",
+  "ptr": 11498,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「さてと、{cmd5}次はＣＤ屋さんに行きましょ」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BOKE|clearAll|FG:|由美子冠|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0161",
+  "ptr": 11549,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「さてと、{cmd5}次は本屋さんに行きましょ」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BOKE|clearAll|FG:|由美子冠|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0162",
+  "ptr": 11598,
+  "jp": "{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "NOBOKE"
+ },
+ {
+  "id": "GY_11_0163",
+  "ptr": 11603,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "HOUR16|BG:|clearAll"
+ },
+ {
+  "id": "GY_11_0164",
+  "ptr": 11622,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「次はブティックね」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BOKE|clearAll|FG:|由美子冠|XA:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0165",
+  "ptr": 11663,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「次はアクセサリーショップね」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BOKE|clearAll|FG:|由美子冠|XA:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0166",
+  "ptr": 11713,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「次はＣＤ屋さんね」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BOKE|clearAll|FG:|由美子冠|XA:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0167",
+  "ptr": 11752,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「次は本屋さんね」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BOKE|clearAll|FG:|由美子冠|XA:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0168",
+  "ptr": 11789,
+  "jp": "{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:"
+ },
+ {
+  "id": "GY_11_0169",
+  "ptr": 11803,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0170",
+  "ptr": 11803,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "傷心度＋:|BG:|clearAll|BG:"
+ },
+ {
+  "id": "GY_11_0171",
+  "ptr": 11838,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「ねぇ、{cmd4}この服、{cmd4}どうかな？」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BOKE|FG:|由美子冠|XA:|TCWAIT|WAITXA"
+ },
+ {
+  "id": "GY_11_0172",
+  "ptr": 11878,
+  "jp": "気に入ったんなら買ってあげようか？{cmd0}{var:01}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|欲しい物の値段"
+ },
+ {
+  "id": "GY_11_0173",
+  "ptr": 11906,
+  "jp": "{var:00}に似合いそうだね",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ＧＦの呼び方"
+ },
+ {
+  "id": "GY_11_0174",
+  "ptr": 11922,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「でしょう？{cmd4}　結構気に入っちゃったの。{cmd4}買おうかなぁ・・・」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0175",
+  "ptr": 11985,
+  "jp": "あんまりいい趣味じゃないなぁ・・・",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0176",
+  "ptr": 12005,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あら、{cmd4}そうかしら。{cmd5}{cmd6}あなたの趣味よりはよっぽどましだと思うけど」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|TCWAIT|KCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0177",
+  "ptr": 12078,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「このバッグのデザイン良くない？」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BOKE|FG:|由美子冠|XA:|WAITXA"
+ },
+ {
+  "id": "GY_11_0178",
+  "ptr": 12126,
+  "jp": "気に入ったんなら買ってあげようか？{cmd0}{var:01}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|欲しい物の値段"
+ },
+ {
+  "id": "GY_11_0179",
+  "ptr": 12154,
+  "jp": "{var:00}に似合いそうだね",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ＧＦの呼び方"
+ },
+ {
+  "id": "GY_11_0180",
+  "ptr": 12170,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「でしょう？{cmd4}　結構気に入っちゃったの。{cmd4}買おうかなぁ・・・」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0181",
+  "ptr": 12233,
+  "jp": "あんまりいい趣味じゃないなぁ・・・",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0182",
+  "ptr": 12253,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あら、{cmd4}そうかしら。{cmd5}{cmd6}あなたの趣味よりはよっぽどましだと思うけど」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|TCWAIT|KCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0183",
+  "ptr": 12325,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0184",
+  "ptr": 12325,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "傷心度＋:|BG:|clearAll|BG:"
+ },
+ {
+  "id": "GY_11_0185",
+  "ptr": 12362,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「このペンダント、{cmd4}似合うかな？」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BOKE|FG:|由美子冠|XA:|TCWAIT|WAITXA"
+ },
+ {
+  "id": "GY_11_0186",
+  "ptr": 12410,
+  "jp": "君にぴったりだよ。{cmd0}買ってあげようか？{cmd0}{var:01}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|欲しい物の値段"
+ },
+ {
+  "id": "GY_11_0187",
+  "ptr": 12439,
+  "jp": "結構似合ってるよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0188",
+  "ptr": 12452,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「本当？{cmd4}　じゃあ買ってみようかなぁ・・・{cmd5}でもこれ、{cmd6}すごく高いのよね。{cmd4}どうしようかなぁ・・・うーん、{cmd6}悩むなぁ」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|KCWAIT|FG:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0189",
+  "ptr": 12550,
+  "jp": "あんまり似合わないなぁ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0190",
+  "ptr": 12564,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「どうせ私には装飾品なんて似合わないとか言いたいんでしょ？{cmd4}　大きなお世話よ・・・」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0191",
+  "ptr": 12645,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「この指輪、{cmd4}私に似合うかなぁ？」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BOKE|FG:|由美子冠|XA:|TCWAIT|WAITXA"
+ },
+ {
+  "id": "GY_11_0192",
+  "ptr": 12691,
+  "jp": "君にぴったりだよ。{cmd0}買ってあげようか？{cmd0}{var:01}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|欲しい物の値段"
+ },
+ {
+  "id": "GY_11_0193",
+  "ptr": 12720,
+  "jp": "結構似合ってるよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0194",
+  "ptr": 12733,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「本当？{cmd4}　じゃあ買ってみようかなぁ・・・{cmd5}でもこれ、{cmd6}すごく高いのよね。{cmd4}どうしようかなぁ・・・うーん、{cmd6}悩むなぁ」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|KCWAIT|FG:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0195",
+  "ptr": 12833,
+  "jp": "あんまり似合わないなぁ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0196",
+  "ptr": 12847,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「どうせ私には装飾品なんて似合わないとか言いたいんでしょ？{cmd4}　大きなお世話よ・・・」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0197",
+  "ptr": 12928,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0198",
+  "ptr": 12928,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|clearAll|BG:"
+ },
+ {
+  "id": "GY_11_0199",
+  "ptr": 12959,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あっ、{cmd4}このシングル、{cmd4}出てるんだ」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BOKE|FG:|由美子冠|XA:|TCWAIT|WAITXA"
+ },
+ {
+  "id": "GY_11_0200",
+  "ptr": 13007,
+  "jp": "買ってあげようか？{cmd0}{var:01}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|欲しい物の値段"
+ },
+ {
+  "id": "GY_11_0201",
+  "ptr": 13025,
+  "jp": "その曲、{cmd0}好きなんだ？{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|KCWAIT"
+ },
+ {
+  "id": "GY_11_0202",
+  "ptr": 13042,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「ええ。{cmd4}コマーシャルで聞いてて、{cmd5}いいなぁって思ってたの」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|KCWAIT|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0203",
+  "ptr": 13106,
+  "jp": "その曲、{cmd0}いいかなぁ？{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|KCWAIT"
+ },
+ {
+  "id": "GY_11_0204",
+  "ptr": 13122,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あら、{cmd4}{var:05}嫌いなの？{cmd6}　いい曲だと思うんだけど・・・{cmd7}あなたと私って本当に趣味が合わないみたいね」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|TCWAIT|ＧＦからの呼び名|KCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0205",
+  "ptr": 13220,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あら、{cmd4}このアルバム、{cmd4}発売してたのね」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BOKE|FG:|由美子冠|XA:|TCWAIT|WAITXA"
+ },
+ {
+  "id": "GY_11_0206",
+  "ptr": 13271,
+  "jp": "よかったら、{cmd0}買ってあげようか？{cmd1}{var:02}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|KCWAIT|欲しい物の値段"
+ },
+ {
+  "id": "GY_11_0207",
+  "ptr": 13297,
+  "jp": "そのアーティスト好きなんだ？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "GY_11_0208",
+  "ptr": 13320,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「ええ。{cmd4}今、{cmd5}亜弓とはまってるの、{cmd5}この人たちに」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|KCWAIT|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0209",
+  "ptr": 13374,
+  "jp": "そのアーティスト、{cmd0}いいかなぁ？{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|KCWAIT"
+ },
+ {
+  "id": "GY_11_0210",
+  "ptr": 13399,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あら、{cmd4}{var:05}嫌いなの？{cmd6}　いい曲ばかりだと思うんだけど・・・{cmd7}あなたと私って本当に趣味が合わないみたいね」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|TCWAIT|ＧＦからの呼び名|KCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0211",
+  "ptr": 13500,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0212",
+  "ptr": 13500,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "傷心度＋:|BG:|clearAll|BG:"
+ },
+ {
+  "id": "GY_11_0213",
+  "ptr": 13535,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あら、{cmd4}この本出てたのね・・・買っていこうかなぁ・・・」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BOKE|FG:|由美子冠|XA:|TCWAIT|WAITXA"
+ },
+ {
+  "id": "GY_11_0214",
+  "ptr": 13591,
+  "jp": "よかったら、{cmd0}買ってあげようか？{cmd1}{var:02}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|KCWAIT|欲しい物の値段"
+ },
+ {
+  "id": "GY_11_0215",
+  "ptr": 13617,
+  "jp": "へぇ、{cmd0}{var:01}ってそういう本読んでるんだ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|ＧＦの呼び方"
+ },
+ {
+  "id": "GY_11_0216",
+  "ptr": 13643,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「ええ、{cmd4}毎回だいたい読んでるかなぁ・・・たまに読み逃しちゃってすっごい悔しい思いしたりするんだけど」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0217",
+  "ptr": 13727,
+  "jp": "やめた方がいいよ、{cmd0}もったいないから",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT"
+ },
+ {
+  "id": "GY_11_0218",
+  "ptr": 13748,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「まぁ確かにね、{cmd4}一度か二度読んだら捨てたりするんだけどさぁ、{cmd4}{cmd5}それでも読みたいから買おうかなって言ってるんだから、{cmd4}別にそんなこと言わなくてもいいんじゃないの？」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|TCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0219",
+  "ptr": 13876,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「この本、{cmd4}面白いらしいのよねぇ・・・買おうかなぁ・・・」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BOKE|FG:|由美子冠|XA:|TCWAIT|WAITXA"
+ },
+ {
+  "id": "GY_11_0220",
+  "ptr": 13933,
+  "jp": "よかったら、{cmd0}買ってあげようか？{cmd1}{var:02}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|KCWAIT|欲しい物の値段"
+ },
+ {
+  "id": "GY_11_0221",
+  "ptr": 13959,
+  "jp": "見るからにつまらなそうだけど・・・",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0222",
+  "ptr": 13978,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「・・・まだ読んでないから実際どうなのかはわからないけど、{cmd4}表紙を見ただけでそういうふうに言うのはどうかと思うけどなぁ」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0223",
+  "ptr": 14073,
+  "jp": "その本、{cmd0}面白いんだ？{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|KCWAIT"
+ },
+ {
+  "id": "GY_11_0224",
+  "ptr": 14091,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「どうなのかなぁ・・・でも、{cmd4}亜弓はいいって言ってるのよねぇ。{cmd5}あの子は連載で読んでたらしいんだけど」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|TCWAIT|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0225",
+  "ptr": 14173,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0226",
+  "ptr": 14173,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "HOUR14|BG:|clearAll|BOKE"
+ },
+ {
+  "id": "GY_11_0227",
+  "ptr": 14196,
+  "jp": "{cmd0}{cmd1}{cmd2}「久しぶりだなぁ、{cmd3}動物園に来るの。{cmd4}なんか子供の頃を思い出しちゃうわ」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|TCWAIT|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0228",
+  "ptr": 14263,
+  "jp": "{cmd0}{cmd1}{cmd2}「動物園て、{cmd3}小さい頃はよく来たよね。{cmd4}親に連れられたりしてさ」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|TCWAIT|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0229",
+  "ptr": 14324,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "デート費用－|デート時間経過|HOUR16|デート時間経過|BOKE"
+ },
+ {
+  "id": "GY_11_0230",
+  "ptr": 14345,
+  "jp": "{cmd0}{cmd1}{cmd2}「今、{cmd3}行った室内昆虫館て、{cmd3}一年中蝶々が飛んでるらしいわよ。{cmd4}すごいわねぇ」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|TCWAIT|KCWAIT|WAITXA"
+ },
+ {
+  "id": "GY_11_0231",
+  "ptr": 14418,
+  "jp": "たくさんいすぎてうっとおしくなかった？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "GY_11_0232",
+  "ptr": 14440,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「まあね。{cmd4}{cmd5}それに蝶とかって、{cmd6}近くでよーく見ると、{cmd6}けっこうグロイのよねぇ・・・特に体なんかプニプニしてるし・・・」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|KCWAIT|FG:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0233",
+  "ptr": 14547,
+  "jp": "一年中春って感じがして気持ちいいよね",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0234",
+  "ptr": 14573,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そうねぇ。{cmd4}ちょっと心が和んじゃうかな」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0235",
+  "ptr": 14622,
+  "jp": "熱帯の地方じゃ普通じゃないの？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "GY_11_0236",
+  "ptr": 14646,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「まぁ、{cmd4}確かにその通りだけど・・・{cmd5}でもここで見れるっていうのがすごいと思わない？」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|TCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0237",
+  "ptr": 14727,
+  "jp": "{cmd0}{cmd1}{cmd2}「動物園の動物たちってみんなのんびりしてるよねぇ」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|WAITXA"
+ },
+ {
+  "id": "GY_11_0238",
+  "ptr": 14776,
+  "jp": "おりの中じゃ天敵なんかもいないだろうしね",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0239",
+  "ptr": 14800,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そうねぇ。{cmd4}おりの中に閉じ込められてるっていうのは、{cmd5}ちょっとかわいそうな気もしたけど、{cmd5}その分、{cmd5}外敵からも守られているのよねぇ」{cmd6}「でもそのおりもそんなに広いわけじゃないからストレスが溜まるかもね」{cmd6}{cmd7}{cmd2}{cmd8}「うーん、{cmd5}自由だけど明日をもしれない生活を選ぶか束縛されてるけど保証された生活を選ぶか・・・自分がその立場だったらどっちを選ぶかなぁ」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|KCWAIT|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0240",
+  "ptr": 15047,
+  "jp": "自然の動物と見比べたことがないからわからないなぁ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0241",
+  "ptr": 15078,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「それは当然よ。{cmd4}{cmd5}私だって目の当たりにはしたことなんてないもの」{cmd6}「それじゃあ、{cmd7}のんびりしてるかなんてわからないんじゃない？」{cmd8}{cmd9}{cmd2}{cmd10}「・・・まあね。{cmd4}{cmd11}でもさぁ、{cmd7}自然に住んでる動物たちっていうイメージはあるじゃない？{cmd4}　{cmd12}それと比べてってことなんだけどなぁ・・・」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|KCWAIT|FG:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|FG:|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0242",
+  "ptr": 15286,
+  "jp": "見てるこっちものんびりしちゃうよね",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0243",
+  "ptr": 15305,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あぁ～、{cmd4}私ダメ・・・のんびりするっていうのが苦手だから、{cmd4}もっとシャキっとしなさいっ・・・て思っちゃうのよねぇ」{cmd5}「じゃぁ、{cmd4}逆にストレスが溜まっちゃう？」{cmd5}{cmd6}{cmd2}{cmd7}「まぁ、{cmd4}そこまではひどくないんだけどね{cmd8}・・・ただ、{cmd4}じーっと見続けたりはできないかなぁ・・・」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|TCWAIT|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0244",
+  "ptr": 15499,
+  "jp": "{cmd0}{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "デート時間経過|デート夜景"
+ },
+ {
+  "id": "GY_11_0245",
+  "ptr": 15508,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0246",
+  "ptr": 15508,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "HOUR14|BG:|clearAll|BOKE"
+ },
+ {
+  "id": "GY_11_0247",
+  "ptr": 15531,
+  "jp": "{cmd0}{cmd1}{cmd2}「科学館て、{cmd3}小学校の頃、{cmd3}来たりしなかった？」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0248",
+  "ptr": 15583,
+  "jp": "{cmd0}{cmd1}{cmd2}「科学館て、{cmd3}ちょっとした遊びができて結構面白いよね」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0249",
+  "ptr": 15638,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "デート費用－|デート時間経過|HOUR16|デート時間経過|BOKE"
+ },
+ {
+  "id": "GY_11_0250",
+  "ptr": 15659,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「へぇ、{cmd5}ここってプラネタリウムもあるのね。{cmd6}{cmd7}そういえば、{cmd5}最初にプラネタリウム見たとき、{cmd5}星ってこんなにいっぱいあるんだって感動した覚えがあるの」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BOKE|clearAll|FG:|由美子冠|XA:|TCWAIT|KCWAIT|FG:|WAITXA"
+ },
+ {
+  "id": "GY_11_0251",
+  "ptr": 15788,
+  "jp": "当たり前だろ？{cmd0}　まさに星の数だけあるんだから",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "GY_11_0252",
+  "ptr": 15818,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「だから、{cmd4}小さいときの話よ。{cmd5}{cmd6}プラネタリウムを見るまでは星を見るなんて夕方に一番星を探したか七夕で天の川を探したくらいだったもの」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|TCWAIT|KCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0253",
+  "ptr": 15943,
+  "jp": "俺は、{cmd0}本当はこんなふうに見えるはずなのかって思ったなあ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT"
+ },
+ {
+  "id": "GY_11_0254",
+  "ptr": 15978,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あっ、{cmd4}それもある。{cmd5}七夕に天の川探したりするんだけど、{cmd4}どこにあるかすらよくわからなくてさぁ。{cmd5}{cmd6}{cmd7}本当にあるのかなぁって思ってて、{cmd4}プラネタリウム見に来たらハッキリあるのよねぇ、{cmd4}星の川が。{cmd5}それで本当はこんなにキレイなんだぁって思ったもの」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|TCWAIT|KCWAIT|hitAnyKeyIfNoXA|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0255",
+  "ptr": 16169,
+  "jp": "俺も思ったよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0256",
+  "ptr": 16178,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「でしょう？{cmd4}　普通は明るい星しか見えないから、{cmd5}下手した数えられるぐらいしかなかったりするのにここで見たら、{cmd5}満天の星空だもの。{cmd4}{cmd6}すっごくびっくりしたの覚えてるのよねぇ」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|KCWAIT|TCWAIT|hitAnyKeyIfNoXA|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0257",
+  "ptr": 16310,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「きらめく星々ってキレイよねぇ。{cmd5}実際にもプラネタリウムくらい星が見えたらいいのにね」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BOKE|clearAll|FG:|由美子冠|XA:|KCWAIT|WAITXA"
+ },
+ {
+  "id": "GY_11_0258",
+  "ptr": 16395,
+  "jp": "そりゃぁ無理だよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0259",
+  "ptr": 16406,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「わかってるわよ。{cmd4}だから、{cmd5}見えたらって言ったでしょう？{cmd4}　{cmd6}だいたい実際にそう見えたりしてたらプラネタリウム来てないと思うわよ」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|KCWAIT|TCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0260",
+  "ptr": 16521,
+  "jp": "満天の星空の下で{var:00}と愛を語り合いたいね",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ＧＦの呼び方"
+ },
+ {
+  "id": "GY_11_0261",
+  "ptr": 16553,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「・・・なんかすごく恥ずかしいこと言ってない？{cmd4}　{cmd5}じゃぁそこで、{cmd6}{cmd7}見て・・・満天の星々が二人の愛を祝福してくれているわ・・・{cmd8}なんて言ってほしいのかな？」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|KCWAIT|FG:|TCWAIT|FG:|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0262",
+  "ptr": 16691,
+  "jp": "空を見上げる機会が増えるかな？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "GY_11_0263",
+  "ptr": 16715,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「たぶんね。{cmd4}そうしたら星座とかにも、{cmd5}もっと興味がわくかもしれないわね。{cmd4}{cmd6}今、{cmd5}星座で気にしてるのなんて占いのときに使われる１３星座ぐらいだもの。{cmd4}しかも空のどこにあるかなんて気にしてないし」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|KCWAIT|TCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0264",
+  "ptr": 16862,
+  "jp": "{cmd0}{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "デート時間経過|デート夜景"
+ },
+ {
+  "id": "GY_11_0265",
+  "ptr": 16871,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0266",
+  "ptr": 16871,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "HOUR14|BG:|clearAll|BOKE"
+ },
+ {
+  "id": "GY_11_0267",
+  "ptr": 16893,
+  "jp": "{cmd0}{cmd1}{cmd2}「{var:03}とここに来たのって初めてよね？」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|ＧＦからの呼び名|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0268",
+  "ptr": 16936,
+  "jp": "{cmd0}{cmd1}{cmd2}「ねぇ、{cmd3}今日は何から乗ろうか？」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0269",
+  "ptr": 16977,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "デート費用－|デート時間経過|HOUR16|デート時間経過|BOKE"
+ },
+ {
+  "id": "GY_11_0270",
+  "ptr": 16998,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「遊園地ってさ、{cmd5}アトラクションやるより並んでいる時間の方が絶対に長いよねぇ？{cmd6}　どうにかならないものかなぁ」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BOKE|clearAll|FG:|由美子冠|XA:|TCWAIT|KCWAIT|WAITXA"
+ },
+ {
+  "id": "GY_11_0271",
+  "ptr": 17098,
+  "jp": "待たされるから、{cmd0}より面白く感じられるんじゃない？{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|KCWAIT"
+ },
+ {
+  "id": "GY_11_0272",
+  "ptr": 17131,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そうねぇ、{cmd4}それも一理あるのかなぁ。{cmd5}{cmd6}でもそれだと、{cmd4}すっごく待たされたのにつまらなかったときなんか、{cmd4}逆にすっごくつまらなく感じるんじゃない？」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|TCWAIT|KCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0273",
+  "ptr": 17243,
+  "jp": "来ないのが一番いいんじゃないのかな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0274",
+  "ptr": 17264,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「・・・それって問題の解決にはなってないと思うけど」{cmd4}「でも人が来るから列ができる原因にもなるだろ？{cmd5}　だったら来なければ自然と列はできなくなると思うよ」{cmd6}{cmd7}{cmd2}{cmd8}「・・・それは正論だけど、{cmd9}私は自分がここに来てる上での話をしてるわけよ？{cmd5}　それじゃあ答えになってないじゃない」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0275",
+  "ptr": 17469,
+  "jp": "平日の朝一番に来てみたら？{cmd0}　空いてそうだけど",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "GY_11_0276",
+  "ptr": 17502,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「へへーん。{cmd4}実はそれ、{cmd5}前に一度やってみたことあるのよねぇ。{cmd4}{cmd6}確かに空いてるのよ。{cmd4}{cmd7}でもね、{cmd5}今度は空きすぎててさぁ。{cmd4}{cmd8}立て続けに５回連続でループコースター乗ったら、{cmd5}気分悪くなっちゃって・・・{cmd9}やっぱり適度に混んでないとダメなのよねぇ」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|KCWAIT|TCWAIT|FG:|FG:|hitAnyKeyIfNoXA|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0277",
+  "ptr": 17704,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「よくできてるわよね、{cmd4}あの人形。{cmd5}いっつも感心しちゃうのよねぇ。{cmd5}{cmd6}さぁて・・・次、{cmd4}何にする？」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BOKE|FG:|由美子冠|XA:|TCWAIT|KCWAIT|FG:|WAITXA"
+ },
+ {
+  "id": "GY_11_0278",
+  "ptr": 17791,
+  "jp": "無重力が体験できるヤツにしよう",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0279",
+  "ptr": 17814,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そうね、{cmd4}ここに来たんなら乗っておかないとねぇ。{cmd5}{cmd6}でもすごい人気だから行列もすごいのよねぇ・・・{cmd7}あんまり待たされないことを祈って行きましょ」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|TCWAIT|KCWAIT|FG:|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0280",
+  "ptr": 17935,
+  "jp": "ホラーハウスはどうかな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0281",
+  "ptr": 17952,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「ええ、{cmd4}いいわよ。{cmd5}{cmd6}あら、{cmd4}怖がると思った？{cmd5}　{cmd7}残念でした。{cmd5}あそこって怖がるとかいうよりこれってどうなってるのかなって不思議に思うことの方が多いのよねぇ」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|TCWAIT|KCWAIT|FG:|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0282",
+  "ptr": 18084,
+  "jp": "{var:00}が選んでいいよ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ＧＦの呼び方"
+ },
+ {
+  "id": "GY_11_0283",
+  "ptr": 18098,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あら、{cmd4}もしかして遊園地ってあんまり好きじゃないの？」{cmd5}「そんなことないよ。{cmd6}俺はなんでも好きだからさ。{cmd6}それに今日は{var:07}のために来たんだから」{cmd8}{cmd9}{cmd2}{cmd10}「本当？{cmd6}　{cmd11}じゃあお言葉に甘えさせてもらおうかな。{cmd6}何にしようかなぁ・・・」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|TCWAIT|hitAnyKey|KCWAIT|ＧＦの呼び方|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0284",
+  "ptr": 18280,
+  "jp": "{cmd0}{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "デート時間経過|デート夜景"
+ },
+ {
+  "id": "GY_11_0285",
+  "ptr": 18289,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0286",
+  "ptr": 18289,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "HOUR14|BG:|clearAll|BOKE"
+ },
+ {
+  "id": "GY_11_0287",
+  "ptr": 18311,
+  "jp": "{cmd0}{cmd1}{cmd2}「{var:03}と来るのはじめてね。{cmd4}どんな曲歌うのかな？」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|ＧＦからの呼び名|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0288",
+  "ptr": 18362,
+  "jp": "{cmd0}{cmd1}{cmd2}「さあ、{cmd3}思いっ切り歌わないとね」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0289",
+  "ptr": 18402,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "デート費用－|デート時間経過|HOUR16|BOKE|SAVEBGM"
+ },
+ {
+  "id": "GY_11_0290",
+  "ptr": 18423,
+  "jp": "{cmd0}{cmd1}{cmd2}「はい、{cmd3}{var:04}の番よ。{cmd5}何歌うの？」{cmd6}「そうだなぁ・・・」{cmd6}{cmd7}{cmd8}{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|TCWAIT|ＧＦからの呼び名|KCWAIT|hitAnyKey|カラオケ曲選択|FG:|WAIT:"
+ },
+ {
+  "id": "GY_11_0291",
+  "ptr": 18494,
+  "jp": "{cmd0}{cmd1}{cmd2}「へぇ、{cmd3}意外と普通なところできたわねぇ。{cmd4}もっと変なので来るかなって期待したんだけど」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|TCWAIT|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0292",
+  "ptr": 18567,
+  "jp": "{cmd0}{cmd1}{cmd2}「うーん、{cmd3}苦手なのよねぇ・・・この手の曲ノリはいいと思うんだけど・・・」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0293",
+  "ptr": 18631,
+  "jp": "{cmd0}{cmd1}{cmd2}「へぇ・・・懐かしいなぁ。{cmd3}昔よく聴いたのよねぇ、{cmd4}この曲」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|KCWAIT|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0294",
+  "ptr": 18686,
+  "jp": "{cmd0}{cmd1}{cmd2}「ふーん、{cmd3}こういうのできたかぁ・・・もしかして結構私のこと、{cmd3}意識してる？」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0295",
+  "ptr": 18750,
+  "jp": "{cmd0}{cmd1}{cmd2}「あら、{cmd3}洋楽？{cmd4}　へぇ、{cmd3}以外ねぇ・・・{cmd5}でも、{cmd3}本当にちゃんと歌えるの？」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|TCWAIT|KCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0296",
+  "ptr": 18824,
+  "jp": "{cmd0}{cmd1}{cmd2}「うわぁ、{cmd3}懐かしぃー・・・{cmd4}この曲好きだったけど、{cmd3}この人たちって、{cmd3}これ一曲だったわよねぇ」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|TCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0297",
+  "ptr": 18904,
+  "jp": "{cmd0}{cmd1}{cmd2}「あら、{cmd3}アニソン？{cmd4}　{cmd5}結構歌うの？{cmd4}　この手の曲・・・」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|TCWAIT|KCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0298",
+  "ptr": 18972,
+  "jp": "{cmd0}{cmd1}{cmd2}「えっとぉ・・・これってなんの曲だっけ？{cmd3}{cmd4}小さい頃に聞いたことがあるような気がするんだけど・・・」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|KCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0299",
+  "ptr": 19053,
+  "jp": "{cmd0}{cmd1}{cmd2}「へぇ・・・この手の曲、{cmd3}歌うの・・・」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0300",
+  "ptr": 19096,
+  "jp": "{cmd0}{cmd1}{cmd2}「あら、{cmd3}こういうの歌うんだぁ・・・なんか年寄り地味てるわねぇ。{cmd4}{cmd5}もしかして歳とかごまかしてない？」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|TCWAIT|KCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0301",
+  "ptr": 19180,
+  "jp": "{cmd0}{cmd1}{cmd2}「カラオケで思いっ切り歌うと気持ちいいわよねぇ」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|WAITXA"
+ },
+ {
+  "id": "GY_11_0302",
+  "ptr": 19232,
+  "jp": "ストレス解消にはもってこいだよな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0303",
+  "ptr": 19255,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そうね。{cmd4}なにかとストレスが溜まりやすいのよねぇ・・・最近。{cmd4}{cmd5}そんなときにはカラオケでもしてパーっと解消するのが一番かな？{cmd4}　安上がりだし。{cmd4}ね？」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|KCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0304",
+  "ptr": 19384,
+  "jp": "がなりたてて歌うからちょっとうるさいよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0305",
+  "ptr": 19405,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「悪かったわね、{cmd4}キレイな声が出せなくて。{cmd5}{cmd6}だいたいボソボソとしか歌わないんじゃ、{cmd4}ここに来る意味がないじゃない？」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|TCWAIT|KCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0306",
+  "ptr": 19512,
+  "jp": "あんまり歌うの好きじゃないからわからないなぁ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0307",
+  "ptr": 19537,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「・・・だったらなんで来たのよ。{cmd4}嫌いだったら別に来なければいいじゃない？」{cmd5}「{var:06}が来たがってたみたいからさ・・・」{cmd7}{cmd8}{cmd2}{cmd9}「そんなお付き合いだったら今度から別に来なくてもいいわよ。{cmd4}{cmd10}そんなんじゃ楽しくないじゃない、{cmd11}私だってさぁ・・・」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|KCWAIT|hitAnyKey|ＧＦの呼び方|hitAnyKey|FG:|XA:|FG:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0308",
+  "ptr": 19719,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "RESTOREBGM|デート時間経過|デート夜景"
+ },
+ {
+  "id": "GY_11_0309",
+  "ptr": 19732,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0310",
+  "ptr": 19732,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "HOUR14|BG:|clearAll|BOKE"
+ },
+ {
+  "id": "GY_11_0311",
+  "ptr": 19755,
+  "jp": "{cmd0}{cmd1}{cmd2}「美術館なんて来たのどれくらいぶりかなぁ？{cmd3}{cmd4}小さい頃に何度か来たような気がするんだけど・・・」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|KCWAIT|newLine|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0312",
+  "ptr": 19834,
+  "jp": "{cmd0}{cmd1}{cmd2}「芸術について考える機会なんてここに来るぐらいしか思いつかないわね」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0313",
+  "ptr": 19894,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "デート費用－|デート時間経過|HOUR16|デート時間経過|BOKE"
+ },
+ {
+  "id": "GY_11_0314",
+  "ptr": 19915,
+  "jp": "{cmd0}{cmd1}{cmd2}「ねえ、{cmd3}あの特別展示のドラクロワって人、{cmd3}知ってる？」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|TCWAIT|WAITXA"
+ },
+ {
+  "id": "GY_11_0315",
+  "ptr": 19974,
+  "jp": "１９世紀のフランスを代表する新古典主義の巨匠だったかな？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "GY_11_0316",
+  "ptr": 20022,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「・・・このパンフにロマン主義絵画を代表する画家って書いてあるけど」{cmd4}「え？{cmd5}　そ、{cmd6}そうだったかな」{cmd7}{cmd8}{cmd2}{cmd9}「大丈夫よ。{cmd5}別に知ったかぶりなんかしなくても、{cmd6}初めから当てになんかしてないから。{cmd5}{var:0A}が絵に興味あるとも思ってないし」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|hitAnyKey|KCWAIT|TCWAIT|hitAnyKey|FG:|XA:|ＧＦからの呼び名|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0317",
+  "ptr": 20209,
+  "jp": "ロマン主義絵画を代表するフランスの画家だよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0318",
+  "ptr": 20246,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「へぇ、{cmd4}よく知ってるわねぇ？{cmd5}　{cmd6}もしかして{var:07}って絵画に興味あったの？{cmd5}　意外だなぁ・・・」{cmd8}「ま、{cmd4}まあね」{cmd8}{cmd9}{cmd2}{cmd10}「あら、{cmd4}なんか怪しい返事ね。{cmd5}{cmd11}もしかして今日来るからってわざわざ予習してきたのかな？」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|TCWAIT|KCWAIT|FG:|ＧＦからの呼び名|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0319",
+  "ptr": 20421,
+  "jp": "・・・よく知らない",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0320",
+  "ptr": 20432,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「でしょうね。{cmd4}まぁ{var:05}が美術に興味あるようには見えないものねぇ。{cmd4}{cmd6}でも、{cmd7}今日来るのはわかってたんだから、{cmd7}少しは予習してきた方がよかったんじゃない？」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|KCWAIT|ＧＦからの呼び名|FG:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0321",
+  "ptr": 20558,
+  "jp": "{cmd0}{cmd1}{cmd2}「やっぱり私には芸術ってヤツは理解できないなぁ。{cmd3}{cmd4}上手いとは思うけど、{cmd5}すっごく高いお金を払って絵を買うぐらいなら別のもの買っちゃうもの」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|KCWAIT|FG:|TCWAIT|WAITXA"
+ },
+ {
+  "id": "GY_11_0322",
+  "ptr": 20671,
+  "jp": "まだ自分の心に残るものに出会えてないんじゃないかな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0323",
+  "ptr": 20703,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そうねぇ・・・確かに自分の手元に置いときたくなるような物って見たことないかなぁ・・・」{cmd4}「ほら、{cmd5}店の壁とかに飾ってある芸能人のポスターとかでさ、{cmd5}これ欲しい！って思うものとかあるじゃない？{cmd6}{cmd7}多少値が高くても買って手元に置いときたいっていう・・・」{cmd7}{cmd8}{cmd2}{cmd9}「あぁ、{cmd5}それならなんとなくわかるかなぁ。{cmd6}確かにあるのよねぇ・・・そういうときって。{cmd6}{cmd10}でも、{cmd5}だからって何億円も出そうとは思わないけどね」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|hitAnyKey|TCWAIT|KCWAIT|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0324",
+  "ptr": 20985,
+  "jp": "今の時代じゃ、{cmd0}財テク感覚ぐらいでしか買ってないかもね",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT"
+ },
+ {
+  "id": "GY_11_0325",
+  "ptr": 21023,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そうね。{cmd4}本当にその絵を理解して買ってる人なんて、{cmd5}ほとんどいなさそうだもの。{cmd4}・・・その絵を描いてた人たちが現状を見たらどう思うのかなぁ」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|KCWAIT|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0326",
+  "ptr": 21135,
+  "jp": "俺もかな。{cmd0}だから教養を高めようと思って美術館に来てるんだ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "GY_11_0327",
+  "ptr": 21175,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「はー・・・、{cmd4}勉強屋さんねぇ。{cmd5}そんなこと考えてここに来てたの？{cmd5}　{cmd6}だったら今度からは一人で来てよね。{cmd5}私はもっと気楽に楽しみたいもの」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|TCWAIT|KCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0328",
+  "ptr": 21292,
+  "jp": "{cmd0}{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "デート時間経過|デート夜景"
+ },
+ {
+  "id": "GY_11_0329",
+  "ptr": 21301,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0330",
+  "ptr": 21301,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "HOUR14|BG:|clearAll|BOKE"
+ },
+ {
+  "id": "GY_11_0331",
+  "ptr": 21324,
+  "jp": "{cmd0}{cmd1}{cmd2}「確か今日は特別展示で、{cmd3}プラスティネーションの展示やってるらしいわよ」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0332",
+  "ptr": 21398,
+  "jp": "{cmd0}{cmd1}{cmd2}「何か面白そうな特別展示でもやってないかなぁ・・・」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0333",
+  "ptr": 21450,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "デート費用－|デート時間経過|HOUR16|デート時間経過|BOKE"
+ },
+ {
+  "id": "GY_11_0334",
+  "ptr": 21471,
+  "jp": "{cmd0}{cmd1}{cmd2}「ねぇ、{cmd3}いまの見た？{cmd4}　すごかったわねぇ・・・あのプラスティネーションの技術でつくったとかいう人体のスライスって」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|TCWAIT|KCWAIT|WAITXA"
+ },
+ {
+  "id": "GY_11_0335",
+  "ptr": 21569,
+  "jp": "人間て輪切りにしても結構固いものなんだとか思わなかった？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "GY_11_0336",
+  "ptr": 21608,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「・・・あれってたんにプラスチックが染み込んでるから固いんじゃないの？{cmd4}　そういう技術が出来たからこそあんなことができたんだし・・・{cmd5}もしかして馬鹿にしてない？{cmd4}　私が知らないと思って・・・」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|KCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0337",
+  "ptr": 21758,
+  "jp": "本物の人間かと思うと結構グロテスクだよね",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0338",
+  "ptr": 21791,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そうそう。{cmd4}こう、{cmd5}じぃっと見てるじゃない？{cmd4}　それで、{cmd5}へぇ、{cmd5}こうなってるんだぁ・・・って感心したりするんだけど、{cmd5}{cmd6}はっと気がつくの。{cmd4}これ本物の人間なんだって。{cmd4}{cmd7}そうすると背筋がゾゾーッて寒くなっちゃうのよね」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|KCWAIT|TCWAIT|FG:|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0339",
+  "ptr": 21958,
+  "jp": "見てなかったなぁ。{cmd0}今、{cmd1}俺の目に入るのは{var:02}だけだよ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|TCWAIT|ＧＦの呼び方"
+ },
+ {
+  "id": "GY_11_0340",
+  "ptr": 21996,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あら、{cmd4}そう？{cmd5}　{cmd6}でもせっかくこういう所に来たんだから周りもしっかり見てくれた方がお姉さんは嬉しいなぁ。{cmd5}{cmd7}じゃないと話が合わなくなっちゃうでしょ？」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|TCWAIT|KCWAIT|FG:|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0341",
+  "ptr": 22122,
+  "jp": "{cmd0}{cmd1}{cmd2}「人類の歴史なんて短いとか言われてるけどこうやって見て回ると長い期間かけてようやくここまで来たんだなぁって思わされるわねぇ」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|WAITXA"
+ },
+ {
+  "id": "GY_11_0342",
+  "ptr": 22216,
+  "jp": "人の寿命から考えたら本当に長いよな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0343",
+  "ptr": 22241,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そうよね。{cmd4}地球の尺度で見たら短いんだろうけど、{cmd5}人の尺度で見たら結構長いなぁって思うわよね。{cmd4}自分の過ごしてきた２０年間ですら長いなぁって思うときがあるもの」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|KCWAIT|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0344",
+  "ptr": 22374,
+  "jp": "地球の４３億年に比べたら、{cmd0}すごく短いと思うけど",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT"
+ },
+ {
+  "id": "GY_11_0345",
+  "ptr": 22409,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「だからぁ、{cmd4}そういう大きいものと比べちゃうからいけないのよ。{cmd5}{cmd6}人の人生なんてせいぜい１００年・・・て考えると、{cmd4}結構長いなって思わない？」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|TCWAIT|KCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0346",
+  "ptr": 22527,
+  "jp": "原始人が現代に来たら驚くだろうね。{cmd0}生活環境が違いすぎててさ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "GY_11_0347",
+  "ptr": 22571,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そうね。{cmd4}私たちが同類だなんてきっと信じられないんじゃないかな？{cmd4}　ほら、{cmd5}見た目にも結構違ってるじゃない？{cmd4}　顔つきとか体型とかも・・・」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|KCWAIT|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0348",
+  "ptr": 22683,
+  "jp": "{cmd0}{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "デート時間経過|デート夜景"
+ },
+ {
+  "id": "GY_11_0349",
+  "ptr": 22692,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0350",
+  "ptr": 22692,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "HOUR14|BG:|clearAll|BOKE"
+ },
+ {
+  "id": "GY_11_0351",
+  "ptr": 22715,
+  "jp": "{cmd0}{cmd1}{cmd2}「ねぇ、{cmd3}知ってる？{cmd4}　ここってたくさんペンギンがいるの。{cmd4}すっごくかわいいのよね」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|TCWAIT|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0352",
+  "ptr": 22784,
+  "jp": "{cmd0}{cmd1}{cmd2}「魚ってまぶたがないじゃない？{cmd3}　だから、{cmd4}寝てるのかどうかわかんないのよねぇ」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|KCWAIT|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0353",
+  "ptr": 22848,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "デート費用－|デート時間経過|HOUR16|デート時間経過|BOKE"
+ },
+ {
+  "id": "GY_11_0354",
+  "ptr": 22869,
+  "jp": "{cmd0}{cmd1}{cmd2}「ペンギンて寒い所に住んでるじゃない？{cmd3}　こんな所で暑くないのかなぁ？」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|KCWAIT|WAITXA"
+ },
+ {
+  "id": "GY_11_0355",
+  "ptr": 22935,
+  "jp": "ペンギンじゃないからわからないな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0356",
+  "ptr": 22956,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「・・・{var:04}がペンギンだったらこんなこと聞いてないわよ。{cmd5}{cmd6}ペンギンと話ができるような特殊技能は持ち合わせてないもの」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|ＧＦからの呼び名|KCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0357",
+  "ptr": 23065,
+  "jp": "そりゃあ、{cmd0}暑いと思ってるんじゃないかな",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT"
+ },
+ {
+  "id": "GY_11_0358",
+  "ptr": 23089,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そうよねぇ。{cmd4}それに南極とかから連れてこられたりしたら、{cmd5}普段はかからないような病気にもかかったりしそうよねぇ・・・」{cmd6}「実際、{cmd5}結構病気になるらしいよ」{cmd6}{cmd7}{cmd2}{cmd8}「でしょうね。{cmd4}{cmd9}人間だってなれない場所に行ったら体調を崩しやすいって聞くものね」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|KCWAIT|TCWAIT|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0359",
+  "ptr": 23280,
+  "jp": "もう慣れちゃってるんじゃない？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "GY_11_0360",
+  "ptr": 23299,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「それは言えそうねぇ。{cmd4}暑そうな顔してるペンギンいないものね」{cmd5}「・・・暑そうな顔してるペンギンてどんなだ？」{cmd5}{cmd6}{cmd2}{cmd7}「・・・そう言われると・・・{cmd8}鳥類って暑いときどんな顔するのかしら・・・」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|KCWAIT|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0361",
+  "ptr": 23456,
+  "jp": "{cmd0}{cmd1}{cmd2}「マグロとかカツオってすごいスピードで泳いでるじゃない？{cmd3}　落ち着きなさそうよねぇ」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|KCWAIT|WAITXA"
+ },
+ {
+  "id": "GY_11_0362",
+  "ptr": 23531,
+  "jp": "{var:00}には言われたくないんじゃない？{cmd1}　魚たちも",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ＧＦの呼び方|KCWAIT"
+ },
+ {
+  "id": "GY_11_0363",
+  "ptr": 23562,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「うーん、{cmd4}そう切り返してくるんじゃないかと思ってた。{cmd5}{cmd6}言わせてもらうけど、{cmd4}私が落ち着きがないんじゃなくて、{cmd4}他の人たちが落ち着きすぎてるのよ。{cmd5}たぶんね・・・」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|TCWAIT|KCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0364",
+  "ptr": 23689,
+  "jp": "回遊魚なんだからしょうがないんじゃないの？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "GY_11_0365",
+  "ptr": 23716,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「へぇ、{cmd4}回遊魚って泳ぎ続けるものなの？{cmd5}　{cmd6}でも、{cmd4}なにもあんなスピードで泳ぎ続けなくてもいいと思うんだけどなぁ」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|TCWAIT|KCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0366",
+  "ptr": 23820,
+  "jp": "同じ所を回り続けてることに気がついてるのかな？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "GY_11_0367",
+  "ptr": 23851,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「どうかなぁ・・・意外と気がついてて、{cmd4}なんかさっきから同じ所をぐるぐる回っているーとか思って、{cmd4}焦ってスピードを上げてたりして」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0368",
+  "ptr": 23954,
+  "jp": "{cmd0}{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "デート時間経過|デート夜景"
+ },
+ {
+  "id": "GY_11_0369",
+  "ptr": 23963,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0370",
+  "ptr": 23963,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "HOUR14|BG:|clearAll|BOKE"
+ },
+ {
+  "id": "GY_11_0371",
+  "ptr": 23986,
+  "jp": "{cmd0}{cmd1}{cmd2}「うーん、{cmd3}晴れてよかったわ！」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0372",
+  "ptr": 24025,
+  "jp": "{cmd0}{cmd1}{cmd2}「今日も思いっ切り滑るわよ！」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0373",
+  "ptr": 24066,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "デート費用－|デート時間経過|HOUR16|デート時間経過|BOKE"
+ },
+ {
+  "id": "GY_11_0374",
+  "ptr": 24087,
+  "jp": "{cmd0}{cmd1}{cmd2}「スキーのリフトって降りるときって緊張しない？」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|WAITXA"
+ },
+ {
+  "id": "GY_11_0375",
+  "ptr": 24139,
+  "jp": "上手く降りれなくて止めてしまう人もいるらしいね",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0376",
+  "ptr": 24168,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「実はさ、{cmd4}私も一度だけ経験があるのよね。{cmd5}{cmd6}上手く滑り出せなくて・・・あの時は恥ずかしかったなぁ・・・{cmd7}そんなことがあったから余計緊張しちゃうのかもねぇ」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|TCWAIT|KCWAIT|FG:|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0377",
+  "ptr": 24306,
+  "jp": "確かに降りるときってちょっとドキドキするな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0378",
+  "ptr": 24334,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「やっぱり？{cmd4}　降りるときに上手く滑り出せなくてリフトを止めちゃったらどうしようとか思っちゃうのよね」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0379",
+  "ptr": 24423,
+  "jp": "慣れればなんともなくなるよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0380",
+  "ptr": 24438,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そうかしら。{cmd4}もう、{cmd5}結構な回数乗ってると思うんだけどなぁ。{cmd4}{cmd6}・・・前に一度、{cmd5}上手く滑り出せなかったことがあったからかしら・・・」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|KCWAIT|TCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0381",
+  "ptr": 24556,
+  "jp": "{cmd0}{cmd1}{cmd2}「どっちが下まで先に着けるか競争しない？」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|WAITXA"
+ },
+ {
+  "id": "GY_11_0382",
+  "ptr": 24602,
+  "jp": "危ないからそういうのはやめておこうよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0383",
+  "ptr": 24622,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あら、{cmd4}負けるのが悔しいのかしら？{cmd5}　{cmd6}大丈夫、{cmd4}私に負けたって悔しがることなんてないわ。{cmd5}・・・{cmd7}だって私のスキーの腕前、{cmd4}プロ級だもの」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|TCWAIT|KCWAIT|FG:|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0384",
+  "ptr": 24753,
+  "jp": "適度なスピードで滑走する方が面白くない？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "GY_11_0385",
+  "ptr": 24786,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そうねぇ・・・確かにそれは言えるのよねぇ・・・{cmd4}じゃあこうしない？{cmd5}　適度なスピードを出しながらどっちが先に下まで着けるか競争するの」{cmd6}「・・・絶対途中でむきになって全力で滑り出すと思うぞ」{cmd6}{cmd7}{cmd2}{cmd8}「・・・私もそう思う。{cmd5}私って自分でもすごいって思うくらい負けず嫌いだもの・・・」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|FG:|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0386",
+  "ptr": 25006,
+  "jp": "よし、{cmd0}その勝負受けた！　負けた方はアイスをおごること！",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT"
+ },
+ {
+  "id": "GY_11_0387",
+  "ptr": 25047,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「うーん、{cmd4}勝負を受けてくれたのは嬉しいけど、{cmd4}アイスは遠慮してくれない？{cmd5}　この寒い中で食べたら身も心も凍りついちゃうもの」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|TCWAIT|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0388",
+  "ptr": 25154,
+  "jp": "{cmd0}{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "デート時間経過|デート夜景"
+ },
+ {
+  "id": "GY_11_0389",
+  "ptr": 25163,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0390",
+  "ptr": 25163,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "HOUR14|BG:|clearAll|BOKE"
+ },
+ {
+  "id": "GY_11_0391",
+  "ptr": 25186,
+  "jp": "{cmd0}{cmd1}{cmd2}「スキーってよく行くんだけど、{cmd3}スケートってあんまり来ないなぁ・・・」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0392",
+  "ptr": 25248,
+  "jp": "{cmd0}{cmd1}{cmd2}「今日は華麗に滑って見せるわよ」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0393",
+  "ptr": 25289,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "デート費用－|デート時間経過|HOUR16|デート時間経過|BOKE"
+ },
+ {
+  "id": "GY_11_0394",
+  "ptr": 25310,
+  "jp": "{cmd0}{cmd1}{cmd2}「意外と難しいわねぇ・・・スケートって。{cmd3}もっと簡単に滑れるかなって思ってたんだけど・・・」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|由美子冠|XA:|KCWAIT|WAITXA"
+ },
+ {
+  "id": "GY_11_0395",
+  "ptr": 25386,
+  "jp": "スキーとは違うよね",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0396",
+  "ptr": 25399,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そうね、{cmd4}傾斜がないからってわけでもないとは思うんだけど、{cmd4}思ったように滑って行けないのよね」{cmd5}「変にスキーに慣れすぎちゃってるんじゃない？」{cmd5}{cmd6}{cmd2}{cmd7}「ええ、{cmd4}そうかもしれないわね・・・１回スキーのことは頭から外して考えた方がいいのかな」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0397",
+  "ptr": 25574,
+  "jp": "すぐに慣れるよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0398",
+  "ptr": 25583,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そう思いたいんだけど・・・なんかね、{cmd4}波に乗れないのよねぇ・・・{cmd5}上手くいきそうって思うと引っかかって倒れそうになるし・・・{cmd6}あんまり向いてないのかなぁ、{cmd4}私に・・・」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|TCWAIT|FG:|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0399",
+  "ptr": 25718,
+  "jp": "手を貸そうか？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "GY_11_0400",
+  "ptr": 25730,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「うーん・・・{cmd4}ううん、{cmd5}いいわ。{cmd6}もう少し一人で頑張ってみる。{cmd6}それで駄目なときにはお願いするわ」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|FG:|TCWAIT|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0401",
+  "ptr": 25823,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「どぉ？{cmd5}　滑るだけならさまになってきたでしょ？{cmd5}{cmd6}後は華麗に止まることよねぇ・・・」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BOKE|clearAll|FG:|由美子冠|XA:|KCWAIT|newLine|WAITXA"
+ },
+ {
+  "id": "GY_11_0402",
+  "ptr": 25899,
+  "jp": "大丈夫。{cmd0}俺も上手く止まれないから",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "GY_11_0403",
+  "ptr": 25925,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そういえば{var:04}が止まるときっていつも壁にぶつかってるわね。{cmd5}{cmd6}{cmd7}でも、{cmd8}二人して止まれないんじゃ危ないじゃない？{cmd5}　せめてどちらかが止まれるようにしておかないと・・・」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|ＧＦからの呼び名|KCWAIT|hitAnyKeyIfNoXA|FG:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0404",
+  "ptr": 26057,
+  "jp": "練習あるのみだよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "GY_11_0405",
+  "ptr": 26068,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「まぁそうなんだけどさぁ・・・{cmd4}練習ばっかりしてると遊びなんだか試練なんだかわからなくなってくるのよねぇ・・・」{cmd5}「楽しく遊ぶための試練だろ？」{cmd5}{cmd6}{cmd2}{cmd7}「それもわかるんだけどぉ・・・{cmd8}でもなんだか納得できないのよねぇ・・・何か・・・」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|FG:|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0406",
+  "ptr": 26244,
+  "jp": "そんなに気にしなくてもいいんじゃない？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "GY_11_0407",
+  "ptr": 26267,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「でも、{cmd4}いざってときに止まれなかったりしたら危ないじゃない？{cmd5}　やっぱり自分の身は自分で守れないと・・・」{cmd6}「{var:07}の身は俺が守ってやるよ」{cmd8}{cmd9}{cmd2}{cmd10}「・・・そう言ってもらえるのは嬉しいんだけど、{cmd4}結局上手くいかなくて痛い目見るのは自分じゃない？{cmd5}{cmd11}やっぱり練習するしかないのよねぇ」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "傷心度＋:|FG:|由美子冠|XA:|TCWAIT|KCWAIT|hitAnyKey|ＧＦの呼び方|hitAnyKey|FG:|XA:|newLine|hitAnyKey"
+ },
+ {
+  "id": "GY_11_0408",
+  "ptr": 26476,
+  "jp": "{cmd0}{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "デート時間経過|デート夜景"
+ }
+]

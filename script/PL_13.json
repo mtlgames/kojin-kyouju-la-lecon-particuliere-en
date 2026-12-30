@@ -1,0 +1,642 @@
+[
+ {
+  "id": "PL_13_0000",
+  "ptr": 130,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_13_0001",
+  "ptr": 156,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_13_0002",
+  "ptr": 179,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_13_0003",
+  "ptr": 202,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_13_0004",
+  "ptr": 225,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_13_0005",
+  "ptr": 248,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_13_0006",
+  "ptr": 271,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_13_0007",
+  "ptr": 294,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_13_0008",
+  "ptr": 317,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_13_0009",
+  "ptr": 340,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_13_0010",
+  "ptr": 365,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_13_0011",
+  "ptr": 390,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_13_0012",
+  "ptr": 415,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_13_0013",
+  "ptr": 440,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_13_0014",
+  "ptr": 465,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_13_0015",
+  "ptr": 490,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_13_0016",
+  "ptr": 514,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_13_0017",
+  "ptr": 538,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_13_0018",
+  "ptr": 563,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_13_0019",
+  "ptr": 588,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_13_0020",
+  "ptr": 613,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_13_0021",
+  "ptr": 638,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_13_0022",
+  "ptr": 663,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_13_0023",
+  "ptr": 688,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_13_0024",
+  "ptr": 713,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_13_0025",
+  "ptr": 738,
+  "jp": "方向キーで画面位置を調整してください。{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "PL_13_0026",
+  "ptr": 769,
+  "jp": "○ボタンで決定、{cmd0}×ボタンでキャンセルできます。{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|KCWAIT"
+ },
+ {
+  "id": "PL_13_0027",
+  "ptr": 812,
+  "jp": "穂高   遥 ",
+  "en": "",
+  "max": null,
+  "box": "roster",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_13_0028",
+  "ptr": 822,
+  "jp": "西村菜々子",
+  "en": "",
+  "max": null,
+  "box": "roster",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_13_0029",
+  "ptr": 828,
+  "jp": "山代  有希",
+  "en": "",
+  "max": null,
+  "box": "roster",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_13_0030",
+  "ptr": 836,
+  "jp": " 皇   沙絵",
+  "en": "",
+  "max": null,
+  "box": "roster",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_13_0031",
+  "ptr": 844,
+  "jp": "龍宮寺麗美",
+  "en": "",
+  "max": null,
+  "box": "roster",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_13_0032",
+  "ptr": 852,
+  "jp": "千葉ちひろ",
+  "en": "",
+  "max": null,
+  "box": "roster",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_13_0033",
+  "ptr": 858,
+  "jp": "吉村由美子",
+  "en": "",
+  "max": null,
+  "box": "roster",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_13_0034",
+  "ptr": 864,
+  "jp": "大貫  亜弓",
+  "en": "",
+  "max": null,
+  "box": "roster",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_13_0035",
+  "ptr": 872,
+  "jp": " 皇   沙耶",
+  "en": "",
+  "max": null,
+  "box": "roster",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_13_0036",
+  "ptr": 883,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG"
+ },
+ {
+  "id": "PL_13_0037",
+  "ptr": 908,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG"
+ },
+ {
+  "id": "PL_13_0038",
+  "ptr": 933,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG"
+ },
+ {
+  "id": "PL_13_0039",
+  "ptr": 958,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG"
+ },
+ {
+  "id": "PL_13_0040",
+  "ptr": 983,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG"
+ },
+ {
+  "id": "PL_13_0041",
+  "ptr": 1006,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG"
+ },
+ {
+  "id": "PL_13_0042",
+  "ptr": 1031,
+  "jp": "穂高   遥 ",
+  "en": "",
+  "max": null,
+  "box": "roster",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_13_0043",
+  "ptr": 1041,
+  "jp": "穂高  博美",
+  "en": "",
+  "max": null,
+  "box": "roster",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_13_0044",
+  "ptr": 1052,
+  "jp": "西村菜々子",
+  "en": "",
+  "max": null,
+  "box": "roster",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_13_0045",
+  "ptr": 1058,
+  "jp": "西村  愛子",
+  "en": "",
+  "max": null,
+  "box": "roster",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_13_0046",
+  "ptr": 1069,
+  "jp": "山代  有希",
+  "en": "",
+  "max": null,
+  "box": "roster",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_13_0047",
+  "ptr": 1077,
+  "jp": "山代  惣角",
+  "en": "",
+  "max": null,
+  "box": "roster",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_13_0048",
+  "ptr": 1088,
+  "jp": " 皇   沙絵",
+  "en": "",
+  "max": null,
+  "box": "roster",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_13_0049",
+  "ptr": 1096,
+  "jp": " 皇   沙耶",
+  "en": "",
+  "max": null,
+  "box": "roster",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_13_0050",
+  "ptr": 1107,
+  "jp": "龍宮寺麗美",
+  "en": "",
+  "max": null,
+  "box": "roster",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_13_0051",
+  "ptr": 1115,
+  "jp": "龍宮寺 亘 ",
+  "en": "",
+  "max": null,
+  "box": "roster",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_13_0052",
+  "ptr": 1126,
+  "jp": "千葉ちひろ",
+  "en": "",
+  "max": null,
+  "box": "roster",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_13_0053",
+  "ptr": 1132,
+  "jp": "千葉有理巳",
+  "en": "",
+  "max": null,
+  "box": "roster",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_13_0054",
+  "ptr": 1143,
+  "jp": "吉村由美子",
+  "en": "",
+  "max": null,
+  "box": "roster",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_13_0055",
+  "ptr": 1149,
+  "jp": "大貫  亜弓",
+  "en": "",
+  "max": null,
+  "box": "roster",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_13_0056",
+  "ptr": 1157,
+  "jp": "松田   章 ",
+  "en": "",
+  "max": null,
+  "box": "roster",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_13_0057",
+  "ptr": 1168,
+  "jp": "仲居  満哉",
+  "en": "",
+  "max": null,
+  "box": "roster",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_13_0058",
+  "ptr": 1179,
+  "jp": "山本  順久",
+  "en": "",
+  "max": null,
+  "box": "roster",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_13_0059",
+  "ptr": 1190,
+  "jp": "高坂   武 ",
+  "en": "",
+  "max": null,
+  "box": "roster",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_13_0060",
+  "ptr": 1201,
+  "jp": "大石  恵美",
+  "en": "",
+  "max": null,
+  "box": "roster",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_13_0061",
+  "ptr": 1212,
+  "jp": "田沼  涼子",
+  "en": "",
+  "max": null,
+  "box": "roster",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_13_0062",
+  "ptr": 1223,
+  "jp": "  兄  貴  ",
+  "en": "",
+  "max": null,
+  "box": "roster",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_13_0063",
+  "ptr": 1234,
+  "jp": "？{cmd0}？{cmd0}？{cmd0}？{cmd0}？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ }
+]

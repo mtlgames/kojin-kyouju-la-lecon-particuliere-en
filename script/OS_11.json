@@ -1,0 +1,5172 @@
+[
+ {
+  "id": "OS_11_0000",
+  "ptr": 706,
+  "jp": "誕生日    １１／１",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0001",
+  "ptr": 725,
+  "jp": "血液型        Ｂ型",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0002",
+  "ptr": 744,
+  "jp": "身長      １５７cm",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0003",
+  "ptr": 764,
+  "jp": "スリーサイズ  ７８／５６／７９",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0004",
+  "ptr": 794,
+  "jp": "学校          私立聖皇学園高等部",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0005",
+  "ptr": 827,
+  "jp": "部活動        新体操部",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0006",
+  "ptr": 850,
+  "jp": "趣味          ショッピング",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0007",
+  "ptr": 877,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0008_c1",
+  "ptr": 888,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0008",
+  "ptr": 877,
+  "jp": "{cmd0}{cmd1}{cmd2}「じゃあ今日は何して遊ぶ？」{cmd3}「勉強だろ。{cmd4}始めるよ」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0009_c1",
+  "ptr": 945,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0009",
+  "ptr": 934,
+  "jp": "{cmd0}{cmd1}{cmd2}「じゃあさっさと終わらせよ」{cmd3}「ああ」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0010",
+  "ptr": 975,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0011_c2",
+  "ptr": 990,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0011",
+  "ptr": 975,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「前にも言ったじゃない。{cmd4}もしかして忘れたのぉ？」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0012",
+  "ptr": 1030,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0013",
+  "ptr": 1030,
+  "jp": "「学校はどこ？{cmd0}」{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0014_c3",
+  "ptr": 1086,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0014",
+  "ptr": 1045,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「聖皇学園なんだ」{cmd5}「へえ」{cmd5}{cmd6}{cmd3}{cmd7}「女子校なの。{cmd8}{cmd9}女子校って興味あるでしょ？」{cmd10}{cmd11} {cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZEN:|ZEN:|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|KCWAIT|FG:|WAITXA|newLine|学校知った"
+ },
+ {
+  "id": "OS_11_0015",
+  "ptr": 1182,
+  "jp": "べ、{cmd0}べつにそんなことないよ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT"
+ },
+ {
+  "id": "OS_11_0016_c2",
+  "ptr": 1212,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0016",
+  "ptr": 1198,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あ、{cmd4}何慌ててるの？{cmd5}　ホントは興味あるんだ」{cmd6}「じ、{cmd4}じゃ授業始めるよ」{cmd6}{cmd7}{cmd2}{cmd8}「はーい」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZH|FG:|girlName:|XA:|TCWAIT|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0017",
+  "ptr": 1297,
+  "jp": "うん。{cmd0}一度中に入ってみたいなあ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OS_11_0018_c2",
+  "ptr": 1333,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0018",
+  "ptr": 1319,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「なんか目がやらしー」{cmd4}「・・・じゃ授業始めるよ」{cmd4}{cmd5}{cmd2}{cmd6}「はーい」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZR|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0019",
+  "ptr": 1396,
+  "jp": "全然興味ないな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0020_c2",
+  "ptr": 1422,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0020",
+  "ptr": 1408,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「またまたぁ。{cmd4}無理しちゃって」{cmd5}「・・・じゃ授業始めるよ」{cmd5}{cmd6}{cmd2}{cmd7}「はーい」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZC|FG:|girlName:|XA:|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0021",
+  "ptr": 1492,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0022",
+  "ptr": 1492,
+  "jp": "「英語は得意なんだっけ？{cmd0}」{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0023_c2",
+  "ptr": 1545,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0023",
+  "ptr": 1514,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「うん。{cmd4}センセは英語得意？」{cmd5}{cmd6} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZEN:|FG:|girlName:|XA:|KCWAIT|WAITXA|newLine"
+ },
+ {
+  "id": "OS_11_0024",
+  "ptr": 1582,
+  "jp": "じ、{cmd0}実はあまり・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT"
+ },
+ {
+  "id": "OS_11_0025_c2",
+  "ptr": 1610,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0025",
+  "ptr": 1596,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「じゃあたしが教えてア・ゲ・ル」{cmd4}「・・・授業始めていい？」{cmd4}{cmd5}{cmd2}{cmd6}「はーい」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZQ|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0026",
+  "ptr": 1679,
+  "jp": "もちろん。{cmd0}ネイティブ並みだよ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OS_11_0027_c2",
+  "ptr": 1716,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0027",
+  "ptr": 1702,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「へえ。{cmd4}すっごーい。{cmd4}じゃあ全部英語で授業して」{cmd5}「そ、{cmd6}それはちょっと・・・」{cmd7}{cmd8}{cmd2}{cmd9}「へへへっ。{cmd4}見栄っ張りなんだから。{cmd4}{cmd10}でも良かった。{cmd4}{cmd11}あたしも全部英語じゃあわかんないもん」{cmd12}「・・・じゃ授業始めるよ」{cmd12}{cmd13}{cmd2}{cmd14}「はーい」{cmd15}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|KCWAIT|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|FG:|newLine|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0028",
+  "ptr": 1899,
+  "jp": "まあ得意な方かな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0029_c2",
+  "ptr": 1925,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0029",
+  "ptr": 1911,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「よかったあ。{cmd4}英語だけ教えてくれればいいんだけどなあ」{cmd5}「そうはいかないよ。{cmd4}授業始めるよ」{cmd5}{cmd6}{cmd2}{cmd7}「はーい」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|FG:|girlName:|XA:|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0030",
+  "ptr": 2013,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0031",
+  "ptr": 2013,
+  "jp": "「国語がキライなんだっけ？{cmd0}」{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0032_c1",
+  "ptr": 2048,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0032",
+  "ptr": 2037,
+  "jp": "{cmd0}{cmd1}{cmd2}「うん。{cmd3}古文と漢文がチンプンカンプンなの」{cmd4}{cmd5} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|KCWAIT|WAITXA|newLine"
+ },
+ {
+  "id": "OS_11_0033",
+  "ptr": 2096,
+  "jp": "・・・それってシャレか？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OS_11_0034_c2",
+  "ptr": 2128,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0034",
+  "ptr": 2114,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「ちょっとおやじっぽかった？{cmd4}　へへっ」{cmd5}「まあね。{cmd4}じゃ授業始めるよ」{cmd5}{cmd6}{cmd2}{cmd7}「はーい」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZC|FG:|girlName:|XA:|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0035",
+  "ptr": 2203,
+  "jp": "どうして？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OS_11_0036_c2",
+  "ptr": 2226,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0036",
+  "ptr": 2211,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「だって、{cmd4}漢字がいっぱい並ぶとアタマ痛くなっちゃうんだもん」{cmd5}「・・・じゃ授業始めるよ」{cmd5}{cmd6}{cmd2}{cmd7}「はーい」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZO|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0037",
+  "ptr": 2316,
+  "jp": "受験科目なんだから努力しなきゃ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0038_c2",
+  "ptr": 2353,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0038",
+  "ptr": 2338,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あたし、{cmd4}努力・根性・忍耐がキライなの」{cmd5}「・・・じゃ授業始めるよ」{cmd5}{cmd6}{cmd2}{cmd7}「はーい」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZJ|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0039",
+  "ptr": 2433,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0040",
+  "ptr": 2433,
+  "jp": "「部活動は？{cmd0}」{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0041_c4",
+  "ptr": 2529,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0041",
+  "ptr": 2448,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「新体操！。{cmd6}あたしレオタード似合うんだよ」{cmd7}{cmd8} {cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZEN:|ZEN:|ZEN:|FG:|girlName:|XA:|KCWAIT|WAITXA|newLine|部活知った"
+ },
+ {
+  "id": "OS_11_0042",
+  "ptr": 2580,
+  "jp": "そ、{cmd0}そう",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT"
+ },
+ {
+  "id": "OS_11_0043_c2",
+  "ptr": 2601,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0043",
+  "ptr": 2587,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あー赤くなってる。{cmd4}今想像したでしょ。{cmd4}{cmd5}{cmd6}いいよ。{cmd4}いつか見せたげる」{cmd7}「い、{cmd8}いやいいよ・・・  じゃ授業始めるよ」{cmd9}{cmd10}{cmd2}{cmd11}「はーい」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|FG:|girlName:|XA:|KCWAIT|newLine|FG:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0044",
+  "ptr": 2717,
+  "jp": "へえ。{cmd0}一度見てみたいな",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OS_11_0045_c2",
+  "ptr": 2748,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0045",
+  "ptr": 2734,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「この正直者ォ。{cmd4}やっぱセンセってやらしいー」{cmd5}「う、{cmd6}やらしいってことはないだろ。{cmd4}授業始めるよ」{cmd7}{cmd8}{cmd2}{cmd9}「はーい」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZQ|FG:|girlName:|XA:|KCWAIT|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0046",
+  "ptr": 2845,
+  "jp": "あっそう",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0047_c2",
+  "ptr": 2864,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0047",
+  "ptr": 2850,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「興味ないの？{cmd4}　{cmd5}あたしカラダには自信あるんだけどな」{cmd6}「・・・授業始めるよ」{cmd6}{cmd7}{cmd2}{cmd8}「はーい」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|KCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0048",
+  "ptr": 2957,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0049",
+  "ptr": 2957,
+  "jp": "「どうして新体操部に入ったの？{cmd0}」{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0050_c1",
+  "ptr": 2994,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0050",
+  "ptr": 2983,
+  "jp": "{cmd0}{cmd1}{cmd2}「あたしカラダやわらかいし、{cmd3}運動神経も結構いいんだ。{cmd4}{cmd5}{cmd6}でも体操部はキツそうだったから」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|KCWAIT|newLine|FG:|WAITXA"
+ },
+ {
+  "id": "OS_11_0051",
+  "ptr": 3074,
+  "jp": "新体操部はラクなの？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OS_11_0052_c2",
+  "ptr": 3107,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0052",
+  "ptr": 3093,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そんな気がしただけ。{cmd4}{cmd5}結構キツかったよ」{cmd6}「それでも３年間続けたんだ。{cmd4}沙絵にしては珍しいね」{cmd6}{cmd7}{cmd2}{cmd8}「ま、{cmd9}まあね。{cmd4}{cmd10}楽しいこともいっぱいあったしね」{cmd11}「ふーん。{cmd4}じゃあ授業はじめよう」{cmd11}{cmd12}{cmd2}{cmd13}「はーい」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZE|FG:|girlName:|XA:|KCWAIT|FG:|hitAnyKey|FG:|XA:|TCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0053",
+  "ptr": 3285,
+  "jp": "沙絵らしいね",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0054_c2",
+  "ptr": 3305,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0054",
+  "ptr": 3291,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「ははっそうかな？」{cmd4}「じゃ授業始めよう」{cmd4}{cmd5}{cmd2}{cmd6}「はーい」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZP|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0055",
+  "ptr": 3363,
+  "jp": "目立ちたいからかと思ってた",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0056_c2",
+  "ptr": 3394,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0056",
+  "ptr": 3380,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「それもあるよ。{cmd4}{cmd5}あったり前じゃん」{cmd6}「やっぱりな。{cmd4}じゃ授業はじめよう」{cmd6}{cmd7}{cmd2}{cmd8}「はーい」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZO|FG:|girlName:|XA:|KCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0057",
+  "ptr": 3479,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0058",
+  "ptr": 3479,
+  "jp": "「部活での成績はどうだったの？{cmd0}」{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0059_c1",
+  "ptr": 3515,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0059",
+  "ptr": 3504,
+  "jp": "{cmd0}{cmd1}{cmd2}「一応レギュラーなんだけどぉ・・・{cmd3}一度だけ地区大会で入賞したことがあるの」{cmd4}「へえ、{cmd5}すごいじゃないか」{cmd6}{cmd7}{cmd1}{cmd8}「へへーん。{cmd9}まぁね。{cmd9}{cmd10}センセはスポーツしないの？」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|newLine|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|KCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0060_c4",
+  "ptr": 3674,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0060",
+  "ptr": 3656,
+  "jp": "{cmd0}「スポーツはあまりね・・・サークルは{var:01}だし」{cmd2}{cmd3}{cmd4}{cmd5}「えぇー？{cmd6}　大学に行ってまで勉強してるのぉ？」{cmd7}「・・・まぁ、{cmd8}そんなに難しいことをしてるわけじゃないけど・・・」{cmd9}{cmd10}{cmd4}{cmd11}「信じられないなぁ・・・」{cmd12}「まとにかく今は勉強だ。{cmd6}授業始めるよ」{cmd12}{cmd13}{cmd4}{cmd14}「はーい・・・」{cmd15}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZJ|プレイヤーのサークル|hitAnyKey|FG:|girlName:|XA:|KCWAIT|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0061_c4",
+  "ptr": 3886,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0061",
+  "ptr": 3868,
+  "jp": "{cmd0}「今{var:01}に入ってるんだ」{cmd2}{cmd3}{cmd4}{cmd5}「ま、{cmd6}スポーツには変わりないよね。{cmd7}{cmd8}{cmd9}楽しそうだなあ。{cmd7}あたしも入りたい」{cmd10}「新体操はやめるの？」{cmd10}{cmd11}{cmd4}{cmd12}「うん。{cmd7}もう十分やったもん」{cmd13}「せっかくいい成績なのにもったいないなぁ・・・{cmd8}じゃ、{cmd6}授業始めるよ」{cmd13}{cmd14}{cmd4}{cmd15}「はーい」{cmd16}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|プレイヤーのサークル|hitAnyKey|FG:|girlName:|XA:|TCWAIT|KCWAIT|newLine|FG:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0062_c4",
+  "ptr": 4099,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0062",
+  "ptr": 4081,
+  "jp": "{cmd0}「スポーツはあまりね・・・サークルは{var:01}だし」{cmd2}{cmd3}{cmd4}{cmd5}「へえー。{cmd6}マニアックぅ。{cmd6}{cmd7}でも面白そ」{cmd8}「沙絵も大学受かったら入る？」{cmd8}{cmd9}{cmd4}{cmd10}「あたしはパース」{cmd11}「・・・あっそ。{cmd6}じゃ授業始めるよ」{cmd11}{cmd12}{cmd4}{cmd13}「はーい」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|プレイヤーのサークル|hitAnyKey|FG:|girlName:|XA:|KCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0063",
+  "ptr": 4270,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0064",
+  "ptr": 4270,
+  "jp": "「沙絵の担任の先生ってどんな人？{cmd0}」{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0065_c1",
+  "ptr": 4304,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0065",
+  "ptr": 4293,
+  "jp": "{cmd0}{cmd1}{cmd2}「若い男の先生。{cmd3}{cmd4}カッコイイよ。{cmd3}センセに似てる」{cmd5}{cmd6} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|KCWAIT|FG:|WAITXA|newLine"
+ },
+ {
+  "id": "OS_11_0066",
+  "ptr": 4363,
+  "jp": "え、{cmd0}え？{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|KCWAIT"
+ },
+ {
+  "id": "OS_11_0067_c2",
+  "ptr": 4386,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0067",
+  "ptr": 4372,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あはっ。{cmd4}すぐ本気にするゥ。{cmd4}{cmd5}からかいがいがあるところはそっくり！」{cmd6}「・・・そんなとこだろうな。{cmd4}じゃ授業始めよう」{cmd6}{cmd7}{cmd2}{cmd8}「はーい」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZE|FG:|girlName:|XA:|KCWAIT|newLine|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0068",
+  "ptr": 4490,
+  "jp": "俺の方がカッコいいだろ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0069_c2",
+  "ptr": 4521,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0069",
+  "ptr": 4507,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「・・・えーと・・・{cmd4}あのね、{cmd5}{cmd6}今日お姉ちゃんがねぇサボテン買ってきたの・・・」{cmd7}「・・・そんな無理やりなごまかし方、{cmd5}しなくてもいいよ・・・授業始めようか」{cmd7}{cmd8}{cmd2}{cmd9}「はーい」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZR|FG:|girlName:|XA:|FG:|TCWAIT|newLine|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0070",
+  "ptr": 4660,
+  "jp": "俺はカッコよくないよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0071_c2",
+  "ptr": 4690,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0071",
+  "ptr": 4675,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「もう。{cmd4}お世辞なんだから少しは喜んでよ」{cmd5}「・・・じゃ授業始めるよ」{cmd5}{cmd6}{cmd2}{cmd7}「はーい」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZJ|FG:|girlName:|XA:|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0072",
+  "ptr": 4767,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0073",
+  "ptr": 4767,
+  "jp": "「好きな食べ物は？{cmd0}」{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0074_c1",
+  "ptr": 4796,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0074",
+  "ptr": 4785,
+  "jp": "{cmd0}{cmd1}{cmd2}「あたしケーキに目がないの」{cmd3}「女の子らしいね」{cmd3}{cmd4}{cmd1}{cmd5}「ケーキだったら何個でも食べれるかな」{cmd6}{cmd7} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey|FG:|XA:|WAITXA|newLine"
+ },
+ {
+  "id": "OS_11_0075",
+  "ptr": 4878,
+  "jp": "実は俺もだ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0076_c2",
+  "ptr": 4900,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0076",
+  "ptr": 4886,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そう？{cmd4}　{cmd5}じゃおいしいお店知ってるから今度一緒に行かない？」{cmd6}「ああ」{cmd6}{cmd7}{cmd2}{cmd8}「もちろんセンセのおごりね」{cmd9}「わかってるって。{cmd4}じゃ授業始めるよ」{cmd9}{cmd10}{cmd2}{cmd11}「はーい」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZE|FG:|girlName:|XA:|KCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0077",
+  "ptr": 5047,
+  "jp": "太るぞ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0078_c2",
+  "ptr": 5066,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0078",
+  "ptr": 5052,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あたし、{cmd4}太らない体質みたい。{cmd5}{cmd6}でも食べ過ぎない方がいいよね」{cmd7}「そうだぞ。{cmd5}じゃ授業始めるよ」{cmd7}{cmd8}{cmd2}{cmd9}「はーい」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|TCWAIT|KCWAIT|newLine|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0079",
+  "ptr": 5160,
+  "jp": "虫歯になるぞ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0080_c2",
+  "ptr": 5184,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0080",
+  "ptr": 5169,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「もうお姉ちゃんみたいなこと言って。{cmd4}{cmd5}子どもじゃないんだから」{cmd6}「・・・授業始めるぞ」{cmd6}{cmd7}{cmd2}{cmd8}「はーい」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZG|FG:|girlName:|XA:|KCWAIT|newLine|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0081",
+  "ptr": 5270,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0082",
+  "ptr": 5270,
+  "jp": "「何時間くらい勉強してる？{cmd0}」{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0083_c2",
+  "ptr": 5308,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0083",
+  "ptr": 5294,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「・・・3時間くらいかな」{cmd4}「へえ。{cmd5}意外と頑張ってるんだね」{cmd6}{cmd7}{cmd2}{cmd8}「でっしょー。{cmd5}大変なのよね。{cmd5}週に3時間も勉強するのは」{cmd9}「しゅ、{cmd10}週にって  ・・・一日じゃないのか？」{cmd11}{cmd12}{cmd2}{cmd13}「一日に3時間も勉強したら、{cmd10}頭がハレツしちゃうよ」{cmd14}「受験生なんだろ？」{cmd14}{cmd15}{cmd2}{cmd16}「頭がハレツしちゃったら受験どころじゃないでしょ」{cmd17}「一日3時間とは言わないからせめてもうちょっと勉強してくれよ」{cmd17}{cmd18}{cmd2}{cmd19}「そうね。{cmd5}成績あがんないとセンセ、{cmd10}クビかもしれないからね」{cmd20}「・・・いや、{cmd10}自分のためにもそうした方がいいと思うよ。{cmd5}{cmd21}・・・さぁ、{cmd10}授業始めるよ」{cmd22}{cmd23}{cmd2}{cmd24}「はーい」{cmd25}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZC|FG:|girlName:|XA:|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|newLine|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0084",
+  "ptr": 5737,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0085",
+  "ptr": 5737,
+  "jp": "「きょうだいなのに顔以外は似てないよね？{cmd0}」{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0086_c3",
+  "ptr": 5820,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0086",
+  "ptr": 5767,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「うん」{cmd5}{cmd6}{cmd3}{cmd7}「・・・ねえ、{cmd8}あたしとお姉ちゃんとどっちが好き？」{cmd9}{cmd10} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZEN:|ZEN:|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|TCWAIT|WAITXA|newLine"
+ },
+ {
+  "id": "OS_11_0087",
+  "ptr": 5884,
+  "jp": "な、{cmd0}何を突然・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT"
+ },
+ {
+  "id": "OS_11_0088_c2",
+  "ptr": 5913,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0088",
+  "ptr": 5899,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「・・・やっぱいい」{cmd4}「・・・授業始めるよ」{cmd4}{cmd5}{cmd2}{cmd6}「はーい」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZP|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0089",
+  "ptr": 5972,
+  "jp": "もちろん沙絵だ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0090_c2",
+  "ptr": 5994,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0090",
+  "ptr": 5979,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「・・・まじめに答えてる？{cmd4}{cmd5}・・・{cmd6}ま、{cmd7}いいけど」{cmd8}「あ、{cmd7}ああ。{cmd4}授業始めるよ」{cmd8}{cmd9}{cmd2}{cmd10}「はーい」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|FG:|girlName:|XA:|KCWAIT|newLine|FG:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0091",
+  "ptr": 6087,
+  "jp": "もちろん沙耶さんだ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0092_c2",
+  "ptr": 6113,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0092",
+  "ptr": 6099,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「・・・やっぱりね。{cmd4}{cmd5}お姉ちゃんに言っちゃお」{cmd6}「よ、{cmd7}よせよ。{cmd4}授業始めるよ」{cmd8}{cmd9}{cmd2}{cmd10}「はーい」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|KCWAIT|newLine|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0093",
+  "ptr": 6197,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0094",
+  "ptr": 6197,
+  "jp": "「将来の夢は？{cmd0}」{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0095_c1",
+  "ptr": 6224,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0095",
+  "ptr": 6213,
+  "jp": "{cmd0}{cmd1}{cmd2}「遊んでくらしたーい」{cmd3}「そりゃそうだけど・・・  そうはいかないだろ？」{cmd3}{cmd4}{cmd1}{cmd5}「あーあ。{cmd6}楽で、{cmd7}お金がいっぱいもらえる仕事ないかなあ」{cmd8}{cmd9} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey|FG:|XA:|KCWAIT|TCWAIT|WAITXA|newLine"
+ },
+ {
+  "id": "OS_11_0096",
+  "ptr": 6328,
+  "jp": "詐欺でもやる？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OS_11_0097_c2",
+  "ptr": 6354,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0097",
+  "ptr": 6340,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「いい考えだよねぇ。{cmd4}{cmd5}・・・{cmd6}でも詐欺って頭使わなきゃいけないでしょ？{cmd4}{cmd5}{cmd7}あたしには無理かな」{cmd8}「それに楽でもないと思うよ」{cmd8}{cmd9}{cmd2}{cmd10}「そうだね。{cmd4}・・・{cmd11}しかたないから宝くじでも買おっかなぁ」{cmd12}「それがいいよ。{cmd4}授業始めよう」{cmd12}{cmd13}{cmd2}{cmd14}「はーい」{cmd15}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZQ|FG:|girlName:|XA:|KCWAIT|newLine|FG:|FG:|hitAnyKey|FG:|XA:|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0098",
+  "ptr": 6558,
+  "jp": "俺が一生不自由させないよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0099_c2",
+  "ptr": 6591,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0099",
+  "ptr": 6577,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「ぷっ。{cmd4}センセが大金持ちになるとは思えないけど。{cmd4}{cmd5}ま、{cmd6}期待しないで待ってる」{cmd7}「ははは。{cmd4}じゃ、{cmd6}授業始めるよ」{cmd7}{cmd8}{cmd2}{cmd9}「はーい」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZC|FG:|girlName:|XA:|KCWAIT|newLine|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0100",
+  "ptr": 6700,
+  "jp": "そんなのないよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0101_c2",
+  "ptr": 6723,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0101",
+  "ptr": 6708,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「わかってるよ。{cmd4}だからまじめに勉強しろっていいたいんでしょ」{cmd5}「ああ」{cmd5}{cmd6}{cmd2}{cmd7}「ふーんだ」{cmd8}「授業始めるよ」{cmd8}{cmd9}{cmd2}{cmd10}「はーい」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZJ|FG:|girlName:|XA:|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0102",
+  "ptr": 6833,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0103",
+  "ptr": 6833,
+  "jp": "「子どものころどんな子だった？{cmd0}」{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0104_c1",
+  "ptr": 6867,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0104",
+  "ptr": 6856,
+  "jp": "{cmd0}{cmd1}{cmd2}「うーん。{cmd3}通信簿にいつも{cmd4}『落ち着きがありません』って書かれてた」{cmd5}「・・・ぷっ」{cmd5}{cmd6}{cmd1}{cmd7}「なによー。{cmd3}何か言いたいことでもあるわけ？」{cmd8}{cmd4} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|KCWAIT|newLine|hitAnyKey|FG:|XA:|WAITXA"
+ },
+ {
+  "id": "OS_11_0105",
+  "ptr": 6975,
+  "jp": "いや、{cmd0}俺と同じだからさ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT"
+ },
+ {
+  "id": "OS_11_0106_c2",
+  "ptr": 7005,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0106",
+  "ptr": 6991,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「センセもそうだったんだ。{cmd4}{cmd5}じゃあさ授業中おしゃべりしてチョーク投げられたりは？」{cmd6}「あったあった」{cmd6}{cmd7}{cmd2}{cmd8}「へーえ。{cmd4}なんか安心した」{cmd9}「じゃ授業はじめよう」{cmd9}{cmd10}{cmd2}{cmd11}「はーい」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZE|FG:|girlName:|XA:|KCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0107",
+  "ptr": 7158,
+  "jp": "いや、{cmd0}別に・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT"
+ },
+ {
+  "id": "OS_11_0108_c2",
+  "ptr": 7185,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0108",
+  "ptr": 7170,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「気になるなあ。{cmd4}{cmd5}ま、{cmd6}いいか」{cmd7}「ま、{cmd6}人の性格はそうそう変わらないってことだな。{cmd4}{cmd8}・・・じゃあ授業始めようか」{cmd9}{cmd10}{cmd2}{cmd11}「はーい」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZO|FG:|girlName:|XA:|KCWAIT|FG:|TCWAIT|hitAnyKey|newLine|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0109",
+  "ptr": 7299,
+  "jp": "今と変わらないじゃない",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0110_c2",
+  "ptr": 7328,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0110",
+  "ptr": 7313,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あーひっどーい。{cmd4}{cmd5}まるであたしが進歩のない人間みたいじゃない」{cmd6}「あはは。{cmd4}だって今だって落ち着いてるとは言えないじゃないか」{cmd6}{cmd7}{cmd2}{cmd8}「もう、{cmd9}子ども扱いして。{cmd4}{cmd10}・・・ふぅ」{cmd11}「ごめんごめん。{cmd4}授業始めよう」{cmd11}{cmd12}{cmd2}{cmd13}「はーい」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|KCWAIT|newLine|hitAnyKey|FG:|XA:|TCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0111",
+  "ptr": 7508,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0112",
+  "ptr": 7508,
+  "jp": "「沙耶さんとケンカなんかするの？{cmd0}」{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0113_c1",
+  "ptr": 7546,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0113",
+  "ptr": 7535,
+  "jp": "{cmd0}{cmd1}{cmd2}「たまにはね」{cmd3}「へぇ・・・」{cmd3}{cmd4}{cmd1}{cmd5}「でも、{cmd6}ケンカっていうよりは一方的に怒られることが多いかな。{cmd7}{cmd8}{cmd9}宿題やれとか、{cmd6}夜更かしするなとか。{cmd7}いちいちうるさいのよね」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey|FG:|XA:|TCWAIT|KCWAIT|newLine|FG:|WAITXA"
+ },
+ {
+  "id": "OS_11_0114",
+  "ptr": 7679,
+  "jp": "沙絵のことが心配なんだよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0115_c2",
+  "ptr": 7707,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0115",
+  "ptr": 7693,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「それはわかるんだけどね・・・」{cmd4}「あんまり心配かけるなよ。{cmd5}・・・授業始めるよ」{cmd6}{cmd7}{cmd2}{cmd8}「はーい」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|FG:|girlName:|XA:|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0116",
+  "ptr": 7789,
+  "jp": "俺も怒られてみたいなあ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0117_c2",
+  "ptr": 7817,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0117",
+  "ptr": 7803,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「・・・センセってそういう趣味だったの」{cmd4}「あ、{cmd5}いや、{cmd5}その、{cmd5}冗談だよ」{cmd6}{cmd7}{cmd2}{cmd8}「あやしーい」{cmd9}「ゴホン。{cmd10}・・・授業始めるよ」{cmd11}{cmd12}{cmd2}{cmd13}「はーい」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0118",
+  "ptr": 7948,
+  "jp": "沙耶さんは大人だからな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0119_c2",
+  "ptr": 7979,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0119",
+  "ptr": 7964,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「どーせ、{cmd4}あたしは子どもですよ」{cmd5}「あ、{cmd4}そういう意味でいったんじゃないんだけど・・・授業始めるよ」{cmd5}{cmd6}{cmd2}{cmd7}「はーい」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZJ|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0120_c2",
+  "ptr": 8084,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0120",
+  "ptr": 8069,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「今、{cmd4}ケンカ中」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZJ|FG:|girlName:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0121",
+  "ptr": 8110,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0122",
+  "ptr": 8110,
+  "jp": "「最近頑張っているみたいだね」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "OS_11_0123_c2",
+  "ptr": 8146,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0123",
+  "ptr": 8132,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「頑張り過ぎて、{cmd4}授業中居眠りしちゃった」{cmd5}「それじゃ意味ないよ。{cmd6}ほどほどにしないと」{cmd7}{cmd8}{cmd2}{cmd9}「それにしてもひどいのよ。{cmd6}{cmd10}{cmd11}先生はあたしが寝てても注意しないの」{cmd12}「どうして？」{cmd12}{cmd13}{cmd2}{cmd14}「あたしが起きてるとうるさいからなんだって。{cmd6}{cmd10}最近はおとなしくしてるのにな・・・」{cmd15}「一度印象を持っちゃうとなかなか変わらないもんだよ。{cmd6}{cmd10}ま、{cmd4}居眠りはよくないけどね」{cmd15}{cmd16}{cmd2}{cmd17}「うん」{cmd18}「授業始めるよ」{cmd18}{cmd19}{cmd2}{cmd20}「はーい」{cmd21}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZC|FG:|girlName:|XA:|TCWAIT|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|newLine|FG:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0124_c2",
+  "ptr": 8471,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0124",
+  "ptr": 8457,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「センセのおかげ・・・かな」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0125_c2",
+  "ptr": 8513,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0125",
+  "ptr": 8499,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「うん。{cmd4}わかる？」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZB|FG:|girlName:|XA:|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0126",
+  "ptr": 8535,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0127",
+  "ptr": 8535,
+  "jp": "「大学に受かったら何がしたい？{cmd0}」{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0128_c1",
+  "ptr": 8571,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0128",
+  "ptr": 8560,
+  "jp": "{cmd0}{cmd1}{cmd2}「うーんとね、{cmd3}旅行に行きたいなぁ」{cmd4}「いいね」{cmd4}{cmd5}{cmd1}{cmd6}「やっぱ海外かなあ。{cmd7}{cmd8}センセは行きたい国ある？」{cmd9}{cmd10} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|KCWAIT|FG:|WAITXA|newLine"
+ },
+ {
+  "id": "OS_11_0129",
+  "ptr": 8672,
+  "jp": "ヨーロッパがいいな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0130_c2",
+  "ptr": 8700,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0130",
+  "ptr": 8686,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「へえ。{cmd4}あたしもなんだ。{cmd4}{cmd5}ブランドものいっぱい買うの」{cmd6}「そ、{cmd7}そう・・・」{cmd8}{cmd9}{cmd2}{cmd10}「センセと行きたいな・・・」{cmd11}「えっ・・・ええ？{cmd4}  ・・・授業始めるよ」{cmd11}{cmd12}{cmd2}{cmd13}「はーい」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|FG:|girlName:|XA:|KCWAIT|FG:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0131",
+  "ptr": 8851,
+  "jp": "海外と言えばやっぱりハワイだ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0132_c2",
+  "ptr": 8886,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0132",
+  "ptr": 8872,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あたしはもう何回も行ったから飽きちゃった」{cmd4}「そ、{cmd5}そう？」{cmd6}{cmd7}{cmd2}{cmd8}「あ、{cmd5}でも新婚旅行とかだったらまた行ってもいいな」{cmd9}「う？{cmd10}・・・あ、{cmd5}ああ。{cmd10}授業始めるね」{cmd11}{cmd12}{cmd2}{cmd13}「はーい」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZO|FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0133",
+  "ptr": 9031,
+  "jp": "俺、{cmd0}飛行機が怖くて・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT"
+ },
+ {
+  "id": "OS_11_0134_c2",
+  "ptr": 9065,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0134",
+  "ptr": 9051,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そんなのすぐに慣れるよ。{cmd4}{cmd5}あたしはもう何回も乗ったから平気だよ」{cmd6}「そ、{cmd7}そうかな。{cmd4}・・・授業始めるよ」{cmd8}{cmd9}{cmd2}{cmd10}「はーい」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZH|FG:|girlName:|XA:|KCWAIT|FG:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0135",
+  "ptr": 9173,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0136",
+  "ptr": 9173,
+  "jp": "「休みの日は何してる？{cmd0}」{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0137_c4",
+  "ptr": 9250,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0137",
+  "ptr": 9193,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「ショッピングかな。{cmd6}{cmd7}お金遣うのって楽しいでしょ？」{cmd8}{cmd9} {cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZEN:|ZEN:|ZEN:|FG:|girlName:|XA:|KCWAIT|FG:|WAITXA|newLine|趣味知った"
+ },
+ {
+  "id": "OS_11_0138",
+  "ptr": 9316,
+  "jp": "あんまりお金持ってないからわかんないや",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0139_c2",
+  "ptr": 9353,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0139",
+  "ptr": 9338,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あ、{cmd4}なんか貧乏くさーい。{cmd5}{cmd6}{cmd7}お給料上げてもらうように頼んであげようか」{cmd8}「い、{cmd4}いやいいよ。{cmd5}じゃ授業始めようか」{cmd8}{cmd9}{cmd2}{cmd10}「はーい」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|TCWAIT|KCWAIT|newLine|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0140",
+  "ptr": 9468,
+  "jp": "何を買うの？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OS_11_0141_c2",
+  "ptr": 9493,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0141",
+  "ptr": 9479,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「洋服とか、{cmd4}アクセサリーとか。{cmd5}{cmd6}食べ歩きもするよ。{cmd5}{cmd7}{cmd8}あっそうだ。{cmd5}今度一緒に行こうよ」{cmd9}「うん・・・まぁ、{cmd4}考えておくよ。{cmd5}じゃ授業始めるよ」{cmd9}{cmd10}{cmd2}{cmd11}「はーい」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZC|FG:|girlName:|XA:|TCWAIT|KCWAIT|FG:|newLine|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0142",
+  "ptr": 9641,
+  "jp": "無駄遣いはするなよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0143_c2",
+  "ptr": 9669,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0143",
+  "ptr": 9654,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「お説教はやめてよぉ。{cmd4}別に高い買い物をするわけじゃないもん」{cmd5}「一回にどれくらい遣うの」{cmd5}{cmd6}{cmd2}{cmd7}「５万円くらいかなぁ」{cmd8}「・・・じゃ授業始めようか」{cmd8}{cmd9}{cmd2}{cmd10}「はーい」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZJ|FG:|girlName:|XA:|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0144",
+  "ptr": 9808,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0145",
+  "ptr": 9808,
+  "jp": "「好きな音楽は？{cmd0}」{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0146_c1",
+  "ptr": 9836,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0146",
+  "ptr": 9825,
+  "jp": "{cmd0}{cmd1}{cmd2}「何でも聞くけど・・・{cmd3}昔のリズムアンドブルースが多いかな」{cmd4}「へぇ・・・」{cmd4}{cmd5}{cmd1}{cmd6}「センセはどんな音楽が好き？」{cmd7}{cmd3} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|newLine|hitAnyKey|FG:|XA:|WAITXA"
+ },
+ {
+  "id": "OS_11_0147",
+  "ptr": 9939,
+  "jp": "俺もオールディーズかな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0148_c2",
+  "ptr": 9971,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0148",
+  "ptr": 9957,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「うん、{cmd4}いいよね。{cmd5}{cmd6}{cmd7}60年代くらいの曲って今聞くと結構新鮮なんだよね」{cmd8}「俺が持ってるＣＤ、{cmd4}こんど貸してあげようか？」{cmd8}{cmd9}{cmd2}{cmd10}「うん」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|FG:|girlName:|XA:|TCWAIT|KCWAIT|newLine|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0149",
+  "ptr": 10095,
+  "jp": "やっぱ日本人の心・演歌に限るぜ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0150_c2",
+  "ptr": 10132,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0150",
+  "ptr": 10118,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「演歌ぁ？{cmd4}　ふーん」{cmd5}「・・・じゃ授業始めるね」{cmd5}{cmd6}{cmd2}{cmd7}「はーい」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0151",
+  "ptr": 10198,
+  "jp": "何と言ってもクラシックだよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0152_c2",
+  "ptr": 10234,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0152",
+  "ptr": 10219,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あたしはきらーい。{cmd4}眠くなっちゃうんだもん」{cmd5}「そ、{cmd6}そう？」{cmd7}{cmd8}{cmd2}{cmd9}「お姉ちゃんは好きみたいだけどね」{cmd10}「・・・授業始めるね」{cmd10}{cmd11}{cmd2}{cmd12}「はーい」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZH|FG:|girlName:|XA:|KCWAIT|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0153",
+  "ptr": 10354,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0154",
+  "ptr": 10354,
+  "jp": "「映画は好き？{cmd0}」{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0155_c1",
+  "ptr": 10381,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0155",
+  "ptr": 10370,
+  "jp": "{cmd0}{cmd1}{cmd2}「好きだけど、{cmd3}映画館にはあんまり行かないよ」{cmd4}「そうなんだ」{cmd4}{cmd5}{cmd1}{cmd6}「じっとしてなきゃいけないから苦手なの。{cmd7}{cmd8}{cmd9}ビデオはよく見るけど」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|KCWAIT|newLine|FG:|WAITXA"
+ },
+ {
+  "id": "OS_11_0156",
+  "ptr": 10497,
+  "jp": "ツッコミも入れられるしビデオの方がいいよね",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0157_c2",
+  "ptr": 10542,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0157",
+  "ptr": 10528,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そうそう。{cmd4}{cmd5}あと、{cmd6}悲しい映画で泣いても恥ずかしくないし」{cmd7}「映画見て泣くこともあるんだ」{cmd7}{cmd8}{cmd2}{cmd9}「や、{cmd6}やだなあ。{cmd4}{cmd10}あたしだってあるよ。{cmd4}泣くことくらい」{cmd11}「ふーん。{cmd4}じゃ授業はじめよう」{cmd11}{cmd12}{cmd2}{cmd13}「はーい」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|FG:|girlName:|XA:|KCWAIT|newLine|TCWAIT|hitAnyKey|FG:|XA:|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0158",
+  "ptr": 10711,
+  "jp": "映画館も迫力があっていいよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0159_c2",
+  "ptr": 10744,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0159",
+  "ptr": 10730,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「うん。{cmd4}あたしもキライじゃないんだけどね、{cmd5}{cmd6}前お姉ちゃんとホラー映画行って騒ぎ過ぎちゃったの」{cmd7}「叱られた？」{cmd7}{cmd8}{cmd2}{cmd9}「お姉ちゃん、{cmd5}恥ずかしいって言って先に帰っちゃった」{cmd10}「そんなことがあったんだ。{cmd4}・・・授業始めるね」{cmd10}{cmd11}{cmd2}{cmd12}「はーい」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZO|FG:|girlName:|XA:|KCWAIT|TCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0160",
+  "ptr": 10935,
+  "jp": "洋画は英語の勉強になるよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0161_c2",
+  "ptr": 10969,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0161",
+  "ptr": 10954,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「すぐ勉強の話するー。{cmd4}つまんないの」{cmd5}「一応、{cmd6}仕事だから。{cmd4}授業始めるよ」{cmd7}{cmd8}{cmd2}{cmd9}「はーい」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZJ|FG:|girlName:|XA:|KCWAIT|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0162",
+  "ptr": 11055,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0163",
+  "ptr": 11055,
+  "jp": "「新体操のほかに得意なスポーツは？{cmd0}」{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0164_c2",
+  "ptr": 11116,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0164",
+  "ptr": 11086,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あたし、{cmd4}乗馬ができるんだ」{cmd5}「へえ、{cmd4}カッコいいね」{cmd5}{cmd6}{cmd2}{cmd7}「でっしょー？」{cmd8}「沙耶さんもやるの？」{cmd8}{cmd9}{cmd2}{cmd10}「うん。{cmd11}お姉ちゃんに教えてもらったの」{cmd12}{cmd13} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZEN:|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|KCWAIT|WAITXA|newLine"
+ },
+ {
+  "id": "OS_11_0165",
+  "ptr": 11243,
+  "jp": "高級な趣味って感じだね",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0166_c2",
+  "ptr": 11274,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0166",
+  "ptr": 11260,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そっかな。{cmd4}{cmd5}センセもやってみない？」{cmd6}「うーん。{cmd4}俺にはちょっと・・・・」{cmd6}{cmd7}{cmd2}{cmd8}「そんなこと言わないでよ。{cmd4}あたしが教えてあげるからさ」{cmd9}「そのうちね。{cmd4}じゃ授業始めるよ」{cmd9}{cmd10}{cmd2}{cmd11}「はーい」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZE|FG:|girlName:|XA:|KCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0167",
+  "ptr": 11428,
+  "jp": "俺は競馬の方が興味あるけど",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0168_c2",
+  "ptr": 11462,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0168",
+  "ptr": 11448,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あ、{cmd4}あたしもやってみたーい」{cmd5}「未成年はだめだよ」{cmd5}{cmd6}{cmd2}{cmd7}「学生だってだめなんじゃなかった？」{cmd8}「う、{cmd4}馬券は買わないからいいんだよ」{cmd8}{cmd9}{cmd2}{cmd10}「それじゃつまんなーい」{cmd11}「授業始めるぞ」{cmd11}{cmd12}{cmd2}{cmd13}「はーい」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZR|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0169",
+  "ptr": 11629,
+  "jp": "沙耶さんなら似合いそうだな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0170_c2",
+  "ptr": 11662,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0170",
+  "ptr": 11647,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「なによー。{cmd4}あたしだって似合うもーん」{cmd5}「ごめんごめん。{cmd4}じゃ授業はじめよう」{cmd5}{cmd6}{cmd2}{cmd7}「はーい」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0171",
+  "ptr": 11739,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0172",
+  "ptr": 11739,
+  "jp": "「スポーツ観るのは好き？{cmd0}」{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0173_c1",
+  "ptr": 11773,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0173",
+  "ptr": 11762,
+  "jp": "{cmd0}{cmd1}{cmd2}「うん好きだよ」{cmd3}「どんなの観るの？」{cmd3}{cmd4}{cmd1}{cmd5}「フィギュアスケートとかシンクロとか、{cmd6}新体操の演技の参考になるからよく観てたな」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey|FG:|XA:|TCWAIT|WAITXA"
+ },
+ {
+  "id": "OS_11_0174",
+  "ptr": 11884,
+  "jp": "へえ。{cmd0}意外と研究熱心なんだね",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OS_11_0175_c2",
+  "ptr": 11922,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0175",
+  "ptr": 11907,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「『意外と』だけ余計」{cmd4}「おっと失礼。{cmd5}じゃ授業始めるね」{cmd6}{cmd7}{cmd2}{cmd8}「はーい」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|FG:|girlName:|XA:|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0176",
+  "ptr": 11998,
+  "jp": "俺もその辺は好きだな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0177_c2",
+  "ptr": 12026,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0177",
+  "ptr": 12012,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「センセはやらしい目で見てるんでしょ」{cmd4}「な、{cmd5}何言ってるんだよ。{cmd6}{cmd7}俺は純粋に美しいものを鑑賞しようと・・・」{cmd8}{cmd9}{cmd2}{cmd10}「ごまかさなくてもいいの。{cmd6}{cmd7}ったくスケベなんだから」{cmd11}「・・・授業始めるよ」{cmd11}{cmd12}{cmd2}{cmd13}「はーい」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZH|FG:|girlName:|XA:|hitAnyKey|TCWAIT|KCWAIT|newLine|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0178",
+  "ptr": 12196,
+  "jp": "野球は好き？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OS_11_0179_c2",
+  "ptr": 12222,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0179",
+  "ptr": 12208,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「きらいじゃないけど、{cmd4}{cmd5}野球って長くなるじゃない？」{cmd6}「飽きちゃうんだ」{cmd6}{cmd7}{cmd2}{cmd8}「うん。{cmd9}好きなドラマの時間に食い込まれるのも頭にくるし」{cmd10}「そうだね。{cmd9}・・・授業始めよう」{cmd10}{cmd11}{cmd2}{cmd12}「はーい」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZO|FG:|girlName:|XA:|TCWAIT|FG:|hitAnyKey|FG:|XA:|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0180",
+  "ptr": 12386,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0181",
+  "ptr": 12386,
+  "jp": "「どんなゲームが好き？{cmd0}」{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0182_c1",
+  "ptr": 12417,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0182",
+  "ptr": 12406,
+  "jp": "{cmd0}{cmd1}{cmd2}「ゲーム？{cmd3}　{cmd4}アクションかな？{cmd3}　レースゲームとかも好きだよ」{cmd5}「ふーん」{cmd5}{cmd6}{cmd1}{cmd7}「センセはどんなゲームが好き？」{cmd8}{cmd9} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|KCWAIT|FG:|hitAnyKey|FG:|XA:|WAITXA|newLine"
+ },
+ {
+  "id": "OS_11_0183",
+  "ptr": 12532,
+  "jp": "落ちゲーだ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0184_c2",
+  "ptr": 12554,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0184",
+  "ptr": 12540,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「それはあたしも得意だよ。{cmd4}{cmd5}・・・ねぇ、{cmd6}勝負しよ」{cmd7}「よし。{cmd4}受けて立とう」{cmd7}{cmd8}{cmd2}{cmd9}「あたしの反射神経、{cmd6}並じゃないよぉ」{cmd10}「・・・ま、{cmd6}やるのはそのうちということで・・・今は授業始めよう」{cmd10}{cmd11}{cmd2}{cmd12}「絶対忘れないでよ？」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZC|FG:|girlName:|XA:|KCWAIT|FG:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0185",
+  "ptr": 12730,
+  "jp": "何といっても超大作RＰGだ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0186_c2",
+  "ptr": 12763,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0186",
+  "ptr": 12749,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あたしも一度はやってみたいんだけど・・・」{cmd4}「けど？」{cmd4}{cmd5}{cmd2}{cmd6}「根気が続きそうにないなあ」{cmd7}「そりゃそうだ。{cmd8}それに今は受験だしね」{cmd9}{cmd10}{cmd2}{cmd11}「結局そこか・・・」{cmd12}「授業始めるね」{cmd12}{cmd13}{cmd2}{cmd14}「はーい」{cmd15}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZH|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0187",
+  "ptr": 12929,
+  "jp": "脱衣麻雀だ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0188_c2",
+  "ptr": 12953,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0188",
+  "ptr": 12939,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「センセやらしー」{cmd4}「・・・正直過ぎたかな。{cmd5}・・・じゃ、{cmd6}授業始めるね」{cmd7}{cmd8}{cmd2}{cmd9}「はーい」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZR|FG:|girlName:|XA:|hitAnyKey|KCWAIT|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0189",
+  "ptr": 13036,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0190",
+  "ptr": 13036,
+  "jp": "「どんなテレビが好き？{cmd0}」{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0191_c1",
+  "ptr": 13068,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0191",
+  "ptr": 13057,
+  "jp": "{cmd0}{cmd1}{cmd2}「うーん・・・ドラマもよく見るし、{cmd3}{cmd4}あとお笑い番組も好き」{cmd5}「沙絵らしいなぁ」{cmd5}{cmd6}{cmd1}{cmd7}「センセはどんな番組が好き」{cmd8}{cmd9} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|FG:|hitAnyKey|FG:|XA:|WAITXA|newLine"
+ },
+ {
+  "id": "OS_11_0192",
+  "ptr": 13176,
+  "jp": "クイズ番組だな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0193_c2",
+  "ptr": 13203,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0193",
+  "ptr": 13189,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あ、{cmd4}あたしも好き」{cmd5}「へえ。{cmd6}だったら勉強も一種のクイズだと思ったら好きになれるかもよ」{cmd7}{cmd8}{cmd2}{cmd9}「え？{cmd6}　そう・・・{cmd10}じゃやってみようかな」{cmd11}「じゃ、{cmd4}授業始めるよ」{cmd11}{cmd12}{cmd2}{cmd13}「はーい」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZE|FG:|girlName:|XA:|TCWAIT|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0194",
+  "ptr": 13360,
+  "jp": "深夜のＨな番組",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0195_c2",
+  "ptr": 13387,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0195",
+  "ptr": 13373,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あたしも見てみたいんだけど、{cmd4}{cmd5}お姉ちゃんが見せてくれないの」{cmd6}「い、{cmd4}いや・・・冗談のつもりなんだけど・・・」{cmd6}{cmd7}{cmd2}{cmd8}「いいなあ、{cmd4}あたしもＨな番組見たいなあ」{cmd9}「・・・授業始めるよ」{cmd9}{cmd10}{cmd2}{cmd11}「はーい」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZR|FG:|girlName:|XA:|TCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0196",
+  "ptr": 13547,
+  "jp": "時代劇に限るね",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0197_c2",
+  "ptr": 13573,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0197",
+  "ptr": 13559,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「へえ。{cmd4}{cmd5}センセほんとは歳ゴマかしてない？」{cmd6}「何言ってるんだ、{cmd7}見るとスカッとしていいよ」{cmd8}{cmd9}{cmd2}{cmd10}「そう？{cmd4}　あんまり興味ないなぁ・・・」{cmd11}「・・・授業始めるね」{cmd11}{cmd12}{cmd2}{cmd13}「はーい」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|KCWAIT|FG:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0198",
+  "ptr": 13735,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0199",
+  "ptr": 13735,
+  "jp": "「料理は得意？{cmd0}」{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0200_c1",
+  "ptr": 13763,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0200",
+  "ptr": 13752,
+  "jp": "{cmd0}{cmd1}{cmd2}「嫌いじゃないけど・・・{cmd3}得意ってわけでもないかな」{cmd4}「普段料理はしないの？」{cmd4}{cmd5}{cmd1}{cmd6}「うん。{cmd7}お姉ちゃんが作ってくれるから・・・」{cmd8}{cmd3} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|newLine|hitAnyKey|FG:|XA:|KCWAIT|WAITXA"
+ },
+ {
+  "id": "OS_11_0201",
+  "ptr": 13866,
+  "jp": "沙絵の料理食べてみたいのになあ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0202_c2",
+  "ptr": 13899,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0202",
+  "ptr": 13884,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そんなこと言っていいの？{cmd4}{cmd5}あたしの家庭科の成績知ってる？」{cmd6}「・・・知らない」{cmd6}{cmd7}{cmd2}{cmd8}「でもそんなに食べたいんだったら、{cmd9}いつか作ってあげる。{cmd4}{cmd10}覚悟しといてね」{cmd11}「・・・じゃ、{cmd9}授業始めよう」{cmd11}{cmd12}{cmd2}{cmd13}「はーい」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|FG:|girlName:|XA:|KCWAIT|newLine|hitAnyKey|FG:|XA:|TCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0203",
+  "ptr": 14071,
+  "jp": "手伝わないの？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OS_11_0204_c2",
+  "ptr": 14097,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0204",
+  "ptr": 14083,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「かえって足手まといだからいいって言われるの。{cmd4}{cmd5}{cmd6}お皿もよく割っちゃうし」{cmd7}「ははは・・・でも練習しないとうまくならないよ」{cmd7}{cmd8}{cmd2}{cmd9}「そうだね。{cmd4}{cmd10}でもいいの。{cmd4}{cmd5}あたし料理のうまい人と結婚するから」{cmd11}「そりゃいい考えだ。{cmd4}・・・授業始めよう」{cmd11}{cmd12}{cmd2}{cmd13}「はーい」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZO|FG:|girlName:|XA:|KCWAIT|newLine|FG:|hitAnyKey|FG:|XA:|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0205",
+  "ptr": 14302,
+  "jp": "沙耶さんて家庭的なんだな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0206_c2",
+  "ptr": 14334,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0206",
+  "ptr": 14320,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そ。{cmd4}料理もすごくうまいよ。{cmd4}{cmd5}{cmd6}センセ、{cmd7}お姉ちゃんと結婚したら？」{cmd8}「え？{cmd4}　あ、{cmd7}その」{cmd8}{cmd9}{cmd2}{cmd10}「何赤くなってるの。{cmd4}{cmd5}{cmd11}お姉ちゃんがセンセなんか相手にするわけないじゃない」{cmd12}「そ、{cmd7}そりゃそうだ。{cmd4}・・・授業始めよう」{cmd12}{cmd13}{cmd2}{cmd14}「はーい」{cmd15}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|KCWAIT|newLine|FG:|TCWAIT|hitAnyKey|FG:|XA:|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0207",
+  "ptr": 14537,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0208",
+  "ptr": 14537,
+  "jp": "「ボーイフレンドは多い？{cmd0}」{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0209_c1",
+  "ptr": 14573,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0209",
+  "ptr": 14562,
+  "jp": "{cmd0}{cmd1}{cmd2}「女子校だから、{cmd3}あんまりね・・・」{cmd4}「へえ、{cmd3}意外だなあ」{cmd4}{cmd5}{cmd1}{cmd6}「でっしょー。{cmd7}つまんないの」{cmd8}{cmd9} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|KCWAIT|WAITXA|newLine"
+ },
+ {
+  "id": "OS_11_0210",
+  "ptr": 14657,
+  "jp": "でも女友だちは多いだろ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0211_c2",
+  "ptr": 14686,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0211",
+  "ptr": 14672,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「うん。{cmd4}あたしといると退屈しないって、{cmd5}よく言われるよ」{cmd6}「ちょっと疲れるけどね」{cmd6}{cmd7}{cmd2}{cmd8}「ん？{cmd4}　なんか言った？」{cmd9}「いや、{cmd5}ひとりごと。{cmd4}じゃ授業始めるよ」{cmd9}{cmd10}{cmd2}{cmd11}「はーい」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZC|FG:|girlName:|XA:|KCWAIT|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0212",
+  "ptr": 14825,
+  "jp": "俺がいるじゃないか",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0213_c2",
+  "ptr": 14850,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0213",
+  "ptr": 14836,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「センセは友だちじゃないもん。{cmd4}{cmd5}{cmd6}あ、{cmd7}でもときどき遊びにつれてってね」{cmd8}「いいよ。{cmd4}じゃ授業始めよう」{cmd8}{cmd9}{cmd2}{cmd10}「はーい」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZQ|FG:|girlName:|XA:|KCWAIT|newLine|FG:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0214",
+  "ptr": 14957,
+  "jp": "大学行ったら、{cmd0}いっぱいできるよ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT"
+ },
+ {
+  "id": "OS_11_0215_c2",
+  "ptr": 14992,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0215",
+  "ptr": 14978,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「女子大でも？」{cmd4}「交流サークルがあるよ」{cmd4}{cmd5}{cmd2}{cmd6}「あっ、{cmd7}そうかその手があった！」{cmd8}「だから、{cmd7}勉強勉強。{cmd9}授業始めるよ」{cmd10}{cmd11}{cmd2}{cmd12}「はーい」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZE|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|TCWAIT|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0216",
+  "ptr": 15122,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0217",
+  "ptr": 15122,
+  "jp": "「好きなタイプは？{cmd0}」{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0218_c2",
+  "ptr": 15155,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0218",
+  "ptr": 15141,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あたしの？{cmd4}・・・{cmd5}興味ある？」{cmd6}「もちろん。{cmd4}教えてくれよ」{cmd6}{cmd7}{cmd2}{cmd8}「面白いヒト」{cmd9}「ふーん」{cmd9}{cmd10}{cmd2}{cmd11}「あとやさしくて、{cmd12}スポーツマンで、{cmd12}背が高くて、{cmd12}あ、{cmd12}{cmd13}お金もないとね、{cmd12}それから・・・」{cmd14}「もういいよ」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZO|FG:|girlName:|XA:|KCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|TCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0219_c2",
+  "ptr": 15361,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0219",
+  "ptr": 15335,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「・・・センセみたいなヒト」{cmd4}{cmd5} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZKL:|FG:|girlName:|XA:|WAITXA|newLine"
+ },
+ {
+  "id": "OS_11_0220",
+  "ptr": 15394,
+  "jp": "そ、{cmd0}そうかい",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT"
+ },
+ {
+  "id": "OS_11_0221_c2",
+  "ptr": 15417,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0221",
+  "ptr": 15403,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あ、{cmd4}{cmd5}じょ、{cmd4}冗談だからね。{cmd6}{cmd7}あはは」{cmd8}「そ、{cmd4}そう、{cmd4}やっぱり・・・授業始めよう」{cmd8}{cmd9}{cmd2}{cmd10}「はーい」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|FG:|girlName:|XA:|TCWAIT|FG:|KCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0222",
+  "ptr": 15521,
+  "jp": "そうじゃないかと思っていたよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0223_c2",
+  "ptr": 15551,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0223",
+  "ptr": 15537,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「・・・ウソつき・・・」{cmd4}「え？{cmd5}　何か言った」{cmd6}{cmd7}{cmd2}{cmd8}「・・・なんでもない・・・」{cmd9}「授業始めるよ」{cmd9}{cmd10}{cmd2}{cmd11}「はーい」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZJ|FG:|girlName:|XA:|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0224",
+  "ptr": 15660,
+  "jp": "また、{cmd0}からかって",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT"
+ },
+ {
+  "id": "OS_11_0225_c2",
+  "ptr": 15685,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0225",
+  "ptr": 15671,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あ、{cmd4}あははは。{cmd5}もう慣れちゃった？{cmd5}{cmd6}{cmd7}・・・ふう」{cmd8}「ん？{cmd5}・・・授業始めるね」{cmd8}{cmd9}{cmd2}{cmd10}「はーい」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZP|FG:|girlName:|XA:|TCWAIT|KCWAIT|newLine|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0226",
+  "ptr": 15779,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0227",
+  "ptr": 15779,
+  "jp": "「沙絵の嫌いなタイプって？{cmd0}」{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0228_c1",
+  "ptr": 15812,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0228",
+  "ptr": 15801,
+  "jp": "{cmd0}{cmd1}{cmd2}「センスのない人」{cmd3}「ファッションの？」{cmd3}{cmd4}{cmd1}{cmd5}「それもあるけど。{cmd6}ユーモアとかのセンスも大事かな」{cmd7}{cmd8} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey|FG:|XA:|KCWAIT|WAITXA|newLine"
+ },
+ {
+  "id": "OS_11_0229",
+  "ptr": 15908,
+  "jp": "そうだね。{cmd0}大事だよね",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OS_11_0230_c2",
+  "ptr": 15937,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0230",
+  "ptr": 15923,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そう思うでしょ？{cmd4}{cmd5}{cmd6}センセのセンスはまあまあだけどね」{cmd7}「まあまあか。{cmd4}・・・授業始めるよ」{cmd7}{cmd8}{cmd2}{cmd9}「はーい」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZE|FG:|girlName:|XA:|KCWAIT|newLine|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0231",
+  "ptr": 16040,
+  "jp": "俺はどう？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OS_11_0232_c2",
+  "ptr": 16063,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0232",
+  "ptr": 16049,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「何マジになってるの。{cmd4}{cmd5}そんなにあたしに気に入られたい？」{cmd6}「いや、{cmd7}そうじゃなくて・・・ま、{cmd7}いいや授業始めるね」{cmd8}{cmd9}{cmd2}{cmd10}「はーい」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZH|FG:|girlName:|XA:|KCWAIT|FG:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0233",
+  "ptr": 16174,
+  "jp": "センスはないけどウチワはあるぞ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0234_c2",
+  "ptr": 16210,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0234",
+  "ptr": 16196,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「・・・センス最悪」{cmd4}「・・・自分でも言った瞬間そう思った。{cmd5}・・・授業始めるよ」{cmd6}{cmd7}{cmd2}{cmd8}「はーい」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZJ|FG:|girlName:|XA:|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0235_c5",
+  "ptr": 16324,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0235",
+  "ptr": 16301,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}「・・・今目の前にいるヒトかな」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|ZJ|ZI|ZH|FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0236",
+  "ptr": 16359,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0237",
+  "ptr": 16359,
+  "jp": "「俺のこと、{cmd0}どう思う？{cmd1}」{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0238_c1",
+  "ptr": 16391,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0238",
+  "ptr": 16380,
+  "jp": "{cmd0}{cmd1}{cmd2}「え？{cmd3}　どうしたの急に？」{cmd4}「ね、{cmd5}どう思う？」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|KCWAIT|hitAnyKey|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0239_c3",
+  "ptr": 16461,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0239",
+  "ptr": 16432,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「どう思うって・・・。{cmd5}{cmd6}センセはお姉ちゃんの友だちで、{cmd7}その、{cmd7}あたしの先生で・・・{cmd8}あ、{cmd7}やだあたし何言ってるんだろ」{cmd9}「・・・ごめん。{cmd5}もういいよ」{cmd9}{cmd10}{cmd3}{cmd11}「あ、{cmd7}あのセンセ。{cmd5}あたしが大学受かったらもう会えなくなるかな？」{cmd12}「そんなことないよ」{cmd12}{cmd13}{cmd3}{cmd14}「センセがあたしの先生でなくなっても、{cmd7}お姉ちゃんとケンカして友だちでなくなっても？」{cmd15}「もちろん」{cmd15}{cmd16}{cmd3}{cmd17}「・・・」{cmd18}「・・・授業始めるよ」{cmd18}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZKL:|ZD|FG:|girlName:|XA:|KCWAIT|FG:|TCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0240_c2",
+  "ptr": 16768,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0240",
+  "ptr": 16754,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「センセはあたしのおもちゃね」{cmd4}「・・・」{cmd4}{cmd5}{cmd2}{cmd6}「ははは・・・冗談、{cmd7}冗談」{cmd8}「・・・授業始めるよ」{cmd8}{cmd9}{cmd2}{cmd10}「はーい」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZE|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0241_c4",
+  "ptr": 16896,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0241",
+  "ptr": 16876,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「ドラマの見過ぎじゃない？」{cmd6}「うう・・・」{cmd6}{cmd7}{cmd4}{cmd8}「じゃあさっさと終わらせよ」{cmd9}「・・・ああ」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|ZJ|ZI|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0242",
+  "ptr": 16977,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0243",
+  "ptr": 16977,
+  "jp": "「初恋はいつ？{cmd0}」{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0244_c2",
+  "ptr": 17006,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0244",
+  "ptr": 16992,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「うーん・・・小学校１年のころだったかな」{cmd4}「マセてたんだな」{cmd4}{cmd5}{cmd2}{cmd6}「お姉ちゃんのクラスの男の子だったの」{cmd7}「どんな子？」{cmd7}{cmd8}{cmd2}{cmd9}「・・・お姉ちゃんによくちょっかい出してたことしか覚えてない」{cmd10}「その子、{cmd11}沙耶さんのことが好きだったんだ」{cmd12}{cmd13}{cmd2}{cmd14}「そう思う。{cmd15}だから、{cmd11}あたしは本当に好きだったわけじゃないかもしれない。{cmd15}{cmd16}・・・あたし、{cmd11}お姉ちゃんのものは何でも欲しがったから・・・」{cmd17}「ふーん」{cmd17}{cmd18}{cmd2}{cmd19}「それは今でも変わってないのかな・・・」{cmd20}「よくわからないけど、{cmd11}沙耶さんは沙耶さん、{cmd11}沙絵は沙絵だよ。{cmd15}お姉さんを羨ましがることなんか何もないと思うよ」{cmd20}{cmd21}{cmd2}{cmd22}「うん・・・」{cmd23}「さ、{cmd11}授業始めるよ」{cmd23}{cmd24}{cmd2}{cmd25}「はーい」{cmd26}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|KCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0245",
+  "ptr": 17461,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0246",
+  "ptr": 17461,
+  "jp": "「好きな人はいるの？{cmd0}」{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0247_c1",
+  "ptr": 17490,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0247",
+  "ptr": 17479,
+  "jp": "{cmd0}{cmd1}{cmd2}「えっ？{cmd3}・・・{cmd4}いるよ！」{cmd5}「へえ。{cmd3}どんな人？」{cmd5}{cmd6}{cmd1}{cmd7}「センセの好きなヒト教えてくれたら教えてあげる」{cmd8}{cmd9} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|KCWAIT|FG:|hitAnyKey|FG:|XA:|WAITXA|newLine"
+ },
+ {
+  "id": "OS_11_0248",
+  "ptr": 17591,
+  "jp": "実は君のことが・・・",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0249_c2",
+  "ptr": 17618,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0249",
+  "ptr": 17604,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「えっ。{cmd4}な、{cmd5}何言ってんの。{cmd4}{cmd6}もう、{cmd5}からかわないでよ」{cmd7}「いつものお返しさ。{cmd4}授業始めるよ」{cmd7}{cmd8}{cmd2}{cmd9}「うん」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZP|FG:|girlName:|XA:|KCWAIT|TCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0250",
+  "ptr": 17718,
+  "jp": "それは言えないなぁ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0251_c2",
+  "ptr": 17744,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0251",
+  "ptr": 17729,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「ちぇっ。{cmd4}{cmd5}じゃああたしも教えてあげない」{cmd6}「ま、{cmd7}そりゃそうだ。{cmd4}授業始めようか」{cmd8}{cmd9}{cmd2}{cmd10}「はーい」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZS|FG:|girlName:|XA:|KCWAIT|FG:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0252",
+  "ptr": 17836,
+  "jp": "今好きな人はいないんだ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0253_c2",
+  "ptr": 17866,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0253",
+  "ptr": 17851,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「なんだつまんないの。{cmd4}{cmd5}こんなにカワイイ子が目の前にいるのに・・・」{cmd6}「いいじゃないか。{cmd4}授業始めるよ」{cmd6}{cmd7}{cmd2}{cmd8}「はーい」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZC|FG:|girlName:|XA:|KCWAIT|newLine|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0254_c3",
+  "ptr": 17993,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0254",
+  "ptr": 17965,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「・・・一応いるんだけどねぇ」{cmd5}「どんな人」{cmd5}{cmd6}{cmd3}{cmd7}「・・・言わせちゃっていいの？」{cmd8}「え？」{cmd8}{cmd9}{cmd3}{cmd10}「女の子の口から言わせるの？」{cmd11}「え、{cmd12}何を言ってるのかわかんないよ」{cmd13}{cmd14}{cmd3}{cmd15}「・・・バカ」{cmd16}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZKL:|ZD|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0255_c2",
+  "ptr": 18174,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0255",
+  "ptr": 18160,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「いても、{cmd4}センセじゃないことは確かだね」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0256",
+  "ptr": 18211,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0257_c2",
+  "ptr": 18236,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0257",
+  "ptr": 18211,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「こんな時期から家庭教師してもらっても、{cmd4}あんまり変わらないよねぇ」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZIC:|FG:|girlName:|XA:|TCWAIT|WAITXA"
+ },
+ {
+  "id": "OS_11_0258",
+  "ptr": 18282,
+  "jp": "そんなことないよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0259_c2",
+  "ptr": 18305,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0259",
+  "ptr": 18291,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「ホントぉ？{cmd4}　{cmd5}じゃ、{cmd6}ちょっと期待しちゃおうかな」{cmd7}「大丈夫、{cmd6}俺が絶対に成績アップさせてみせる」{cmd7}{cmd8}{cmd2}{cmd9}「どんな手を使うの？」{cmd10}「普通に勉強するんだよ。{cmd4}じゃ、{cmd6}早速始めよう」{cmd10}{cmd11}{cmd2}{cmd12}「なあんだ。{cmd4}魔法みたいなこと、{cmd6}期待してたのに」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZE|FG:|girlName:|XA:|KCWAIT|FG:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0260",
+  "ptr": 18505,
+  "jp": "本人のやる気しだいかな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0261_c2",
+  "ptr": 18534,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0261",
+  "ptr": 18520,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「だったらダメだと思う。{cmd4}あたし、{cmd5}やる気なんかないもん」{cmd6}「最初っからあきらめちゃダメだよ」{cmd6}{cmd7}{cmd2}{cmd8}「あきらめじゃなくて事実よ。{cmd4}勉強なんかしたくなーい」{cmd9}「ダメダメ。{cmd4}さあ、{cmd5}始めるよ」{cmd9}{cmd10}{cmd2}{cmd11}「この先ユーウツだなぁ・・・」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZN|FG:|girlName:|XA:|KCWAIT|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0262",
+  "ptr": 18709,
+  "jp": "変わらないって、{cmd0}ナニが？{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|KCWAIT"
+ },
+ {
+  "id": "OS_11_0263_c2",
+  "ptr": 18743,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0263",
+  "ptr": 18729,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「成績。{cmd4}{cmd5}いいよ、{cmd6}別にあたし入りたい大学なんかないもん」{cmd7}「やってみなければわからないよ」{cmd7}{cmd8}{cmd2}{cmd9}「変わらないと思うなぁ」{cmd10}「まあ、{cmd6}とりあえずちょっとだけやってみよう。{cmd4}さあ、{cmd6}勉強に移るよ」{cmd10}{cmd11}{cmd2}{cmd12}「大学落ちたら、{cmd6}しばらく遊ぶつもりなんだ{cmd13}・・・楽しみだなぁ」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZO|FG:|girlName:|XA:|KCWAIT|FG:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0264",
+  "ptr": 18952,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0265_c2",
+  "ptr": 18977,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0265",
+  "ptr": 18952,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「来週、{cmd4}あたしの誕生日なの。{cmd5}友だちがパーティやってくれるんだって」{cmd6}{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZIC:|FG:|girlName:|XA:|TCWAIT|KCWAIT|WAITXA|誕生日知った"
+ },
+ {
+  "id": "OS_11_0266",
+  "ptr": 19036,
+  "jp": "何かプレゼントしなくちゃな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0267_c2",
+  "ptr": 19070,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0267",
+  "ptr": 19056,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「いいよ、{cmd4}プレゼントなんて。{cmd5}センセからもらおうなんて思ってないもん」{cmd6}「そう？」{cmd6}{cmd7}{cmd2}{cmd8}「だって、{cmd4}センセは家庭教師でしょ？」{cmd9}「・・・まぁそうだな。{cmd5}じゃ、{cmd4}そろそろ授業にしよう」{cmd9}{cmd10}{cmd2}{cmd11}「ホントはちょっと期待してるんだけどね・・・」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|FG:|girlName:|XA:|TCWAIT|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0268",
+  "ptr": 19247,
+  "jp": "どこでやるの？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OS_11_0269_c2",
+  "ptr": 19271,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0269",
+  "ptr": 19257,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あたしの部屋。{cmd4}{cmd5}センセも来る？」{cmd6}「いや、{cmd7}俺はちょっと・・・」{cmd8}{cmd9}{cmd2}{cmd10}「いいじゃん、{cmd7}来ちゃえば？」{cmd11}「遠慮しておく。{cmd4}それより、{cmd7}そろそろ授業にしないか」{cmd11}{cmd12}{cmd2}{cmd13}「じゃあ、{cmd7}来年はちゃんとお祝いしてね」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZC|FG:|girlName:|XA:|KCWAIT|FG:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0270",
+  "ptr": 19440,
+  "jp": "あんまりハメを外さないようにね",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0271_c2",
+  "ptr": 19474,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0271",
+  "ptr": 19459,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「お姉ちゃんがいるからハメなんか外せないよー」{cmd4}「ああ、{cmd5}そうか」{cmd6}{cmd7}{cmd2}{cmd8}「でもね、{cmd5}お姉ちゃんがいると、{cmd5}男子の集まりが違うの」{cmd9}「へえ・・・じゃ、{cmd5}そろそろ授業にしよう」{cmd9}{cmd10}{cmd2}{cmd11}「ホントは、{cmd5}センセも来たいんじゃない？」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZJ|FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0272",
+  "ptr": 19645,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0273_c2",
+  "ptr": 19672,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0273",
+  "ptr": 19645,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「もうすぐセンセの大学、{cmd4}学園祭なんでしょ？」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZIC:|FG:|girlName:|XA:|TCWAIT|WAITXA"
+ },
+ {
+  "id": "OS_11_0274",
+  "ptr": 19715,
+  "jp": "ああ、{cmd0}そうだよ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT"
+ },
+ {
+  "id": "OS_11_0275_c2",
+  "ptr": 19739,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0275",
+  "ptr": 19725,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「沙絵も行きたーい。{cmd4}{cmd5}ねぇ、{cmd6}いいでしょ？」{cmd7}「うん、{cmd6}別にかまわないけど・・・」{cmd7}{cmd8}{cmd2}{cmd9}「じゃ、{cmd6}センセと一緒に行くのは？」{cmd10}「一緒は無理だなぁ。{cmd4}でも、{cmd6}遊びに来るなら待ってるよ」{cmd10}{cmd11}{cmd2}{cmd12}「わーい。{cmd4}うれしいから、{cmd6}今日はまじめに授業を受けてあげるね」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|FG:|girlName:|XA:|KCWAIT|FG:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0276",
+  "ptr": 19937,
+  "jp": "うん、{cmd0}興味ある？{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|KCWAIT"
+ },
+ {
+  "id": "OS_11_0277_c2",
+  "ptr": 19966,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0277",
+  "ptr": 19952,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「行ってみたいの。{cmd4}{cmd5}お姉ちゃんには断られちゃった」{cmd6}「なぜ？」{cmd6}{cmd7}{cmd2}{cmd8}「あたしが行くと、{cmd9}何か問題を起こすからだって」{cmd10}「・・・その可能性はあるな。{cmd4}・・・それじゃそろそろ授業にするか」{cmd10}{cmd11}{cmd2}{cmd12}「えー、{cmd9}おとなしくしてるよぉ・・・{cmd13}たぶん・・・」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZO|FG:|girlName:|XA:|KCWAIT|FG:|hitAnyKey|FG:|XA:|TCWAIT|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0278",
+  "ptr": 20163,
+  "jp": "どこも学園祭のシーズンだからね",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0279_c2",
+  "ptr": 20199,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0279",
+  "ptr": 20185,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あたしの学校は夏休み前にやっちゃうよ」{cmd4}「へえ、{cmd5}変わってるね」{cmd6}{cmd7}{cmd2}{cmd8}「うん、{cmd5}だから人が来なくて寂しいの」{cmd9}「ああ、{cmd5}そうだろうね。{cmd10}じゃ、{cmd5}そろそろ勉強を始めようか」{cmd11}{cmd12}{cmd2}{cmd13}「はぁい」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZH|FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0280",
+  "ptr": 20348,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0281_c2",
+  "ptr": 20375,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0281",
+  "ptr": 20348,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「新しいレオタード買っちゃった。{cmd4}{cmd5}センセ、{cmd6}見たい？」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZIC:|FG:|girlName:|XA:|KCWAIT|FG:|TCWAIT|WAITXA"
+ },
+ {
+  "id": "OS_11_0282",
+  "ptr": 20435,
+  "jp": "いや、{cmd0}別に・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT"
+ },
+ {
+  "id": "OS_11_0283_c2",
+  "ptr": 20461,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0283",
+  "ptr": 20447,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「白だから、{cmd4}透けるんだよぉ。{cmd5}どうする、{cmd4}センセ？」{cmd6}「どうするって・・・」{cmd6}{cmd7}{cmd2}{cmd8}「今度見せてあげるね。{cmd5}{cmd9}二人っきりのと・き・に」{cmd10}「えっと・・・、{cmd4}授業を始めようか」{cmd10}{cmd11}{cmd2}{cmd12}「ンフフ、{cmd4}赤くなってるー」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZQ|FG:|girlName:|XA:|TCWAIT|KCWAIT|hitAnyKey|FG:|XA:|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0284",
+  "ptr": 20633,
+  "jp": "ちょっと見てみたい気もする",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0285_c2",
+  "ptr": 20664,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0285",
+  "ptr": 20649,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「だめ。{cmd4}{cmd5}眼がエッチだから見せてあげない」{cmd6}「なんだ・・・」{cmd6}{cmd7}{cmd2}{cmd8}「う・そ。{cmd4}{cmd9}センセのために買ったんだから」{cmd10}「・・・さあ、{cmd11}授業に入るよ」{cmd12}{cmd13}{cmd2}{cmd14}「あれぇ？{cmd4}　見たくないのかなぁ？」{cmd15}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|FG:|girlName:|XA:|KCWAIT|FG:|hitAnyKey|FG:|XA:|FG:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0286",
+  "ptr": 20834,
+  "jp": "何のために買ったの？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OS_11_0287_c2",
+  "ptr": 20863,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0287",
+  "ptr": 20849,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「なんとなく・・・{cmd4}新体操部に入ってるから、{cmd5}可愛いの見つけるとつい買っちゃうの」{cmd6}「へえ、{cmd5}新体操部かぁ」{cmd6}{cmd7}{cmd2}{cmd8}「あんまりいい成績じゃなかったけど・・・一度だけ表彰台に立ったことあるんだけどね{cmd9}あたし、{cmd5}本番に弱いから」{cmd10}「受験ではそうならないように頑張ろう。{cmd11}じゃ、{cmd5}そろそろ授業を始めようか」{cmd12}{cmd13}{cmd2}{cmd14}「はーい」{cmd15}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZC|FG:|girlName:|XA:|FG:|TCWAIT|hitAnyKey|FG:|XA:|FG:|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0288",
+  "ptr": 21111,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0289_c2",
+  "ptr": 21139,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0289",
+  "ptr": 21111,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「もう１２月だよ。{cmd4}{cmd5}今からやって間に合うのかなぁ？」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZIC:|FG:|girlName:|XA:|KCWAIT|FG:|WAITXA"
+ },
+ {
+  "id": "OS_11_0290",
+  "ptr": 21193,
+  "jp": "俺もできるだけのことはするから",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0291_c2",
+  "ptr": 21225,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0291",
+  "ptr": 21210,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「保証できる？」{cmd4}「それは・・・」{cmd4}{cmd5}{cmd2}{cmd6}「やっぱりできないでしょ？」{cmd7}「・・・いや、{cmd8}保証するよ」{cmd9}{cmd10}{cmd2}{cmd11}「なんか、{cmd8}嘘のニオイがするぅ・・・」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZO|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0292",
+  "ptr": 21347,
+  "jp": "それは沙絵次第だな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0293_c2",
+  "ptr": 21373,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0293",
+  "ptr": 21358,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あたしのアタマじゃ無理だよ」{cmd4}「頑張れば可能性はある」{cmd4}{cmd5}{cmd2}{cmd6}「可能性かぁ。{cmd7}無理だって言ってるようなものじゃない？」{cmd8}「そうならないように頑張るんだ。{cmd7}それじゃ早速、{cmd9}始めようか」{cmd10}{cmd11}{cmd2}{cmd12}「はーい」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZH|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|KCWAIT|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0294",
+  "ptr": 21535,
+  "jp": "充分、{cmd0}間に合うよ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT"
+ },
+ {
+  "id": "OS_11_0295_c2",
+  "ptr": 21564,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0295",
+  "ptr": 21550,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「本当？」{cmd4}「もちろん。{cmd5}今までだって、{cmd6}だいぶ実力は着いてきてるはずだ」{cmd7}{cmd8}{cmd2}{cmd9}「そうかなぁ・・・」{cmd10}「自分じゃわからないかもしれないけどね」{cmd10}{cmd11}{cmd2}{cmd12}「うん。{cmd5}・・・全然わかんない。{cmd5}・・・{cmd13}本当に大丈夫かなぁ・・・」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|FG:|girlName:|XA:|hitAnyKey|KCWAIT|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0296",
+  "ptr": 21740,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0297_c2",
+  "ptr": 21767,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0297",
+  "ptr": 21740,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「今年はスノーボードやってみたいな。{cmd4}センセはやったことある？」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZIC:|FG:|girlName:|XA:|KCWAIT|WAITXA"
+ },
+ {
+  "id": "OS_11_0298",
+  "ptr": 21820,
+  "jp": "スキーもやったことないよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0299_c2",
+  "ptr": 21849,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0299",
+  "ptr": 21835,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そんな人いたんだ。{cmd4}{cmd5}じゃ、{cmd6}冬休みに一緒に行こ？」{cmd7}「ヒマがあったらね」{cmd7}{cmd8}{cmd2}{cmd9}「あるよ、{cmd6}きっと。{cmd4}{cmd10}予約入れとこうか？」{cmd11}「まだ先の予定はわからないよ。{cmd4}それより、{cmd6}さっさと勉強に移ろう」{cmd11}{cmd12}{cmd2}{cmd13}「今度はあたしがセンセに教えてあげるんだ」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|KCWAIT|FG:|TCWAIT|hitAnyKey|FG:|XA:|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0300",
+  "ptr": 22052,
+  "jp": "スキーならそこそこできるけど・・・",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0301_c2",
+  "ptr": 22086,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0301",
+  "ptr": 22072,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「へえ・・・。{cmd4}センセのスキーしてるトコ、{cmd5}見てみたいな」{cmd6}「うん、{cmd5}そのうちにね」{cmd6}{cmd7}{cmd2}{cmd8}「そんなこと言って、{cmd5}あたしが忘れると思ってるんでしょ？」{cmd9}「そんなことは・・・。{cmd4}それより授業にしないか？」{cmd9}{cmd10}{cmd2}{cmd11}「あたし、{cmd5}約束は絶対に忘れないよ」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZH|FG:|girlName:|XA:|KCWAIT|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0302",
+  "ptr": 22265,
+  "jp": "少しならできるよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0303_c2",
+  "ptr": 22289,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0303",
+  "ptr": 22275,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「じゃあ教えて。{cmd4}あたし、{cmd5}もうボードもウェアも買っちゃったの」{cmd6}「随分、{cmd5}気が早いね」{cmd6}{cmd7}{cmd2}{cmd8}「だってこの時期だよぉ？{cmd4}　ホテルの予約だって、{cmd5}もうほとんど埋まっちゃってるよ」{cmd9}「泊まるのはマズイかなぁ・・・」{cmd9}{cmd10}{cmd2}{cmd11}「その時は、{cmd5}お姉ちゃんも一緒だよ？{cmd4}・・・{cmd12}どうする？{cmd4}　センセ？」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZC|FG:|girlName:|XA:|KCWAIT|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0304",
+  "ptr": 22514,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0305_c2",
+  "ptr": 22541,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0305",
+  "ptr": 22514,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「今年の夏、{cmd4}あたしジェット機の操縦したんだよ」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZIC:|FG:|girlName:|XA:|TCWAIT|WAITXA"
+ },
+ {
+  "id": "OS_11_0306",
+  "ptr": 22585,
+  "jp": "遊園地の？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OS_11_0307_c2",
+  "ptr": 22611,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0307",
+  "ptr": 22596,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「ちがうの。{cmd4}ホントのジェット機よぉ」{cmd5}「操縦できるわけないだろ？」{cmd5}{cmd6}{cmd2}{cmd7}「だって、{cmd8}本当にしたんだもん」{cmd9}「ああそう、{cmd8}よかったね。{cmd4}じゃ、{cmd8}勉強に入るよ」{cmd9}{cmd10}{cmd2}{cmd11}「あー、{cmd8}あたしのこと信用してなーい」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZJ|FG:|girlName:|XA:|KCWAIT|hitAnyKey|FG:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0308",
+  "ptr": 22771,
+  "jp": "どこで？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OS_11_0309_c2",
+  "ptr": 22792,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0309",
+  "ptr": 22778,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「ドイツの上あたりかな。{cmd4}ねだったら、{cmd5}パイロットがコックピットに入れてくれたの」{cmd6}「で、{cmd5}操縦させてもらえたの？」{cmd6}{cmd7}{cmd2}{cmd8}「うん、{cmd5}自動操縦だから平気だって」{cmd9}「いったいどんなねだり方したのか・・・」{cmd9}{cmd10}{cmd2}{cmd11}「英語でプリーズって言っただけよ」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZC|FG:|girlName:|XA:|KCWAIT|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0310",
+  "ptr": 22986,
+  "jp": "そんなバカな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0311_c2",
+  "ptr": 23009,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0311",
+  "ptr": 22995,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「イタリアに行く途中で、{cmd4}外国人のパイロットがやらせてくれたの」{cmd5}「勇気あるなぁ」{cmd5}{cmd6}{cmd2}{cmd7}「全然、{cmd4}平気だったよ」{cmd8}「いや、{cmd4}そのパイロットが、{cmd4}だよ。{cmd9}それじゃ始めようか」{cmd10}{cmd11}{cmd2}{cmd12}「・・・イタズラしてくればよかったかな」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0312",
+  "ptr": 23193,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0313_c2",
+  "ptr": 23218,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0313",
+  "ptr": 23193,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「センセって、{cmd4}なんでイタズラされても怒ンないの？」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZIC:|FG:|girlName:|XA:|TCWAIT|WAITXA"
+ },
+ {
+  "id": "OS_11_0314",
+  "ptr": 23265,
+  "jp": "なんかされたっけ、{cmd0}俺？{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|KCWAIT"
+ },
+ {
+  "id": "OS_11_0315_c2",
+  "ptr": 23297,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0315",
+  "ptr": 23282,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あたしが、{cmd4}いままであれだけ一所懸命やってたのに・・・」{cmd5}「・・・そうだっけ？」{cmd5}{cmd6}{cmd2}{cmd7}「つまんなくなっちゃった」{cmd8}「じゃ、{cmd4}そろそろ授業を始めてもいいかな」{cmd8}{cmd9}{cmd2}{cmd10}「ひょっとしてニブイだけだったのかなぁ」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0316",
+  "ptr": 23449,
+  "jp": "それほど困るようなイタズラはされてないからね",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0317_c2",
+  "ptr": 23491,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0317",
+  "ptr": 23477,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「だったら、{cmd4}今度からもっと凄いのに挑戦してみようかなぁ」{cmd5}「授業を妨害しなければ別にかまわないよ」{cmd5}{cmd6}{cmd2}{cmd7}「教科書や鉛筆を机に貼りつけるってのはどう？」{cmd8}「そんなことしても授業はするよ。{cmd9}じゃ、{cmd4}早速始めようか」{cmd10}{cmd11}{cmd2}{cmd12}「張り合いがなくてつまんないな・・・」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZS|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0318",
+  "ptr": 23688,
+  "jp": "・・・怒ってるよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0319_c2",
+  "ptr": 23712,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0319",
+  "ptr": 23698,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「でも怒鳴らないよねぇ？」{cmd4}「怒鳴って効果があるなら、{cmd5}とっくにやってるよ」{cmd6}{cmd7}{cmd2}{cmd8}「そういう見切ったような意見ってやだなぁ・・・」{cmd9}「そいつは失礼。{cmd10}じゃ、{cmd5}そろそろ始めようか」{cmd11}{cmd12}{cmd2}{cmd13}「はーい・・・」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZJ|FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0320",
+  "ptr": 23871,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0321_c2",
+  "ptr": 23896,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0321",
+  "ptr": 23871,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「新しい水着が欲しいな。{cmd4}{cmd5}センセ、{cmd6}一緒に買いに行かない？」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZIC:|FG:|girlName:|XA:|KCWAIT|FG:|TCWAIT|WAITXA"
+ },
+ {
+  "id": "OS_11_0322",
+  "ptr": 23960,
+  "jp": "こんな季節に売ってないだろ？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OS_11_0323_c2",
+  "ptr": 23994,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0323",
+  "ptr": 23980,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「今年のニューデザインがそろそろ出始めるの」{cmd4}「へえ、{cmd5}知らなかった」{cmd6}{cmd7}{cmd2}{cmd8}「試着してセンセに見せてあげたいなぁ・・・」{cmd9}「嫌な予感がする。{cmd10}そんなことより、{cmd5}授業を始めよう」{cmd11}{cmd12}{cmd2}{cmd13}「うーん・・・さすがにだんだん勘がよくなってきたみたいね」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZO|FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0324",
+  "ptr": 24183,
+  "jp": "いったいドコで泳ぐつもりなんだ？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OS_11_0325_c2",
+  "ptr": 24219,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0325",
+  "ptr": 24205,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「泳げる所はいっぱいあるよ。{cmd4}{cmd5}ハワイとかオーストラリアとか・・・」{cmd6}「海外かぁ。{cmd4}俺には縁がなさそうだな」{cmd6}{cmd7}{cmd2}{cmd8}「だったら、{cmd9}今年の夏に一緒に行かない？」{cmd10}「そうだなぁ・・・無事合格できたら考えとくよ」{cmd10}{cmd11}{cmd2}{cmd12}「・・・でもさぁ、{cmd9}受かって大学に行くより落ちて浪人した方が時間がたっぷり取れると思わない？」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZB|FG:|girlName:|XA:|KCWAIT|FG:|hitAnyKey|FG:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0326",
+  "ptr": 24461,
+  "jp": "うん、{cmd0}行かない",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT"
+ },
+ {
+  "id": "OS_11_0327_c2",
+  "ptr": 24487,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0327",
+  "ptr": 24472,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「えー、{cmd4}なんでー？」{cmd5}「そんなことして遊んでるヒマなんかないはずだよ」{cmd5}{cmd6}{cmd2}{cmd7}「たまには息抜きしておかないと参っちゃうじゃない？」{cmd8}「・・・でもよく一人で息抜きしてるんじゃない？」{cmd8}{cmd9}{cmd2}{cmd10}「うーん、{cmd4}バレてたか。{cmd11}{cmd12}でもやっぱり一人よりは二人よねぇ・・・」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|KCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0328",
+  "ptr": 24683,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0329_c2",
+  "ptr": 24708,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0329",
+  "ptr": 24683,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「天気予報だと明日は雪になるかもしれないんだって。{cmd4}{cmd5}楽しみだよね」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZIC:|FG:|girlName:|XA:|KCWAIT|FG:|WAITXA"
+ },
+ {
+  "id": "OS_11_0330",
+  "ptr": 24771,
+  "jp": "あんまりうれしくないなぁ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0331_c2",
+  "ptr": 24799,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0331",
+  "ptr": 24784,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「えー、{cmd4}なんで？{cmd5}　雪だよ、{cmd4}雪」{cmd6}「交通がストップしたら不便だろ」{cmd6}{cmd7}{cmd2}{cmd8}「学校がお休みになってうれしいもん」{cmd9}「沙絵はそれでいいだろうけどね。{cmd5}じゃ、{cmd4}授業を始めようか」{cmd9}{cmd10}{cmd2}{cmd11}「ちゃんとした雪ダルマ作りたいなぁ」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZJ|FG:|girlName:|XA:|TCWAIT|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0332",
+  "ptr": 24971,
+  "jp": "今週に入って、{cmd0}ますます寒くなったからね",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT"
+ },
+ {
+  "id": "OS_11_0333_c2",
+  "ptr": 25011,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0333",
+  "ptr": 24997,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あたし、{cmd4}寒いの平気なんだ。{cmd5}暑いのより好き」{cmd6}「犬みたいだな」{cmd6}{cmd7}{cmd2}{cmd8}「・・・どういう意味？」{cmd9}「なんでもない。{cmd5}それより授業に入ろう」{cmd9}{cmd10}{cmd2}{cmd11}「気になるなぁ・・・」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZC|FG:|girlName:|XA:|TCWAIT|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0334",
+  "ptr": 25149,
+  "jp": "俺が聞いた天気予報じゃ晴れだって言ってたぞ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0335_c2",
+  "ptr": 25193,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0335",
+  "ptr": 25179,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あたしの予想なの。{cmd4}ドライフラワーの花びらが開くと雨になるんだよ」{cmd5}「当たるのか？」{cmd5}{cmd6}{cmd2}{cmd7}「うん、{cmd8}結構当たるよ。{cmd4}{cmd9}で、{cmd8}すっごく寒いから雪かなぁって」{cmd10}「ああ、{cmd8}なるほど。{cmd4}じゃ、{cmd8}授業を始めよう」{cmd10}{cmd11}{cmd2}{cmd12}「・・・信用してないでしょ？」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZH|FG:|girlName:|XA:|KCWAIT|hitAnyKey|FG:|XA:|TCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0336",
+  "ptr": 25386,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0337_c2",
+  "ptr": 25412,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0337",
+  "ptr": 25386,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「もうほとんど授業がないのに、{cmd4}学校には行かなくちゃいけないの。{cmd5}変だと思わない？」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZIC:|FG:|girlName:|XA:|TCWAIT|KCWAIT|WAITXA"
+ },
+ {
+  "id": "OS_11_0338",
+  "ptr": 25474,
+  "jp": "当たり前のことだと思うけど",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0339_c2",
+  "ptr": 25506,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0339",
+  "ptr": 25491,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「どうして？」{cmd4}「まだ、{cmd5}学校は終わってないんだから」{cmd6}{cmd7}{cmd2}{cmd8}「だって、{cmd5}終わったも同然だよぉ」{cmd9}「確かにそうかもしれないけど、{cmd5}終わったわけじゃないからね」{cmd9}{cmd10}{cmd2}{cmd11}「変なの・・・」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0340",
+  "ptr": 25648,
+  "jp": "学校に行くのが面倒くさい？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OS_11_0341_c2",
+  "ptr": 25684,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0341",
+  "ptr": 25669,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「うん、{cmd4}すっごく・・・」{cmd5}「でも、{cmd4}あとちょっとだから」{cmd5}{cmd6}{cmd2}{cmd7}「そうなんだけどさぁ」{cmd8}「がまん、{cmd4}がまん」{cmd8}{cmd9}{cmd2}{cmd10}「・・・なんか、{cmd4}沙絵のこと子供扱いしてない？」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZQ|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0342",
+  "ptr": 25810,
+  "jp": "あれ？{cmd0}　真面目にちゃんと登校してるんだ？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OS_11_0343_c2",
+  "ptr": 25855,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0343",
+  "ptr": 25840,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「だって、{cmd4}お姉ちゃんが怒るんだもん」{cmd5}「でもその後、{cmd4}サボらないで学校に行ってるんだろ？{cmd6}・・・そういうところは真面目だよな」{cmd7}{cmd8}{cmd2}{cmd9}「・・・それって褒めてるの？{cmd6}　けなしてるの？」{cmd10}「もちろん褒めてるんだよ」{cmd10}{cmd11}{cmd2}{cmd12}「・・・うーん、{cmd4}あんまり嬉しくないなぁ・・・そういうとこ褒められても・・・」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZC|FG:|girlName:|XA:|TCWAIT|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0344",
+  "ptr": 26063,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OS_11_0345_c2",
+  "ptr": 26088,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0345",
+  "ptr": 26063,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「もうすぐ受験かぁ。{cmd4}{cmd5}終わったら思いっ切り遊ぶんだ」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZIC:|FG:|girlName:|XA:|KCWAIT|FG:|WAITXA"
+ },
+ {
+  "id": "OS_11_0346",
+  "ptr": 26142,
+  "jp": "何か予定でもあるの？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OS_11_0347_c2",
+  "ptr": 26172,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0347",
+  "ptr": 26158,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「とにかく、{cmd4}どっかに行きたいなって・・・」{cmd5}「旅行か・・・、{cmd4}いいね」{cmd5}{cmd6}{cmd2}{cmd7}「カナダにスキー旅行に行こうかな」{cmd8}「それを目標に頑張るんだ」{cmd8}{cmd9}{cmd2}{cmd10}「うん。{cmd11}・・・{cmd12}合格したら、{cmd4}センセにも旅行をプレゼントしてあげようか？」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZB|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|KCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0348",
+  "ptr": 26362,
+  "jp": "それまで、{cmd0}身体を壊さないようにね",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT"
+ },
+ {
+  "id": "OS_11_0349_c2",
+  "ptr": 26398,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0349",
+  "ptr": 26384,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「うん、{cmd4}大丈夫。{cmd5}勉強を控えるから」{cmd6}「いや、{cmd4}それは・・・」{cmd6}{cmd7}{cmd2}{cmd8}「あぁ、{cmd4}大丈夫。{cmd5}センセが来てるときは、{cmd4}真面目にするから」{cmd9}「ああ、{cmd4}ならいいんだけど・・・じゃ、{cmd4}早速始めよう」{cmd9}{cmd10}{cmd2}{cmd11}「まぁ、{cmd4}タマには勉強もしなくちゃね」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZC|FG:|girlName:|XA:|TCWAIT|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OS_11_0350",
+  "ptr": 26580,
+  "jp": "うん、{cmd0}もう一息だな。{cmd1}ガンバレよ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|KCWAIT"
+ },
+ {
+  "id": "OS_11_0351_c2",
+  "ptr": 26620,
+  "jp": "沙絵",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OS_11_0351",
+  "ptr": 26606,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「終わっても、{cmd4}家庭教師は続けてくれる？」{cmd5}「受験が終われば、{cmd4}俺は用なしだろ？」{cmd5}{cmd6}{cmd2}{cmd7}「わかんないよー？{cmd8}・・・受かるかどうかなんて」{cmd9}「大丈夫だよ。{cmd8}じゃ、{cmd4}授業に入ろうか」{cmd9}{cmd10}{cmd2}{cmd11}「はーい」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ }
+]

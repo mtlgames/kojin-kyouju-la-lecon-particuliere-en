@@ -1,0 +1,5112 @@
+[
+ {
+  "id": "OC_12_0000",
+  "ptr": 672,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0001",
+  "ptr": 672,
+  "jp": "「誕生日を教えて？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "OC_12_0002_c1",
+  "ptr": 701,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0002",
+  "ptr": 689,
+  "jp": "{cmd0}{cmd1}{cmd2}「１２月１５日です。{cmd3}覚えていてくださいね」{cmd4}{cmd5}{cmd6} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|KCWAIT|WAITXA|誕生日知った|newLine"
+ },
+ {
+  "id": "OC_12_0003",
+  "ptr": 748,
+  "jp": "射手座だね",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0004_c2",
+  "ptr": 771,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0004",
+  "ptr": 757,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「先生って星占い詳しいんですか」{cmd4}「星座ぐらいは知ってるだろう」{cmd4}{cmd5}{cmd2}{cmd6}「もちろんです。{cmd7}女の子はそういうの、{cmd8}特に詳しいですから」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZE|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|KCWAIT|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0005",
+  "ptr": 873,
+  "jp": "プレゼントは何がいい？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OC_12_0006_c2",
+  "ptr": 907,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0006",
+  "ptr": 893,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「何か頂けるんですか？」{cmd4}「考えといてよ」{cmd4}{cmd5}{cmd2}{cmd6}「ハイ」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZQ|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0007",
+  "ptr": 966,
+  "jp": "１８歳になるんだよね",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0008_c2",
+  "ptr": 994,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0008",
+  "ptr": 980,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「ハイ」{cmd4}「１８歳になったらしてみたいことってある？」{cmd4}{cmd5}{cmd2}{cmd6}「特に考えていませんけど」{cmd7}「パチンコができるし、{cmd8}成人映画だって見られるようになるんだ」{cmd9}{cmd10}{cmd2}{cmd11}「面白そうですね。{cmd12}誕生日がきたら連れていってくださいね」{cmd13}「ウン、{cmd8}わかった」{cmd14}（・・・でもどっちなのかな？）{cmd15}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZC|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|KCWAIT|hitAnyKey|newLine|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0009",
+  "ptr": 1200,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0010",
+  "ptr": 1200,
+  "jp": "「家族は何人？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "OC_12_0011_c1",
+  "ptr": 1226,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0011",
+  "ptr": 1215,
+  "jp": "{cmd0}{cmd1}{cmd2}「今は父と母とあたしの三人です。{cmd3}{cmd4}父が再婚したのはおととしなんです」{cmd5}{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|KCWAIT|newLine|WAITXA"
+ },
+ {
+  "id": "OC_12_0012",
+  "ptr": 1280,
+  "jp": "新しいお母さんとはうまくいってるの",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0013_c2",
+  "ptr": 1314,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0013",
+  "ptr": 1300,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「やっぱり構えちゃうところがあります」{cmd4}「仕方ないよねえ、{cmd5}他人をいきなりお母さんと呼べって言っても無理な話だよ」{cmd6}{cmd7}{cmd2}{cmd8}「そうですか？」{cmd9}「そりゃそうさ」{cmd9}{cmd10}{cmd2}{cmd11}「あたしそのことずっと気にしていたんです。{cmd12}{cmd13}先生に言ってもらってすっきりしました。{cmd12}{cmd14}ありがとうございます」{cmd15}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZE|FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|KCWAIT|FG:|FG:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0014",
+  "ptr": 1521,
+  "jp": "お母さん、{cmd0}美人だよね",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT"
+ },
+ {
+  "id": "OC_12_0015_c2",
+  "ptr": 1551,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0015",
+  "ptr": 1537,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「先生もそう思いますか」{cmd4}「いや、{cmd5}変な意味じゃあないんだけど」{cmd6}{cmd7}{cmd2}{cmd8}「いいんです。{cmd9}あたしが見ても美人だと思いますから」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0016",
+  "ptr": 1647,
+  "jp": "お母さん、{cmd0}いくつなの？{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|KCWAIT"
+ },
+ {
+  "id": "OC_12_0017_c2",
+  "ptr": 1678,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0017",
+  "ptr": 1664,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「女性の年齢を聞いちゃだめですよ」{cmd4}「ああ、{cmd5}そうか」{cmd6}{cmd7}{cmd2}{cmd8}「でも、{cmd5}本当の年齢よりも若く見えますよ」{cmd9}「うん、{cmd5}ちひろのお姉さんでも通りそうだもんな」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZR|FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0018",
+  "ptr": 1794,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0019",
+  "ptr": 1794,
+  "jp": "「好きな食べ物は何？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "OC_12_0020_c2",
+  "ptr": 1837,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0020",
+  "ptr": 1812,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「ラーメンです。{cmd4}意外でしょ」{cmd5}{cmd6} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZEN:|FG:|girlName:|XA:|KCWAIT|WAITXA|newLine"
+ },
+ {
+  "id": "OC_12_0021",
+  "ptr": 1872,
+  "jp": "ちひろにラーメンは似合わないなあ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0022_c2",
+  "ptr": 1907,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0022",
+  "ptr": 1892,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「家では食べたことがなかったんですけど、{cmd4}{cmd5}遥に屋台のラーメンをごちそうしてもらったらおいしくて」{cmd6}「まったく遥のヤツ、{cmd4}ろくなこと教えないなあ」{cmd6}{cmd7}{cmd2}{cmd8}「大丈夫ですよ。{cmd9}あたしのこと特別扱いしないでください」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZJ|FG:|girlName:|XA:|TCWAIT|FG:|hitAnyKey|FG:|XA:|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0023",
+  "ptr": 2062,
+  "jp": "どんな味が好きなの？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OC_12_0024_c2",
+  "ptr": 2092,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0024",
+  "ptr": 2077,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「いろいろ食べてみたんですけど・・・{cmd4}今はこってりとしたとんこつラーメンがお気に入りかなあ」{cmd5}「あの味、{cmd6}しつこくない？{cmd7}　オレはしょうゆ味の方が好きかな」{cmd8}{cmd9}{cmd2}{cmd10}「しょうゆ味なら学校の近くにオイシイお店があるんです。{cmd7}今度一緒に行きましょうか」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZS|FG:|girlName:|XA:|FG:|hitAnyKey|TCWAIT|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0025",
+  "ptr": 2280,
+  "jp": "オレもラーメンは好物だよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0026_c2",
+  "ptr": 2314,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0026",
+  "ptr": 2300,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そうですよね。{cmd4}{cmd5}ラーメンの嫌いな日本人なんているのかしら」{cmd6}「オレのカンだと、{cmd7}たぶんいないな・・・」{cmd8}{cmd9}{cmd2}{cmd10}「ラーメンだけは、{cmd7}自分で料理するよりもオイシイお店に行くのが一番ですよね」{cmd11}「それって、{cmd7}遠回しに料理が苦手って言ってない？」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|FG:|girlName:|XA:|KCWAIT|FG:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0027",
+  "ptr": 2505,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0028",
+  "ptr": 2505,
+  "jp": "「嫌いな食べ物は？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "OC_12_0029_c1",
+  "ptr": 2532,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0029",
+  "ptr": 2521,
+  "jp": "{cmd0}{cmd1}{cmd2}「生魚がちょっと苦手で・・・」{cmd3}{cmd4} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|WAITXA|newLine"
+ },
+ {
+  "id": "OC_12_0030",
+  "ptr": 2564,
+  "jp": "お寿司もだめなの？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OC_12_0031_c2",
+  "ptr": 2592,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0031",
+  "ptr": 2578,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「魚はだめですけど、{cmd4}イカ、{cmd4}タコ、{cmd4}エビに貝類は大丈夫ですから、{cmd4}{cmd5}お寿司屋さんへは行けますよ」{cmd6}「でももったいなあ。{cmd7}マグロやカンパチが食べられないなんて。{cmd7}おいしいよ」{cmd8}{cmd9}{cmd2}{cmd10}「そうですか、{cmd4}じゃあ今度挑戦してみようかしら」{cmd11}「一緒に行こうよ」{cmd11}{cmd12}{cmd2}{cmd13}「割り勘にしましょうね」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZE|FG:|girlName:|XA:|TCWAIT|FG:|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0032",
+  "ptr": 2818,
+  "jp": "どこが嫌なの？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OC_12_0033_c2",
+  "ptr": 2843,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0033",
+  "ptr": 2829,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「ヌルヌルした舌ざわりが嫌なんです」{cmd4}「味は関係ないんだ？」{cmd4}{cmd5}{cmd2}{cmd6}「舌ざわりも味のうちですよ」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZH|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0034",
+  "ptr": 2927,
+  "jp": "匂いが嫌なの？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OC_12_0035_c2",
+  "ptr": 2953,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0035",
+  "ptr": 2939,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「匂いは平気なんですけど舌ざわりがちょっと・・・」{cmd4}「デリケートなんだねえ」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0036",
+  "ptr": 3010,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0037",
+  "ptr": 3010,
+  "jp": "「将来は何になりたいの？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "OC_12_0038_c1",
+  "ptr": 3041,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0038",
+  "ptr": 3029,
+  "jp": "{cmd0}{cmd1}{cmd2}「一応弁護士志望です」{cmd3}{cmd4} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|WAITXA|newLine"
+ },
+ {
+  "id": "OC_12_0039",
+  "ptr": 3072,
+  "jp": "どうして弁護士になりたいの",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0040_c2",
+  "ptr": 3104,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0040",
+  "ptr": 3089,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「法律に詳しくないばかりに損をしている人を救ってあげたいんです」{cmd4}「立派だなあ、{cmd5}応援するよ」{cmd6}{cmd7}{cmd2}{cmd8}「先生はどんな職業を目指しているんですか？」{cmd9}「オレは今探しているところ。{cmd10}多少生活に不自由しても、{cmd5}自分の力を最大限に発揮できるところがあればいいんだけど」{cmd11}{cmd12}{cmd2}{cmd13}「お互いに頑張りましょうね」{cmd14}「ああ」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZC|FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0041",
+  "ptr": 3335,
+  "jp": "難しいけどちひろならきっとなれるさ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0042_c2",
+  "ptr": 3366,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0042",
+  "ptr": 3352,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そう言って頂けるとありがたいです」{cmd4}「そのためにも実績のある大学の法学部に入らないとね」{cmd4}{cmd5}{cmd2}{cmd6}「はい、{cmd7}{cmd8}授業お願いします」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|TCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0043",
+  "ptr": 3478,
+  "jp": "しっかりした目標を持っている人生って素敵だよね",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0044_c2",
+  "ptr": 3524,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0044",
+  "ptr": 3509,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「目標だけは持っていないと、{cmd4}向上しませんから。{cmd5}{cmd6}先生はどんな職業を目指しているんですか？」{cmd7}「大学に入ってそれを探しているところさ。{cmd5}だから今の内にいろんな経験を積むことが大切だと思ってる」{cmd7}{cmd8}{cmd2}{cmd9}「慌てることないですよ、{cmd4}人それぞれなんですから」{cmd10}「・・・そうだね」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZQ|FG:|girlName:|XA:|TCWAIT|KCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0045",
+  "ptr": 3718,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0046",
+  "ptr": 3718,
+  "jp": "「兄弟ってほしかった？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "OC_12_0047_c1",
+  "ptr": 3746,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0047",
+  "ptr": 3735,
+  "jp": "{cmd0}{cmd1}{cmd2}「兄がいたらいいなって思います」{cmd3}{cmd4} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|WAITXA|newLine"
+ },
+ {
+  "id": "OC_12_0048",
+  "ptr": 3777,
+  "jp": "オレはちひろみたいなかわいい妹が欲しかったな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0049_c2",
+  "ptr": 3816,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0049",
+  "ptr": 3802,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「先生には遥がいたんでしょ」{cmd4}「うーんどっちかっていうと遥は弟みたいなもんだったからねえ」{cmd4}{cmd5}{cmd2}{cmd6}「でも別れるときは寂しかったんじゃないですか」{cmd7}「どうだったかなぁ・・・忘れちゃったなあ」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZN|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0050",
+  "ptr": 3939,
+  "jp": "どんなお兄さんがいいの？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OC_12_0051_c2",
+  "ptr": 3969,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0051",
+  "ptr": 3955,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「どんなことにも相談に乗ってくれる人」{cmd4}「お父さんでは駄目なの？」{cmd4}{cmd5}{cmd2}{cmd6}「父は仕事が忙しいし、{cmd7}あたしの教育には無関心だと思います」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZH|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0052",
+  "ptr": 4078,
+  "jp": "オレでよければいつでもお兄さんになってあげるよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0053_c2",
+  "ptr": 4119,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0053",
+  "ptr": 4105,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「いいんですか」{cmd4}「オレは遥の兄代わりで、{cmd5}ちひろと遥は親友なんだから。{cmd6}遠慮することないんじゃない？」{cmd7}{cmd8}{cmd2}{cmd9}「それではお言葉に甘えて、{cmd5}勉強以外のことも質問させてくださいね」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZQ|FG:|girlName:|XA:|hitAnyKey|TCWAIT|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0054",
+  "ptr": 4251,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0055",
+  "ptr": 4251,
+  "jp": "「チャームポイントは？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "OC_12_0056_c2",
+  "ptr": 4287,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0056",
+  "ptr": 4273,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そんなこと突然言われても答えられません」{cmd4}「ゴメン、{cmd5}授業にしよう」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZS|FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0057_c2",
+  "ptr": 4375,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0057",
+  "ptr": 4344,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そんなところありません」{cmd4}{cmd5} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZKL:|FG:|girlName:|XA:|WAITXA|newLine"
+ },
+ {
+  "id": "OC_12_0058",
+  "ptr": 4402,
+  "jp": "オレはちひろのスラリとした脚が好きだなあ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0059_c2",
+  "ptr": 4442,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0059",
+  "ptr": 4428,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「先生はそんなところばかり見ていたんですか」{cmd4}「だれだって美しいものには目をひかれるよ」{cmd4}{cmd5}{cmd2}{cmd6}「でもよく見ると練習で転んだ傷あととかがあるんですよ。{cmd7}{cmd8}あたしはあまり好きじゃありません」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZN|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|KCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0060",
+  "ptr": 4577,
+  "jp": "オレはちひろの澄んだまなざしが好きだよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0061_c2",
+  "ptr": 4613,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0061",
+  "ptr": 4599,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あたし、{cmd4}目を褒められたの初めてです」{cmd5}「どうして？{cmd6}　きれいじゃない」{cmd7}{cmd8}{cmd2}{cmd9}「ちひろの目は何考えているんだかわからなくて怖いって言われますよ」{cmd10}「そりゃ視力が悪いんじゃないの。{cmd6}目の悪い人は目つきが鋭くなるって言うよ」{cmd10}{cmd11}{cmd2}{cmd12}「視力ですか・・・？{cmd6}　{cmd13}そんなに悪くはないんですけどね・・・」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|FG:|girlName:|XA:|TCWAIT|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0062",
+  "ptr": 4830,
+  "jp": "オレはちひろのスリムなボディーが好きだよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0063_c2",
+  "ptr": 4872,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0063",
+  "ptr": 4858,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あの、{cmd4}先生。{cmd5}年頃の女の子にそういうこと言うのってマズくありません？」{cmd6}「え、{cmd4}でも、{cmd4}正直に思ったことを言っただけだよ」{cmd6}{cmd7}{cmd2}{cmd8}「男の人っていつもそんなことばかり考えてるんですか？」{cmd9}「いや、{cmd4}まあ、{cmd4}その・・・。{cmd5}そんなつもりじゃなかったんだけど」{cmd9}{cmd10}{cmd2}{cmd11}「遥に言っちゃおうかしら」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZR|FG:|girlName:|XA:|TCWAIT|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0064",
+  "ptr": 5072,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0065",
+  "ptr": 5072,
+  "jp": "「趣味を教えてよ？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "OC_12_0066_c7",
+  "ptr": 5187,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0066",
+  "ptr": 5088,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}{cmd7}{cmd8}「今、{cmd9}一番好きなのはカラオケです」{cmd10}{cmd11} {cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZEN:|ZEN:|ZEN:|ZEN:|ZEN:|ZEN:|FG:|girlName:|XA:|TCWAIT|WAITXA|newLine|趣味知った"
+ },
+ {
+  "id": "OC_12_0067",
+  "ptr": 5237,
+  "jp": "イメージに合わないなあ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0068_c2",
+  "ptr": 5268,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0068",
+  "ptr": 5253,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「遥とカラオケボックスに行ったのがきっかけなんです」{cmd4}「遥は遊ぶの好きだからなあ」{cmd4}{cmd5}{cmd2}{cmd6}「カラオケボックスっていいですねえ。{cmd7}好きな曲を思う存分歌えますから」{cmd8}「今度一緒に行こうか」{cmd8}{cmd9}{cmd2}{cmd10}「考えておきます」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0069",
+  "ptr": 5444,
+  "jp": "どんな曲が好きなの？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OC_12_0070_c2",
+  "ptr": 5473,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0070",
+  "ptr": 5459,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「実は・・・{cmd4}演歌なんです。{cmd5}意外でしょう？」{cmd6}「ちひろが演歌、{cmd7}それは意外だ」{cmd8}{cmd9}{cmd2}{cmd10}「結構うまいんですよ。{cmd5}そのうちお聞かせしますね」{cmd11}「ああ楽しみにしているよ」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZC|FG:|girlName:|XA:|FG:|KCWAIT|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0071",
+  "ptr": 5604,
+  "jp": "オレもカラオケは大好きだ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0072_c2",
+  "ptr": 5639,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0072",
+  "ptr": 5625,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「どんな曲が好きなんですか」{cmd4}「何でも大丈夫。{cmd5}レパートリーは広いんだ」{cmd6}{cmd7}{cmd2}{cmd8}「そうですか、{cmd9}じゃ今度あたしとデュエットしてください」{cmd10}「ああ喜んで」{cmd10}{cmd11}{cmd2}{cmd12}「よかった、{cmd9}{cmd13}知らない男の人とはカラオケ行きにくくって。{cmd5}{cmd14}あたし、{cmd9}演歌が好きなんですけど、{cmd9}よろしくお願いします」{cmd15}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|FG:|girlName:|XA:|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|TCWAIT|hitAnyKey|FG:|XA:|FG:|FG:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0073",
+  "ptr": 5866,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0074",
+  "ptr": 5866,
+  "jp": "「スポーツは好き？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "OC_12_0075_c2",
+  "ptr": 5915,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0075",
+  "ptr": 5883,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「体を動かすのは大好きです」{cmd4}{cmd5} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZEN:|FG:|girlName:|XA:|WAITXA|newLine"
+ },
+ {
+  "id": "OC_12_0076",
+  "ptr": 5947,
+  "jp": "今度一緒にサッカーでも見に行こうか",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0077_c2",
+  "ptr": 5988,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0077",
+  "ptr": 5974,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「スポーツって見るのはあまり好きじゃないんです」{cmd4}「え？{cmd5}　そうなの」{cmd6}{cmd7}{cmd2}{cmd8}「やっぱりスポーツは見るより、{cmd9}やる方が好きですね」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZJ|FG:|girlName:|XA:|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0078",
+  "ptr": 6094,
+  "jp": "今度一緒にプロレスを見に行こうか",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0079_c3",
+  "ptr": 6138,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0079",
+  "ptr": 6121,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「遠慮しときます」{cmd5}「最近女性のファンが増えているよ」{cmd5}{cmd6}{cmd3}{cmd7}「血を流したりするのって見てて怖くあリませんか」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|ZJ|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0080",
+  "ptr": 6234,
+  "jp": "今度一緒に走ろうか",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0081_c2",
+  "ptr": 6263,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0081",
+  "ptr": 6249,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「いいですよ、{cmd4}あたし、{cmd4}毎日走っていますから」{cmd5}「そうか、{cmd4}陸上部だったんだよね、{cmd4}じゃあオレにはついていけないや」{cmd5}{cmd6}{cmd2}{cmd7}「まあそうかもしれませんね」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZC|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0082",
+  "ptr": 6372,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0083",
+  "ptr": 6372,
+  "jp": "「マリンスポーツは好き？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "OC_12_0084_c1",
+  "ptr": 6406,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0084",
+  "ptr": 6395,
+  "jp": "{cmd0}{cmd1}{cmd2}「泳ぐのは好きですよ。{cmd3}ダイビングも楽しいですしね」{cmd4}{cmd5} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|KCWAIT|WAITXA|newLine"
+ },
+ {
+  "id": "OC_12_0085",
+  "ptr": 6454,
+  "jp": "海の魚ってきれいだよねえ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0086_c2",
+  "ptr": 6483,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0086",
+  "ptr": 6469,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「先生、{cmd4}潜ったことあるんですか」{cmd5}「ああ、{cmd4}体験ダイビングだけどね。{cmd6}でも海に対する意識が変わったよ」{cmd7}{cmd8}{cmd2}{cmd9}「そうなんですよ。{cmd6}なんかこう海と自分が一体になったような気がして、{cmd4}いいですよねー」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZC|FG:|girlName:|XA:|TCWAIT|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0087",
+  "ptr": 6628,
+  "jp": "あれって怖くないかな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0088_c2",
+  "ptr": 6655,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0088",
+  "ptr": 6640,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「インストラクターがついているから大丈夫ですよ」{cmd4}「でも酸素ボンベを背負うんだろ。{cmd5}事故でもあったら死んじゃうよ」{cmd6}{cmd7}{cmd2}{cmd8}「そのためにきちんと訓練するんです。{cmd5}{cmd9}事故の原因はそれを扱う人間の方にあるんですから」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0089",
+  "ptr": 6827,
+  "jp": "一緒に行こうか",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0090_c2",
+  "ptr": 6852,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0090",
+  "ptr": 6838,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「先生、{cmd4}潜ったことあるんですか？」{cmd5}「体験ダイビングを一回やっただけだけど、{cmd4}またやりたいと思っていたんだ」{cmd5}{cmd6}{cmd2}{cmd7}「でも、{cmd4}今年はムリかなぁ・・・」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZE|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0091",
+  "ptr": 6969,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0092",
+  "ptr": 6969,
+  "jp": "「旅行は好き？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "OC_12_0093_c3",
+  "ptr": 7031,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0093",
+  "ptr": 6983,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「のんびりと行ける一人旅にあこがれています」{cmd5}{cmd6} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZEN:|ZEN:|FG:|girlName:|XA:|WAITXA|newLine"
+ },
+ {
+  "id": "OC_12_0094",
+  "ptr": 7072,
+  "jp": "それなら冬の日本海だよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0095_c2",
+  "ptr": 7102,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0095",
+  "ptr": 7088,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そうなんですか？」{cmd4}「どんよりと曇った空と海を眺めていると心が落ち着くよ。{cmd5}それに魚がおいしいんだ」{cmd6}{cmd7}{cmd2}{cmd8}「一人だと心細いかも。{cmd5}{cmd9}先生、{cmd10}遥と三人で行きませんか？」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZR|FG:|girlName:|XA:|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|FG:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0096",
+  "ptr": 7239,
+  "jp": "それなら南の離れ小島だよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0097_c2",
+  "ptr": 7270,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0097",
+  "ptr": 7256,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そうなんですか？」{cmd4}「本島からちょっと離れたところに行くと観光客も減るから落ち着けるよ」{cmd4}{cmd5}{cmd2}{cmd6}「一人だと心細いかも。{cmd7}{cmd8}先生、{cmd9}遥と三人で行きませんか？」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZE|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|KCWAIT|FG:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0098",
+  "ptr": 7402,
+  "jp": "それなら山間の秘湯だな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0099_c2",
+  "ptr": 7432,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0099",
+  "ptr": 7418,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そうなんですか？」{cmd4}「車でも行けないような温泉、{cmd5}若い客はめったにいないから落ち着けるよ」{cmd6}{cmd7}{cmd2}{cmd8}「一人だと心細いかも。{cmd9}{cmd10}先生、{cmd5}遥と三人で行きませんか？」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZQ|FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|KCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0100",
+  "ptr": 7564,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0101",
+  "ptr": 7564,
+  "jp": "「海外は行ったことあるの？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "OC_12_0102_c1",
+  "ptr": 7596,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0102",
+  "ptr": 7584,
+  "jp": "{cmd0}{cmd1}{cmd2}「毎年父と行ってました」{cmd3}{cmd4} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|WAITXA|newLine"
+ },
+ {
+  "id": "OC_12_0103",
+  "ptr": 7625,
+  "jp": "どこがよかった？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OC_12_0104_c2",
+  "ptr": 7650,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0104",
+  "ptr": 7636,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「シンガポールです」{cmd4}「近代的な都市だよね」{cmd4}{cmd5}{cmd2}{cmd6}「タバコの吸いがらが街に落ちていないのが気に入りました」{cmd7}「日本はタバコ吸う人のモラル低過ぎるんだろうなあ」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZC|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0105",
+  "ptr": 7785,
+  "jp": "南の島には行ったことある？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OC_12_0106_c2",
+  "ptr": 7818,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0106",
+  "ptr": 7804,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「ありますよ。{cmd4}{cmd5}ビキニで泳ぎまくりました」{cmd6}「ちひろもビキニ着るの？」{cmd6}{cmd7}{cmd2}{cmd8}「海外ではあたしだって開放的になりますよ」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|FG:|girlName:|XA:|KCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0107",
+  "ptr": 7923,
+  "jp": "これから行きたいところは？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OC_12_0108_c2",
+  "ptr": 7954,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0108",
+  "ptr": 7940,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「香港です」{cmd4}「買い物がしたいの？」{cmd4}{cmd5}{cmd2}{cmd6}「違います。{cmd7}{cmd8}タイガーバーム・ガーデンをこの目で見てみたいのと、{cmd9}香港の映画館でアクション映画を見たいんです」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZB|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|KCWAIT|FG:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0109",
+  "ptr": 8096,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0110",
+  "ptr": 8096,
+  "jp": "「家族旅行は行かないの？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "OC_12_0111_c1",
+  "ptr": 8129,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0111",
+  "ptr": 8117,
+  "jp": "{cmd0}{cmd1}{cmd2}「三人では行きませんね」{cmd3}{cmd4} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|WAITXA|newLine"
+ },
+ {
+  "id": "OC_12_0112",
+  "ptr": 8157,
+  "jp": "どうして、{cmd0}親子じゃないか",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT"
+ },
+ {
+  "id": "OC_12_0113_c2",
+  "ptr": 8188,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0113",
+  "ptr": 8174,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「先生、{cmd4}父と母は結婚したばかりですよ。{cmd5}{cmd6}あたしが行ったら邪魔じゃないですか」{cmd7}「そういえばそうだねえ」{cmd7}{cmd8}{cmd2}{cmd9}「先生はそういったことには本当にうといんですから」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZC|FG:|girlName:|XA:|TCWAIT|KCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0114",
+  "ptr": 8312,
+  "jp": "お母さんに気を遣ってるの？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OC_12_0115_c2",
+  "ptr": 8346,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0115",
+  "ptr": 8331,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そりゃあまあ、{cmd4}一応・・・・・・」{cmd5}「弟か妹が生まれたらいいね」{cmd5}{cmd6}{cmd2}{cmd7}「なんか先生が言うとイヤらしく聞こえます」{cmd8}「・・・考え過ぎだよ」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0116",
+  "ptr": 8452,
+  "jp": "オレも一緒について行こうか？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OC_12_0117_c2",
+  "ptr": 8488,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0117",
+  "ptr": 8474,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「先生が一緒なら面白そうですね」{cmd4}「お父さんが嫌がるかな？」{cmd4}{cmd5}{cmd2}{cmd6}「じゃあ遥も誘いましょう。{cmd7}{cmd8}それなら父もＯＫしてくれますよ」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZR|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|KCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0118",
+  "ptr": 8597,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0119",
+  "ptr": 8597,
+  "jp": "「競馬って好き？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "OC_12_0120_c1",
+  "ptr": 8623,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0120",
+  "ptr": 8612,
+  "jp": "{cmd0}{cmd1}{cmd2}「この前、{cmd3}テレビ見てて予想したら大穴当てちゃいました」{cmd4}{cmd5} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|WAITXA|newLine"
+ },
+ {
+  "id": "OC_12_0121",
+  "ptr": 8675,
+  "jp": "それはビギナーズラックだよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0122_c2",
+  "ptr": 8710,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0122",
+  "ptr": 8696,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「なんですか、{cmd4}それ」{cmd5}「初心者ほどまぐれ当たりをするってことさ」{cmd5}{cmd6}{cmd2}{cmd7}「やっぱりまぐれだったんでしょうか、{cmd4}才能があると思ったのに・・・」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZJ|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0123",
+  "ptr": 8814,
+  "jp": "今度競馬場に行こうか？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OC_12_0124_c2",
+  "ptr": 8848,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0124",
+  "ptr": 8834,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「だって馬券は買えないんでしょ？」{cmd4}「馬を見てるだけで面白いよ。{cmd5}芝生もあるからのんびりできるし」{cmd6}{cmd7}{cmd2}{cmd8}「そうなんですか、{cmd9}{cmd10}それならぜひご一緒させてください」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZC|FG:|girlName:|XA:|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|TCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0125",
+  "ptr": 8977,
+  "jp": "ギャンブルの才能あるかもね",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0126_c2",
+  "ptr": 9012,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0126",
+  "ptr": 8998,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「やっぱり、{cmd4}先生もそう思いますか。{cmd5}あたし、{cmd4}遥とポーカーやって負けたことないんです」{cmd6}「遥に勝っても自慢にならないよ。{cmd5}アイツは思ってることが全部顔に出るんだから」{cmd6}{cmd7}{cmd2}{cmd8}「そうですか、{cmd4}{cmd9}だから遥ってかわいいのかしら」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZR|FG:|girlName:|XA:|TCWAIT|KCWAIT|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0127",
+  "ptr": 9173,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0128",
+  "ptr": 9173,
+  "jp": "「どんなテレビが好きなの」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "OC_12_0129_c1",
+  "ptr": 9204,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0129",
+  "ptr": 9193,
+  "jp": "{cmd0}{cmd1}{cmd2}「あまりテレビは見ませんねえ」{cmd3}{cmd4} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|WAITXA|newLine"
+ },
+ {
+  "id": "OC_12_0130",
+  "ptr": 9236,
+  "jp": "受験生だから当然かな？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OC_12_0131_c2",
+  "ptr": 9269,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0131",
+  "ptr": 9255,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「元々あまり好きじゃないんです」{cmd4}「どうして」{cmd4}{cmd5}{cmd2}{cmd6}「テレビで言ってることってなぜか信用できなくて」{cmd7}「いい加減な番組も多いからねえ」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZO|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0132",
+  "ptr": 9377,
+  "jp": "たまには息抜きも必要だよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0133_c2",
+  "ptr": 9408,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0133",
+  "ptr": 9394,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「それなら平気。{cmd4}先生との授業がちょうどいい息抜きですから」{cmd5}「オレは真面目に教えてるつもりだよ」{cmd5}{cmd6}{cmd2}{cmd7}「授業の前の雑談が好きなんです」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|FG:|girlName:|XA:|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0134",
+  "ptr": 9520,
+  "jp": "恋愛ドラマなんて興味ないの",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0135_c2",
+  "ptr": 9556,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0135",
+  "ptr": 9541,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「ハイ。{cmd4}ああいうものって結局作りものですから」{cmd5}「案外さめているんだな」{cmd5}{cmd6}{cmd2}{cmd7}「でも実際に自分がああいう恋愛をしてみたいとは思うんですよ」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZJ|FG:|girlName:|XA:|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0136",
+  "ptr": 9667,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0137",
+  "ptr": 9667,
+  "jp": "「どんな本を読むの？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "OC_12_0138_c1",
+  "ptr": 9694,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0138",
+  "ptr": 9683,
+  "jp": "{cmd0}{cmd1}{cmd2}「ノンフィクションものが多いです」{cmd3}{cmd4} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|WAITXA|newLine"
+ },
+ {
+  "id": "OC_12_0139",
+  "ptr": 9733,
+  "jp": "フィクションは嫌いなの？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OC_12_0140_c2",
+  "ptr": 9770,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0140",
+  "ptr": 9755,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「嫌いってほどじゃないんですけど、{cmd4}{cmd5}結局作りものだなって感じがしちゃって・・・」{cmd6}「作りものでも面白ければいいんじゃない？」{cmd6}{cmd7}{cmd2}{cmd8}「そうですね。{cmd9}{cmd10}あたし、{cmd4}考え過ぎなのかもしれません」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZJ|FG:|girlName:|XA:|TCWAIT|FG:|hitAnyKey|FG:|XA:|KCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0141",
+  "ptr": 9920,
+  "jp": "海外の小説は読まないの？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OC_12_0142_c2",
+  "ptr": 9954,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0142",
+  "ptr": 9940,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「翻訳って作業があると信用できないんです」{cmd4}「そりゃあ文学作品だと、{cmd5}作者の意図が正確に訳されている保証はないけど、{cmd5}そこまで考えなくていいんじゃないの」{cmd6}{cmd7}{cmd2}{cmd8}「そうですね、{cmd5}{cmd9}あたし、{cmd5}考え過ぎなのかもしれません」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0143",
+  "ptr": 10120,
+  "jp": "オレも結構読むよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0144_c2",
+  "ptr": 10148,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0144",
+  "ptr": 10134,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「事実を知るのって面白いですよね」{cmd4}「ああ、{cmd5}そうだね」{cmd6}{cmd7}{cmd2}{cmd8}「それから統計集みたいのも飽きませんよねえ。{cmd9}{cmd10}よかった、{cmd5}先生が気の合う人で」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|KCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0145",
+  "ptr": 10268,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0146",
+  "ptr": 10268,
+  "jp": "「洋服はどこで買うの？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "OC_12_0147_c1",
+  "ptr": 10297,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0147",
+  "ptr": 10286,
+  "jp": "{cmd0}{cmd1}{cmd2}「最近は有里巳さん、{cmd3}{cmd4}いえ、{cmd3}{cmd5}母が選んでくれます」{cmd6}{cmd7} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|FG:|FG:|WAITXA|newLine"
+ },
+ {
+  "id": "OC_12_0148",
+  "ptr": 10364,
+  "jp": "有里巳さん、{cmd0}センスいいよね",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT"
+ },
+ {
+  "id": "OC_12_0149_c2",
+  "ptr": 10400,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0149",
+  "ptr": 10386,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「彼女はファッションに詳しいんですよ」{cmd4}「彼女・・・」{cmd4}{cmd5}{cmd2}{cmd6}「ああ、{cmd7}また言っちゃった。{cmd8}お母さん、{cmd7}ですよね」{cmd9}「まだ慣れてないの？」{cmd9}{cmd10}{cmd2}{cmd11}「うん。{cmd8}そうみたい・・・」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|TCWAIT|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0150",
+  "ptr": 10544,
+  "jp": "よく似合っているよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0151_c2",
+  "ptr": 10570,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0151",
+  "ptr": 10556,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「服がいいんですよ」{cmd4}「いくらデザインがかわいくても、{cmd5}着る人がかわいくなかったら引き立たないよ」{cmd6}{cmd7}{cmd2}{cmd8}「あたし、{cmd5}そういった褒め言葉に弱いんですよ」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0152",
+  "ptr": 10684,
+  "jp": "自分では買わないの？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OC_12_0153_c2",
+  "ptr": 10714,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0153",
+  "ptr": 10700,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「ええ、{cmd4}母はあたしの服を選ぶの好きみたい」{cmd5}「有里巳さんはちひろのこと好きなんだよ」{cmd5}{cmd6}{cmd2}{cmd7}「そうですか。{cmd8}{cmd9}あたしも有里巳さんのこと好きですよ」{cmd10}「お母さん、{cmd4}だろ？」{cmd10}{cmd11}{cmd2}{cmd12}「お母さん、{cmd4}{cmd13}ですね」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZN|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|KCWAIT|FG:|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0154",
+  "ptr": 10884,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0155",
+  "ptr": 10884,
+  "jp": "「ボーイフレンドはいるの？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "OC_12_0156_c2",
+  "ptr": 10932,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0156",
+  "ptr": 10907,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あたし、{cmd4}男の人としゃべるの苦手なんです」{cmd5}{cmd6} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZEN:|FG:|girlName:|XA:|TCWAIT|WAITXA|newLine"
+ },
+ {
+  "id": "OC_12_0157",
+  "ptr": 10971,
+  "jp": "意外だなあ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0158_c2",
+  "ptr": 10994,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0158",
+  "ptr": 10979,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「相手が男の人だと妙に構えちゃうんですよね」{cmd4}「普通に話せばいいじゃないか」{cmd4}{cmd5}{cmd2}{cmd6}「それができなくて。{cmd7}{cmd8}遥はだれにでも明るく話し掛けられるから、{cmd9}友だちも多いんです。{cmd7}{cmd10}あたし、{cmd9}遥のことが羨ましい」{cmd11}「比べることはないよ。{cmd7}遥は遥、{cmd9}ちひろはちひろなんだから。{cmd7}遥よりちひろのことを気に入っている人も多いと思うよ」{cmd11}{cmd12}{cmd2}{cmd13}「先生、{cmd9}ありがとうございます。{cmd7}{cmd14}慰めて頂きまして{cmd15}フフフ・・・」{cmd16}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZJ|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|KCWAIT|FG:|TCWAIT|FG:|hitAnyKey|FG:|XA:|FG:|FG:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0159",
+  "ptr": 11287,
+  "jp": "オレとしゃべってるじゃないか",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0160_c2",
+  "ptr": 11318,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0160",
+  "ptr": 11304,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あら、{cmd4}そうですね、{cmd4}先生も男の人ですものね。{cmd5}{cmd6}こんなに意識せずに話せたのは初めてです」{cmd7}「素直に喜べないなあ」{cmd7}{cmd8}{cmd2}{cmd9}「どうしてですか」{cmd10}「オレのことを男として見ていなかったってことだろ」{cmd10}{cmd11}{cmd2}{cmd12}「そうなりますか？」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZC|FG:|girlName:|XA:|TCWAIT|KCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0161",
+  "ptr": 11491,
+  "jp": "ちひろがカンペキすぎるから相手も構えちゃうんじゃない",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0162_c2",
+  "ptr": 11537,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0162",
+  "ptr": 11523,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あたし、{cmd4}カンペキなんかじゃありません」{cmd5}「相手からはそう見えるんだよ。{cmd6}成績優秀、{cmd4}スポーツ万能、{cmd4}おまけに美人でお金持ちのお嬢さんなんだから」{cmd7}{cmd8}{cmd2}{cmd9}「どうしたらいいんでしょうか」{cmd10}「オレがいろいろと社会勉強させてやるよ。{cmd6}遥と三人で遊びに行こうよ」{cmd10}{cmd11}{cmd2}{cmd12}「お願いします」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZR|FG:|girlName:|XA:|TCWAIT|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0163",
+  "ptr": 11749,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0164",
+  "ptr": 11749,
+  "jp": "「好きな人はいるの？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "OC_12_0165_c2",
+  "ptr": 11779,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0165",
+  "ptr": 11765,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そんなこと突然聞かれても答えられませんよ」{cmd4}「ゴメン、{cmd5}授業にしよう」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0166_c1",
+  "ptr": 11848,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0166",
+  "ptr": 11837,
+  "jp": "{cmd0}{cmd1}{cmd2}「そんな人いませんよ。{cmd3}{cmd4}先生は？」{cmd5}{cmd6} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|KCWAIT|FG:|WAITXA|newLine"
+ },
+ {
+  "id": "OC_12_0167",
+  "ptr": 11889,
+  "jp": "オレはちひろのことが好きだよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0168_c4",
+  "ptr": 11925,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0168",
+  "ptr": 11905,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「え！　いきなり何てこと言うんですか」{cmd6}「ほんとだってば」{cmd6}{cmd7}{cmd4}{cmd8}「・・・だって・・・そんなこと・・・」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|ZE|ZD|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0169",
+  "ptr": 12008,
+  "jp": "オレは遥のことが好きだよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0170_c4",
+  "ptr": 12044,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0170",
+  "ptr": 12024,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd2}{cmd3}{cmd4}{cmd5}「やっぱりそうなんですか、{cmd6}{cmd7}そうじゃないかと思っていたんですけど」{cmd8}「冗談だよ、{cmd6}冗談」{cmd8}{cmd9}{cmd4}{cmd10}「いいんです。{cmd11}別に気にしてませんよ」{cmd12}「ちひろ、{cmd6}本当に冗談だからな」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|ZJ|ZI|FG:|girlName:|XA:|TCWAIT|FG:|hitAnyKey|FG:|XA:|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0171",
+  "ptr": 12177,
+  "jp": "オレはちひろのお母さんのことが好きだ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0172_c5",
+  "ptr": 12221,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0172",
+  "ptr": 12198,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}「先生、{cmd7}有里巳さん目当てでウチに来てるんじゃないでしょうね」{cmd8}「冗談だよ、{cmd7}冗談」{cmd8}{cmd9}{cmd5}{cmd10}「冗談にも言っていいことと悪いことがあります」{cmd11}「はい、{cmd7}すみません」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|ZJ|ZI|ZJ|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0173_c3",
+  "ptr": 12376,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0173",
+  "ptr": 12348,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「いないわけじゃないけど、{cmd5}今は教えられません」{cmd6}「いつか教えてもらえるのかな？」{cmd6}{cmd7}{cmd3}{cmd8}「そうですね・・・大学に合格した時は教えてあげてもいいですよ」{cmd9}「じゃあ、{cmd5}授業にしようか」{cmd9}{cmd10}{cmd3}{cmd11}「ハイ、{cmd5}お願いします」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZKL:|ZD|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0174",
+  "ptr": 12538,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0175",
+  "ptr": 12538,
+  "jp": "「初恋はいつ？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "OC_12_0176_c2",
+  "ptr": 12565,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0176",
+  "ptr": 12551,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そんなこと突然聞かれても答えられません」{cmd4}「ゴメン、{cmd5}授業にしよう」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0177_c2",
+  "ptr": 12645,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0177",
+  "ptr": 12622,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「中学生のときです」{cmd4}{cmd5} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZKL:|FG:|girlName:|XA:|WAITXA|newLine"
+ },
+ {
+  "id": "OC_12_0178",
+  "ptr": 12672,
+  "jp": "それでどうだったの",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0179_c2",
+  "ptr": 12696,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0179",
+  "ptr": 12682,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「片想いで終わっちゃいました」{cmd4}「思いを伝えなかったの」{cmd4}{cmd5}{cmd2}{cmd6}「ハイ、{cmd7}手紙を書いてはみたんですが、{cmd7}結局ポストには入れられなくて。{cmd8}{cmd9}そのまま卒業しちゃいました」{cmd10}「勇気を出せばよかったのに」{cmd10}{cmd11}{cmd2}{cmd12}「いいんです。{cmd8}素敵な思い出になったんですから」{cmd13}「そうかなあ。{cmd8}失恋もいいもんだぞ」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZO|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|TCWAIT|KCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0180",
+  "ptr": 12919,
+  "jp": "どんな男だったの",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0181_c2",
+  "ptr": 12944,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0181",
+  "ptr": 12929,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「野球部のエースでだれからも好かれる人でした」{cmd4}「付き合っていたの？」{cmd4}{cmd5}{cmd2}{cmd6}「とんでもない。{cmd7}{cmd8}同じクラスだったのでたまに話はしましたけど{cmd9}・・・結局あたしの片想いでした」{cmd10}「告白しなかったんだ」{cmd10}{cmd11}{cmd2}{cmd12}「だって嫌われたら話もできなくなりそうな気がしたんです。{cmd7}{cmd13}それならこのままでいいかなって」{cmd14}「そうかなあ。{cmd7}失恋もいいもんだぞ」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZR|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|KCWAIT|FG:|FG:|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0182",
+  "ptr": 13204,
+  "jp": "オレも中学のときだったなあ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0183_c2",
+  "ptr": 13236,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0183",
+  "ptr": 13222,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「先生の初恋の人って遥なんでしょ」{cmd4}「・・・なんでオレがアイツのことを？」{cmd4}{cmd5}{cmd2}{cmd6}「違うんですか」{cmd7}「アイツとオレはイトコで幼なじみなだけだよ。{cmd8}だれが好き好んであんなジャジャ馬を。{cmd8}オレの初恋の相手は、{cmd9}ちひろみたいなかわいい女の子だったよ」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|KCWAIT|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0184",
+  "ptr": 13416,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0185",
+  "ptr": 13416,
+  "jp": "「どんなタイプの男が好き？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "OC_12_0186_c2",
+  "ptr": 13452,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0186",
+  "ptr": 13438,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そんなこと突然聞かれても答えられませんよ」{cmd4}「ゴメン、{cmd5}授業にしよう」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0187_c2",
+  "ptr": 13541,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0187",
+  "ptr": 13510,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あたしは明るい人が好きなんです。{cmd4}{cmd5}先生は？」{cmd6}{cmd7} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZKL:|FG:|girlName:|XA:|KCWAIT|FG:|WAITXA|newLine"
+ },
+ {
+  "id": "OC_12_0188",
+  "ptr": 13589,
+  "jp": "オレも明るい人が好きだなあ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0189_c2",
+  "ptr": 13623,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0189",
+  "ptr": 13608,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そうですよね、{cmd4}あたしなんかより明るい遥の方がいいですよねえ。{cmd5}{cmd6}いいんです。{cmd5}あたしも男だったらあたしよりも遥のほうを好きになると思いますから」{cmd7}「え？{cmd5}　オイオイ、{cmd4}なんでそこに遥が出てくるんだよ」{cmd7}{cmd8}{cmd2}{cmd9}「最近の遥って、{cmd4}先生の話ばかりなんですもん」{cmd10}「だからって、{cmd4}オレと遥がどうこうって話じゃないだろう？」{cmd10}{cmd11}{cmd2}{cmd12}「そうですね。{cmd5}{cmd13}ごめんなさい。{cmd5}{cmd14}さあ授業にしましょう、{cmd4}先生」{cmd15}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|TCWAIT|KCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|FG:|FG:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0190",
+  "ptr": 13899,
+  "jp": "オレは暗い人が好きだ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0191_c2",
+  "ptr": 13929,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0191",
+  "ptr": 13915,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「先生、{cmd4}あたしのことを暗いと思って、{cmd4}慰めてません？」{cmd5}「いやいや。{cmd6}暗い人って神秘的なところがあって、{cmd4}なんとなく惹かれるんだ。{cmd6}それにちひろはちっとも暗くないよ」{cmd7}{cmd8}{cmd2}{cmd9}「それってあたしのことは嫌いっていう意味ですか」{cmd10}「なんでそう悪い方に悪い方に考えるかなーいいかい、{cmd4}オレは暗い人もちひろも嫌いなんかじゃないよ」{cmd10}{cmd11}{cmd2}{cmd12}「・・・じゃあ、{cmd4}好きってことなの？」{cmd13}「え、{cmd4}なに？」{cmd13}{cmd14}{cmd2}{cmd15}「ううん、{cmd4}何でもありません。{cmd6}{cmd16}さあ、{cmd4}授業にしましょう、{cmd4}先生」{cmd17}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZS|FG:|girlName:|XA:|TCWAIT|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0192",
+  "ptr": 14242,
+  "jp": "結局気の合う人が一番さ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0193_c3",
+  "ptr": 14278,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0193",
+  "ptr": 14261,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「そうですね。{cmd5}{cmd6}でもあたしと気の合う人なんているのかしら」{cmd7}「いくらでもいるよ。{cmd5}オレだってちひろとは気が合うと思っているよ」{cmd7}{cmd8}{cmd3}{cmd9}「そうですか？{cmd5}　{cmd10}なんだかやる気が出てきました」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|ZC|FG:|girlName:|XA:|KCWAIT|FG:|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0194",
+  "ptr": 14424,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0195",
+  "ptr": 14424,
+  "jp": "「オレのことどう思う？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "OC_12_0196_c1",
+  "ptr": 14454,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0196",
+  "ptr": 14442,
+  "jp": "{cmd0}{cmd1}{cmd2}「あたしにとっては先生で、{cmd3}{cmd4}遥にとってはイトコだと思います」{cmd5}{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|newLine|WAITXA"
+ },
+ {
+  "id": "OC_12_0197",
+  "ptr": 14499,
+  "jp": "それだけ？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OC_12_0198_c2",
+  "ptr": 14522,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0198",
+  "ptr": 14507,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「ハイ、{cmd4}ほかには考えたことありません」{cmd5}「ちょっとがっかり」{cmd5}{cmd6}{cmd2}{cmd7}「あたし、{cmd4}何かまずいこと言いましたか」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0199",
+  "ptr": 14606,
+  "jp": "男としてどう思うかだよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0200_c3",
+  "ptr": 14638,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0200",
+  "ptr": 14620,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「異性としてですね、{cmd5}ん～それならあまり関心ありません」{cmd6}「はっきり言うなあ」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZC|ZI|FG:|girlName:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0201",
+  "ptr": 14696,
+  "jp": "オレはちひろのことを単なる教え子とは思ってないよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0202_c2",
+  "ptr": 14739,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0202",
+  "ptr": 14725,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「どういう意味ですか」{cmd4}「女の子としても興味があるってこと」{cmd4}{cmd5}{cmd2}{cmd6}「先生、{cmd7}だれにでもそんなこと言ってるんでしょ。{cmd8}授業にしてください」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZR|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|TCWAIT|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0203_c3",
+  "ptr": 14873,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0203",
+  "ptr": 14843,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「先生は今のあたしにとってはとっても大切な人です」{cmd5}「うれしいな」{cmd5}{cmd6}{cmd3}{cmd7}「家庭教師休まないでくださいね」{cmd8}「そんなにオレの授業うまいかな」{cmd8}{cmd9}{cmd3}{cmd10}「いいえ、{cmd11}先生の授業って受験勉強の息抜きにちょうどいいんです。{cmd12}{cmd13}これからもよろしくお願いします」{cmd14}「素直に喜んでいいのかなぁ・・・」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZKL:|ZE|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|TCWAIT|KCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0204",
+  "ptr": 15080,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0205",
+  "ptr": 15080,
+  "jp": "「どんな恋愛がしてみたいの？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "OC_12_0206_c1",
+  "ptr": 15111,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0206",
+  "ptr": 15100,
+  "jp": "{cmd0}{cmd1}{cmd2}「見つめ合うだけの恋なんていいですね」{cmd3}{cmd4} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|WAITXA|newLine"
+ },
+ {
+  "id": "OC_12_0207",
+  "ptr": 15146,
+  "jp": "中学生みたいだな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0208_c2",
+  "ptr": 15172,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0208",
+  "ptr": 15158,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そうかもしれませんね、{cmd4}{cmd5}あたし、{cmd4}男の人と付き合ったことないから・・・」{cmd6}「恋愛も社会勉強の一つだから、{cmd4}好きな人が現れたら打ち明けることだな」{cmd6}{cmd7}{cmd2}{cmd8}「その時はまず先生に相談しますね」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZH|FG:|girlName:|XA:|TCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0209",
+  "ptr": 15318,
+  "jp": "オレもそういうのにあこがれるよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0210_c2",
+  "ptr": 15350,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0210",
+  "ptr": 15336,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「先生も・・・ですか」{cmd4}「恋愛ってさあ、{cmd5}付き合うまでの方が楽しいんだよね。{cmd6}付き合い出すと相手の嫌なところも見えてくるから」{cmd7}{cmd8}{cmd2}{cmd9}「そんなものでしょうか・・・」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZS|FG:|girlName:|XA:|hitAnyKey|TCWAIT|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0211",
+  "ptr": 15472,
+  "jp": "物足りないなあ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0212_c3",
+  "ptr": 15500,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0212",
+  "ptr": 15482,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「どうせイヤらしいこと考えているんでしょ」{cmd5}「イヤらしいかどうかはわからないが、{cmd6}若い男女が肉体に興味を持つのは当然だよ」{cmd7}{cmd8}{cmd3}{cmd9}「あたしにだって興味はありますけど、{cmd6}{cmd10}今は考えられません」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|ZC|FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0213",
+  "ptr": 15650,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0214_c4",
+  "ptr": 15677,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0214",
+  "ptr": 15650,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「先生、{cmd6}来週から中間試験があるんです」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|信頼度＋:|保護者信頼度＋:|FG:|girlName:|XA:|TCWAIT|WAITXA"
+ },
+ {
+  "id": "OC_12_0215_c4",
+  "ptr": 15743,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0215",
+  "ptr": 15716,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「来週から、{cmd6}期末テストが始まるんです」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|信頼度＋:|保護者信頼度＋:|FG:|girlName:|XA:|TCWAIT|WAITXA"
+ },
+ {
+  "id": "OC_12_0216",
+  "ptr": 15785,
+  "jp": "ちひろの実力なら軽い軽い",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0217_c2",
+  "ptr": 15814,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0217",
+  "ptr": 15800,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あたしの実力ですか・・・？」{cmd4}「真面目に勉強してるんだ、{cmd5}大丈夫だよ」{cmd6}{cmd7}{cmd2}{cmd8}「先生は楽天的ですね」{cmd9}「ちひろが心配しすぎなんだ。{cmd10}さあ、{cmd5}始めるよ」{cmd11}{cmd12}{cmd2}{cmd13}「はい」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZJ|FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0218",
+  "ptr": 15954,
+  "jp": "本試験の練習だと思えば軽いもんだ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0219_c2",
+  "ptr": 15992,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0219",
+  "ptr": 15978,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「はい、{cmd4}頑張ります」{cmd5}「これが終われば一休みだな」{cmd5}{cmd6}{cmd2}{cmd7}「そうは行きません、{cmd4}{cmd8}模擬試験があるんです」{cmd9}「そうか。{cmd10}それじゃ、{cmd4}気を抜かずに頑張ろう」{cmd11}{cmd12}{cmd2}{cmd13}「はい、{cmd4}先生」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZC|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|FG:|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0220",
+  "ptr": 16146,
+  "jp": "予想ではどう？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OC_12_0221_c2",
+  "ptr": 16172,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0221",
+  "ptr": 16158,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「先生のヤマが当たるかどうかってところでしょうか・・・」{cmd4}「うう、{cmd5}プレッシャーが・・・」{cmd6}{cmd7}{cmd2}{cmd8}「フフ、{cmd5}冗談ですよ。{cmd9}ヤマなんか当たらなくたっていいです」{cmd10}「それじゃ、{cmd5}始めてもいいかな」{cmd10}{cmd11}{cmd2}{cmd12}「はい」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZB|FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0222",
+  "ptr": 16333,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0223",
+  "ptr": 16333,
+  "jp": "{cmd0}{cmd1}{cmd2}「中間テストの方はどう？」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|信頼度＋:|保護者信頼度＋:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0224",
+  "ptr": 16373,
+  "jp": "{cmd0}{cmd1}{cmd2}「今は期末テスト中だったよね。{cmd3}調子はどう？」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|信頼度＋:|保護者信頼度＋:|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0225_c1",
+  "ptr": 16438,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0225",
+  "ptr": 16427,
+  "jp": "{cmd0}{cmd1}{cmd2}「けっこういい感じだと思います」{cmd3}「でも油断は禁物だよ」{cmd3}{cmd4}{cmd1}{cmd5}「はい、{cmd6}先生」{cmd7}「それじゃ、{cmd6}授業を始めよう」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey|FG:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0226_c1",
+  "ptr": 16538,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0226",
+  "ptr": 16527,
+  "jp": "{cmd0}{cmd1}{cmd2}「まあまあじゃないかしら」{cmd3}「それはよかった」{cmd3}{cmd4}{cmd1}{cmd5}「自信はありませんけど」{cmd6}「大丈夫だよ、{cmd7}きっと。{cmd8}そろそろ授業を始めようか」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|TCWAIT|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0227_c1",
+  "ptr": 16651,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0227",
+  "ptr": 16640,
+  "jp": "{cmd0}{cmd1}{cmd2}「まだわかりませんね」{cmd3}「期待してるよ」{cmd3}{cmd4}{cmd1}{cmd5}「はい、{cmd6}先生」{cmd7}「それじゃ、{cmd6}授業にしよう」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey|FG:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0228",
+  "ptr": 16727,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0229",
+  "ptr": 16727,
+  "jp": "{cmd0}{cmd1}{cmd2}「テストの結果はどうだった？」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|信頼度＋:|保護者信頼度＋:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0230_c1",
+  "ptr": 16779,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0230",
+  "ptr": 16768,
+  "jp": "{cmd0}{cmd1}{cmd2}「先生の予想した範囲、{cmd3}そのまま出題されました」{cmd4}「そりゃよかった」{cmd4}{cmd5}{cmd1}{cmd6}「さすがですね。{cmd7}すごいです」{cmd8}「いやあ・・・。{cmd7}それより授業にしないか？」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0231_c1",
+  "ptr": 16899,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0231",
+  "ptr": 16888,
+  "jp": "{cmd0}{cmd1}{cmd2}「先生のヤマカン、{cmd3}けっこう当たってました」{cmd4}「そう？」{cmd4}{cmd5}{cmd1}{cmd6}「おかげで、{cmd3}今回の試験はだいぶ楽でした」{cmd7}「安心したよ。{cmd8}それじゃ勉強にしよう」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0232_c1",
+  "ptr": 17023,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0232",
+  "ptr": 17012,
+  "jp": "{cmd0}{cmd1}{cmd2}「ちょっとキツかったですね・・・」{cmd3}「俺が言ってた所は試験に出た？」{cmd3}{cmd4}{cmd1}{cmd5}「ええ、{cmd6}まあ・・・」{cmd7}「・・・そうか。{cmd8}じゃ、{cmd6}授業を始めよう」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey|FG:|XA:|TCWAIT|hitAnyKey|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0233_c1",
+  "ptr": 17144,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0233",
+  "ptr": 17132,
+  "jp": "{cmd0}{cmd1}{cmd2}「結構よかったですよ。{cmd3}・・・前回を軽く上回ってましたね」{cmd4}「そうか、{cmd5}一安心だな」{cmd6}{cmd7}{cmd1}{cmd8}「そうですね・・・{cmd9}でもまたすぐに模擬試験がありますから・・・」{cmd10}「そうだな・・・じゃ、{cmd5}そろそろ始めようか」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|KCWAIT|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0234_c1",
+  "ptr": 17308,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0234",
+  "ptr": 17297,
+  "jp": "{cmd0}{cmd1}{cmd2}「先生の予想通りの問題が出ました」{cmd3}「よかった・・・」{cmd3}{cmd4}{cmd1}{cmd5}「でも、{cmd6}これって実力が着いたわけじゃないんですよね」{cmd7}「充分ついているよ。{cmd8}俺が保証する」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey|FG:|XA:|TCWAIT|hitAnyKey|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0235_c1",
+  "ptr": 17437,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0235",
+  "ptr": 17426,
+  "jp": "{cmd0}{cmd1}{cmd2}「まあまあかしら。{cmd3}{cmd4}・・・先生に予想していただいたところも半分位出てましたね」{cmd5}「まぁ、{cmd6}半分でも稼げればいい方だろう？」{cmd7}{cmd8}{cmd1}{cmd9}「うーん・・・でもそのうちの半分ぐらいしか勉強してなかったんで・・・」{cmd10}「・・・４分の１じゃあまり意味なかったな」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|KCWAIT|FG:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0236_c1",
+  "ptr": 17626,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0236",
+  "ptr": 17615,
+  "jp": "{cmd0}{cmd1}{cmd2}「ヤマをはっていただいたんですけど・・・全然出ませんでした・・・」{cmd3}「そうか・・・じゃぁあんまりよくなかったのか・・・」{cmd3}{cmd4}{cmd1}{cmd5}「でも、{cmd6}話半分にしておきましたからあたしのはったヤマで結構得点は取れました」{cmd7}「・・・まぁ、{cmd6}よかったのかな。{cmd8}ちひろにとっては・・・」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey|FG:|XA:|TCWAIT|hitAnyKey|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0237_c1",
+  "ptr": 17809,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0237",
+  "ptr": 17798,
+  "jp": "{cmd0}{cmd1}{cmd2}「うーん、{cmd3}まぁまぁでしたね」{cmd4}「そうか・・・まぁ、{cmd3}悪くないならいいんだけど・・・」{cmd4}{cmd5}{cmd1}{cmd6}「でも勉強を見ていただいてる結果があんまり出てないですね・・・」{cmd7}「まあ、{cmd3}次があるから・・・。{cmd8}そろそろ始めようか」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0238_c1",
+  "ptr": 17963,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0238",
+  "ptr": 17952,
+  "jp": "{cmd0}{cmd1}{cmd2}「すごかったですよ・・・先生の予想、{cmd3}ほとんど出てました」{cmd4}「そうか・・・じゃぁ、{cmd3}ばっちりだな」{cmd4}{cmd5}{cmd1}{cmd6}「・・・それが、{cmd3}あんまり期待してなかったんで、{cmd3}全然手を付けなかったんですよ、{cmd3}先生に予想していただいたところ・・・{cmd7}おかげであんまりよくなかったですね・・・今回は」{cmd8}「・・・もっと信頼されるように頑張らないといけないかな・・・じゃ、{cmd3}勉強に入ろうか」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0239_c1",
+  "ptr": 18207,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0239",
+  "ptr": 18195,
+  "jp": "{cmd0}{cmd1}{cmd2}「まぁまぁでしたね」{cmd3}「そうか・・・俺がはったヤマはどうだった？」{cmd3}{cmd4}{cmd1}{cmd5}「出てたみたいですけど・・・手を付けてなかったんですよ・・・他の勉強が忙しくて・・・{cmd6}すみません、{cmd7}せっかく予想していただいたのに・・・」{cmd8}「・・・いや、{cmd7}しかたないかな・・・じゃ、{cmd7}早速始めるか」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey|FG:|XA:|FG:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0240_c1",
+  "ptr": 18403,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0240",
+  "ptr": 18392,
+  "jp": "{cmd0}{cmd1}{cmd2}「予想していたところがばっちり出て、{cmd3}今回はよかったですね」{cmd4}「そうかぁ・・・それって、{cmd3}俺がヤマはった所？」{cmd4}{cmd5}{cmd1}{cmd6}「いえ。{cmd7}あたしが予想したところです。{cmd7}{cmd8}・・・先生の予想したところは全然出てなかったですね」{cmd9}「・・・・・・。{cmd7}{cmd10}・・・そろそろ授業に入ってもいいかな」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|KCWAIT|FG:|hitAnyKey|newLine|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0241_c1",
+  "ptr": 18604,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0241",
+  "ptr": 18592,
+  "jp": "{cmd0}{cmd1}{cmd2}「そこそこでした。{cmd3}・・・{cmd4}自分でヤマをはってみたんですけど、{cmd5}あんまり出ませんでしたね・・・」{cmd6}「・・・まぁ、{cmd5}ヤマ感は気休め程度にしとかないとね」{cmd6}{cmd7}{cmd1}{cmd8}「そうですね」{cmd9}「それじゃ、{cmd5}そろそろ始めようか」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|KCWAIT|FG:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0242",
+  "ptr": 18756,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0243_c2",
+  "ptr": 18768,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0243",
+  "ptr": 18756,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「とうとうここまで来たんですね・・・{cmd4}{cmd5}今週末はいよいよセンター試験か・・・」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|FG:|girlName:|XA:|newLine|FG:|WAITXA"
+ },
+ {
+  "id": "OC_12_0244",
+  "ptr": 18838,
+  "jp": "なるようにしかならないもんだよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0245_c2",
+  "ptr": 18869,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0245",
+  "ptr": 18854,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そうでしょうね。{cmd4}あたしも覚悟してます」{cmd5}「いまから堅くなってちゃ、{cmd6}本番までもたないぞ。{cmd4}{cmd7}予行演習とでも思えばいいんじゃない？」{cmd8}{cmd9}{cmd2}{cmd10}「本番の・・・予行演習ですか？」{cmd11}「そう。{cmd4}気楽にね」{cmd11}{cmd12}{cmd2}{cmd13}「・・・自信ありませんね・・・」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|KCWAIT|hitAnyKey|TCWAIT|newLine|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0246",
+  "ptr": 19048,
+  "jp": "今のちひろなら出せる力を出せば大丈夫さ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0247_c2",
+  "ptr": 19087,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0247",
+  "ptr": 19073,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あたし、{cmd4}本番に弱いんですよね・・・」{cmd5}「大丈夫だって。{cmd6}今までの成績を見ていればね」{cmd7}{cmd8}{cmd2}{cmd9}「はい・・・」{cmd10}「センター試験が終わればあと一息なんだから」{cmd10}{cmd11}{cmd2}{cmd12}「そうですね、{cmd4}頑張ります」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|FG:|girlName:|XA:|TCWAIT|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0248",
+  "ptr": 19244,
+  "jp": "神頼みしといた方がいいかもしれないなぁ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0249_c2",
+  "ptr": 19281,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0249",
+  "ptr": 19267,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「フフ、{cmd4}ずいぶん頼りない意見ですね」{cmd5}「違うよ、{cmd4}そうじゃなくて、{cmd4}俺はもう何もしてやれないからせめて神様にでもお願いしとこうかなって・・・」{cmd5}{cmd6}{cmd2}{cmd7}「ああ、{cmd4}そうか・・・あたしも実力が発揮できるように頑張ります」{cmd8}「じゃあ今日は俺ができる最後の心遣いとしてみっちり勉強してあげるよ」{cmd8}{cmd9}{cmd2}{cmd10}「ありがとうございます、{cmd4}先生」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZP|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0250",
+  "ptr": 19507,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0251",
+  "ptr": 19507,
+  "jp": "{cmd0}「ところで、{cmd1}センター試験の結果はどうだった？」{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0252_c1",
+  "ptr": 19555,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0252",
+  "ptr": 19544,
+  "jp": "{cmd0}{cmd1}{cmd2}「とりあえずは無事、{cmd3}終わりました・・・{cmd4}取りたかった得点にも十分届いてましたし・・・」{cmd5}「そうか、{cmd3}よかったな」{cmd5}{cmd6}{cmd1}{cmd7}「ええ、{cmd3}先生のおかげです」{cmd8}「いや、{cmd3}ちひろが頑張ったからだよ。{cmd9}次はいよいよ本試験だね」{cmd10}{cmd11}{cmd1}{cmd12}「ええ。{cmd9}{cmd13}それじゃ先生、{cmd3}今日もよろしくお願いします」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0253_c1",
+  "ptr": 19780,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0253",
+  "ptr": 19768,
+  "jp": "{cmd0}{cmd1}{cmd2}「まあまあでしたね。{cmd3}{cmd4}でも、{cmd5}凡ミスばっかりしてしまって・・・」{cmd6}「そうかぁ」{cmd6}{cmd7}{cmd1}{cmd8}「本試験ではもっと頑張らないと、{cmd5}あぶないかもしれませんね」{cmd9}「ちひろなら大丈夫だ。{cmd3}もっと自分を信じなきゃ」{cmd9}{cmd10}{cmd1}{cmd11}「・・・ええ、{cmd5}そうですね。{cmd3}{cmd12}それじゃ、{cmd5}そろそろ始めましょうか」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|KCWAIT|FG:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0254_c1",
+  "ptr": 20001,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0254",
+  "ptr": 19990,
+  "jp": "{cmd0}{cmd1}{cmd2}「あがってしまって、{cmd3}思ったように答えられませんでした・・・」{cmd4}「あきらめるのはまだ早いよ。{cmd5}本試験で巻き返せばいいじゃないか」{cmd6}{cmd7}{cmd1}{cmd8}「本試験で、{cmd3}ですか・・・」{cmd9}「下向きに考えないで上向きに考えていかないと。{cmd5}なーに、{cmd3}ちひろの実力を出しきれば大丈夫だよ」{cmd9}{cmd10}{cmd1}{cmd11}「そうですね・・・。{cmd5}{cmd12}ええ、{cmd3}頑張ります・・・」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0255",
+  "ptr": 20234,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0256_c2",
+  "ptr": 20246,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0256",
+  "ptr": 20234,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「今日で最後でしたね。{cmd4}先生、{cmd5}今までご苦労様でした」{cmd6}{cmd7} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|FG:|girlName:|XA:|KCWAIT|TCWAIT|WAITXA|newLine"
+ },
+ {
+  "id": "OC_12_0257",
+  "ptr": 20296,
+  "jp": "どういたしまして",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0258_c2",
+  "ptr": 20320,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0258",
+  "ptr": 20305,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「ここまで来られたのも先生のおかげです」{cmd4}「お礼なら、{cmd5}大学に合格したときに聞きたいな」{cmd6}{cmd7}{cmd2}{cmd8}「そうでしたね。{cmd9}{cmd10}はい、{cmd5}先生のためにも頑張ります」{cmd11}「うん。{cmd9}それじゃ、{cmd5}始めるか」{cmd11}{cmd12}{cmd2}{cmd13}「はい、{cmd5}お願いします」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZC|FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|KCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0259",
+  "ptr": 20488,
+  "jp": "後は自力で頑張れよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0260_c2",
+  "ptr": 20517,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0260",
+  "ptr": 20503,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「はい。{cmd4}{cmd5}先生も、{cmd6}バイトが忙しくて進級できなかった、{cmd6}なんてことがないようにしてくださいね」{cmd7}「まあ、{cmd6}こっちは受験ほど大変じゃあないからな」{cmd7}{cmd8}{cmd2}{cmd9}「試験の結果が出たら、{cmd6}真っ先にお知らせしますから」{cmd10}「うん、{cmd6}いい結果を祈ってる」{cmd10}{cmd11}{cmd2}{cmd12}「ありがとうございます。{cmd4}{cmd13}それじゃ、{cmd6}始めましょうか」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|KCWAIT|FG:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0261",
+  "ptr": 20748,
+  "jp": "なーに、{cmd0}あと少しだから付き合うよ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT"
+ },
+ {
+  "id": "OC_12_0262_c2",
+  "ptr": 20784,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0262",
+  "ptr": 20770,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「えっ？{cmd4}　家庭教師をですか？」{cmd5}「あと２週間なんだし、{cmd6}俺も気になるし・・・」{cmd7}{cmd8}{cmd2}{cmd9}「でも・・・、{cmd6}お忙しいんじゃありません？」{cmd10}「乗りかかった船だ。{cmd4}最後まで一緒に行こう！」{cmd10}{cmd11}{cmd2}{cmd12}「そうですか・・・？{cmd4}{cmd13}{cmd14}・・・ホントは心細かったんです。{cmd4}{cmd15}・・・ありがとうございます、{cmd6}先生{cmd16}」{cmd17}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|FG:|girlName:|XA:|KCWAIT|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|newLine|FG:|FG:|FG:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0263",
+  "ptr": 21014,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0264_c1",
+  "ptr": 21025,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0264",
+  "ptr": 21014,
+  "jp": "{cmd0}{cmd1}{cmd2}「あの・・・今日学校で、{cmd3}最近模擬試験の成績がいいからもっと上の大学を狙ってみないかって言われたんですど{cmd4}・・・先生は、{cmd3}どうしたらいいと思います？」{cmd5}{cmd6} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|FG:|WAITXA|newLine"
+ },
+ {
+  "id": "OC_12_0265",
+  "ptr": 21140,
+  "jp": "狙った方がいいよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0266_c3",
+  "ptr": 21172,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0266",
+  "ptr": 21151,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「あたしにできるでしょうか？」{cmd5}「大丈夫、{cmd6}今のちひろなら十分狙える範囲だよ」{cmd7}{cmd8}{cmd3}{cmd9}「そうですか・・・{cmd10}わかりました、{cmd6}先生を信じて、{cmd6}狙ってみることにします」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|信頼度＋:|FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0267",
+  "ptr": 21297,
+  "jp": "やめといた方がいいと思うぞ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0268_c4",
+  "ptr": 21345,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0268",
+  "ptr": 21313,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「そうですか・・・」{cmd6}「今の大学でも十分なんだから無理して上を狙うことはないよ」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZR|信頼度＋:|保護者信頼度＋:|FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0269_c1",
+  "ptr": 21419,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0269",
+  "ptr": 21407,
+  "jp": "{cmd0}{cmd1}{cmd2}「そうですね。{cmd3}{cmd4}確実な線を狙った方がいいですよね」{cmd5}「まず、{cmd6}今狙ってる大学に合格することに専念しようよ」{cmd7}{cmd8}{cmd1}{cmd9}「はい、{cmd6}先生」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|KCWAIT|FG:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0270_c1",
+  "ptr": 21544,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0270",
+  "ptr": 21533,
+  "jp": "{cmd0}{cmd1}{cmd2}「うーん・・・、{cmd3}でもせっかくのチャンスだし・・・」{cmd4}「まあ、{cmd3}どこに行くにせよ俺は教えられることを教えるだけだよ」{cmd4}{cmd5}{cmd1}{cmd6}「そうですか・・・{cmd7}決めました。{cmd8}{cmd9}あたし、{cmd3}志望校変えてみます。{cmd8}{cmd10}・・・大変になるかもしれませんけど、{cmd3}よろしくお願いしますね」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|FG:|KCWAIT|FG:|FG:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0271",
+  "ptr": 21741,
+  "jp": "ちひろ自身が決めることだよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0272_c2",
+  "ptr": 21770,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0272",
+  "ptr": 21756,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「迷ってるんです。{cmd4}{cmd5}せっかくのチャンスを生かしたい気もしますし・・・」{cmd6}「落ちるなんて考えないで、{cmd7}ベストを尽くすことだ。{cmd4}{cmd5}俺も応援するから」{cmd8}{cmd9}{cmd2}{cmd10}「そうですね。{cmd4}先生がいれば大丈夫なような気がします。{cmd4}{cmd5}{cmd11}・・・うん、{cmd7}志望校、{cmd7}変えてみます。{cmd4}{cmd5}頑張りますから、{cmd7}先生もよろしくお願いしますね」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZC|FG:|girlName:|XA:|KCWAIT|newLine|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0273",
+  "ptr": 21985,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0274",
+  "ptr": 21985,
+  "jp": "{cmd0}{cmd1}{cmd2}「やあ、{cmd3}お待たせ」{cmd4}{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "車の説明|BG:|clearAll|TCWAIT|hitAnyKey|BOKE"
+ },
+ {
+  "id": "OC_12_0275_c1",
+  "ptr": 22031,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0275",
+  "ptr": 22020,
+  "jp": "{cmd0}{cmd1}{cmd2}「えっ、{cmd3}車ってバイクのことだったんですか・・・  {cmd4}{cmd5}ちょっと怖いな・・・」{cmd6}{cmd7}{cmd8}{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|newLine|FG:|hitAnyKey|信頼度＋:|ラブラブ度＋:|保護者信頼度＋:"
+ },
+ {
+  "id": "OC_12_0276_c1",
+  "ptr": 22127,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0276",
+  "ptr": 22116,
+  "jp": "{cmd0}{cmd1}{cmd2}「えっ、{cmd3}バイクだったんですか。{cmd4}もう少し厚着をした方がよかったかしら・・・{cmd5}ちょっと寒いなぁ・・・」{cmd6}{cmd7}{cmd8}{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|KCWAIT|FG:|hitAnyKey|信頼度＋:|友好度＋:|保護者信頼度＋:"
+ },
+ {
+  "id": "OC_12_0277_c1",
+  "ptr": 22240,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0277",
+  "ptr": 22229,
+  "jp": "{cmd0}{cmd1}{cmd2}「背の高い車ですね。{cmd3}乗るのが大変そう・・・」{cmd4}{cmd5}{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|KCWAIT|hitAnyKey|友好度＋:|保護者信頼度＋:"
+ },
+ {
+  "id": "OC_12_0278_c1",
+  "ptr": 22307,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0278",
+  "ptr": 22296,
+  "jp": "{cmd0}{cmd1}{cmd2}「わあ、{cmd3}カッコイイ車ですね。{cmd4}ステキ・・・」{cmd5}{cmd6}{cmd7}{cmd8}{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|KCWAIT|hitAnyKey|信頼度＋:|友好度＋:|ラブラブ度＋:|保護者信頼度＋:"
+ },
+ {
+  "id": "OC_12_0279_c1",
+  "ptr": 22392,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0279",
+  "ptr": 22381,
+  "jp": "{cmd0}{cmd1}{cmd2}「アハ、{cmd3}可愛い車ですね。{cmd4}あたし、{cmd3}こういう車って大好きです」{cmd5}{cmd6}{cmd7}{cmd8}{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|KCWAIT|hitAnyKey|信頼度＋:|友好度＋:|ラブラブ度＋:|保護者信頼度＋:"
+ },
+ {
+  "id": "OC_12_0280_c1",
+  "ptr": 22479,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0280",
+  "ptr": 22468,
+  "jp": "{cmd0}{cmd1}{cmd2}「これ、{cmd3}レンタルですか？{cmd4}　いえ、{cmd3}あたしは気にしませんけど・・・」{cmd5}{cmd6}{cmd7}{cmd8}{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|KCWAIT|hitAnyKey|信頼度＋:|友好度＋:|ラブラブ度＋:|保護者信頼度＋:"
+ },
+ {
+  "id": "OC_12_0281_c1",
+  "ptr": 22567,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0281",
+  "ptr": 22556,
+  "jp": "{cmd0}{cmd1}{cmd2}「キレイに乗ってるんですね。{cmd3}じゃあ、{cmd4}行きましょうか」{cmd5}{cmd6}{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|KCWAIT|TCWAIT|hitAnyKey|友好度＋:|保護者信頼度＋:"
+ },
+ {
+  "id": "OC_12_0282_c1",
+  "ptr": 22637,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0282",
+  "ptr": 22626,
+  "jp": "{cmd0}{cmd1}{cmd2}「先生には似合わな・・・  {cmd3}あっ、{cmd4}ごめんなさい」{cmd5}{cmd6}{cmd7}{cmd8}{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|FG:|TCWAIT|hitAnyKey|信頼度＋:|友好度＋:|ラブラブ度＋:|保護者信頼度＋:"
+ },
+ {
+  "id": "OC_12_0283",
+  "ptr": 22709,
+  "jp": "「さ、{cmd0}行こうか」{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0284_c1",
+  "ptr": 22734,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0284",
+  "ptr": 22723,
+  "jp": "{cmd0}{cmd1}{cmd2}「はい、{cmd3}お願いします」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0285_c1",
+  "ptr": 22769,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0285",
+  "ptr": 22758,
+  "jp": "{cmd0}{cmd1}{cmd2}「ええ」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0286_c5",
+  "ptr": 22804,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0286",
+  "ptr": 22783,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}「運転ご苦労様でした。{cmd7}疲れませんでした？」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "車で移動|デート場入り口ＢＧ|clearAll|BOKE|FG:|girlName:|XA:|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0287",
+  "ptr": 22847,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0288_c6",
+  "ptr": 22867,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0288",
+  "ptr": 22847,
+  "jp": "{cmd0}{cmd1}「待ち合わせは・・・えーと、{cmd2}確かここだったよな」{cmd3}{cmd4}{cmd5}{cmd6}{cmd7}「ごめんなさい、{cmd2}準備するのに手間取ってしまって・・・{cmd8}待ちました？」{cmd9}「いや、{cmd2}俺も今来たところだよ」{cmd9}{cmd10}{cmd6}{cmd11}「そうなんですか？{cmd12}　{cmd13}ああ、{cmd2}よかった・・・」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "デート場入り口ＢＧ|clearAll|TCWAIT|hitAnyKey|BOKE|FG:|girlName:|XA:|newLine|hitAnyKey|FG:|XA:|KCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0289_c7",
+  "ptr": 23044,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0289",
+  "ptr": 23024,
+  "jp": "{cmd0}{cmd1}「おっ、{cmd2}いたいた」{cmd3}{cmd4}{cmd5}{cmd1}{cmd6}{cmd7}{cmd8}「あっ先生・・・{cmd9}今日はありがとうございます」{cmd10}「ごめん、{cmd2}待った？」{cmd10}{cmd11}{cmd7}{cmd12}「いいえ、{cmd2}たった今、{cmd2}着いたところです。{cmd13}{cmd14}{cmd15}行きましょうか？」{cmd16}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BG:|clearAll|TCWAIT|hitAnyKey|デート場入り口ＢＧ|BOKE|FG:|girlName:|XA:|FG:|hitAnyKey|FG:|XA:|KCWAIT|newLine|FG:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0290",
+  "ptr": 23181,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0291",
+  "ptr": 23181,
+  "jp": "「あ・・・いけね・・・金が足りないや」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "OC_12_0292_c2",
+  "ptr": 23219,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0292",
+  "ptr": 23205,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「いいですよ。{cmd4}始めからワリカンにするつもりでしたから」{cmd5}「申しわけない」{cmd5}{cmd6}{cmd2}{cmd7}「いいえ、{cmd8}先生に負担をかけたくないですから・・・」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZG|FG:|girlName:|XA:|KCWAIT|hitAnyKey|FG:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0293_c2",
+  "ptr": 23334,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0293",
+  "ptr": 23320,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「お財布を忘れてきたんですか？{cmd4}　{cmd5}フフフ・・・{cmd6}それじゃ、{cmd7}今日はあたしが出しておきます」{cmd8}「申しわけない」{cmd8}{cmd9}{cmd2}{cmd10}「次のときはおごってくださいね？」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZH|FG:|girlName:|XA:|KCWAIT|FG:|FG:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0294_c1",
+  "ptr": 23476,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0294",
+  "ptr": 23465,
+  "jp": "{cmd0}{cmd1}{cmd2}「えっ、{cmd3}お財布忘れたんですか？{cmd4}　困ったわ。{cmd4}{cmd5}あたしもあんまり持ち合わせがないんです」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|KCWAIT|newLine|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0295_c2",
+  "ptr": 23553,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0295",
+  "ptr": 23539,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そうなんですか・・・残念ですけど、{cmd4}次の機会にしましょう・・・」{cmd5}「申しわけない」{cmd5}{cmd6}{cmd2}{cmd7}「次は忘れないでくださいね」{cmd8}{cmd9}「トホホ・・・しっかり働かないとなぁ・・・」{cmd10}{cmd11}「しかたない、{cmd4}街でも行くか・・・」{cmd12}{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|hitAnyKey|BG:|hitAnyKey|このあとぶらつく"
+ },
+ {
+  "id": "OC_12_0296_c2",
+  "ptr": 23719,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0296",
+  "ptr": 23705,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そうだわ、{cmd4}{cmd5}公園に行きませんか？{cmd6}{cmd7}そこで、{cmd4}缶ジュースで乾杯しましょう？」{cmd8}「そうだなぁ・・・そうしようか」{cmd8}{cmd9}{cmd2}{cmd10}「お金なんかなくたって、{cmd4}デートはできますよ」{cmd11}{cmd12}{cmd13}{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZN|FG:|girlName:|XA:|TCWAIT|FG:|KCWAIT|newLine|hitAnyKey|FG:|XA:|hitAnyKey|近所の公園|HOUR16|このあとぶらつく"
+ },
+ {
+  "id": "OC_12_0297",
+  "ptr": 23864,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0298",
+  "ptr": 23864,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "デート時間経過|BG:|clearAll|BOKE"
+ },
+ {
+  "id": "OC_12_0299_c1",
+  "ptr": 23899,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0299",
+  "ptr": 23888,
+  "jp": "{cmd0}{cmd1}{cmd2}「ここ、{cmd3}来るの久しぶりなんですよ。{cmd4}昔はよく来たんですけど・・・」{cmd5}{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|KCWAIT|hitAnyKey|近所の公園で１６時まで"
+ },
+ {
+  "id": "OC_12_0300_c1",
+  "ptr": 23964,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0300",
+  "ptr": 23953,
+  "jp": "{cmd0}{cmd1}{cmd2}「最近、{cmd3}よくここに来るんですよ」{cmd4}{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|hitAnyKey|近所の公園で１６時まで"
+ },
+ {
+  "id": "OC_12_0301_c1",
+  "ptr": 24010,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0301",
+  "ptr": 23999,
+  "jp": "{cmd0}{cmd1}{cmd2}「この間も、{cmd3}ここで遥とおしゃべりしていたんですよ」{cmd4}{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|hitAnyKey|近所の公園で１６時まで"
+ },
+ {
+  "id": "OC_12_0302_c3",
+  "ptr": 24067,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0302",
+  "ptr": 24052,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「本当に久しぶりだわ、{cmd5}公園に来るなんて・・・」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BOKE|clearAll|FG:|girlName:|XA:|TCWAIT|WAITXA"
+ },
+ {
+  "id": "OC_12_0303",
+  "ptr": 24110,
+  "jp": "そうだろうな・・・",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0304_c2",
+  "ptr": 24134,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0304",
+  "ptr": 24120,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「タマにはいいもんですね、{cmd4}こうしてのんびりするのも」{cmd5}「勉強ばっかりじゃ気が滅入るもんな」{cmd5}{cmd6}{cmd2}{cmd7}「そうですね。{cmd8}今日はここに来てよかった・・・」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZO|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0305",
+  "ptr": 24245,
+  "jp": "公園は嫌い？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OC_12_0306_c2",
+  "ptr": 24271,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0306",
+  "ptr": 24257,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「いいえ、{cmd4}むしろ大好きです。{cmd5}{cmd6}ただ、{cmd4}機会がなくて・・・」{cmd7}「それじゃ、{cmd4}今度はもっと大きな自然公園に行こうか？」{cmd7}{cmd8}{cmd2}{cmd9}「あっ、{cmd4}はい！　{cmd10}ぜひお願いします」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZO|FG:|girlName:|XA:|TCWAIT|KCWAIT|FG:|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0307",
+  "ptr": 24413,
+  "jp": "そういう予定じゃなかったのに・・・  ごめん",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0308_c2",
+  "ptr": 24452,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0308",
+  "ptr": 24438,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あっ、{cmd4}{cmd5}そんなつもりで言ったんじゃないんです。{cmd6}{cmd7}ごめんなさい」{cmd8}「いや、{cmd4}俺の不注意から始まったんだし・・・」{cmd8}{cmd9}{cmd2}{cmd10}「あたし、{cmd4}先生とならドコでもいいんですよ。{cmd6}{cmd7}充分、{cmd4}楽しいです」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|FG:|girlName:|XA:|TCWAIT|FG:|KCWAIT|newLine|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0309_c5",
+  "ptr": 24613,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0309",
+  "ptr": 24592,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}「今日はありがとうございました」{cmd7}「今度ちゃんとした所に誘うから」{cmd7}{cmd8}{cmd5}{cmd9}「はい、{cmd10}楽しみに待ってます」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "デート時間経過|デート場出口ＢＧ|clearAll|BOKE|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0310_c1",
+  "ptr": 24713,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0310",
+  "ptr": 24702,
+  "jp": "{cmd0}{cmd1}{cmd2}「それじゃ、{cmd3}あたしそろそろ帰ります」{cmd4}「あっ、{cmd3}車だから家まで送っていくよ」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0311_c1",
+  "ptr": 24775,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0311",
+  "ptr": 24765,
+  "jp": "{cmd0}{cmd1}{cmd2}「わざわざすみません。{cmd3}それじゃ、{cmd4}お願いします」{cmd5}{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|KCWAIT|TCWAIT|hitAnyKey|BG:"
+ },
+ {
+  "id": "OC_12_0312_c1",
+  "ptr": 24826,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0312",
+  "ptr": 24815,
+  "jp": "{cmd0}{cmd1}{cmd2}「いえ、{cmd3}すぐ近くですから・・・  それじゃ、{cmd3}また・・・」{cmd4}{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|hitAnyKey|BG:"
+ },
+ {
+  "id": "OC_12_0313_c1",
+  "ptr": 24881,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0313",
+  "ptr": 24870,
+  "jp": "{cmd0}{cmd1}{cmd2}「先生、{cmd3}そろそろ帰りませんか？」{cmd4}「そうだね、{cmd3}送っていくよ」{cmd4}{cmd5}{cmd1}{cmd6}「ありがとうございます」{cmd7}{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|BG:"
+ },
+ {
+  "id": "OC_12_0314_c3",
+  "ptr": 24969,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0314",
+  "ptr": 24956,
+  "jp": "「悪かったね、{cmd0}こんな所で・・・」{cmd1}{cmd2}{cmd3}{cmd4}「いいえ。{cmd5}では、{cmd0}失礼します」{cmd6}{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|hitAnyKey|FG:|girlName:|XA:|KCWAIT|hitAnyKey|BG:"
+ },
+ {
+  "id": "OC_12_0315",
+  "ptr": 25020,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0316",
+  "ptr": 25020,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "HOUR14|BG:|clearAll|BOKE"
+ },
+ {
+  "id": "OC_12_0317_c1",
+  "ptr": 25054,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0317",
+  "ptr": 25043,
+  "jp": "{cmd0}{cmd1}{cmd2}「名前だけは聞いていたけど、{cmd3}こういう所だったんですね。{cmd4}{cmd5}あたし初めて来ました」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|KCWAIT|newLine|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0318_c1",
+  "ptr": 25123,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0318",
+  "ptr": 25112,
+  "jp": "{cmd0}{cmd1}{cmd2}「あたしは、{cmd3}普通の海岸の方が好きだわ」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0319",
+  "ptr": 25158,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "デート費用－|デート時間経過|HOUR16|デート時間経過|BOKE"
+ },
+ {
+  "id": "OC_12_0320_c1",
+  "ptr": 25190,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0320",
+  "ptr": 25179,
+  "jp": "{cmd0}{cmd1}{cmd2}「思ったよりも人の手が入ってますね」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|WAITXA"
+ },
+ {
+  "id": "OC_12_0321",
+  "ptr": 25222,
+  "jp": "こういう場所は好きじゃない？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OC_12_0322_c2",
+  "ptr": 25256,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0322",
+  "ptr": 25242,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そうですね・・・  普通の海の方が好きです」{cmd4}「今度はそうするよ」{cmd4}{cmd5}{cmd2}{cmd6}「あっ、{cmd7}{cmd8}ごめんなさい。{cmd9}{cmd10}せっかく連れてきていただいたのに・・・」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|TCWAIT|FG:|KCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0323",
+  "ptr": 25382,
+  "jp": "自然公園とは違うからね",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0324_c2",
+  "ptr": 25413,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0324",
+  "ptr": 25399,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「もったいないですよね。{cmd4}きれいなものにわざわざ手を入れるなんて・・・」{cmd5}「でも、{cmd6}手を入れたからここまできれいなのも事実だよ」{cmd7}{cmd8}{cmd2}{cmd9}「そうですか・・・？」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZH|FG:|girlName:|XA:|KCWAIT|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0325",
+  "ptr": 25526,
+  "jp": "そうだな。{cmd0}やっぱり都会の中の自然だから・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "OC_12_0326_c2",
+  "ptr": 25570,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0326",
+  "ptr": 25556,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「しょうがないんでしょうね」{cmd4}「うん・・・」{cmd4}{cmd5}{cmd2}{cmd6}「あたしはやっぱり、{cmd7}泳げる海の方がいいなぁ」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZC|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0327_c1",
+  "ptr": 25657,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0327",
+  "ptr": 25646,
+  "jp": "{cmd0}{cmd1}{cmd2}「先生は、{cmd3}こういった雰囲気の場所、{cmd3}好きなんですか？」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|WAITXA"
+ },
+ {
+  "id": "OC_12_0328",
+  "ptr": 25701,
+  "jp": "うん、{cmd0}まあね",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT"
+ },
+ {
+  "id": "OC_12_0329_c2",
+  "ptr": 25724,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0329",
+  "ptr": 25710,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あたしはなんだか落ち着かないです」{cmd4}「そう？」{cmd4}{cmd5}{cmd2}{cmd6}「目のやり場に困るって言うか・・・」{cmd7}「カップルが多いから？」{cmd7}{cmd8}{cmd2}{cmd9}「ええ。{cmd10}{cmd11}やっぱり羨ましいのかしら・・・」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZN|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|KCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0330",
+  "ptr": 25868,
+  "jp": "好きってほどではないな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "OC_12_0331_c2",
+  "ptr": 25895,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0331",
+  "ptr": 25881,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「だったら、{cmd4}次は別の場所に行きませんか？」{cmd5}「ああ、{cmd4}いいよ」{cmd5}{cmd6}{cmd2}{cmd7}「あっ、{cmd4}すみません。{cmd8}今が楽しくない訳じゃないんです」{cmd9}「うん、{cmd4}わかってるよ。{cmd8}それじゃ、{cmd4}また誘うから」{cmd9}{cmd10}{cmd2}{cmd11}「はい、{cmd4}ありがとうございます」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZO|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0332",
+  "ptr": 26056,
+  "jp": "実を言うと、{cmd0}あまり趣味じゃないんだ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT"
+ },
+ {
+  "id": "OC_12_0333_c2",
+  "ptr": 26094,
+  "jp": "ちひろ",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "OC_12_0333",
+  "ptr": 26080,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「・・・あたしもです」{cmd4}「それじゃ、{cmd5}今から別の所に行こうか」{cmd6}{cmd7}{cmd2}{cmd8}「・・・でもせっかく来たんですから、{cmd5}今日はこのままここで楽しみましょう」{cmd9}「いいのか？」{cmd9}{cmd10}{cmd2}{cmd11}「先生となら、{cmd5}本当はドコでもいいんです」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "OC_12_0334",
+  "ptr": 26248,
+  "jp": "{cmd0}{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "デート時間経過|デート夜景"
+ }
+]

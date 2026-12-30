@@ -1,0 +1,1062 @@
+[
+ {
+  "id": "PL_14_0000",
+  "ptr": 214,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_14_0001",
+  "ptr": 214,
+  "jp": "          穂高  遥                                                                                                                第一志望校                                              沢の水大学  生活科学部  合格                                                                  ",
+  "en": "",
+  "max": 280,
+  "box": "results",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_14_0002",
+  "ptr": 493,
+  "jp": "          穂高  遥                                                                                                                第一志望校                                              中庸大学  文学部  合格                                                                        ",
+  "en": "",
+  "max": 280,
+  "box": "results",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_14_0003",
+  "ptr": 773,
+  "jp": "          穂高  遥                                                                                                                第二志望校                                              西条大学  文学部  合格                                                                        ",
+  "en": "",
+  "max": 280,
+  "box": "results",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_14_0004",
+  "ptr": 1053,
+  "jp": "          穂高  遥                                                                                                                第三志望校                                              研修大学  文学部  合格                                                                        ",
+  "en": "",
+  "max": 280,
+  "box": "results",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_14_0005",
+  "ptr": 1333,
+  "jp": "          穂高  遥                                                                                                                第四志望校                                              東西大学  文学部  合格                                                                        ",
+  "en": "",
+  "max": 280,
+  "box": "results",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_14_0006",
+  "ptr": 1613,
+  "jp": "          穂高  遥                                                                                                                      全て不合格                                                                                                                                      ",
+  "en": "",
+  "max": 280,
+  "box": "results",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_14_0007",
+  "ptr": 1892,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}遥は希望していた大学に、{cmd4}見事合格することができた。{cmd5}{cmd6}講義にアルバイトに、{cmd4}忙しいながらも楽しい学生生活を送っているようだ。{cmd5}{cmd7}どうやら遥は、{cmd4}本気で教師になるつもりらしい。{cmd5}近所の子供の面倒を見てやったり、{cmd4}将来に向けていろいろと頑張ってるみたいだ。{cmd5}{cmd7}遥なら、{cmd4}きっと立派な先生になれるだろうな。{cmd5}{cmd6}もっとも、{cmd4}“俺”が理想の教師というのはやめた方がいいと思うんだけどね・・・{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|EBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0008",
+  "ptr": 2172,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}第一志望の大学には受からなかったものの、{cmd4}遥は無事に、{cmd4}第二志望校には合格することができた。{cmd5}{cmd6}講義にアルバイトに、{cmd4}忙しいながらもけっこう楽しくやってるみたいだ。{cmd5}{cmd7}将来は教師になりたいと言ってたけど、{cmd4}今はいろいろと別の道も考えてるらしい。{cmd5}{cmd7}まあ、{cmd4}卒業までは４年間もあるんだ。{cmd5}{cmd6}本当にやりたい仕事が見つかるまで、{cmd4}ゆっくりと悩むのも悪くはないんじゃないかな？{cmd5}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0009",
+  "ptr": 2444,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}第一志望の大学には受からなかったものの、{cmd4}遥は無事に、{cmd4}第三志望校には合格することができた。{cmd5}{cmd6}講義にアルバイトに、{cmd4}忙しいながらもけっこう楽しくやってるみたいだ。{cmd5}{cmd7}将来は教師になりたいと言ってたけど、{cmd4}今はいろいろと別の道も考えてるらしい。{cmd5}{cmd7}まあ、{cmd4}卒業までは４年間もあるんだ。{cmd5}{cmd6}本当にやりたい仕事が見つかるまで、{cmd4}ゆっくりと悩むのも悪くはないんじゃないかな？{cmd5}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0010",
+  "ptr": 2716,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}第一志望の大学には受からなかったものの、{cmd4}遥はなんとか、{cmd4}第四志望には合格することができた。{cmd5}{cmd6}講義にアルバイトに、{cmd4}忙しいながらもけっこう楽しくやってるみたいだ。{cmd5}{cmd7}将来は教師になりたいと言ってたけど、{cmd4}今はいろいろと別の道も考えてるらしい。{cmd5}{cmd7}まあ、{cmd4}卒業までは四年間もあるんだ。{cmd5}{cmd6}本当にやりたい仕事が見つかるまで、{cmd4}ゆっくりと悩むのも悪くはないんじゃないかな？{cmd5}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0011",
+  "ptr": 2985,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}遥はあんなに頑張ったのに、{cmd4}どこの大学にも・・・受からなかった。{cmd5}{cmd6}最初はかなり落ち込んでたみたいで、{cmd4}俺が会いに行ったときも目を真っ赤に泣きはらしてた。{cmd5}それでも無理に明るくふるまって、{cmd4}“落ちちゃってごめんね”なんて言ったりして・・・{cmd7}俺の教え方が悪かったんだろうなあ。{cmd5}一生懸命やったんだけどなあ。{cmd5}{cmd7}それでも今は元気を取り戻して来年に向けて勉強を始めてる。{cmd5}もちろんその横には俺もいる。{cmd5}次の春こそは、{cmd4}きっととびきりの笑顔で迎えられるだろう。{cmd5}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0012",
+  "ptr": 3302,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}遥は希望していた大学に、{cmd4}見事合格することができた。{cmd5}{cmd6}最初は合格祝いとしてあちこち連れていかれたり、{cmd4}いろいろ買わされたりもしたけど、{cmd4}最近では会う回数も減ってしまった。{cmd5}新しい仲間たちと、{cmd4}楽しくやってるんだろうな。{cmd5}{cmd7}どうやら、{cmd4}教師を目指してるというのは本当らしい。{cmd5}何でも聞いた話では、{cmd4}近所の子供に勉強を教えてるんだとか。{cmd5}{cmd6}まあ遥なら、{cmd4}立派な教師になれるだろう。{cmd5}{cmd7}俺は今でも“おにいちゃん”として、{cmd4}遥のよき相談相手として付き合っている。{cmd5}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|EBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0013",
+  "ptr": 3627,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}第一志望の大学には受からなかったものの、{cmd4}遥は無事に、{cmd4}第二志望校には合格することができた。{cmd5}{cmd6}最初のうちはあちこち連れ回されたけど、{cmd4}あの明るい遥のことだ、{cmd4}すぐに新しい友だちができたんだろう。{cmd5}最近では、{cmd4}そう会うこともなくなった。{cmd5}{cmd6}先のことはあんまり考えてないようだけど、{cmd4}まだ入学したばかりなんだ。{cmd5}しばらくは遊んで過ごすのも悪くはないんじゃないかな？{cmd5}{cmd7}でもそのうち、{cmd4}また相談にくるんだろうなあ・・・{cmd8}{cmd9}{cmd10}{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|hitAnyKey|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0014",
+  "ptr": 3911,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}第一志望の大学には受からなかったものの、{cmd4}遥は無事に、{cmd4}第三志望校には合格することができた。{cmd5}{cmd6}最初のうちはあちこち連れ回されたけど、{cmd4}あの明るい遥のことだ、{cmd4}すぐに新しい友だちができたんだろう。{cmd5}最近では、{cmd4}そう会うこともなくなった。{cmd5}{cmd6}先のことはあんまり考えてないようだけど、{cmd4}まだ入学したばかりなんだ。{cmd5}しばらくは遊んで過ごすのも悪くはないんじゃないかな？{cmd5}{cmd7}でもそのうち、{cmd4}また相談にくるんだろうなあ・・・{cmd8}{cmd9}{cmd10}{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|hitAnyKey|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0015",
+  "ptr": 4195,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}第一志望の大学には受からなかったものの、{cmd4}遥はなんとか、{cmd4}第四志望には合格することができた。{cmd5}{cmd6}最初のうちはあちこち連れ回されたけど、{cmd4}あの明るい遥のことだ、{cmd4}すぐに新しい友だちができたんだろう。{cmd5}最近では、{cmd4}そう会うこともなくなった。{cmd5}{cmd6}先のことはあんまり考えてないようだけど、{cmd4}まだ入学したばかりなんだ。{cmd5}しばらくは遊んで過ごすのも悪くはないんじゃないかな？{cmd5}{cmd7}でもそのうち、{cmd4}また相談にくるんだろうなあ・・・{cmd8}{cmd9}{cmd10}{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|hitAnyKey|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0016",
+  "ptr": 4476,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}遥は希望した大学に、{cmd4}見事合格することができた。{cmd5}{cmd6}合格のお祝いにお叔母さんと三人で会ったものの、{cmd4}新しい友だちもたくさんできたんだろう、{cmd4}忙しいのか最近では顔を見せなくなった。{cmd5}{cmd7}まあ、{cmd4}俺は大学に入るまでの先{sep}生だったんだ。{cmd5}{cmd6}ちょっと厳しすぎたかもしれないけど、{cmd4}本人のためを思ってやったことだし・・・{cmd7}でも、{cmd4}やりすぎたかのなあ？{cmd5}{cmd6}聞いた話だと、{cmd4}遥は教師を目指して頑張ってるらしい。{cmd5}{cmd6}近所の子供の勉強を見てやったりと、{cmd4}いろいろ挑戦してるそうだ。{cmd5}{cmd6}遥なら案外、{cmd4}いい教師になれるかもね。{cmd5}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|EBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0017",
+  "ptr": 4822,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}第一志望の大学には受からなかったものの、{cmd4}遥は無事に、{cmd4}第二志望の大学には合格することができた。{cmd5}{cmd6}合格のお祝いに叔母さんと三人で会ったものの、{cmd4}新しい友だちもたくさんできたんだろう、{cmd4}忙しいのか最近では顔を見せなくなった。{cmd5}{cmd7}何でも叔母さんから聞いた話だと、{cmd4}趣味の水泳とアルバイトに一生懸命なんだとか。{cmd5}{cmd8}まあ、{cmd4}大学生ってのは普通そんなものじゃないかなあ。{cmd5}{cmd7}まだ一年生なんだ、{cmd4}高校最後の年を遊べなかった分、{cmd4}たっぷり羽を伸ばすのも悪くはないだろう。{cmd5}{cmd7}まだまだ、{cmd4}先は長いんだしね。{cmd5}{cmd8}{cmd9}{cmd10}{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|hitAnyKey|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0018",
+  "ptr": 5181,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}第一志望の大学には受からなかったものの、{cmd4}遥は無事に、{cmd4}第三志望の大学には合格することができた。{cmd5}{cmd6}合格のお祝いに叔母さんと三人で会ったものの、{cmd4}新しい友だちもたくさんできたんだろう、{cmd4}忙しいのか最近では顔を見せなくなった。{cmd5}{cmd7}何でも叔母さんから聞いた話だと、{cmd4}趣味の水泳とアルバイトに一生懸命なんだとか。{cmd5}{cmd8}まあ、{cmd4}大学生ってのは普通そんなものじゃないかなあ。{cmd5}{cmd7}まだ一年生なんだ、{cmd4}高校最後の年を遊べなかった分、{cmd4}たっぷり羽を伸ばすのも悪くはないだろう。{cmd5}{cmd7}まだまだ、{cmd4}先は長いんだしね。{cmd5}{cmd8}{cmd9}{cmd10}{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|hitAnyKey|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0019",
+  "ptr": 5540,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}第一志望の大学には受からなかったものの、{cmd4}遥はなんとか、{cmd4}第四志望には合格することができた。{cmd5}{cmd6}合格のお祝いに叔母さんと三人で会ったものの、{cmd4}新しい友だちもたくさんできたんだろう、{cmd4}忙しいのか最近では顔を見せなくなった。{cmd5}{cmd7}何でも叔母さんから聞いた話だと、{cmd4}趣味の水泳とアルバイトに一生懸命なんだとか。{cmd5}{cmd8}まあ、{cmd4}大学生ってのは普通そんなものじゃないかなあ。{cmd5}{cmd7}まだ一年生なんだ、{cmd4}高校最後の年を遊べなかった分、{cmd4}たっぷり羽を伸ばすのも悪くはないだろう。{cmd5}{cmd7}まだまだ、{cmd4}先は長いんだしね。{cmd5}{cmd8}{cmd9}{cmd10}{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|hitAnyKey|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0020",
+  "ptr": 5893,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}遥は残念ながら、{cmd4}どこの大学にも受からなかった。{cmd5}{cmd6}本人からは一応電話ももらったけど、{cmd4}だいぶ落ち込んでたみたいだ。{cmd5}まあ遥のことだから、{cmd4}すぐに元気になったと思うけど・・・{cmd7}俺の教え方が悪かったのかな{cmd6}あ？{cmd5}{cmd6}叔母さんから聞いた話では、{cmd4}遥は今、{cmd4}専門学校に通ってるらしい。{cmd5}新しい友だちもたくさんできて、{cmd4}楽しくやってるようだ。{cmd5}{cmd7}遥ならその持ち前の明るさで、{cmd4}どこでだってうまくやっていけるだろう。{cmd5}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0021",
+  "ptr": 6173,
+  "jp": "{cmd0}{cmd1}俺はあれから、{cmd2}遥と付き合い続けている。{cmd3}{cmd4}もう叔母さんにも了解済みで、{cmd2}『遥をよろしく』とまで言われてしまった。{cmd3}{cmd5}正直言って、{cmd2}再会したときから俺にはこうなる予感があったんだ。{cmd3}これからのことはわからないけど、{cmd2}遥となら長い付き合いなんだし、{cmd2}一緒になってもいいかもな。{cmd3}{cmd5}俺たち二人は、{cmd2}楽しい大学生活を送っている。{cmd3}{cmd4}これからも二人で、{cmd2}仲良くやって行くだろう。{cmd3}{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|WAIT:|TCWAIT|KCWAIT|newLine|hitAnyKey"
+ },
+ {
+  "id": "PL_14_0022",
+  "ptr": 6410,
+  "jp": "{cmd0}{cmd1}俺はあれから、{cmd2}遥と付き合い続けている。{cmd3}{cmd4}叔母さんにはまだ内緒だ。{cmd3}俺たちがそんな関係だと知ったら、{cmd2}いったいどんな顔をするだろう。{cmd3}{cmd5}でも、{cmd2}とっくにバレてるんじゃないかなあ。{cmd3}遥は嘘がつけないタイプだし・・・{cmd5}俺たちは長い付き合いのせいか、{cmd2}友だちのような感じで付き合っている。{cmd3}{cmd4}案外このままゴールインしたりして、{cmd2}ね。{cmd3}{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|WAIT:|TCWAIT|KCWAIT|newLine|hitAnyKey"
+ },
+ {
+  "id": "PL_14_0023",
+  "ptr": 6620,
+  "jp": "          西村  菜々子                                                                                                            第一志望校                                              東上大学  理学部  合格                                                                        ",
+  "en": "",
+  "max": 280,
+  "box": "results",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_14_0024",
+  "ptr": 6896,
+  "jp": "          西村  菜々子                                                                                                            第一志望校                                              芸能義塾大学  理学部  合格                                                                    ",
+  "en": "",
+  "max": 280,
+  "box": "results",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_14_0025",
+  "ptr": 7172,
+  "jp": "          西村  菜々子                                                                                                            第二志望校                                              羽根田大学  理学部  合格                                                                      ",
+  "en": "",
+  "max": 280,
+  "box": "results",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_14_0026",
+  "ptr": 7448,
+  "jp": "          西村  菜々子                                                                                                            第三志望校                                              立法大学  理学部  合格                                                                        ",
+  "en": "",
+  "max": 280,
+  "box": "results",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_14_0027",
+  "ptr": 7724,
+  "jp": "          西村  菜々子                                                                                                            第四志望校                                              愛蘭学院大学  理学部  合格                                                                    ",
+  "en": "",
+  "max": 280,
+  "box": "results",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_14_0028",
+  "ptr": 8000,
+  "jp": "          西村  菜々子                                                                                                                  全て不合格                                                                                                                                      ",
+  "en": "",
+  "max": 280,
+  "box": "results",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_14_0029",
+  "ptr": 8275,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}菜々子は見事、{cmd4}第一志望の大学に合格した。{cmd5}{cmd6}最初のうちははとまどってたようだけど、{cmd4}今では新生活にも慣れ、{cmd4}仲間たちと楽しくやってるみたいだ。{cmd5}唯一の不満は、{cmd4}居眠りができないことらしい。{cmd5}受講生が少ないので、{cmd4}すぐ教授に見つかってしまうんだとか。{cmd5}{cmd6}何になりたいのかと聞くと、{cmd4}菜々{sep}子は笑って“えらい人”と答える。{cmd5}えらい人と言ってもいろいろあるんだけど、{cmd4}菜々子は案外、{cmd4}本当にえらい人になるかもなあ・・・{cmd6}菜々子は友人たちに助けられながら、{cmd4}あのいつものマイ・ペースで、{cmd4}キャンパス・ライフを送っている。{cmd5}{cmd6}{cmd7}{cmd8}{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|EBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0030",
+  "ptr": 8632,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}菜々子は第一志望には合格できなかったものの、{cmd4}無事に第二志望の大学には合格することができた。{cmd5}{cmd6}とにかく大学生になれたことが嬉しいようで、{cmd4}本人は楽しくキャンパス・ライフを送ってい{cmd6}る。{cmd5}{cmd7}菜々子が言うには、{cmd4}とても眠りやすくていい大学なんだとか・・・そんなことで大丈夫なのかなあ？{cmd5}{cmd6}まあ、{cmd4}個性的な友人もたくさんできたようだし、{cmd4}菜々子の性格にはベストだったかもしれないな。{cmd5}{cmd7}これからも菜々子は友人たちに助けられながら、{cmd4}マイ・ペースでやっていくのだろう。{cmd5}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0031",
+  "ptr": 8953,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}菜々子は第一志望には合格できなかったものの、{cmd4}無事に第三志望の大学には合格することができた。{cmd5}{cmd6}とにかく大学生になれたことが嬉しいようで、{cmd4}本人は楽しくキャンパス・ライフを送ってい{cmd6}る。{cmd5}{cmd7}菜々子が言うには、{cmd4}とても眠りやすくていい大学なんだとか・・・そんなことで大丈夫なのかなあ？{cmd5}{cmd6}まあ、{cmd4}個性的な友人もたくさんできたようだし、{cmd4}菜々子の性格にはベストだったかもしれないな。{cmd5}{cmd7}これからも菜々子は友人たちに助けられながら、{cmd4}マイ・ペースでやっていくのだろう。{cmd5}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0032",
+  "ptr": 9274,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}菜々子は第一志望には合格できなかったものの、{cmd4}なんとか第四志望には合格することができ{cmd5}た。{cmd6}{cmd5}とにかく大学生になれたことが嬉しいようで、{cmd4}本人は楽しくキャンパス・ライフを送ってい{cmd5}る。{cmd6}{cmd7}菜々子が言うには、{cmd4}とても眠りやすくていい大学なんだとか・・・そんなことで大丈夫なのかなあ？{cmd6}{cmd5}まあ、{cmd4}個性的な友人もたくさんできたようだし、{cmd4}菜々子の性格にはベストだったかもしれないな。{cmd6}{cmd7}これからも菜々子は友人たちに助けられながら、{cmd4}マイ・ペースでやっていくのだろう。{cmd6}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|newLine|KCWAIT|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0033",
+  "ptr": 9590,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}残念。{cmd4}{cmd5}菜々子は、{cmd6}どこの大学にも合格できなかった。{cmd4}{cmd5}本人は自分が落ちたことよりも俺に申しわけないとしばらく落ち込んでいた。{cmd4}俺のことなんかどうでもいいのに・・・まあ、{cmd6}菜々子らしいと言えば菜々子らしいか。{cmd4}{cmd7}もっと厳しく教えるべきだったかなあ。{cmd4}でも、{cmd6}ついついあのペースに巻き込まれちゃうんだよなあ・・・{cmd7}それでも今では元気を取り戻して、{cmd6}菜々子はのんびりとコンビニで働いている。{cmd4}これからのことは、{cmd6}まだ考えてる最中なんだとか。{cmd4}まあ、{cmd6}俺が焦ってもしょうがない。{cmd4}菜々子には、{cmd6}菜々子のペースがあるんだから。{cmd4}{cmd5}でも早く、{cmd6}俺を安心させてほしいなあ・・・{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|KCWAIT|newLine|TCWAIT|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0034",
+  "ptr": 9946,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}菜々子は見事、{cmd4}第一志望の大学に合格した。{cmd5}{cmd6}合格のお礼ということで“腕によりをかけて”料理を作ると言っていたが、{cmd4}俺は外食に連れ出した。{cmd5}菜々子は不満そうだったけど・・・{cmd7}大学の方も、{cmd4}楽しくやっているようだ。{cmd5}すてきな昼寝の場所も見つけたとか・・・そんなことで大丈夫なのかなあ？{cmd5}{cmd7}まあ、{cmd4}マイ・ペースだけど努力家なんだし、{cmd4}菜々子なら友だちの手を借りてうまくやっていくだろう。{cmd5}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|EBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0035",
+  "ptr": 10222,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}菜々子は第一志望には合格できなかったものの、{cmd4}無事に第二志望には合格することができた。{cmd5}本人が言うには、{cmd4}とても楽しくていい大学らしい。{cmd5}のんびりとしていて、{cmd4}昼寝できる木陰も多くて・・・{cmd6}趣味が合う友人もたくさんできたみたいで、{cmd4}『集まりにご一緒しませんか？{cmd5}』と俺も何度か誘われたけど、{cmd4}一人だけ浮いてしまいそうなので遠慮しといた。{cmd5}まあ、{cmd4}不満はないようだし、{cmd4}菜々{sep}子にはこれがベストだったのかもしれないなあ。{cmd5}{cmd6}これからも菜々子は友人たちに助けられながら、{cmd4}マイ・ペースでやっていくのだろう。{cmd5}{cmd6}{cmd7}{cmd8}{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0036",
+  "ptr": 10568,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}菜々子は第一志望には合格できなかったものの、{cmd4}無事に第三志望には合格することができた。{cmd5}本人が言うには、{cmd4}とても楽しくていい大学らしい。{cmd5}のんびりとしていて、{cmd4}昼寝できる木陰も多くて・・・{cmd6}趣味が合う友人もたくさんできたみたいで、{cmd4}『集まりにご一緒しませんか？{cmd5}』と俺も何度か誘われたけど、{cmd4}一人だけ浮いてしまいそうなので遠慮しといた。{cmd5}まあ、{cmd4}不満はないようだし、{cmd4}菜々{sep}子にはこれがベストだったのかもしれないなあ。{cmd5}{cmd6}これからも菜々子は友人たちに助けられながら、{cmd4}マイ・ペースでやっていくのだろう。{cmd5}{cmd6}{cmd7}{cmd8}{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0037",
+  "ptr": 10914,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}菜々子は第一志望には合格できなかったものの、{cmd4}なんとか第四志望には合格することができ{cmd5}た。{cmd6}{cmd5}本人が言うには、{cmd4}とても楽しくていい大学らしい。{cmd6}のんびりとしていて、{cmd4}昼寝できる木陰も多くて・・・{cmd7}趣味が合う友人もたくさんできたみたいで、{cmd4}『集まりにご一緒しませんか？{cmd6}』と俺も何度か誘われたけど、{cmd4}一人だけ浮いてしまいそうなので遠慮しといた。{cmd6}まあ、{cmd4}不満はないようだし、{cmd4}菜々{sep}子にはこれがベストだったのかもしれないなあ。{cmd6}{cmd7}これからも菜々子は友人たちに助けられながら、{cmd4}マイ・ペースでやっていくのだろう。{cmd6}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|newLine|KCWAIT|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0038",
+  "ptr": 11262,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}菜々子は見事、{cmd4}希望していた大学に合格した。{cmd5}{cmd6}合格のお礼にと“腕によりをかけて”料理を作るから、{cmd4}おばあちゃんと三人でパーティを開かないかと誘われたが、{cmd4}俺はお祝いにおごるからと外食へ連れ出した。{cmd5}菜々子は不満そうだったけど・・・{cmd7}大学でも趣味の同じ友人がたくさんできて、{cmd4}楽しくやっているらしい。{cmd5}菜々子と趣味が合う人間がそんなにいるなんて・・・{cmd7}これからも菜々子は友人たちに助けられながら、{cmd4}マイ・ペースでやっていくのだろう。{cmd5}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|EBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0039",
+  "ptr": 11564,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}菜々子は第一志望には合格しなかったものの、{cmd4}無事に第二志望には合格することができた。{cmd5}{cmd6}とにかく大学生になれたことが嬉しいようで、{cmd4}楽しく学校に通っているようだ。{cmd5}{cmd7}合格のお礼にと“腕によりをかけて”料理を作るから、{cmd4}おばあちゃんと三人でパーティを開かないかと誘われたが、{cmd4}俺はお祝いにおごるからと外食へ連れ出した。{cmd5}菜々子は不満そうだったけど・・・{cmd7}大学でもどうやら、{cmd4}楽しくやってるらしい。{cmd5}一度街で、{cmd4}友人たちと笑いながら歩いている姿を見かけた。{cmd5}{cmd6}これからも菜々子は友人たちに助けられながら、{cmd4}マイ・ペースでやっていくのだろう。{cmd5}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0040",
+  "ptr": 11933,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}菜々子は第一志望には合格しなかったものの、{cmd4}無事に第三志望には合格することができた。{cmd5}{cmd6}とにかく大学生になれたことが嬉しいようで、{cmd4}楽しく学校に通っているようだ。{cmd5}{cmd7}合格のお礼にと“腕によりをかけて”料理を作るから、{cmd4}おばあちゃんと三人でパーティを開かないかと誘われたが、{cmd4}俺はお祝いにおごるからと外食へ連れ出した。{cmd5}菜々子は不満そうだったけど・・・{cmd7}大学でもどうやら、{cmd4}楽しくやってるらしい。{cmd5}一度街で、{cmd4}友人たちと笑いながら歩いている姿を見かけた。{cmd5}{cmd6}これからも菜々子は友人たちに助けられながら、{cmd4}マイ・ペースでやっていくのだろう。{cmd5}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0041",
+  "ptr": 12302,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}菜々子は第一志望には合格しなかったものの、{cmd4}なんとか第四志望の大学には合格することができた。{cmd5}{cmd6}とにかく大学生になれたことが嬉しいようで、{cmd4}楽しく学校に通っているようだ。{cmd5}{cmd7}合格のお礼にと“腕によりをかけて”料理を作るから、{cmd4}おばあちゃんと三人でパーティを開かないかと誘われたが、{cmd4}俺はお祝いにおごるからと外食へ連れ出した。{cmd5}菜々子は不満そうだったけど・・・{cmd7}大学でもどうやら、{cmd4}楽しくやってるらしい。{cmd5}一度街で、{cmd4}友人たちと笑いながら歩いている姿を見かけた。{cmd5}{cmd6}これからも菜々子は友人たちに助けられながら、{cmd4}マイ・ペースでやっていくのだろう。{cmd5}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0042",
+  "ptr": 12675,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}残念。{cmd4}{cmd5}菜々子は、{cmd6}どこの大学にも合格できなかった。{cmd4}しばらく連絡がなくて俺を心配させたが、{cmd6}どうやら叱られると思っていたらしい。{cmd4}俺ってそんなに怖い人に思われてたのか・・・{cmd7}もっと、{cmd6}菜々子のペースに合わせて教えるべきだったかもしれないな。{cmd4}でもなかなかあのペースに付き合うのは・・・{cmd7}コンビニで会ったときの話によると、{cmd6}これからのことはまだ考えてる最中らしい。{cmd4}まあ菜々子には、{cmd6}世の中の進み方は速すぎるんだろう。{cmd4}あの“のんびり”は生まれつきなんだから、{cmd6}これからも菜々子はのんびりとやっていくのだろう。{cmd4}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|KCWAIT|newLine|TCWAIT|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0043",
+  "ptr": 13007,
+  "jp": "{cmd0}{cmd1}俺はあれから、{cmd2}菜々子と付き合い続けている。{cmd3}{cmd4}お祖母ちゃんにも気に入られたみたいで、{cmd2}菜々子の家に行くと三人になることが多い。{cmd3}『ひ孫の顔が見たい』って言われたけど、{cmd2}いくらなんでもそれは早すぎだ・・・{cmd5}俺と菜々子は、{cmd2}周囲を気にせずのんびりと付き合っている。{cmd3}公園を散歩したり、{cmd2}砂浜を歩いたり。{cmd3}{cmd4}俺たち二人には、{cmd2}そんなデートが性に合ってるみたいだ。{cmd3}{cmd5}　俺たちはこれからも、{cmd2}のんびりと付き合い続けていくだろう。{cmd3}{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|WAIT:|TCWAIT|KCWAIT|newLine|hitAnyKey"
+ },
+ {
+  "id": "PL_14_0044",
+  "ptr": 13270,
+  "jp": "{cmd0}{cmd1}俺はあれから、{cmd2}菜々子と付き合い続けている。{cmd3}{cmd4}最初は菜々子の行動に驚いていた俺も、{cmd2}今ではすっかり慣れてしまった。{cmd3}だんだんと俺の感覚も変わり始めたような・・・{cmd4}『お祖母ちゃんが寂しがるから』と毎日とはいかないが、{cmd2}二人でデートにも良く出かけている。{cmd3}{cmd5}あまり派手な、{cmd2}というよりフツーの恋人が行くような所には行かないけど、{cmd2}なかなか楽しい毎日だ。{cmd3}{cmd5}俺たちはこれからも、{cmd2}のんびりと付き合い続けていくだろう。{cmd3}{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|WAIT:|TCWAIT|KCWAIT|newLine|hitAnyKey"
+ },
+ {
+  "id": "PL_14_0045",
+  "ptr": 13531,
+  "jp": "          山代  有希                                                                                                              第一志望校                                              攻撃大学校  合格                                                                              ",
+  "en": "",
+  "max": 280,
+  "box": "results",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_14_0046",
+  "ptr": 13809,
+  "jp": "          山代  有希                                                                                                              第一志望校                                              日陽大学  体育学部  合格                                                                      ",
+  "en": "",
+  "max": 280,
+  "box": "results",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_14_0047",
+  "ptr": 14087,
+  "jp": "          山代  有希                                                                                                              第二志望校                                              日山体育大学  体育学部  合格                                                                  ",
+  "en": "",
+  "max": 280,
+  "box": "results",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_14_0048",
+  "ptr": 14365,
+  "jp": "          山代  有希                                                                                                              第三志望校                                              東西大学  体育学部  合格                                                                      ",
+  "en": "",
+  "max": 280,
+  "box": "results",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_14_0049",
+  "ptr": 14643,
+  "jp": "          山代  有希                                                                                                              第四志望校                                              国利館大学  体育学部  合格                                                                    ",
+  "en": "",
+  "max": 280,
+  "box": "results",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_14_0050",
+  "ptr": 14921,
+  "jp": "          山代  有希                                                                                                                    全て不合格                                                                                                                                      ",
+  "en": "",
+  "max": 280,
+  "box": "results",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_14_0051",
+  "ptr": 15198,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}有希はなんと、{cmd4}第一志望に合格した。{cmd5}{cmd6}一番驚いてたのは本人自身のようで、{cmd4}しばらくは実感が湧かなかったのか、{cmd4}ガラにもなく毎日ボーッとしていた。{cmd5}もっともそれは最初だけで、{cmd4}勝負に“勝った”んだと気がつくと、{cmd4}毎晩電話してきて『勉強もいいもんだなあ』だなんてげんきんなことを言っていた。{cmd5}{cmd7}そして今、{cmd4}有希は元気に大学に通っている。{cmd5}{cmd6}大学入学をきっかけにして父親と和解したのだろうか、{cmd4}合気道部に入り、{cmd4}先輩たちに毎日しごかれているようだ。{cmd5}{cmd7}夏休みに、{cmd4}バイクで北海道を回らないかと誘われている。{cmd5}有希は今から楽しみにしているようだ。{cmd5}もちろん、{cmd4}俺だって・・・{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0052",
+  "ptr": 15595,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}さすがに第一志望には手が届かなかったものの、{cmd4}有希はみごと第二志望には合格することができた。{cmd5}{cmd6}最初の成績から考えると、{cmd4}これだって立派なものだ。{cmd5}本人は{cmd6}『もっと早くからあんたに習ってればねえ』とこぼすけど、{cmd4}有{sep}希の性格なら机に向かわなかったんじゃないかなあ・・・{cmd7}そして今、{cmd4}有希は元気に大学に通っている。{cmd5}ボクシング部に入ろうとしたが男子のみだったため、{cmd4}結局どこにも入らなかったそうだ。{cmd5}{cmd7}夏休みに北海道を旅行しないかと誘われている。{cmd5}有希は今から楽しみにしているようだ。{cmd5}{cmd6}もちろん、{cmd4}俺だって・・・{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0053",
+  "ptr": 15948,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}さすがに第一志望には手が届かなかったものの、{cmd4}有希はみごと第三志望には合格することができた。{cmd5}{cmd6}最初の成績から考えると、{cmd4}これだって立派なものだ。{cmd5}本人は{cmd6}『もっと早くからあんたに習ってればねえ』とこぼすけど、{cmd4}有{sep}希の性格なら机に向かわなかったんじゃないかなあ・・・{cmd7}そして今、{cmd4}有希は元気に大学に通っている。{cmd5}ボクシング部に入ろうとしたが男子のみだったため、{cmd4}結局どこにも入らなかったそうだ。{cmd5}{cmd7}夏休みに北海道を旅行しないかと誘われている。{cmd5}有希は今から楽しみにしているようだ。{cmd5}{cmd6}もちろん、{cmd4}俺だって・・・{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0054",
+  "ptr": 16301,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}さすがに第一志望には手が届かなかったものの、{cmd4}有希はなんとか第四志望には合格することができた。{cmd5}{cmd6}最初の成績から考えると、{cmd4}これだって立派なものだ。{cmd5}本人は{cmd6}『もっと早くからあんたに習ってればねえ』とこぼすけど、{cmd4}有{sep}希の性格なら机に向かわなかったんじゃないかなあ・・・{cmd7}そして今、{cmd4}有希は元気に大学に通っている。{cmd5}ボクシング部に入ろうとしたが男子のみだったため、{cmd4}結局どこにも入らなかったそうだ。{cmd5}{cmd7}夏休みに北海道を旅行しないかと誘われている。{cmd5}有希は今から楽しみにしているようだ。{cmd5}{cmd6}もちろん、{cmd4}俺だって・・・{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0055",
+  "ptr": 16655,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}有希は全敗してしまった。{cmd4}どこの大学にも、{cmd5}合格できなかったのだ。{cmd4}{cmd6}俺は初めて、{cmd5}有希の泣く顔を見た・・・{cmd7}父親の怒りはもの凄くて、{cmd5}俺が止めに入らなければ大変なことになってたかもしれない。{cmd4}{cmd6}そして俺と有希は、{cmd5}父親に約束した。{cmd4}次こそ、{cmd5}絶対に合格してみせると。{cmd4}{cmd7}有希は今、{cmd5}死に物狂いで勉強に打ち込んでいる。{cmd4}悔しささえ忘れなければ、{cmd5}必ず志望の大学に行けるはずだ。{cmd4}{cmd6}俺は今まで以上に、{cmd5}有希に厳しく教えている。{cmd4}次の春は、{cmd5}きっと笑顔で迎えられるだろう。{cmd4}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|KCWAIT|TCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0056",
+  "ptr": 16983,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}有希はなんと、{cmd4}第一志望に合格した。{cmd5}{cmd6}本人もだいぶ驚いていたが、{cmd4}一番驚いたのは教えていた俺自身だ。{cmd5}さすが“本番に強い”と言っていただけのことはあるよなあ・・・{cmd7}俺は合格のお祝いとして、{cmd4}分厚いステーキをおごらされた。{cmd5}その後、{cmd4}有希を家まで送っていったら父親につかまり、{cmd4}朝まで付き合わされてしまった。{cmd5}{cmd7}有希は今、{cmd4}元気に大学に通っているようだ。{cmd5}父親と和解したのか合気道部に入り、{cmd4}先輩たちに毎日しごかれてるらしい。{cmd5}夏休みも、{cmd4}サークルの合宿に参加すると言っていた。{cmd5}しばらく会ってないが、{cmd4}筋肉がついてプロレスラーみたいになってるかもなあ・・・{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0057",
+  "ptr": 17376,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}さすがに第一志望には手が届かなかったものの、{cmd4}有希はみごと第二志望には合格することができた。{cmd5}{cmd6}最初の成績から考えると、{cmd4}これだって立派なものだろう。{cmd5}もっと早くから始めていれば、{cmd4}第一志望も夢じゃなかったかもなあ・・・{cmd7}有希は今、{cmd4}元気に大学に通っているようだ。{cmd5}ボクシング部に入ろうとしたが男子のみだったため、{cmd4}結局どこにも入らなかったらしい。{cmd5}{cmd7}今でも街を歩いてると、{cmd4}ときどきランニング中の有希に声をかけられる。{cmd5}将来何になるつもりかはしらないが、{cmd4}懸命に頑張ってるようだ。{cmd5}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0058",
+  "ptr": 17717,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}さすがに第一志望には手が届かなかったものの、{cmd4}有希はみごと第三志望には合格することができた。{cmd5}{cmd6}最初の成績から考えると、{cmd4}これだって立派なものだろう。{cmd5}もっと早くから始めていれば、{cmd4}第一志望も夢じゃなかったかもなあ・・・{cmd7}有希は今、{cmd4}元気に大学に通っているようだ。{cmd5}ボクシング部に入ろうとしたが男子のみだったため、{cmd4}結局どこにも入らなかったらしい。{cmd5}{cmd7}今でも街を歩いてると、{cmd4}ときどきランニング中の有希に声をかけられる。{cmd5}将来何になるつもりかはしらないが、{cmd4}懸命に頑張ってるようだ。{cmd5}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0059",
+  "ptr": 18058,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}さすがに第一志望には手が届かなかったものの、{cmd4}有希はなんとか第四志望には合格することができた。{cmd5}{cmd6}最初の成績から考えると、{cmd4}これだって立派なものだろう。{cmd5}もっと早くから始めていれば、{cmd4}第一志望も夢じゃなかったかもなあ・・・{cmd7}有希は今、{cmd4}元気に大学に通っているようだ。{cmd5}ボクシング部に入ろうとしたが男子のみだったため、{cmd4}結局どこにも入らなかったらしい。{cmd5}{cmd7}今でも街を歩いてると、{cmd4}ときどきランニング中の有希に声をかけられる。{cmd5}将来何になるつもりかはしらないが、{cmd4}懸命に頑張ってるようだ。{cmd5}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0060",
+  "ptr": 18400,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}有希はなんと、{cmd4}第一志望に合格した。{cmd5}{cmd6}本人からももちろん感謝されたけど、{cmd4}父親の喜び方がまたすごかった。{cmd5}頭を下げて手をガシッと握られ、{cmd4}『先生！　ありがとうございました！』と泣かれてしまったのだ。{cmd5}どうやら有希よりも、{cmd4}父親に気に入られたらしい・・・{cmd7}有希は今、{cmd4}元気に大学に通っているようだ。{cmd5}どうやら父親と和解したのか合気道部に入り、{cmd4}先輩に毎日しごかれてるらしい。{cmd5}{cmd7}夏休みも、{cmd4}サークルの合宿に参加すると言っていた。{cmd5}しばらく会ってないが、{cmd4}筋肉がついてプロレスラーみたいになってるかもなあ・・・{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0061",
+  "ptr": 18759,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}さすがに第一志望には手が届かなかったものの、{cmd4}有希はみごと第二志望には合格することができた。{cmd5}{cmd6}最初の成績から考えると、{cmd4}これだって立派なものだろう。{cmd5}もっと早くから始めていれば、{cmd4}第一志望も夢じゃなかったかもなあ・・・{cmd7}有希は今、{cmd4}元気に大学に通っているようだ。{cmd5}たぶんボクシング部か何かに入り、{cmd4}また体を鍛えているのだろう。{cmd5}{cmd7}俺は今でもときどき、{cmd4}街でランニングしている姿を見かける。{cmd5}将来何になるつもりかはしらないが、{cmd4}懸命に頑張っているようだ。{cmd5}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0062",
+  "ptr": 19085,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}さすがに第一志望には手が届かなかったものの、{cmd4}有希はみごと第三志望には合格することができた。{cmd5}{cmd6}最初の成績から考えると、{cmd4}これだって立派なものだろう。{cmd5}もっと早くから始めていれば、{cmd4}第一志望も夢じゃなかったかもなあ・・・{cmd7}有希は今、{cmd4}元気に大学に通っているようだ。{cmd5}たぶんボクシング部か何かに入り、{cmd4}また体を鍛えているのだろう。{cmd5}{cmd7}俺は今でもときどき、{cmd4}街でランニングしている姿を見かける。{cmd5}将来何になるつもりかはしらないが、{cmd4}懸命に頑張っているようだ。{cmd5}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0063",
+  "ptr": 19411,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}さすがに第一志望には手が届かなかったものの、{cmd4}有希はなんとか第四志望には合格することができた。{cmd5}{cmd6}最初の成績から考えると、{cmd4}これだって立派なものだろう。{cmd5}もっと早くから始めていれば、{cmd4}第一志望も夢じゃなかったかもなあ・・・{cmd7}有希は今、{cmd4}元気に大学に通っているようだ。{cmd5}たぶんボクシング部か何かに入り、{cmd4}また体を鍛えているのだろう。{cmd5}{cmd7}俺は今でもときどき、{cmd4}街でランニングしている姿を見かける。{cmd5}将来何になるつもりかはしらないが、{cmd4}懸命に頑張っているようだ。{cmd5}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0064",
+  "ptr": 19738,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}有希は全敗してしまった。{cmd4}どこの大学にも、{cmd5}合格できなかったのだ。{cmd4}{cmd6}もともと進学する気はなかったようだし、{cmd5}家にもいたくなかったのだろう。{cmd4}有希はすべての結果がわかった後……旅に出た。{cmd4}{cmd7}今、{cmd5}どこにいるのかはわからない。{cmd4}一度だけ、{cmd5}写真入りのエア・メールが届いた。{cmd4}有希は母親を探して、{cmd5}世界中を放浪しているようだ。{cmd4}{cmd7}ところで今日の晩、{cmd5}気になるテレビ番組がある。{cmd4}{cmd6}『海外で活躍する美人母娘格闘  家！　密林のジャングルに人  喰いトラを追う！』{cmd6}ひょっとしたら・・・いや、{cmd5}まさか・・・{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|KCWAIT|TCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0065",
+  "ptr": 20096,
+  "jp": "{cmd0}{cmd1}俺はあれから、{cmd2}有希と付き合い続けている。{cmd3}{cmd4}だが部活が忙しいらしくて、{cmd2}あまり一緒に出かけることもできない。{cmd3}やりたいことを削ってまでデートしなくてもいいんだよと俺は言ってるんだけど、{cmd2}けっこう有希は気にしてるみたいだ。{cmd3}{cmd5}デートのときにはスカートを身につけるようになったのも、{cmd2}そのせいらしい。{cmd3}スカート姿を俺が喜んだからね・・・{cmd4}でも、{cmd2}その中身は今も変わっていない。{cmd3}それが俺には、{cmd2}嬉しくもある。{cmd3}{cmd5}どうやら親父さんにも気に入られたらしく、{cmd2}『道場を継がないか』とまで言われてしまった。{cmd3}さすがにそれは無理で、{cmd2}俺は遠回しに断ったけど・・・{cmd5}夏休みに、{cmd2}二人で北海道を旅行しないかと誘われている。{cmd3}{cmd4}有希は、{cmd2}今から楽しみにしているようだ。{cmd3}{cmd4}もちろん、{cmd2}俺だって・・・{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|WAIT:|TCWAIT|KCWAIT|newLine|hitAnyKey"
+ },
+ {
+  "id": "PL_14_0066",
+  "ptr": 20508,
+  "jp": "{cmd0}{cmd1}俺はあれから、{cmd2}有希と付き合い続けている。{cmd3}{cmd4}俺たち二人は、{cmd2}恋人というよりも悪友みたいな付き合い方だ。{cmd3}いつもどこかをぶらぶらしたり、{cmd2}気軽に屋台に入ってみたり。{cmd3}ときどき、{cmd2}女性扱いもしてみるんだけど・・・{cmd5}まあ、{cmd2}どこから見ても恋人に見えるようになるのは、{cmd2}まだまだ先だろうな。{cmd3}俺と有希は、{cmd2}気軽な感じで付き合っている。{cmd3}{cmd5}当分はこんなのも悪くはないんじゃないかな？{cmd3}{cmd4}今度の合気道の試合には、{cmd2}俺も応援に行くつもりだ。{cmd3}{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|WAIT:|TCWAIT|KCWAIT|newLine|hitAnyKey"
+ },
+ {
+  "id": "PL_14_0067",
+  "ptr": 20780,
+  "jp": "          皇  沙絵                                                                                                                第一志望校                                              良知大学  外国語学部  合格                                                                    ",
+  "en": "",
+  "max": 280,
+  "box": "results",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_14_0068",
+  "ptr": 21058,
+  "jp": "          皇  沙絵                                                                                                                第一志望校                                              ファミール女子大学  文学部  合格                                                              ",
+  "en": "",
+  "max": 280,
+  "box": "results",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_14_0069",
+  "ptr": 21335,
+  "jp": "          皇  沙絵                                                                                                                第二志望校                                              縞百合女子大学  文学部  合格                                                                  ",
+  "en": "",
+  "max": 280,
+  "box": "results",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_14_0070",
+  "ptr": 21613,
+  "jp": "          皇  沙絵                                                                                                                第三志望校                                              麗心女子大学  文学部  合格                                                                    ",
+  "en": "",
+  "max": 280,
+  "box": "results",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_14_0071",
+  "ptr": 21891,
+  "jp": "          皇  沙絵                                                                                                                第四志望校                                              麗心女子大学  経済学部  合格                                                                  ",
+  "en": "",
+  "max": 280,
+  "box": "results",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_14_0072",
+  "ptr": 22169,
+  "jp": "          皇  沙絵                                                                                                                      全て不合格                                                                                                                                      ",
+  "en": "",
+  "max": 280,
+  "box": "results",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_14_0073",
+  "ptr": 22446,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}俺の見ていないところで、{cmd4}必死に頑張っていたのだろう。{cmd5}{cmd6}沙絵は見事、{cmd4}第一志望の大学に合格した。{cmd5}{cmd6}もう大学に入ったことだけで満足のようで、{cmd4}毎日を楽しく遊んでいる。{cmd5}はたして、{cmd4}少しは勉強してるのだろうか・・・{cmd7}姉の沙耶さんにも、{cmd4}一人前と認められたようだ。{cmd5}これは秘密の話なんだけど、{cmd4}あの沙耶さんが沙絵を抱きしめて泣いたんだそうだ。{cmd5}これには沙絵も、{cmd4}びっくりしたらしい。{cmd5}最初は“合格したら一人暮らしする”と言っていた沙絵も、{cmd4}今ではすっかり仲良くなって、{cmd4}俺が嫉妬するほどのベタベタぶりなのだ。{cmd5}{cmd7}沙絵は相変わらず元気だが、{cmd4}{cmd6}いたずらも減り、{cmd4}少しずつだが大人の女性に変わりつつある・・・{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|EBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0074",
+  "ptr": 22856,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}第一志望はさすがに無理だったが、{cmd4}沙絵はなんとか、{cmd4}第二志望には合格した。{cmd5}{cmd6}もう大学に入ったことだけで満足のようで、{cmd4}毎日を楽しく遊んでいる。{cmd5}はたして、{cmd4}少しは勉強してるのだろうか・・・{cmd7}念願の一人暮らしは、{cmd4}どうやら許されなかったみたいだ。{cmd5}それでも入学をきっかけに沙耶さんとは急に仲良くなって、{cmd4}二人そろってよく外出している。{cmd5}{cmd7}沙絵は今では、{cmd4}毎日のように電話をかけてくる。{cmd5}いくら俺だって、{cmd4}毎日遊べるほどヒマじゃないんだけどなあ・・・{cmd6}ついつい付き合ってしまう、{cmd4}俺も俺なんだけどさ。{cmd5}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0075",
+  "ptr": 23201,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}第一志望はさすがに無理だったが、{cmd4}沙絵はなんとか、{cmd4}第三志望には合格した。{cmd5}{cmd6}もう大学に入ったことだけで満足のようで、{cmd4}毎日を楽しく遊んでいる。{cmd5}はたして、{cmd4}少しは勉強してるのだろうか・・・{cmd7}念願の一人暮らしは、{cmd4}どうやら許されなかったみたいだ。{cmd5}それでも入学をきっかけに沙耶さんとは急に仲良くなって、{cmd4}二人そろってよく外出している。{cmd5}{cmd7}沙絵は今では、{cmd4}毎日のように電話をかけてくる。{cmd5}いくら俺だって、{cmd4}毎日遊べるほどヒマじゃないんだけどなあ・・・{cmd6}ついつい付き合ってしまう、{cmd4}俺も俺なんだけどさ。{cmd5}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0076",
+  "ptr": 23546,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}第一志望はさすがに無理だったが、{cmd4}沙絵はなんとか、{cmd4}第四志望には合格した。{cmd5}{cmd6}もう大学に入ったことだけで満足のようで、{cmd4}毎日を楽しく遊んでいる。{cmd5}はたして、{cmd4}少しは勉強してるのだろうか・・・{cmd7}念願の一人暮らしは、{cmd4}どうやら許されなかったみたいだ。{cmd5}それでも入学をきっかけに沙耶さんとは急に仲良くなって、{cmd4}二人そろってよく外出している。{cmd5}{cmd7}沙絵は今では、{cmd4}毎日のように電話をかけてくる。{cmd5}いくら俺だって、{cmd4}毎日遊べるほどヒマじゃないんだけどなあ・・・{cmd6}ついつい付き合ってしまう、{cmd4}俺も俺なんだけどさ。{cmd5}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0077",
+  "ptr": 23891,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}沙絵はみごとに、{cmd4}すべての大学に落ちてしまった。{cmd5}{cmd6}本人は『あはは。{cmd5}もっと真面目にやればよかったねぇ』と呑気なものだ。{cmd5}{cmd6}あーもー、{cmd4}あれだけ真面目にやれと言ったのにー。{cmd5}まあ、{cmd4}陰で泣いてるのは知ってるんだけどね・・・{cmd7}沙絵にはもう、{cmd4}進学する気はないようだ。{cmd5}{cmd6}家にもいづらいらしく、{cmd4}毎日のように電話をかけてくる。{cmd5}それに付き合ってる俺も、{cmd4}なんだか共犯者のような気分になってきた。{cmd5}{cmd7}沙耶さんには、{cmd4}責任をとって一流会社に入るよう言われてしまった。{cmd5}それって、{cmd4}つまり？{cmd5}{cmd6}『だいじょうぶよ。{cmd5}パパに頼ん  であげるから』{cmd6}沙絵は笑ってそう言う。{cmd5}俺は小悪魔に魅入られたようだ・・・{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0078",
+  "ptr": 24283,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}俺の見ていないところで、{cmd4}必死に頑張っていたのだろうか？{cmd5}{cmd6}沙絵は見事、{cmd4}第一志望の大学に合格した。{cmd5}{cmd6}もう大学に入ってしまえばこっちのものと言わんばかりに、{cmd4}{cmd6}沙絵は毎日を遊んで過ごしている。{cmd5}{cmd7}どうやら念願の一人暮らしも、{cmd4}沙耶さんの協力によって許されたようだ。{cmd5}最初のうちは何度か部屋に連れていかれたが、{cmd4}やはりマズイと感じたのか、{cmd4}その後は外で会うようになった。{cmd5}{cmd7}今でも遊び相手が見つからないときは、{cmd4}思い出したように電話をかけてくる。{cmd5}沙絵にとって俺は、{cmd4}いいヒマつぶしの相手らしい・・・{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|EBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0079",
+  "ptr": 24633,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}第一志望はさすがに無理だったが、{cmd4}沙絵はなんとか、{cmd4}第二志望には合格することができた。{cmd5}{cmd6}もう大学に入ったことだけで満足のようで、{cmd4}毎日を楽しく遊んでいるようだ。{cmd5}{cmd7}やはり一人暮らしは許されなかったようで、{cmd4}沙絵は今でも家族と暮らしている。{cmd5}{cmd7}今でも遊び相手が見つからないときは、{cmd4}思い出したように電話をかけてくる。{cmd5}沙絵にとって、{cmd4}俺はいいヒマつぶしの相手らしい。{cmd5}{cmd6}いや、{cmd4}ただの買い物係かも{cmd6}・・・{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0080",
+  "ptr": 24919,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}第一志望はさすがに無理だったが、{cmd4}沙絵はなんとか、{cmd4}第三志望には合格することができた。{cmd5}{cmd6}もう大学に入ったことだけで満足のようで、{cmd4}毎日を楽しく遊んでいるようだ。{cmd5}{cmd7}やはり一人暮らしは許されなかったようで、{cmd4}沙絵は今でも家族と暮らしている。{cmd5}{cmd7}今でも遊び相手が見つからないときは、{cmd4}思い出したように電話をかけてくる。{cmd5}沙絵にとって、{cmd4}俺はいいヒマつぶしの相手らしい。{cmd5}{cmd6}いや、{cmd4}ただの買い物係かも{cmd6}・・・{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0081",
+  "ptr": 25205,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}第一志望はさすがに無理だったが、{cmd4}沙絵はなんとか、{cmd4}第四志望には合格することができた。{cmd5}もう大学に入ったことだけで満足のようで、{cmd4}毎日を楽しく遊んでいるようだ。{cmd5}{cmd6}やはり一人暮らしは許されなかったようで、{cmd4}沙絵は今でも家族と暮らしている。{cmd5}{cmd6}今でも遊び相手が見つからないときは、{cmd4}思い出したように電話をかけてくる。{cmd5}沙絵にとって、{cmd4}俺はいいヒマつぶしの相手らしい。{cmd5}{cmd7}いや、{cmd4}ただの買い物係かも{cmd7}・・・{cmd8}{cmd9}{cmd10}{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|hitAnyKey|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0082",
+  "ptr": 25491,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}奇跡だ。{cmd4}{cmd5}沙絵はみごとに、{cmd6}第一志望に合格した。{cmd4}{cmd7}合格のお礼として、{cmd6}俺は沙絵と沙耶さんに、{cmd6}これからも入ることがなさそうな高級レストランに招待された。{cmd4}{cmd5}沙絵には『次は先生が招待してね』と言われてしまったが、{cmd6}俺のサイフじゃ・・・{cmd7}沙耶さんに聞いた話では、{cmd6}今では大学の近くにマンションを借りて、{cmd6}優雅な一人暮らしをしているらしい。{cmd4}合格したご褒美なんだとか。{cmd4}{cmd5}俺は凄い子に教えてたのかもしれないなあ。{cmd4}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|EBG:|WAIT:|SHOWMSG|KCWAIT|newLine|TCWAIT|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0083",
+  "ptr": 25795,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}遊んでるように見えて、{cmd4}実はがんばってたのかもしれない。{cmd5}{cmd6}第一志望はさすがに無理だったが、{cmd4}沙絵はなんとか、{cmd4}第二志望には合格することができた。{cmd5}{cmd7}合格のお礼として、{cmd4}俺は沙絵と沙耶さんに、{cmd4}これからも入ることがなさそうな高級レストランに招待された。{cmd5}{cmd6}沙絵には『次は先生が招待してね』と言われてしまったが、{cmd4}俺のサイフじゃ・・・{cmd7}沙耶さんから聞いた話だと、{cmd4}沙{sep}絵は今、{cmd4}もう大学に入ってしまえばこっちのものと言わんばかりに、{cmd4}毎日を遊んで過ごしているそうだ。{cmd5}{cmd6}家にいるのは夜、{cmd4}眠るときだけなんだとか。{cmd5}そんなことで大丈夫なのかなあ？{cmd5}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0084",
+  "ptr": 26165,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}遊んでるように見えて、{cmd4}実はがんばってたのかもしれない。{cmd5}{cmd6}第一志望はさすがに無理だったが、{cmd4}沙絵はなんとか、{cmd4}第三志望には合格することができた。{cmd5}{cmd7}合格のお礼として、{cmd4}俺は沙絵と沙耶さんに、{cmd4}これからも入ることがなさそうな高級レストランに招待された。{cmd5}{cmd6}沙絵には『次は先生が招待してね』と言われてしまったが、{cmd4}俺のサイフじゃ・・・{cmd7}沙耶さんから聞いた話だと、{cmd4}沙{sep}絵は今、{cmd4}もう大学に入ってしまえばこっちのものと言わんばかりに、{cmd4}毎日を遊んで過ごしているそうだ。{cmd5}{cmd6}家にいるのは夜、{cmd4}眠るときだけなんだとか。{cmd5}そんなことで大丈夫なのかなあ？{cmd5}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0085",
+  "ptr": 26535,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}遊んでるように見えて、{cmd4}実はがんばってたのかもしれない。{cmd5}{cmd6}第一志望はさすがに無理だったが、{cmd4}沙絵はなんとか、{cmd4}第四志望には合格することができた。{cmd5}{cmd7}合格のお礼として、{cmd4}俺は沙絵と沙耶さんに、{cmd4}これからも入ることがなさそうな高級レストランに招待された。{cmd5}{cmd6}沙絵には『次は先生が招待してね』と言われてしまったが、{cmd4}俺のサイフじゃ・・・{cmd7}沙耶さんから聞いた話だと、{cmd4}沙{sep}絵は今、{cmd4}もう大学に入ってしまえばこっちのものと言わんばかりに、{cmd4}毎日を遊んで過ごしているそうだ。{cmd5}{cmd6}家にいるのは夜、{cmd4}眠るときだけなんだとか。{cmd5}そんなことで大丈夫なのかなあ？{cmd5}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0086",
+  "ptr": 26905,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}沙絵はみごとに、{cmd4}すべての大学に落ちてしまった。{cmd5}{cmd6}あれだけ真面目にやれと言ったのに、{cmd4}まったく・・・{cmd7}その沙絵なのだが、{cmd4}『日本の学校なんて行く気もしない』と、{cmd4}現在は父親の出張先、{cmd4}イギリスに遊学中だ。{cmd5}{cmd6}写真入りのハガキが一枚送られてきたけど、{cmd4}その姿は明るく元気そうだった。{cmd5}{cmd6}『遊びに来てね』と書いてあったけど・・・{cmd7}沙絵の性格には、{cmd4}きゅうくつな日本は合わなかったのかもしれないな。{cmd5}{cmd6}受験は残念な結果に終わったけど、{cmd4}沙絵の将来のためにはこれで良かったのかも。{cmd5}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0087",
+  "ptr": 27242,
+  "jp": "{cmd0}{cmd1}俺は今も、{cmd2}沙絵と付き合っている。{cmd3}{cmd4}どうやらお父さんにも気に入られたようで、{cmd2}『いい片腕ができた』なんて言われてしまった。{cmd3}{cmd4}友人からは逆玉に乗ったと羨ましがられたけど、{cmd2}俺は別にそんなつもりじゃないんだがなあ・・・{cmd5}でも俺は沙絵と付き合うようになってから、{cmd2}身なりにも金を使うようになった。{cmd3}{cmd4}有名レストランや、{cmd2}デート・スポットにも詳しくなった。{cmd3}{cmd4}友人たちにはからかわれてるけど、{cmd2}気にするもんか。{cmd3}{cmd4}楽しんでるんだから、{cmd2}これでいいのさ。{cmd3}{cmd5}俺はこれからも、{cmd2}沙絵とオシャレなデートを続けて行くだろう。{cmd3}{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|WAIT:|TCWAIT|KCWAIT|newLine|hitAnyKey"
+ },
+ {
+  "id": "PL_14_0088",
+  "ptr": 27561,
+  "jp": "{cmd0}{cmd1}俺は今も、{cmd2}沙絵と付き合っている。{cmd3}{cmd4}たいして金もないから、{cmd2}有名な店で食事したり豪華なプレゼントも贈ってやれないけど・・・{cmd4}『ほんとに、{cmd2}あなたのどこが良かったのかしら？{cmd3}』{cmd4}沙耶さんは、{cmd2}冗談めかしてそう言う。{cmd3}そりゃ俺だって、{cmd2}どうしてなのか知りたいよ。{cmd3}{cmd5}沙絵のワガママに振り回されながらも、{cmd2}俺は楽しい毎日をおくっている。{cmd3}{cmd4}悪意がないんだから、{cmd2}可愛いもんだ。{cmd3}聞いてやれば、{cmd2}沙絵は素直に喜ぶしね。{cmd3}{cmd4}沙耶さんには、{cmd2}責任をとって一流会社に入るよう言われてしまった。{cmd3}それって、{cmd2}つまり？{cmd3}{cmd5}『だいじょうぶよ。{cmd3}いざとなったらパパに頼んであげるから』{cmd4}沙絵は、{cmd2}笑ってそう言う。{cmd3}{cmd4}俺は、{cmd2}小悪魔に魅入られたようだ・・・{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|WAIT:|TCWAIT|KCWAIT|newLine|hitAnyKey"
+ },
+ {
+  "id": "PL_14_0089",
+  "ptr": 27955,
+  "jp": "          龍宮寺  麗美                                                                                                            第一志望校                                              沢の水大学  教育学部  合格                                                                    ",
+  "en": "",
+  "max": 280,
+  "box": "results",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_14_0090",
+  "ptr": 28232,
+  "jp": "          龍宮寺  麗美                                                                                                            第一志望校                                              一ツ波大学  経済学部  合格                                                                    ",
+  "en": "",
+  "max": 280,
+  "box": "results",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_14_0091",
+  "ptr": 28510,
+  "jp": "          龍宮寺  麗美                                                                                                            第二志望校                                              東洋共立大学  経済学部  合格                                                                  ",
+  "en": "",
+  "max": 280,
+  "box": "results",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_14_0092",
+  "ptr": 28788,
+  "jp": "          龍宮寺  麗美                                                                                                            第三志望校                                              中庸大学  経済学部  合格                                                                      ",
+  "en": "",
+  "max": 280,
+  "box": "results",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_14_0093",
+  "ptr": 29066,
+  "jp": "          龍宮寺  麗美                                                                                                            第四志望校                                              芳賀美術大学  芸術学部  合格                                                                  ",
+  "en": "",
+  "max": 280,
+  "box": "results",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_14_0094",
+  "ptr": 29344,
+  "jp": "          龍宮寺  麗美                                                                                                                  全て不合格                                                                                                                                      ",
+  "en": "",
+  "max": 280,
+  "box": "results",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_14_0095",
+  "ptr": 29621,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}あれほど“勉強など無意味”と言っていたわりには、{cmd4}ひそかに努力していたのだろう。{cmd5}麗美は見事、{cmd4}第一志望に合格した。{cmd5}{cmd6}本人は『本気を出せばこんなものだわ。{cmd5}もちろん、{cmd4}あなたのおかげもあるけど』と言ってい{cmd7}る。{cmd5}{cmd8}もう勉強はしたくないようで、{cmd4}ほとんど大学には通っていないようだ。{cmd5}ひとまず親の希望をかなえたことで一人前と認められたから、{cmd4}美術大学に入り直そうと考えているようだ。{cmd5}{cmd8}{cmd9}{cmd10}{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|EBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|hitAnyKey|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0096",
+  "ptr": 29897,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}あれほど“勉強など無意味”と言っていたわりには、{cmd4}少しは努力していたのだろう。{cmd5}麗美は第一志望には落ちてしまったが、{cmd4}第二志望には合格することができた。{cmd5}{cmd6}本人は『まあ、{cmd4}努力などしなくても、{cmd4}この程度なら余裕だわ。{cmd5}もちろん、{cmd4}あなたのおかげもあるけど』と言っている。{cmd5}{cmd6}もう勉強はしたくないようで、{cmd4}ほとんど大学には通っていないようだ。{cmd5}ひとまず親の希望をかなえたことで一人前と認められたから、{cmd4}美術大学に入り直そうと考えているようだ。{cmd5}{cmd6}{cmd7}{cmd8}{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0097",
+  "ptr": 30207,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}あれほど“勉強など無意味”と言っていたわりには、{cmd4}少しは努力していたのだろう。{cmd5}麗美は第一志望には落ちてしまったが、{cmd4}第三志望には合格することができた。{cmd5}{cmd6}本人は『まあ、{cmd4}努力などしなくても、{cmd4}この程度なら余裕だわ。{cmd5}もちろん、{cmd4}あなたのおかげもあるけど』と言っている。{cmd5}{cmd6}もう勉強はしたくないようで、{cmd4}ほとんど大学には通っていないようだ。{cmd5}ひとまず親の希望をかなえたことで一人前と認められたから、{cmd4}美術大学に入り直そうと考えているようだ。{cmd5}{cmd6}{cmd7}{cmd8}{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0098",
+  "ptr": 30517,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}あれほど“勉強など無意味”と言っていたわりには、{cmd4}やるべきことはやっていたのだろう。{cmd5}{cmd6}麗美は、{cmd4}第四志望には合格することができた。{cmd5}{cmd7}本人は『他の大学に受かったって、{cmd4}ここを選んだと思うわ』と言っている。{cmd5}親の意向よりも、{cmd4}麗美が行きたい大学に合格できたのだから、{cmd4}これで良かったんだろうな。{cmd5}{cmd7}芸術学部に受かったということは、{cmd4}そちらの才能があるってことなんだし・・・{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0099",
+  "ptr": 30781,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}麗美は、{cmd4}すべての大学に落っこちてしまった。{cmd5}{cmd6}『まあ、{cmd4}別に大学なんて行く気もなかったし』と言っているけど、{cmd4}プライドの高い麗美にはかなりショックだったようだ。{cmd5}そんな簡単に入れるほど、{cmd4}大学は甘くないっていうのに……。{cmd5}{cmd7}これをきっかけにして、{cmd4}父親との関係も悪化した。{cmd5}麗美は今、{cmd4}家を飛び出してモデル業で暮らしている。{cmd5}{cmd6}『優れたアーティストになるには、{cmd4}苦労のひとつも悪くはないわ』と言ってるけど、{cmd4}なかなか苦しんでいるようだ。{cmd5}{cmd7}わがままな性格も直りつつあるみたいだし、{cmd4}将来のためには良かったのかも・・・{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0100",
+  "ptr": 31136,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}あれほど“勉強など無意味”と言っていたはずなのに、{cmd4}ひそかに努力していたのだろう。{cmd5}麗美は見事、{cmd4}第一志望に合格した。{cmd5}{cmd6}本人は『本気を出せばこんなものだわ。{cmd5}まあ、{cmd4}少しは先生のおかげもあるけど』と言ってい{cmd7}る。{cmd5}{cmd8}もう勉強はしたくないようで、{cmd4}ほとんど大学には通っていないようだ。{cmd5}ひとまず親の希望をかなえたことで一人前と認められたので、{cmd4}美術大学に入り直そうとか、{cmd4}フランスに留学しようとか考えているようだ。{cmd5}{cmd8}{cmd9}{cmd10}{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|EBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|hitAnyKey|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0101",
+  "ptr": 31434,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}あれほど“勉強など無意味”と言っていたはずなのに、{cmd4}少しは努力していたのだろう。{cmd5}麗美は第一志望には落ちてしまった{cmd6}が、{cmd4}第二志望には合格することができた。{cmd5}{cmd7}本人は『まあ、{cmd4}努力などしなくてもこの程度なら余裕だわ。{cmd5}まあ、{cmd4}少しは先生のおかげもあるけど』と言っている。{cmd5}{cmd7}もう勉強はしたくないようで、{cmd4}ほとんど大学には通っていないようだ。{cmd5}ひとまず親の希望をかなえたことで一人前と認められたので、{cmd4}美術大学に入り直そうとか、{cmd4}フランスに留学しようとか考えているようだ。{cmd5}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0102",
+  "ptr": 31766,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}あれほど“勉強など無意味”と言っていたはずなのに、{cmd4}少しは努力していたのだろう。{cmd5}麗美は第一志望には落ちてしまった{cmd6}が、{cmd4}第三志望には合格することができた。{cmd5}{cmd7}本人は『まあ、{cmd4}努力などしなくてもこの程度なら余裕だわ。{cmd5}まあ、{cmd4}少しは先生のおかげもあるけど』と言っている。{cmd5}{cmd7}もう勉強はしたくないようで、{cmd4}ほとんど大学には通っていないようだ。{cmd5}ひとまず親の希望をかなえたことで一人前と認められたので、{cmd4}美術大学に入り直そうとか、{cmd4}フランスに留学しようとか考えているようだ。{cmd5}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0103",
+  "ptr": 32098,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}あれほど“勉強など無意味”と言っていたわりには、{cmd4}やるべきことはやっていたようだ。{cmd5}麗美は、{cmd4}第四志望には合格することができた。{cmd5}{cmd6}本人は『他の大学に受かったって、{cmd4}ここを選んだと思うわ』と言っている。{cmd5}親の意向よりも、{cmd4}麗美が行きたい大学に合格できたのだからこれで良かったんだろうな。{cmd5}{cmd7}芸術学部に受かったということは、{cmd4}そちらの才能があるってことなんだし・・・{cmd8}麗美は今、{cmd4}毎日好きなことをして暮らしているようだ。{cmd5}そのうち、{cmd4}本当にフランス留学するだろう。{cmd5}{cmd8}{cmd9}{cmd10}{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|hitAnyKey|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0104",
+  "ptr": 32421,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}あれほど“勉強など無意味”と言っていたくせに、{cmd4}ひそかに努力してたんだろうなあ。{cmd5}麗美は見事、{cmd4}第一志望に合格した。{cmd5}{cmd6}本人は『本気を出せばこんなものだわ。{cmd5}べつに、{cmd4}先生のおかげじゃなくてよ』と言っている。{cmd5}{cmd7}もう勉強はしたくないようで、{cmd4}大学にはほとんど通っていないようだ。{cmd5}{cmd8}美術大学に入り直そうとか、{cmd4}フランスに留学しようとか考えていたみたいが、{cmd4}どうなったのだろう。{cmd5}確かに芸術の才能はあるみたいなんだし、{cmd4}そちらにも挑戦し続けてほしいなあ・・・{cmd8}{cmd9}{cmd10}{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|EBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|hitAnyKey|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_14_0105",
+  "ptr": 32739,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}あれほど“勉強など無意味”と言っていたくせに、{cmd4}少しは努力していたんだろうなあ。{cmd5}麗美は第一志望には落ちてしまった{cmd6}が、{cmd4}第二志望には合格することができた。{cmd5}{cmd7}本人は『まあ、{cmd4}努力などしなくても、{cmd4}この程度なら余裕だわ。{cmd5}べつに、{cmd4}先生のおかげじゃなくてよ』と言っている。{cmd5}{cmd6}もう勉強はしたくないようで、{cmd4}大学にはほとんど通っていないようだ。{cmd5}{cmd7}美術大学に入り直そうとか、{cmd4}フランスに留学しようとか考えていたみたいが、{cmd4}どうなったのだろう。{cmd5}確かに芸術の才能はあるみたいなんだし、{cmd4}そちらにも挑戦し続けてほしいなあ・・・{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ }
+]

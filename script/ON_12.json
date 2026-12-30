@@ -1,0 +1,5912 @@
+[
+ {
+  "id": "ON_12_0000",
+  "ptr": 772,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0001_c2",
+  "ptr": 790,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0001",
+  "ptr": 772,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「わたし、{cmd4}この手のもの、{cmd4}好きなんですよ」{cmd5}「そう？{cmd6}　気に入ってもらえてよかったよ」{cmd7}{cmd8}{cmd2}{cmd9}「先生の期待に応えなくっちゃいけませんね」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ラブラブ度＋:|FG:|girlName:|XA:|TCWAIT|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0002_c2",
+  "ptr": 910,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0002",
+  "ptr": 892,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「かわいいですね、{cmd4}これ？」{cmd5}「気に入ったかな？」{cmd5}{cmd6}{cmd2}{cmd7}「ええ、{cmd4}まぁ・・・」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ラブラブ度＋:|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0003_c2",
+  "ptr": 998,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0003",
+  "ptr": 978,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「わっ、{cmd4}{cmd5}こ、{cmd4}これを・・・わたしに？」{cmd6}「ははは、{cmd4}どうかな・・・？」{cmd6}{cmd7}{cmd2}{cmd8}「うう・・・」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ラブラブ度＋:|FG:|girlName:|XA:|TCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0004_c2",
+  "ptr": 1099,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0004",
+  "ptr": 1080,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あの・・・先生、{cmd4}{cmd5}あんまり気を使わないでいいですよ・・・」{cmd6}「いやぁ、{cmd4}菜々子も頑張ってるから・・・」{cmd6}{cmd7}{cmd2}{cmd8}「好意だけはありがたいと思いますけどぉ・・・」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ラブラブ度＋:|FG:|girlName:|XA:|TCWAIT|newLine|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0005_c2",
+  "ptr": 1228,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0005",
+  "ptr": 1210,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「かわいいですね、{cmd4}これ？」{cmd5}「気に入ったかな？」{cmd5}{cmd6}{cmd2}{cmd7}「ええ、{cmd4}まぁ・・・」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ラブラブ度＋:|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0006",
+  "ptr": 1296,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0007_c1",
+  "ptr": 1308,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0007",
+  "ptr": 1296,
+  "jp": "{cmd0}{cmd1}{cmd2}「先生、{cmd3}最近国語がちょっとわからないんです」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0008_c1",
+  "ptr": 1357,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0008",
+  "ptr": 1345,
+  "jp": "{cmd0}{cmd1}{cmd2}「国語を重点的にやってみたいんですけど」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0009_c1",
+  "ptr": 1404,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0009",
+  "ptr": 1392,
+  "jp": "{cmd0}{cmd1}{cmd2}「最近国語がちょっと・・・」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0010",
+  "ptr": 1432,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0011_c1",
+  "ptr": 1444,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0011",
+  "ptr": 1432,
+  "jp": "{cmd0}{cmd1}{cmd2}「先生、{cmd3}最近数学がちょっとわからないんです」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0012_c1",
+  "ptr": 1493,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0012",
+  "ptr": 1481,
+  "jp": "{cmd0}{cmd1}{cmd2}「数学を重点的にやってみたいんですけど」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0013_c1",
+  "ptr": 1540,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0013",
+  "ptr": 1528,
+  "jp": "{cmd0}{cmd1}{cmd2}「最近数学がちょっと・・・」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0014",
+  "ptr": 1568,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0015_c1",
+  "ptr": 1580,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0015",
+  "ptr": 1568,
+  "jp": "{cmd0}{cmd1}{cmd2}「先生、{cmd3}最近英語がちょっとわからないんです」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0016_c1",
+  "ptr": 1629,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0016",
+  "ptr": 1617,
+  "jp": "{cmd0}{cmd1}{cmd2}「英語を重点的にやってみたいんですけど」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0017_c1",
+  "ptr": 1676,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0017",
+  "ptr": 1664,
+  "jp": "{cmd0}{cmd1}{cmd2}「最近英語がちょっと・・・」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0018",
+  "ptr": 1704,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0019_c1",
+  "ptr": 1716,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0019",
+  "ptr": 1704,
+  "jp": "{cmd0}{cmd1}{cmd2}「先生、{cmd3}最近理科がちょっとわからないんです」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0020_c1",
+  "ptr": 1765,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0020",
+  "ptr": 1753,
+  "jp": "{cmd0}{cmd1}{cmd2}「理科を重点的にやってみたいんですけど」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0021_c1",
+  "ptr": 1812,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0021",
+  "ptr": 1800,
+  "jp": "{cmd0}{cmd1}{cmd2}「最近理科がちょっと・・・」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0022",
+  "ptr": 1840,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0023_c1",
+  "ptr": 1852,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0023",
+  "ptr": 1840,
+  "jp": "{cmd0}{cmd1}{cmd2}「先生、{cmd3}最近社会がちょっとわからないんです」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0024_c1",
+  "ptr": 1901,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0024",
+  "ptr": 1889,
+  "jp": "{cmd0}{cmd1}{cmd2}「社会を重点的にやってみたいんですけど」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0025_c1",
+  "ptr": 1948,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0025",
+  "ptr": 1936,
+  "jp": "{cmd0}{cmd1}{cmd2}「最近社会がちょっと・・・」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0026",
+  "ptr": 1976,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0027",
+  "ptr": 1976,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd0}{cmd5}{cmd6}{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "clearAll|BG:|HIDEDODAI|BGM:|BG:|FG:|FG2:|SHOWDODAI"
+ },
+ {
+  "id": "ON_12_0028",
+  "ptr": 2030,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd0}{cmd5}{cmd6}{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "clearAll|BG:|HIDEDODAI|BGM:|BG:|FG:|FG2:|SHOWDODAI"
+ },
+ {
+  "id": "ON_12_0029",
+  "ptr": 2084,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd0}{cmd5}{cmd6}{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "clearAll|BG:|HIDEDODAI|BGM:|BG:|FG:|FG2:|SHOWDODAI"
+ },
+ {
+  "id": "ON_12_0030",
+  "ptr": 2138,
+  "jp": "{cmd0}そうか、{cmd1}それじゃあ今日はどうしようか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|TCWAIT"
+ },
+ {
+  "id": "ON_12_0031_c5",
+  "ptr": 2190,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0031",
+  "ptr": 2166,
+  "jp": "「よし、{cmd0}今日は{var:01}を徹底的にやろう」{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}「よかった。{cmd7}先生、{cmd0}お願いします」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|悪い教科|hitAnyKey|信頼度＋:|FG:|girlName:|XA:|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0032_c5",
+  "ptr": 2269,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0032",
+  "ptr": 2245,
+  "jp": "「うん、{cmd0}今日は{var:01}をやろうか」{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}「はい、{cmd0}先生」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|悪い教科|hitAnyKey|信頼度＋:|FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0033_c5",
+  "ptr": 2330,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0033",
+  "ptr": 2306,
+  "jp": "「そうだね、{cmd0}じゃあ今日は{var:01}にしようか」{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}「そうですね」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|悪い教科|hitAnyKey|信頼度＋:|FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0034_c8",
+  "ptr": 2402,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0034",
+  "ptr": 2372,
+  "jp": "「なーに、{cmd0}{var:01}はまだまだ大丈夫だよ。{cmd2}{cmd3}それより今日は{var:04}をやろう」{cmd5}{cmd6}{cmd7}{cmd8}{cmd9}「そうしますか？」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|悪い教科|KCWAIT|newLine|選択教科|hitAnyKey|信頼度＋:|FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0035_c7",
+  "ptr": 2490,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0035",
+  "ptr": 2463,
+  "jp": "「そうだなぁ・・・いや、{cmd0}大丈夫。{cmd1}{cmd2}とりあえず今日は{var:03}をやろう」{cmd4}{cmd5}{cmd6}{cmd7}{cmd8}「はぁい・・・」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|KCWAIT|newLine|選択教科|hitAnyKey|信頼度＋:|FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0036_c6",
+  "ptr": 2573,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0036",
+  "ptr": 2549,
+  "jp": "「うーん、{cmd0}でも{var:01}も気になるしなぁ・・・{cmd2}よし、{cmd0}今日のところは{var:01}にしよう」{cmd3}{cmd4}{cmd5}{cmd6}{cmd7}「大丈夫かなぁ・・・」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|選択教科|newLine|hitAnyKey|信頼度＋:|FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0037",
+  "ptr": 2642,
+  "jp": "{cmd0}今日は何を教えようかな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll"
+ },
+ {
+  "id": "ON_12_0038_c5",
+  "ptr": 2687,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0038",
+  "ptr": 2663,
+  "jp": "「よし、{cmd0}今日は{var:01}をやろう！」{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}「おまかせします」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|選択教科|hitAnyKey|信頼度＋:|FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0039_c5",
+  "ptr": 2751,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0039",
+  "ptr": 2727,
+  "jp": "「そうだなぁ。{cmd0}今日のところは{var:01}をやるか」{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}「いいですよ」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|選択教科|hitAnyKey|信頼度＋:|FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0040_c5",
+  "ptr": 2818,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0040",
+  "ptr": 2794,
+  "jp": "「うーん、{cmd0}じゃあ今日は{var:01}にしようか」{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}「はぁい」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|選択教科|hitAnyKey|信頼度＋:|FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0041",
+  "ptr": 2857,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0042",
+  "ptr": 2857,
+  "jp": "{cmd0}{cmd1}{cmd2}おぉっ、{cmd3}なんだか気合いが入ってるぞ{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|FG:|FG2:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0043",
+  "ptr": 2905,
+  "jp": "{cmd0}{cmd1}{cmd2}へぇ、{cmd3}飲み込みは意外といいんだなぁ・・・{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|FG:|FG2:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0044",
+  "ptr": 2957,
+  "jp": "{cmd0}{cmd1}{cmd2}・・・寝てない？{cmd3}{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|FG:|FG2:|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0045",
+  "ptr": 2994,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0046",
+  "ptr": 2994,
+  "jp": "「何か質問はあるかな？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "ON_12_0047_c1",
+  "ptr": 3024,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0047",
+  "ptr": 3012,
+  "jp": "{cmd0}{cmd1}{cmd2}「ええとぉ・・・ないです。{cmd3}{cmd4}{cmd5}大変よくわかりました」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|KCWAIT|newLine|FG:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0048_c1",
+  "ptr": 3089,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0048",
+  "ptr": 3076,
+  "jp": "{cmd0}{cmd1}{cmd2}「特にないですねぇ・・・」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0049_c1",
+  "ptr": 3125,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0049",
+  "ptr": 3113,
+  "jp": "{cmd0}{cmd1}{cmd2}「うーん、{cmd3}ないです」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0050_c1",
+  "ptr": 3160,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0050",
+  "ptr": 3147,
+  "jp": "{cmd0}{cmd1}{cmd2}「あの・・・先生、{cmd3}{cmd4}ここがまだちょっとわからないんですけど・・・」{cmd5}「えーと、{cmd3}なになに・・・」{cmd5}{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|newLine|hitAnyKey|質問"
+ },
+ {
+  "id": "ON_12_0051_c1",
+  "ptr": 3236,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0051",
+  "ptr": 3224,
+  "jp": "{cmd0}{cmd1}{cmd2}「あのぉ・・・ここなんですけどぉ・・・」{cmd3}「えーと、{cmd4}なになに・・・」{cmd5}{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|質問"
+ },
+ {
+  "id": "ON_12_0052_c1",
+  "ptr": 3299,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0052",
+  "ptr": 3287,
+  "jp": "{cmd0}{cmd1}{cmd2}「あの、{cmd3}ここって・・・」{cmd4}「えーと、{cmd3}なになに・・・」{cmd4}{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|hitAnyKey|質問"
+ },
+ {
+  "id": "ON_12_0053",
+  "ptr": 3342,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0054_c1",
+  "ptr": 3354,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0054",
+  "ptr": 3342,
+  "jp": "{cmd0}{cmd1}{cmd2}「あっ、{cmd3}そっかぁ・・・{cmd4}わかりました！　{cmd5}さっすが先生」{cmd6}「まっかせなさいぃ！！」{cmd6}{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|newLine|FG:|hitAnyKey|クイズ信頼度＋"
+ },
+ {
+  "id": "ON_12_0055_c1",
+  "ptr": 3438,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0055",
+  "ptr": 3426,
+  "jp": "{cmd0}{cmd1}{cmd2}「そっか・・・。{cmd3}先生、{cmd4}すごーい」{cmd5}「ふふん、{cmd4}おまかせおまかせ」{cmd5}{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|KCWAIT|TCWAIT|hitAnyKey|クイズ信頼度＋"
+ },
+ {
+  "id": "ON_12_0056_c1",
+  "ptr": 3499,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0056",
+  "ptr": 3487,
+  "jp": "{cmd0}{cmd1}{cmd2}「ふぅん、{cmd3}そっかぁ・・・」{cmd4}「ははっ、{cmd3}まかせてよ」{cmd4}{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|hitAnyKey|クイズ信頼度＋"
+ },
+ {
+  "id": "ON_12_0057",
+  "ptr": 3541,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0058_c1",
+  "ptr": 3553,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0058",
+  "ptr": 3541,
+  "jp": "{cmd0}{cmd1}{cmd2}「えっ、{cmd3}そうですか？{cmd4}　{cmd5}ちょっと変だと思うけど・・・」{cmd6}「あれ？{cmd4}　違ったかな？」{cmd6}{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|KCWAIT|FG:|hitAnyKey|クイズ信頼度－"
+ },
+ {
+  "id": "ON_12_0059_c1",
+  "ptr": 3639,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0059",
+  "ptr": 3627,
+  "jp": "{cmd0}{cmd1}{cmd2}「あの・・・本当にそれで合ってますかぁ？」{cmd3}「うっ・・・そう言われると違うような・・・」{cmd3}{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey|クイズ信頼度－"
+ },
+ {
+  "id": "ON_12_0060_c1",
+  "ptr": 3714,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0060",
+  "ptr": 3702,
+  "jp": "{cmd0}{cmd1}{cmd2}「なんか違うような気がしますけど」{cmd3}「あれっ？{cmd4}　違ったっけ？」{cmd5}{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey|KCWAIT|hitAnyKey|クイズ信頼度－"
+ },
+ {
+  "id": "ON_12_0061",
+  "ptr": 3766,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0062",
+  "ptr": 3766,
+  "jp": "{cmd0}どの教科をやってもらおうか・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll"
+ },
+ {
+  "id": "ON_12_0063_c6",
+  "ptr": 3818,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0063",
+  "ptr": 3787,
+  "jp": "「じゃあ、{cmd0}次回までは{var:01}をしっかりやってよ」{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}{cmd7}「はぁい、{cmd0}やっておきます」{cmd8}「うん、{cmd0}じゃあ頑張ってね」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|予習教科|hitAnyKey|友好度＋:|信頼度＋:|FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0064_c6",
+  "ptr": 3916,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0064",
+  "ptr": 3887,
+  "jp": "「じゃあ、{cmd0}次回までは{var:01}をしっかりやってよ」{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}{cmd7}「はぁい、{cmd0}苦手だけど努力します」{cmd8}「うん、{cmd0}じゃあ頑張ってね」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|予習教科|hitAnyKey|友好度＋:|信頼度＋:|FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0065_c6",
+  "ptr": 4024,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0065",
+  "ptr": 3992,
+  "jp": "「じゃあ、{cmd0}次回までは{var:01}をしっかりやってよ」{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}{cmd7}「わかりましたぁ」{cmd8}「うん、{cmd0}じゃあよろしくね」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|予習教科|hitAnyKey|友好度＋:|信頼度＋:|FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0066_c6",
+  "ptr": 4116,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0066",
+  "ptr": 4086,
+  "jp": "「じゃあ、{cmd0}次回までは{var:01}をしっかりやってよ」{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}{cmd7}「うーん・・・やってみます」{cmd8}「うん、{cmd0}じゃあよろしくね」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|予習教科|hitAnyKey|友好度＋:|信頼度＋:|FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0067_c6",
+  "ptr": 4214,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0067",
+  "ptr": 4183,
+  "jp": "「じゃあ、{cmd0}次回までは{var:01}をしっかりやってよ」{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}{cmd7}「はぁい」{cmd8}「はは、{cmd0}頑張ろうね」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|予習教科|hitAnyKey|友好度＋:|信頼度＋:|FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0068_c6",
+  "ptr": 4301,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0068",
+  "ptr": 4271,
+  "jp": "「じゃあ、{cmd0}次回までは{var:01}をしっかりやってよ」{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}{cmd7}「ええ？{cmd8}　やるんですかぁ」{cmd9}「はは、{cmd0}頑張ろうね」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|予習教科|hitAnyKey|友好度＋:|信頼度＋:|FG:|girlName:|XA:|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0069",
+  "ptr": 4369,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0070",
+  "ptr": 4369,
+  "jp": "「そういえばテストがあるんだっけ。{cmd0}{cmd1}もう少し頑張ってヤマでもはっとこうか」{cmd2}{cmd3}{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|newLine|hitAnyKey|信頼度＋:|保護者信頼度＋:"
+ },
+ {
+  "id": "ON_12_0071_c1",
+  "ptr": 4449,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0071",
+  "ptr": 4436,
+  "jp": "{cmd0}{cmd1}{cmd2}「ハイ、{cmd3}そうしましょう」{cmd4}{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|hitAnyKey|ヤマはり中"
+ },
+ {
+  "id": "ON_12_0072_c1",
+  "ptr": 4492,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0072",
+  "ptr": 4479,
+  "jp": "{cmd0}{cmd1}{cmd2}「お願いします」{cmd3}{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey|ヤマはり中"
+ },
+ {
+  "id": "ON_12_0073_c1",
+  "ptr": 4527,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0073",
+  "ptr": 4515,
+  "jp": "{cmd0}{cmd1}{cmd2}「ヤマですかぁ？{cmd3}　当たるのかなぁ」{cmd4}{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|KCWAIT|hitAnyKey|ヤマはり中"
+ },
+ {
+  "id": "ON_12_0074",
+  "ptr": 4564,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0075",
+  "ptr": 4564,
+  "jp": "「よかったら{var:00}に{var:01}にでも行かない？{cmd2}{cmd3}気晴らしついでにさ」{cmd4}{cmd5}{cmd6}{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "デート曜日|デート先|KCWAIT|newLine|ラブラブ度＋:|友好度＋:|デート曜日のスケジュール見せる|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0076_c4",
+  "ptr": 4650,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0076",
+  "ptr": 4629,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「はい、{cmd6}行きたいです」{cmd7}「{var:08}に{var:09}でどう？」{cmd10}{cmd11}{cmd4}{cmd12}「いいですよ。{cmd13}{cmd14}先生、{cmd6}遅れちゃダメですよ」{cmd15}「当たり前じゃん。{cmd13}菜々子こそちゃんと来いよ？」{cmd15}{cmd16}{cmd4}{cmd17}「わたしは大丈夫です。{cmd13}じゃあ、{cmd6}楽しみにしてますね」{cmd18}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "通常デート誘われてＯＫ|スケジュール更新|スケジュール隠す|FG:|girlName:|XA:|TCWAIT|hitAnyKey|デート待ち合わせ時間|デート待ち合わせ場所|hitAnyKey|FG:|XA:|KCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0077_c4",
+  "ptr": 4848,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0077",
+  "ptr": 4827,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「そうですねぇ・・・。{cmd6}{cmd7}まあ、{cmd8}いいかな」{cmd9}「じゃあ{var:0A}に{var:0B}で待ってるよ」{cmd12}{cmd13}{cmd4}{cmd14}「はい、{cmd8}わかりました」{cmd15}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "通常デート誘われてＯＫ|スケジュール更新|スケジュール隠す|FG:|girlName:|XA:|KCWAIT|FG:|TCWAIT|hitAnyKey|デート待ち合わせ時間|デート待ち合わせ場所|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0078_c4",
+  "ptr": 4974,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0078",
+  "ptr": 4953,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「うーん、{cmd6}あまり気が進まないけど・・・{cmd7}いいですよ」{cmd8}「じゃあ{var:09}に{var:0A}でいいかな？」{cmd11}{cmd12}{cmd4}{cmd13}「はぁい」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "通常デート誘われてＯＫ|スケジュール更新|スケジュール隠す|FG:|girlName:|XA:|TCWAIT|newLine|hitAnyKey|デート待ち合わせ時間|デート待ち合わせ場所|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0079_c3",
+  "ptr": 5085,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0079",
+  "ptr": 5067,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「うーん、{cmd5}その日、{cmd5}お祖母ちゃんにゲートボールの審判頼まれちゃってるんですよねぇ・・・」{cmd6}「えっ、{cmd5}そうなんだ・・・じゃ、{cmd5}しょうがないか」{cmd6}{cmd7}{cmd3}{cmd8}「行きたかったけど・・・。{cmd9}{cmd10}{cmd11}また、{cmd5}今度にしましょう」{cmd12}「ああ。{cmd9}またね」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "通常デート誘われてＮＯ|スケジュール隠す|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|KCWAIT|newLine|FG:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0080_c3",
+  "ptr": 5272,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0080",
+  "ptr": 5253,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「すみません、{cmd5}行きたいんですけど、{cmd5}{cmd6}{cmd7}その日は用事があって・・・」{cmd8}「あっ、{cmd5}そうなんだ。{cmd9}じゃ、{cmd5}しょうがないね」{cmd10}{cmd11}{cmd3}{cmd12}「・・・あーぁ、{cmd5}先生と一緒に行きたかったなぁ」{cmd13}「うん、{cmd5}ま、{cmd5}またの機会にね」{cmd13}{cmd14}{cmd3}{cmd15}「・・・はい、{cmd5}残念です」{cmd16}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "通常デート誘われてＮＯ|スケジュール隠す|FG:|girlName:|XA:|TCWAIT|newLine|FG:|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0081_c3",
+  "ptr": 5479,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0081",
+  "ptr": 5461,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「あの・・・その日はちょっと都合が悪いんで・・・」{cmd5}「あっ、{cmd6}そうなんだ。{cmd7}じゃ、{cmd6}しょうがないか・・・」{cmd8}{cmd9}{cmd3}{cmd10}「行きたいんですけど・・・ホントは・・・」{cmd11}「ま、{cmd6}また今度の時にでも・・・」{cmd11}{cmd12}{cmd3}{cmd13}「そうですね、{cmd6}そうしましょう」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "通常デート誘われてＮＯ|スケジュール隠す|FG:|girlName:|XA:|hitAnyKey|TCWAIT|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0082_c3",
+  "ptr": 5670,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0082",
+  "ptr": 5652,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「あ、{cmd5}その日はダメなんです・・・」{cmd6}「あっ、{cmd5}用事があるんだ・・・？」{cmd6}{cmd7}{cmd3}{cmd8}「はい」{cmd9}「じゃ、{cmd5}しょうがないね」{cmd9}{cmd10}{cmd3}{cmd11}「何もないときに、{cmd5}また誘ってください」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "通常デート誘われてＮＯ|スケジュール隠す|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0083",
+  "ptr": 5802,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0084",
+  "ptr": 5802,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0085_c1",
+  "ptr": 5814,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0085",
+  "ptr": 5802,
+  "jp": "{cmd0}{cmd1}{cmd2}「今度の日曜日なんですけど、{cmd3}{cmd4}先生、{cmd3}何か予定あります？」{cmd5}「えっ？{cmd6}　なんで？」{cmd7}{cmd8}{cmd1}{cmd9}「車で{var:0A}へ行きませんか？{cmd6}{cmd11}もちろん、{cmd3}先生の運転ですけど」{cmd12}{cmd11}{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|FG:|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|デート先|newLine|WAITXA|車デート曜日のスケジュール見せる"
+ },
+ {
+  "id": "ON_12_0086",
+  "ptr": 5950,
+  "jp": "大丈夫かな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0087_c4",
+  "ptr": 5980,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0087",
+  "ptr": 5959,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「よかった・・・。{cmd6}{cmd7}{cmd8}気分転換にどこかに行きたかったんですよ」{cmd9}「{var:0A}に迎えに来るよ。{cmd6}車でさ」{cmd11}{cmd12}{cmd4}{cmd13}「はい、{cmd14}お菓子用意して待ってますね」{cmd15}「うん」{cmd15}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "車デート誘ってＯＫ|スケジュール更新|スケジュール隠す|FG:|girlName:|XA:|KCWAIT|newLine|FG:|hitAnyKey|デート待ち合わせ時間|hitAnyKey|FG:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0088",
+  "ptr": 6117,
+  "jp": "無理かなぁ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0089_c5",
+  "ptr": 6145,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0089",
+  "ptr": 6125,
+  "jp": "{cmd0}{cmd1}「ごめん、{cmd2}その日はちょっとダメだなぁ・・・」{cmd3}{cmd4}{cmd5}{cmd6}「そうなんですか？{cmd7}・・・残念です・・・」{cmd8}「ホントにごめん！」{cmd8}{cmd9}{cmd5}{cmd10}「わかりました。{cmd7}{cmd11}またお誘いしますね」{cmd12}「うん、{cmd2}いずれ近いうちにね」{cmd12}{cmd13}{cmd5}{cmd14}「はい、{cmd2}約束ですよ」{cmd15}「ああ」{cmd15}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "車デート誘ってＮＯ|スケジュール隠す|TCWAIT|hitAnyKey|FG:|girlName:|XA:|KCWAIT|hitAnyKey|FG:|XA:|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0090_c1",
+  "ptr": 6341,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0090",
+  "ptr": 6329,
+  "jp": "{cmd0}{cmd1}{cmd2}「今度の日曜日なんですけど・・・{cmd3}先生何か予定あります？」{cmd4}「えっ？{cmd5}　なんで？」{cmd6}{cmd7}{cmd1}{cmd8}「一緒に{var:09}へ行きませんか？」{cmd10}{cmd11}{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|FG:|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|デート先|WAITXA|newLine|デート曜日のスケジュール見せる"
+ },
+ {
+  "id": "ON_12_0091",
+  "ptr": 6459,
+  "jp": "いいよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0092_c4",
+  "ptr": 6484,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0092",
+  "ptr": 6463,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「あぁ、{cmd6}よかった・・・」{cmd7}「じゃあ{var:08}に{var:09}に待ち合わせでどうかな」{cmd10}{cmd11}{cmd4}{cmd12}「はい、{cmd6}わかりました。{cmd13}{cmd14}約束ですよ、{cmd6}先生」{cmd15}「菜々子こそ遅れんなよ？」{cmd15}{cmd16}{cmd4}{cmd17}「はい、{cmd6}大丈夫です。{cmd13}楽しみにしてますからね」{cmd18}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "通常デート誘ってＯＫ|スケジュール更新|スケジュール隠す|FG:|girlName:|XA:|TCWAIT|hitAnyKey|デート待ち合わせ場所|デート待ち合わせ時間|hitAnyKey|FG:|XA:|KCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0093",
+  "ptr": 6659,
+  "jp": "ダメかな・・・",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0094_c5",
+  "ptr": 6689,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0094",
+  "ptr": 6669,
+  "jp": "{cmd0}{cmd1}「ごめん、{cmd2}ちょっとその日は用事があって・・・」{cmd3}{cmd4}{cmd5}{cmd6}「ダメなんですか・・・残念です・・・」{cmd7}「ホントにごめん！」{cmd7}{cmd8}{cmd5}{cmd9}「それじゃまた、{cmd2}近いうちにお誘いしますね」{cmd10}「ああ、{cmd2}そうしてもらえるとうれしい」{cmd10}{cmd11}{cmd5}{cmd12}「約束ですよ」{cmd13}「ああ」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "通常デート誘ってＮＯ|スケジュール隠す|TCWAIT|hitAnyKey|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0095",
+  "ptr": 6865,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0096_c1",
+  "ptr": 6878,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0096",
+  "ptr": 6865,
+  "jp": "{cmd0}{cmd1}{cmd2}「先生、{cmd3}お疲れさまでした。{cmd4}{cmd5}どうもありがとうございました」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|KCWAIT|newLine|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0097_c1",
+  "ptr": 6935,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0097",
+  "ptr": 6922,
+  "jp": "{cmd0}{cmd1}{cmd2}「今日はお疲れさまでした」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0098_c1",
+  "ptr": 6973,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0098",
+  "ptr": 6961,
+  "jp": "{cmd0}{cmd1}{cmd2}「お疲れさまでした」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0099",
+  "ptr": 6994,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0100_c1",
+  "ptr": 7006,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0100",
+  "ptr": 6994,
+  "jp": "{cmd0}{cmd1}{cmd2}「あの・・・先生、{cmd3}{cmd4}ちょっとお話があるんですけど・・・」{cmd5}「え？{cmd6}　何かな？」{cmd7}{cmd8}{cmd9}{cmd10}{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|newLine|hitAnyKey|KCWAIT|hitAnyKey|BG:|BGM:|BG:|clearAll"
+ },
+ {
+  "id": "ON_12_0101",
+  "ptr": 7088,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0102_c2",
+  "ptr": 7102,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0102",
+  "ptr": 7088,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「先生、{cmd4}夏休みのことなんですけど、{cmd4}{cmd5}あと一日、{cmd4}家庭教師の日を増やしてもらえませんか？{cmd6}{cmd5}{cmd7}一人で勉強してると、{cmd4}ちょっと不安なんです」{cmd8}{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "保護者の呼び出し・前振り|FG:|girlName:|XA:|TCWAIT|newLine|KCWAIT|FG:|WAITXA"
+ },
+ {
+  "id": "ON_12_0103",
+  "ptr": 7204,
+  "jp": "いいよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0104_c1",
+  "ptr": 7219,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0104",
+  "ptr": 7208,
+  "jp": "{cmd0}{cmd1}{cmd2}「・・・よかった。{cmd3}{cmd4}ありがとうございます」{cmd5}{cmd6}{cmd7}「{var:08}{var:09}からじゃどうかな？」{cmd10}{cmd11}{cmd1}{cmd12}「はい、{cmd13}お願いします」{cmd14}「じゃ、{cmd13}頑張ろうな」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|KCWAIT|FG:|hitAnyKey|家庭教師枠２決定|reset|増加枠曜日|増加枠時間|hitAnyKey|FG:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0105",
+  "ptr": 7338,
+  "jp": "ちょっと無理かな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0106_c1",
+  "ptr": 7361,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0106",
+  "ptr": 7349,
+  "jp": "{cmd0}{cmd1}{cmd2}「だめですかぁ？」{cmd3}「ごめん、{cmd4}いろいろと忙しくて・・・」{cmd5}{cmd6}{cmd1}{cmd7}「しょうがないですね。{cmd8}{cmd9}{cmd10}大丈夫です、{cmd4}その分頑張りますから。{cmd8}{cmd9}{cmd11}じゃあ、{cmd4}今のまま夏休みもよろしくお願いします」{cmd12}「うん、{cmd4}わかった」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|KCWAIT|newLine|FG:|FG:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0107_c2",
+  "ptr": 7536,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0107",
+  "ptr": 7522,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「夏休みの間、{cmd4}時間を増やしてもらって{cmd5}ありがとうございました」{cmd6}「いや、{cmd4}なんのなんの」{cmd6}{cmd7}{cmd2}{cmd8}「来週からは、{cmd4}元の通りでお願いしますね」{cmd9}「そうだな。{cmd10}この調子で頑張ろう」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "保護者の呼び出し・前振り|FG:|girlName:|XA:|TCWAIT|newLine|hitAnyKey|FG:|XA:|hitAnyKey|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0108_c2",
+  "ptr": 7682,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0108",
+  "ptr": 7668,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あの、{cmd4}先生、{cmd4}冬休みって時間あります？{cmd5}{cmd6}{cmd7}入試まであとちょっとだから、{cmd4}家庭教師の日を{cmd6}増やしてもらいたいんですけど・・・」{cmd8}「そうだな・・・」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "保護者の呼び出し・前振り|FG:|girlName:|XA:|TCWAIT|KCWAIT|newLine|FG:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0109",
+  "ptr": 7784,
+  "jp": "いいよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0110_c1",
+  "ptr": 7799,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0110",
+  "ptr": 7788,
+  "jp": "{cmd0}{cmd1}{cmd2}「よかったぁ。{cmd3}{cmd4}うれしいです、{cmd5}先生」{cmd6}{cmd7}{cmd8}「{var:09}{var:0A}からでどうかな」{cmd11}{cmd12}{cmd1}{cmd13}「ええ、{cmd5}大丈夫です。{cmd3}それじゃお願いしますね、{cmd5}先生」{cmd14}「ああ、{cmd5}頑張ろうな」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|KCWAIT|FG:|TCWAIT|hitAnyKey|家庭教師枠２決定|reset|増加枠曜日|増加枠時間|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0111",
+  "ptr": 7931,
+  "jp": "ちょっと無理かな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0112_c1",
+  "ptr": 7954,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0112",
+  "ptr": 7942,
+  "jp": "{cmd0}{cmd1}{cmd2}「無理ですかぁ・・・」{cmd3}「ごめん、{cmd4}ちょっと忙しくなりそうだから・・・」{cmd5}{cmd6}{cmd1}{cmd7}「ううん、{cmd4}いいんです。{cmd8}{cmd9}{cmd10}その分、{cmd4}先生が来てくれる日に頑張りますから。{cmd8}{cmd9}じゃあ、{cmd4}冬休みもこのままお願いします」{cmd11}「うん、{cmd4}俺も一所懸命教えるから」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|KCWAIT|newLine|FG:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0113_c2",
+  "ptr": 8139,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0113",
+  "ptr": 8125,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「先生、{cmd4}お疲れさまでした」{cmd5}「菜々子もよく頑張ったね」{cmd5}{cmd6}{cmd2}{cmd7}「ところで、{cmd4}お正月のことなんですけど、{cmd4}家庭教師はお休みにしませんか？」{cmd8}「大丈夫かい？」{cmd8}{cmd9}{cmd2}{cmd10}「お正月くらい、{cmd4}先生も休みたいでしょう？」{cmd11}「まぁなぁ・・・じゃあ、{cmd4}そうしようかな」{cmd11}{cmd12}{cmd2}{cmd13}「ええ、{cmd4}ゆっくり休んでください」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "保護者の呼び出し・前振り|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0114_c2",
+  "ptr": 8360,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0114",
+  "ptr": 8346,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「先生、{cmd4}お疲れさまでした」{cmd5}「うん、{cmd4}菜々子もな」{cmd5}{cmd6}{cmd2}{cmd7}「来週からは、{cmd4}元の通りでお願いしますね」{cmd8}「一応学校もあるしな。{cmd9}その分みっちりやるから」{cmd10}{cmd11}{cmd2}{cmd12}「はい、{cmd4}お願いします」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "保護者の呼び出し・前振り|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0115_c2",
+  "ptr": 8517,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0115",
+  "ptr": 8503,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「いろいろすみません。{cmd4}{cmd5}お疲れだと思うんですけど・・・」{cmd6}「菜々子こそ疲れただろう」{cmd6}{cmd7}{cmd2}{cmd8}「わたしはそうでもないです。{cmd4}{cmd5}{cmd9}ところで、{cmd10}試験まであとちょっとでしょう？」{cmd11}「うん、{cmd10}そうだね」{cmd11}{cmd12}{cmd2}{cmd13}「先生、{cmd10}わたし大丈夫でしょうか？」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "保護者の呼び出し・前振り|FG:|girlName:|XA:|KCWAIT|newLine|hitAnyKey|FG:|XA:|FG:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0116",
+  "ptr": 8688,
+  "jp": "「大丈夫。{cmd0}間違いなく合格できるよ」{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0117",
+  "ptr": 8717,
+  "jp": "「そうだな、{cmd0}試験であがらなければ受かると思うよ」{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0118",
+  "ptr": 8750,
+  "jp": "「正直言って、{cmd0}第一志望は難しいかもしれない」{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0119_c1",
+  "ptr": 8796,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0119",
+  "ptr": 8785,
+  "jp": "{cmd0}{cmd1}{cmd2}「そうですかぁ・・・」{cmd3}「まあ、{cmd4}あとは体調に気をつけるくらいしかやることはないな」{cmd5}{cmd6}{cmd1}{cmd7}「そうですよね。{cmd8}{cmd9}あと、{cmd4}家庭教師の方は、{cmd4}今月いっぱいで終わりですけど、{cmd4}いいんですよね？」{cmd10}{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|KCWAIT|FG:|WAITXA|newLine"
+ },
+ {
+  "id": "ON_12_0120",
+  "ptr": 8932,
+  "jp": "そうだったね",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0121_c1",
+  "ptr": 8950,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0121",
+  "ptr": 8939,
+  "jp": "{cmd0}{cmd1}{cmd2}「今までありがとうございました」{cmd3}「お礼を言われるのはまだ早いよ」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0122",
+  "ptr": 8997,
+  "jp": "もっとやろうか？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "ON_12_0123_c1",
+  "ptr": 9019,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0123",
+  "ptr": 9008,
+  "jp": "{cmd0}{cmd1}{cmd2}「でも、{cmd3}後はわたし一人で頑張ってみますから」{cmd4}「そうか・・・  俺も応援してるからな」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0124_c1",
+  "ptr": 9091,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0124",
+  "ptr": 9080,
+  "jp": "{cmd0}{cmd1}{cmd2}「じゃ、{cmd3}あと一回ですけど、{cmd3}よろしくお願いします」{cmd4}「うん。{cmd5}ヒマな時は菜々子の勉強を見に来るから・・・」{cmd6}{cmd7}{cmd1}{cmd8}「はい、{cmd3}ぜひ遊びに来てください」{cmd9}「ははは、{cmd3}遊びじゃないよ。{cmd5}勉強を教えに来るんだ」{cmd9}{cmd10}{cmd1}{cmd11}「あっ、{cmd3}そうですよね・・・{cmd12}はい、{cmd3}先生」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0125_c2",
+  "ptr": 9297,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0125",
+  "ptr": 9283,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「先生、{cmd4}どうもお疲れさまでした。{cmd5}{cmd6}{cmd7}今日で家庭教師は終わりですね」{cmd8}「うん、{cmd4}よく頑張ったな」{cmd8}{cmd9}{cmd2}{cmd10}「先生が見ていてくれたお蔭です」{cmd11}「そんなことないよ」{cmd11}{cmd12}{cmd2}{cmd13}「タマには遊びに来てくださいね」{cmd14}「うん、{cmd4}そうするよ」{cmd14}{cmd15}{cmd2}{cmd16}「それじゃあお世話様でした、{cmd4}先生」{cmd17}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "保護者の呼び出し・前振り|FG:|girlName:|XA:|TCWAIT|KCWAIT|newLine|FG:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0126_c2",
+  "ptr": 9519,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0126",
+  "ptr": 9505,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「この前の模試の結果が出たんです。{cmd4}{cmd5}{cmd6}それで、{cmd7}成績がちょっと・・・」{cmd8}「落ちちゃった？」{cmd8}{cmd9}{cmd2}{cmd10}「そうなんです。{cmd4}{cmd5}{cmd11}だから、{cmd7}もう少し頑張らないといけないかなって」{cmd12}「うん、{cmd7}わかった。{cmd4}俺も協力するよ」{cmd12}{cmd13}{cmd2}{cmd14}「お願いします、{cmd7}先生」{cmd15}「じゃ、{cmd7}一緒に頑張ろうな」{cmd15}{cmd16}{cmd2}{cmd17}「はい」{cmd18}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "保護者の呼び出し・前振り|FG:|girlName:|XA:|KCWAIT|newLine|FG:|TCWAIT|hitAnyKey|FG:|XA:|FG:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0127",
+  "ptr": 9758,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0128_c5",
+  "ptr": 9791,
+  "jp": "菜々子の祖母",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "ON_12_0128",
+  "ptr": 9758,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}「先生、{cmd7}よろしかったらお食事でもいかがですか？」{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BG:|BGM:|BG:|clearAll|FG:|parentName:|XA:|TCWAIT|WAITXA|newLine|スケジュール見せる:"
+ },
+ {
+  "id": "ON_12_0129",
+  "ptr": 9847,
+  "jp": "お言葉に甘えて",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0130_c3",
+  "ptr": 9873,
+  "jp": "菜々子の祖母",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "ON_12_0130",
+  "ptr": 9858,
+  "jp": "{cmd0}「お言葉に甘えてごちそうになろうかな」{cmd1}{cmd2}{cmd3}{cmd4}「そうなさいな。{cmd5}{cmd6}今、{cmd7}用意しますからね」{cmd8}{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "お呼ばれＯＫ|hitAnyKey|FG:|parentName:|XA:|KCWAIT|FG:|TCWAIT|hitAnyKey|SLOWBG:"
+ },
+ {
+  "id": "ON_12_0131",
+  "ptr": 9952,
+  "jp": "いえ、{cmd0}結構です",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT"
+ },
+ {
+  "id": "ON_12_0132_c4",
+  "ptr": 9980,
+  "jp": "菜々子の祖母",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "ON_12_0132",
+  "ptr": 9964,
+  "jp": "{cmd0}「いや、{cmd1}このあとも用事があるんです」{cmd2}{cmd3}{cmd4}{cmd5}「あら、{cmd1}食べていただこうと思って、{cmd1}{cmd6}たくさん作ったんですよ」{cmd7}「すみません、{cmd1}またそのうちに・・・」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "スケジュール隠す|TCWAIT|hitAnyKey|FG:|parentName:|XA:|newLine|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0133_c5",
+  "ptr": 10107,
+  "jp": "菜々子の祖母",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "ON_12_0133",
+  "ptr": 10074,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd0}{cmd4}{cmd5}{cmd6}「終わりました？{cmd7}{cmd8}それじゃ、{cmd9}お茶でもお出ししましょうねぇ」{cmd10}{cmd8}{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|BG:|BGM:|BG:|FG:|parentName:|XA:|KCWAIT|newLine|TCWAIT|WAITXA|スケジュール見せる:"
+ },
+ {
+  "id": "ON_12_0134",
+  "ptr": 10173,
+  "jp": "お言葉に甘えて",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0135_c6",
+  "ptr": 10202,
+  "jp": "菜々子の祖母",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "ON_12_0135",
+  "ptr": 10184,
+  "jp": "{cmd0}「そうですね・・・。{cmd1}{cmd2}じゃ、{cmd3}いただこうかな」{cmd4}{cmd5}{cmd6}{cmd7}「ぜひ、{cmd3}そうしてくださいな」{cmd8}{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "お呼ばれＯＫ|KCWAIT|newLine|TCWAIT|hitAnyKey|FG:|parentName:|XA:|hitAnyKey|SLOWBG:"
+ },
+ {
+  "id": "ON_12_0136",
+  "ptr": 10262,
+  "jp": "いえ、{cmd0}結構です",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT"
+ },
+ {
+  "id": "ON_12_0137_c4",
+  "ptr": 10290,
+  "jp": "菜々子の祖母",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "ON_12_0137",
+  "ptr": 10274,
+  "jp": "{cmd0}「いえ、{cmd1}このあと用事が入っていて・・・」{cmd2}{cmd3}{cmd4}{cmd5}「まあ、{cmd1}お忙しいのね。{cmd6}{cmd7}{cmd8}それじゃ、{cmd1}またの機会にでも・・・」{cmd9}「はい、{cmd1}ごちそうになりますから」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "スケジュール隠す|TCWAIT|hitAnyKey|FG:|parentName:|XA:|KCWAIT|newLine|FG:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0138_c5",
+  "ptr": 10429,
+  "jp": "菜々子の祖母",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "ON_12_0138",
+  "ptr": 10396,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}「お疲れさまでした、{cmd7}先生。{cmd8}{cmd9}今、{cmd7}お茶をお出ししますね」{cmd10}「いえ・・・もうこんな時間ですから・・・」{cmd10}{cmd11}{cmd5}{cmd12}「あぁ・・・そうですねぇ・・・{cmd13}{cmd14}それじゃ、{cmd7}また今度にでも・・・」{cmd15}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BG:|BGM:|BG:|clearAll|FG:|parentName:|XA:|TCWAIT|KCWAIT|FG:|hitAnyKey|FG:|XA:|newLine|FG:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0139",
+  "ptr": 10580,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0140",
+  "ptr": 10580,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0141_c2",
+  "ptr": 10594,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0141",
+  "ptr": 10580,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「あの、{cmd4}わたしもぼーっとするのは好きなんですけど、{cmd4}{cmd5}いいんですか？{cmd6}　勉強しなくて？」{cmd7}「・・・いや、{cmd4}そのために来てるんだから、{cmd4}やらないとね。{cmd6}さ、{cmd4}始めよう」{cmd7}{cmd8}{cmd2}{cmd9}「はい」",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|FG:|girlName:|XA:|TCWAIT|FG:|KCWAIT|hitAnyKey|FG:|XA:"
+ },
+ {
+  "id": "ON_12_0142_c2",
+  "ptr": 10738,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0142",
+  "ptr": 10724,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「・・・どうかしました？」{cmd4}「いや、{cmd5}別に・・・じゃあ、{cmd5}始めようか？」{cmd6}{cmd7}{cmd2}{cmd8}「はい」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZO|FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0143_c2",
+  "ptr": 10825,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0143",
+  "ptr": 10811,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「・・・あの、{cmd4}そろそろ始めませんか？」{cmd5}「・・・そうだね」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZH|FG:|girlName:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0144",
+  "ptr": 10868,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0145_c2",
+  "ptr": 10883,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0145",
+  "ptr": 10868,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「この前、{cmd4}言ったじゃないですか」{cmd5}「・・・そうだったかな」{cmd5}{cmd6}{cmd2}{cmd7}「さあ授業にしてください」{cmd8}「・・・ああ」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0146",
+  "ptr": 10968,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0147",
+  "ptr": 10968,
+  "jp": "「どこの学校に行ってるの？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "ON_12_0148_c10",
+  "ptr": 11153,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0148",
+  "ptr": 10988,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}{cmd7}{cmd8}{cmd9}{cmd10}{cmd11}「品朋女学院です」{cmd12}{cmd13}「女子校かあ」{cmd14}{cmd15}{cmd10}{cmd16}「はい、{cmd17}女の子ばかりです。{cmd18}{cmd19}先生はどこの大学ですか」{cmd20}「俺は{var:15}だよ」{cmd22}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZEN:|ZEN:|ZEN:|ZEN:|ZEN:|ZEN:|ZEN:|ZEN:|ZEN:|FG:|girlName:|XA:|hitAnyKey|学校知った|hitAnyKey|FG:|XA:|TCWAIT|KCWAIT|FG:|hitAnyKey|プレイヤーの大学|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0149_c2",
+  "ptr": 11290,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0149",
+  "ptr": 11276,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「えー、{cmd4}すごいんですね」{cmd5}（まんざらでもないな）{cmd6}「じゃあ授業始めようか」{cmd7}{cmd8}{cmd2}{cmd9}「はい」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZC|FG:|girlName:|XA:|TCWAIT|hitAnyKey|newLine|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0150_c2",
+  "ptr": 11383,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0150",
+  "ptr": 11369,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「はい、{cmd4}知ってます」{cmd5}「へぇ、{cmd4}よく知ってるね。{cmd6}じゃあ授業始めよう」{cmd7}{cmd8}{cmd2}{cmd9}「はい」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZB|FG:|girlName:|XA:|TCWAIT|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0151_c2",
+  "ptr": 11474,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0151",
+  "ptr": 11460,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「へぇ・・・そうなんですか」{cmd4}「・・・授業始めよっか」{cmd4}{cmd5}{cmd2}{cmd6}「はい」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZH|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0152",
+  "ptr": 11537,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0153_c2",
+  "ptr": 11552,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0153",
+  "ptr": 11537,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「この前、{cmd4}言ったじゃないですか」{cmd5}{cmd6} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|TCWAIT|WAITXA|newLine"
+ },
+ {
+  "id": "ON_12_0154",
+  "ptr": 11586,
+  "jp": "どういう字を書くのかなって思って",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0155_c2",
+  "ptr": 11620,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0155",
+  "ptr": 11606,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「品は上品の品、{cmd4}朋は月二つ、{cmd4}それに女学院です」{cmd5}「メモしとこう」{cmd5}{cmd6}{cmd2}{cmd7}「やっぱり忘れていたんですね・・・」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZH|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0156",
+  "ptr": 11716,
+  "jp": "どこにあるのかなって思って",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0157_c2",
+  "ptr": 11745,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0157",
+  "ptr": 11731,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「隣の駅を下りてすぐです」{cmd4}「メモしとこう」{cmd4}{cmd5}{cmd2}{cmd6}「用のない人は入れませんよ」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZO|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0158",
+  "ptr": 11818,
+  "jp": "だれか有名人いないのかなって思って",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0159_c2",
+  "ptr": 11854,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0159",
+  "ptr": 11840,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「知りませんねえ・・・」{cmd4}「残念だなあ、{cmd5}サイン頼もうと思ったのに」{cmd6}{cmd7}{cmd2}{cmd8}「何に使うんですか？」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZJ|FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0160",
+  "ptr": 11941,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0161",
+  "ptr": 11941,
+  "jp": "「何か部活やってるの？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "ON_12_0162_c2",
+  "ptr": 11984,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0162",
+  "ptr": 11959,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「茶道部です。{cmd4}{cmd5}意外でしたか」{cmd6}{cmd7}「イメージ通りだね。{cmd4}おしとやかで」{cmd8}{cmd9}{cmd2}{cmd10}「そうですか、{cmd11}{cmd12}うれしいです。{cmd4}{cmd13}{cmd14}先生はどんなサークルに入っているんですか」{cmd15}「{var:10}だよ」{cmd17}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZEN:|FG:|girlName:|XA:|KCWAIT|FG:|hitAnyKey|部活知った|hitAnyKey|FG:|XA:|TCWAIT|FG:|newLine|FG:|hitAnyKey|プレイヤーサークルの名前|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0163_c2",
+  "ptr": 12160,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0163",
+  "ptr": 12146,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「なんか、{cmd4}わくわくします。{cmd5}わたしも遊びに行っていいですか」{cmd6}「どうぞ、{cmd4}どうぞ。{cmd5}さあて張り切って授業を始めよう」{cmd6}{cmd7}{cmd2}{cmd8}「はい」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|FG:|girlName:|XA:|TCWAIT|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0164_c2",
+  "ptr": 12274,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0164",
+  "ptr": 12259,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「女の子多いんでしょうねえ」{cmd4}「でも、{cmd5}俺はほとんど幽霊部員だから。{cmd6}{cmd7}・・・じゃあ、{cmd5}授業にしようか」{cmd8}{cmd9}{cmd2}{cmd10}「はい・・・」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|hitAnyKey|TCWAIT|KCWAIT|newLine|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0165",
+  "ptr": 12376,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0166",
+  "ptr": 12376,
+  "jp": "「好きな科目って何？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "ON_12_0167_c2",
+  "ptr": 12421,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0167",
+  "ptr": 12394,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「数学です。{cmd4}答えを見つけるまでの過程って楽しいですよね」{cmd5}{cmd6} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZEN:|FG:|girlName:|XA:|KCWAIT|WAITXA|newLine"
+ },
+ {
+  "id": "ON_12_0168",
+  "ptr": 12472,
+  "jp": "へえ、{cmd0}女性にしては珍しいね",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT"
+ },
+ {
+  "id": "ON_12_0169_c2",
+  "ptr": 12506,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0169",
+  "ptr": 12491,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そんなことありませんよ。{cmd4}わたしのクラスはみんな女の子ですから」{cmd5}「・・・そりゃあ女子校だから。{cmd4}じゃあ授業始めよう」{cmd5}{cmd6}{cmd2}{cmd7}「はい」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZJ|FG:|girlName:|XA:|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0170",
+  "ptr": 12609,
+  "jp": "俺も数学は好きだったよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0171_c2",
+  "ptr": 12639,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0171",
+  "ptr": 12625,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そうですよね。{cmd4}{cmd5}あの定理を発見したピタゴラス、{cmd6}尊敬しちゃいますよね」{cmd7}「そうかなあ・・・とにかく授業にしよう」{cmd7}{cmd8}{cmd2}{cmd9}「はい、{cmd6}お願いします」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|FG:|girlName:|XA:|KCWAIT|FG:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0172",
+  "ptr": 12763,
+  "jp": "じゃあ、{cmd0}数学は教えなくてもいいね",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT"
+ },
+ {
+  "id": "ON_12_0173_c2",
+  "ptr": 12799,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0173",
+  "ptr": 12785,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そうですねえ、{cmd4}1人で何とかなると思います」{cmd5}「まぁ、{cmd4}俺がまともに教えられるかも怪しいしね・・・」{cmd5}{cmd6}{cmd2}{cmd7}「何か言いました？」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZO|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0174",
+  "ptr": 12900,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0175",
+  "ptr": 12900,
+  "jp": "「嫌いな科目って何？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "ON_12_0176_c1",
+  "ptr": 12929,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0176",
+  "ptr": 12918,
+  "jp": "{cmd0}{cmd1}{cmd2}「社会と体育がちょっと・・・」{cmd3}{cmd4} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|WAITXA|newLine"
+ },
+ {
+  "id": "ON_12_0177",
+  "ptr": 12961,
+  "jp": "社会は国立大には必須だよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0178_c2",
+  "ptr": 12996,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0178",
+  "ptr": 12981,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「歴史の年表が特に苦手で。{cmd4}{cmd5}先生はどうやって覚えました？」{cmd6}「繰り返して暗記するしかないかな」{cmd6}{cmd7}{cmd2}{cmd8}「でも、{cmd9}すぐ忘れちゃうんです」{cmd10}「そうしたらもう一度勉強するんだ」{cmd10}{cmd11}{cmd2}{cmd12}「・・・ますます苦手になりそうですねぇ。{cmd4}{cmd13}ふぅ・・・」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZS|FG:|girlName:|XA:|KCWAIT|FG:|hitAnyKey|FG:|XA:|TCWAIT|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0179",
+  "ptr": 13193,
+  "jp": "体力がないと受験勉強はできないぞ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0180_c2",
+  "ptr": 13230,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0180",
+  "ptr": 13216,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「ご心配なく。{cmd4}ゲームで徹夜は慣れてますから」{cmd5}「甘いな、{cmd6}俺なんか４８時間続けて麻雀が打てるぞ」{cmd7}{cmd8}{cmd2}{cmd9}「そうなんですか。{cmd4}・・・なんか親近感が湧いてきました」{cmd10}「ヨシッ、{cmd6}授業にしよう。{cmd4}黙って俺に付いてこい」{cmd10}{cmd11}{cmd2}{cmd12}「はい、{cmd6}お願いします」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|FG:|girlName:|XA:|KCWAIT|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0181",
+  "ptr": 13425,
+  "jp": "心配ないよ。{cmd0}私立理系にはどっちも関係ないじゃない",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "ON_12_0182_c2",
+  "ptr": 13474,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0182",
+  "ptr": 13460,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そうですよね」{cmd4}「大化の改新が何年だって実社会では全く役に立たないさ」{cmd4}{cmd5}{cmd2}{cmd6}「安心しました。{cmd7}{cmd8}歴史の年表全然覚えられないんです」{cmd9}「さあ、{cmd10}授業に移ろう」{cmd11}{cmd12}{cmd2}{cmd13}「はい、{cmd10}お願いします」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZQ|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|KCWAIT|FG:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0183",
+  "ptr": 13646,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0184",
+  "ptr": 13646,
+  "jp": "「体育祭っていつ？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "ON_12_0185_c1",
+  "ptr": 13673,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0185",
+  "ptr": 13662,
+  "jp": "{cmd0}{cmd1}{cmd2}「６月８日ですけど今からゆううつ。{cmd3}{cmd4}先生に代わってほしいくらいです」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|KCWAIT|FG:|WAITXA"
+ },
+ {
+  "id": "ON_12_0186",
+  "ptr": 13734,
+  "jp": "運動が苦手なんだっけ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0187_c2",
+  "ptr": 13763,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0187",
+  "ptr": 13749,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「障害物競走に出るんですけど、{cmd4}{cmd5}置いてある飛び箱が邪魔で邪魔で」{cmd6}「障害物競走なんだから邪魔なのは仕方ないんじゃないかな」{cmd6}{cmd7}{cmd2}{cmd8}「ない方が走りやすいと思いませんか」{cmd9}「だから、{cmd4}それじゃあ普通の１００ｍ走だってば」{cmd9}{cmd10}{cmd2}{cmd11}「あ、{cmd4}{cmd12}そうですよねえ」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZE|FG:|girlName:|XA:|TCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0188",
+  "ptr": 13981,
+  "jp": "体操服が嫌いなの？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "ON_12_0189_c2",
+  "ptr": 14012,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0189",
+  "ptr": 13997,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そうなんです。{cmd4}{cmd5}男の先生がジロジロ見るんです」{cmd6}「それは菜々子が魅力的だからだよ」{cmd6}{cmd7}{cmd2}{cmd8}「わたしが魅力的、{cmd9}・・・{cmd10}考えてもみませんでした・・・」{cmd11}「さあ、{cmd9}授業にしよう」{cmd11}{cmd12}{cmd2}{cmd13}「ハーイ、{cmd9}お願いしまーす」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|FG:|girlName:|XA:|KCWAIT|FG:|hitAnyKey|FG:|XA:|TCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0190",
+  "ptr": 14192,
+  "jp": "え、{cmd0}いいの？{cmd1}　楽しみだなあ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|KCWAIT"
+ },
+ {
+  "id": "ON_12_0191_c2",
+  "ptr": 14227,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0191",
+  "ptr": 14212,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「冗談に決まっているじゃないですか」{cmd4}「なーんだ」{cmd4}{cmd5}{cmd2}{cmd6}「どうせいやらしいこと考えていたんでしょう、{cmd7}{cmd8}まったく。{cmd9}{cmd10}さっさと授業始めましょう」{cmd11}「うん」{cmd12}（騎馬戦がしたかったなあ）{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|TCWAIT|FG:|KCWAIT|FG:|hitAnyKey|newLine|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0192",
+  "ptr": 14379,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0193_c2",
+  "ptr": 14393,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0193",
+  "ptr": 14379,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「６月８日です。{cmd4}{cmd5}この前言いましたよねぇ？」{cmd6}「メモしとくよ」{cmd6}{cmd7}{cmd2}{cmd8}「じゃあ、{cmd9}授業始めましょう」{cmd10}「よしっ、{cmd9}始めよう」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|KCWAIT|FG:|hitAnyKey|FG:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0194",
+  "ptr": 14505,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0195",
+  "ptr": 14505,
+  "jp": "「文化祭っていつ？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "ON_12_0196_c1",
+  "ptr": 14532,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0196",
+  "ptr": 14521,
+  "jp": "{cmd0}{cmd1}{cmd2}「１０月２５、{cmd3}２６日ですけど、{cmd3}先生来ます？」{cmd4}「もちろん、{cmd3}喜んで行かせてもらうよ」{cmd4}{cmd5}{cmd1}{cmd6}「その代わりわたしの入れたお茶飲んでくださいね」{cmd7}{cmd8} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|WAITXA|newLine"
+ },
+ {
+  "id": "ON_12_0197",
+  "ptr": 14644,
+  "jp": "ああ、{cmd0}いいよ、{cmd0}お安い御用だ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT"
+ },
+ {
+  "id": "ON_12_0198_c2",
+  "ptr": 14678,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0198",
+  "ptr": 14664,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「よかった、{cmd4}{cmd5}友だちはみんな遠慮しとくって言うんです」{cmd6}「えっ、{cmd4}まさか」{cmd6}{cmd7}{cmd2}{cmd8}「大丈夫です。{cmd9}甘くなるよう少しお砂糖入れておきますから」{cmd10}「聞くだけでおなかが・・・」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZE|FG:|girlName:|XA:|TCWAIT|FG:|hitAnyKey|FG:|XA:|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0199",
+  "ptr": 14813,
+  "jp": "菜々子が入れたお茶を飲むわけ？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "ON_12_0200_c2",
+  "ptr": 14847,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0200",
+  "ptr": 14832,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「ひっどーい、{cmd4}わたしだってお抹茶にタバスコなんて入れませんよー」{cmd5}「そうだよなぁ・・・疑った俺が悪かった」{cmd5}{cmd6}{cmd2}{cmd7}「甘くなるよう少しお砂糖入れるだけです」{cmd8}「・・・あのさあ、{cmd4}当日、{cmd4}雨だと中止かな？」{cmd8}{cmd9}{cmd2}{cmd10}「いいえ。{cmd11}{cmd12}それでは授業お願いします」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZR|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|KCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0201",
+  "ptr": 15044,
+  "jp": "何杯でも飲むから、{cmd0}ほかのところにも案内してよ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT"
+ },
+ {
+  "id": "ON_12_0202_c2",
+  "ptr": 15088,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0202",
+  "ptr": 15074,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「まあ、{cmd4}いいですけど」{cmd5}「女子高生喫茶はあるのかなあ」{cmd5}{cmd6}{cmd2}{cmd7}「先生、{cmd4}思いっきりおじさんしてますよ」{cmd8}「女子校の文化祭かあ、{cmd4}楽しみだなあ」{cmd8}{cmd9}{cmd2}{cmd10}「聞いてないみたいですねぇ・・・{cmd11}さっさと授業にしてください」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0203",
+  "ptr": 15261,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0204_c2",
+  "ptr": 15275,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0204",
+  "ptr": 15261,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「１０月ですよ」{cmd4}「まだ先かあ」{cmd4}{cmd5}{cmd2}{cmd6}「先生、{cmd7}授業始めましょう」{cmd8}「よし、{cmd7}始めよう」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZB|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0205",
+  "ptr": 15353,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0206_c2",
+  "ptr": 15367,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0206",
+  "ptr": 15353,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「１０月２５、{cmd4}２６日です。{cmd5}{cmd6}この前言いましたよ」{cmd7}「メモしとこう」{cmd7}{cmd8}{cmd2}{cmd9}「先生、{cmd4}授業始めましょう」{cmd10}「よし、{cmd4}始めよう」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|TCWAIT|KCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0207",
+  "ptr": 15483,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0208",
+  "ptr": 15483,
+  "jp": "「音楽と美術、{cmd0}どっちを選択しているの？」{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0209_c1",
+  "ptr": 15525,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0209",
+  "ptr": 15514,
+  "jp": "{cmd0}{cmd1}{cmd2}「音楽です。{cmd3}歌には自信あるんです」{cmd4}{cmd5} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|KCWAIT|WAITXA|newLine"
+ },
+ {
+  "id": "ON_12_0210",
+  "ptr": 15562,
+  "jp": "へー、{cmd0}今度聞かせてよ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT"
+ },
+ {
+  "id": "ON_12_0211_c2",
+  "ptr": 15592,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0211",
+  "ptr": 15578,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「わかりました、{cmd4}一緒にカラオケ行きましょう」{cmd5}「うん、{cmd4}行こう」{cmd5}{cmd6}{cmd2}{cmd7}「じゃあ、{cmd4}今度の休み、{cmd4}おばあちゃんと３人で」{cmd8}「・・・やっぱり遠慮しとくよ。{cmd9}それより授業だ」{cmd10}{cmd11}{cmd2}{cmd12}「はい」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0212",
+  "ptr": 15745,
+  "jp": "よし、{cmd0}今度カラオケで勝負しよう",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT"
+ },
+ {
+  "id": "ON_12_0213_c2",
+  "ptr": 15785,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0213",
+  "ptr": 15771,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「望むところです」{cmd4}（しめしめ、{cmd5}デートの約束ができたぞ）{cmd6}{cmd7}{cmd2}{cmd8}「ただし曲はアニメの主題歌ですよ」{cmd9}「えっ・・・ちょ、{cmd5}ちょっと、{cmd5}よく考えさせてもらえる？{cmd10}　行くかどうか・・・」{cmd11}{cmd12}{cmd2}{cmd13}「ええ、{cmd5}ゆっくり考えてみてください。{cmd10}さあ授業にしましょう」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZE|FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0214",
+  "ptr": 15975,
+  "jp": "人は見かけによらないなあ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0215_c2",
+  "ptr": 16005,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0215",
+  "ptr": 15990,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「まあ失礼、{cmd4}こう見えても品朋女学院の歩くカナリアと言われているんですから」{cmd5}「わかった、{cmd4}わかった。{cmd6}今度カラオケに行こう」{cmd7}{cmd8}{cmd2}{cmd9}「それってデートの誘いですかあ」{cmd10}「まあ、{cmd4}そうとも言うな」{cmd10}{cmd11}{cmd2}{cmd12}「もし誘っていただけるなら、{cmd4}ちゃんと誘ってくださいね。{cmd6}・・・さ、{cmd4}授業にしましょう」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZQ|FG:|girlName:|XA:|TCWAIT|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0216",
+  "ptr": 16221,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0217",
+  "ptr": 16221,
+  "jp": "「学校でのあだ名を教えてよ？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "ON_12_0218_c1",
+  "ptr": 16254,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0218",
+  "ptr": 16243,
+  "jp": "{cmd0}{cmd1}{cmd2}「なんだと思います？{cmd3}　まずは先生が当ててみてください」{cmd4}{cmd5} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|KCWAIT|WAITXA|newLine"
+ },
+ {
+  "id": "ON_12_0219",
+  "ptr": 16298,
+  "jp": "ナナちゃんだろ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0220_c2",
+  "ptr": 16323,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0220",
+  "ptr": 16308,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「それじゃあクイズになりませんよ」{cmd4}「わかんないよ」{cmd4}{cmd5}{cmd2}{cmd6}「先生は想像力がないんですねえ」{cmd7}「考えとくから授業に行こう」{cmd7}{cmd8}{cmd2}{cmd9}「次回までの宿題ですよ」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZO|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0221",
+  "ptr": 16452,
+  "jp": "グースカかな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0222_c3",
+  "ptr": 16497,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0222",
+  "ptr": 16462,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「・・・いくらわたしが居眠りばかりしているからって、{cmd5}そんないびき、{cmd5}かきませんよ」{cmd6}「ゴメン」{cmd6}{cmd7}{cmd3}{cmd8}「かわいい寝顔なんですから」{cmd9}「あやまるから、{cmd5}授業させてくれ」{cmd9}{cmd10}{cmd3}{cmd11}「今回だけは許してあげます」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZKL:|ZI|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0223",
+  "ptr": 16650,
+  "jp": "降参だ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0224_c3",
+  "ptr": 16690,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0224",
+  "ptr": 16656,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「笑わないでくださいよ。{cmd5}{cmd6}わたし、{cmd7}トロちゃんって呼ばれてます」{cmd8}「・・・プッ」{cmd8}{cmd9}{cmd3}{cmd10}「そんなにわたしトロそうに見えますか」{cmd11}「そ・・・そんなことないよ、{cmd7}クククッ」{cmd11}{cmd12}{cmd3}{cmd13}「もういいです。{cmd5}授業にしてください」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZKL:|ZQ|FG:|girlName:|XA:|KCWAIT|FG:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0225",
+  "ptr": 16862,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0226_c2",
+  "ptr": 16893,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0226",
+  "ptr": 16862,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「考えてきましたか」{cmd4}{cmd5} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZKL:|FG:|girlName:|XA:|WAITXA|newLine"
+ },
+ {
+  "id": "ON_12_0227",
+  "ptr": 16918,
+  "jp": "グースカかな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0228_c2",
+  "ptr": 16943,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0228",
+  "ptr": 16928,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「・・・いくらわたしが居眠りばかりしているからって、{cmd4}そんないびき、{cmd4}かきませんよ」{cmd5}「ゴメン」{cmd5}{cmd6}{cmd2}{cmd7}「かわいい寝顔なんですから」{cmd8}「あやまるから、{cmd4}授業させてくれ」{cmd8}{cmd9}{cmd2}{cmd10}「今回だけは許してあげます」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0229",
+  "ptr": 17095,
+  "jp": "降参だ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0230_c2",
+  "ptr": 17115,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0230",
+  "ptr": 17101,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「笑わないでくださいよ。{cmd4}{cmd5}わたし、{cmd6}トロちゃんって呼ばれてます」{cmd7}「・・・プッ」{cmd7}{cmd8}{cmd2}{cmd9}「そんなにわたしトロそうに見えますか」{cmd10}「そ・・・そんなことないよ、{cmd6}クククッ」{cmd10}{cmd11}{cmd2}{cmd12}「もういいです。{cmd4}授業にしてください」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZH|FG:|girlName:|XA:|KCWAIT|FG:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0231",
+  "ptr": 17286,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0232",
+  "ptr": 17286,
+  "jp": "「担任はどんな先生？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "ON_12_0233_c1",
+  "ptr": 17312,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0233",
+  "ptr": 17301,
+  "jp": "{cmd0}{cmd1}{cmd2}「若くて背が高くてハンサムで、{cmd3}{cmd4}優しい男の先生です」{cmd5}{cmd6} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|FG:|WAITXA|newLine"
+ },
+ {
+  "id": "ON_12_0234",
+  "ptr": 17370,
+  "jp": "そういう奴に限って手が早いんだよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0235_c2",
+  "ptr": 17405,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0235",
+  "ptr": 17391,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「大丈夫です。{cmd4}去年、{cmd5}わたしの先輩と結婚しましたから」{cmd6}「だめだめ、{cmd5}そういう奴に限って浮気するんだよ」{cmd6}{cmd7}{cmd2}{cmd8}「大丈夫です。{cmd4}わたしのクラスメイトと不倫してますから」{cmd9}「菜々子、{cmd5}転校した方がいいんじゃないか」{cmd9}{cmd10}{cmd2}{cmd11}「全部うそです。{cmd4}{cmd12}ほんと、{cmd5}先生からかうと面白いですね。{cmd4}{cmd13}さあ授業にしましょう」{cmd14}「菜々子にからかわれるとは。{cmd4}トホホ・・・」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZQ|FG:|girlName:|XA:|KCWAIT|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|FG:|FG:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0236",
+  "ptr": 17667,
+  "jp": "ド・ド・ド・独身かあ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0237_c2",
+  "ptr": 17697,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0237",
+  "ptr": 17683,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「先生、{cmd4}やいているんでしょう」{cmd5}「そ・そ・そ・そんなことはない」{cmd5}{cmd6}{cmd2}{cmd7}「先生は興奮すると、{cmd4}言葉に詰まるからわかるんです。{cmd8}{cmd9}大丈夫、{cmd4}ほんとは女の先生ですから」{cmd10}「そうか、{cmd4}よかった。{cmd8}いや、{cmd4}こっちの話だ」{cmd10}{cmd11}{cmd2}{cmd12}「ほんと、{cmd4}先生からかうと面白い。{cmd8}{cmd13}さあ授業にしましょう」{cmd14}「菜々子にからかわれるとは。{cmd8}トホホ・・・」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZO|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|KCWAIT|FG:|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0238",
+  "ptr": 17931,
+  "jp": "俺はちぃーとも気にしてないよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0239_c2",
+  "ptr": 17962,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0239",
+  "ptr": 17948,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「この前その先生と教室で二人きりになったんです」{cmd4}「だから気にしていないって」{cmd4}{cmd5}{cmd2}{cmd6}「それにしては握りこぶしに力が入っていますね」{cmd7}「ウッ」{cmd7}{cmd8}{cmd2}{cmd9}「ほんと、{cmd10}先生からかうと面白いですね。{cmd11}{cmd12}さあ授業にしましょう」{cmd13}「菜々子にからかわれるとは。{cmd11}トホホ・・・」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZC|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|TCWAIT|KCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0240",
+  "ptr": 18157,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0241_c2",
+  "ptr": 18171,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0241",
+  "ptr": 18157,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「女の先生ですよ」{cmd4}「そうなんだ、{cmd5}ええと・・・」{cmd6}{cmd7}{cmd2}{cmd8}「さあ授業にしましょう」{cmd9}「そうだな」{cmd10}（もっと話したかったなあ）{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZB|FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|newLine|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0242",
+  "ptr": 18267,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0243",
+  "ptr": 18267,
+  "jp": "「英語の調子はどう？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "ON_12_0244_c1",
+  "ptr": 18297,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0244",
+  "ptr": 18285,
+  "jp": "{cmd0}{cmd1}{cmd2}「文法が覚えられないんです」{cmd3}{cmd4} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|WAITXA|newLine"
+ },
+ {
+  "id": "ON_12_0245",
+  "ptr": 18327,
+  "jp": "駄目だなあ、{cmd0}受験科目だぞ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT"
+ },
+ {
+  "id": "ON_12_0246_c2",
+  "ptr": 18362,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0246",
+  "ptr": 18348,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「受験英語って役に立たないって聞きましたけど」{cmd4}「そりゃまあそうだが」{cmd4}{cmd5}{cmd2}{cmd6}「先生、{cmd7}一緒に英会話スクールに通いましょう」{cmd8}「オーマイガッド」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZO|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0247",
+  "ptr": 18481,
+  "jp": "実は俺も正確には覚えていないんだ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0248_c2",
+  "ptr": 18518,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0248",
+  "ptr": 18503,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「それでも大学受かるんですか」{cmd4}「俺ぐらいの大学ならな」{cmd4}{cmd5}{cmd2}{cmd6}「・・・これからしっかり勉強します」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0249",
+  "ptr": 18601,
+  "jp": "文法だけなら大丈夫だよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0250_c2",
+  "ptr": 18632,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0250",
+  "ptr": 18618,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「単語の意味も発音も覚えられないんです」{cmd4}「それって勉強不足と言うんじゃない」{cmd4}{cmd5}{cmd2}{cmd6}「やっぱり」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZN|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0251",
+  "ptr": 18718,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0252_c2",
+  "ptr": 18732,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0252",
+  "ptr": 18718,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「まずまずです」{cmd4}「頑張れよ」{cmd4}{cmd5}{cmd2}{cmd6}「はい」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZH|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0253",
+  "ptr": 18782,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0254",
+  "ptr": 18782,
+  "jp": "「理科の調子はどう？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "ON_12_0255_c1",
+  "ptr": 18811,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0255",
+  "ptr": 18800,
+  "jp": "{cmd0}{cmd1}{cmd2}「授業はつまらないけど、{cmd3}星を見るのは好きですよ」{cmd4}{cmd5} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|WAITXA|newLine"
+ },
+ {
+  "id": "ON_12_0256",
+  "ptr": 18855,
+  "jp": "どうして？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "ON_12_0257_c2",
+  "ptr": 18877,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0257",
+  "ptr": 18863,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「星の光って何十万年もかけて地球に届くんでしょう。{cmd4}ロマンチックじゃないですか」{cmd5}「なんかわかるような気がする」{cmd5}{cmd6}{cmd2}{cmd7}「さあ授業にしましょう」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZC|FG:|girlName:|XA:|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0258",
+  "ptr": 18993,
+  "jp": "星って見ていて飽きないよなあ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0259_c2",
+  "ptr": 19025,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0259",
+  "ptr": 19011,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「少しずつ動くから一晩見ていても飽きませんよねえ」{cmd4}「一晩かい」{cmd4}{cmd5}{cmd2}{cmd6}「ええ、{cmd7}朝になったら見れませんから」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0260",
+  "ptr": 19116,
+  "jp": "俺も好きなんだ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0261_c2",
+  "ptr": 19140,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0261",
+  "ptr": 19126,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「また気が合いましたねえ」{cmd4}「今度、{cmd5}一緒にプラネタリウム行こうか」{cmd6}{cmd7}{cmd2}{cmd8}「先生、{cmd5}どの話題からでもデートに結び付けるんですね」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZQ|FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0262",
+  "ptr": 19251,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0263_c2",
+  "ptr": 19265,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0263",
+  "ptr": 19251,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「まずまずです」{cmd4}「頑張れよ」{cmd4}{cmd5}{cmd2}{cmd6}「はい」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZH|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0264",
+  "ptr": 19315,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0265",
+  "ptr": 19315,
+  "jp": "「国語の調子はどう？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "ON_12_0266_c1",
+  "ptr": 19344,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0266",
+  "ptr": 19333,
+  "jp": "{cmd0}{cmd1}{cmd2}「授業中はもうぐっすり」{cmd3}{cmd4} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|WAITXA|newLine"
+ },
+ {
+  "id": "ON_12_0267",
+  "ptr": 19372,
+  "jp": "眠ってんのか",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0268_c2",
+  "ptr": 19394,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0268",
+  "ptr": 19380,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「眠い時は寝るのが一番です。{cmd4}寝る子は育つっていうでしょう」{cmd5}「そういえば、{cmd6}菜々子・・・最近・・・」{cmd7}{cmd8}{cmd2}{cmd9}「・・・先生、{cmd6}どこ見てるんですか」{cmd10}「いや、{cmd6}その、{cmd6}授業にしよう」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|KCWAIT|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0269",
+  "ptr": 19523,
+  "jp": "目に浮かぶようだなあ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0270_c2",
+  "ptr": 19550,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0270",
+  "ptr": 19536,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「かわいい寝顔でしょ」{cmd4}「よだれまで垂らしちゃって・・・」{cmd4}{cmd5}{cmd2}{cmd6}「ちょっとだけですけどね」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZE|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0271",
+  "ptr": 19624,
+  "jp": "怒られないのか？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "ON_12_0272_c2",
+  "ptr": 19650,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0272",
+  "ptr": 19636,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「すごく優しい先生なんです」{cmd4}「・・・じゃあ授業始めようか」{cmd4}{cmd5}{cmd2}{cmd6}「先生も優しいですよね。{cmd7}{cmd8}じゃあ、{cmd9}おやすみなさい」{cmd10}「それはダメ」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZP|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|KCWAIT|FG:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0273",
+  "ptr": 19760,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0274_c2",
+  "ptr": 19774,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0274",
+  "ptr": 19760,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「まずまずです」{cmd4}「頑張れよ」{cmd4}{cmd5}{cmd2}{cmd6}「はい」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZH|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0275",
+  "ptr": 19824,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0276",
+  "ptr": 19824,
+  "jp": "「誕生日を教えて？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "ON_12_0277_c1",
+  "ptr": 19852,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0277",
+  "ptr": 19841,
+  "jp": "{cmd0}{cmd1}{cmd2}「８月７日です。{cmd3}覚えていてくださいね」{cmd4}{cmd5}「獅子座だな。{cmd3}絶対忘れないよ」{cmd6}{cmd7}{cmd1}{cmd8}「先生は何座ですか」{cmd9}「俺は{var:0A}だよ」{cmd11}{cmd12} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|KCWAIT|hitAnyKey|誕生日知った|hitAnyKey|FG:|XA:|hitAnyKey|プレイヤーの星座|WAITXA|newLine"
+ },
+ {
+  "id": "ON_12_0278_c1",
+  "ptr": 19973,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0278",
+  "ptr": 19962,
+  "jp": "{cmd0}{cmd1}{cmd2}「相性はばっちりです」{cmd3}{cmd4}「じゃあ授業始めよう」{cmd5}{cmd6}{cmd1}{cmd7}「はい、{cmd8}先生お願いします」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey|ZD|hitAnyKey|FG:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0279_c1",
+  "ptr": 20060,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0279",
+  "ptr": 20049,
+  "jp": "{cmd0}{cmd1}{cmd2}「相性は普通ですねえ」{cmd3}{cmd4}「じゃあ授業始めよう」{cmd5}{cmd6}{cmd1}{cmd7}「はい」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey|ZB|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0280_c1",
+  "ptr": 20139,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0280",
+  "ptr": 20127,
+  "jp": "{cmd0}{cmd1}{cmd2}「あのー相性は最悪なんですけど」{cmd3}{cmd4}「気にすることはないよ」{cmd5}{cmd6}{cmd1}{cmd7}「じゃあ授業にしましょう」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|hitAnyKey|ZR|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0281",
+  "ptr": 20221,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0282",
+  "ptr": 20221,
+  "jp": "「血液型を教えてよ？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "ON_12_0283_c1",
+  "ptr": 20250,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0283",
+  "ptr": 20239,
+  "jp": "{cmd0}{cmd1}{cmd2}「何型だと思います？」{cmd3}{cmd4} {cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|WAITXA|newLine|血液型知った"
+ },
+ {
+  "id": "ON_12_0284",
+  "ptr": 20281,
+  "jp": "Ｏ型だろ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0285_c2",
+  "ptr": 20302,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0285",
+  "ptr": 20288,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「どうしてわかったんですか」{cmd4}「Ｏ型の人は性格がいいっていうから」{cmd4}{cmd5}{cmd2}{cmd6}「ええとぉ・・・{cmd7}ほめられたんですよね」{cmd8}「さあ授業始めよう」{cmd8}{cmd9}{cmd2}{cmd10}「はい、{cmd11}{cmd12}先生よろしくお願いします」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZE|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|FG:|hitAnyKey|FG:|XA:|TCWAIT|FG:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0286",
+  "ptr": 20459,
+  "jp": "Ａ型だろ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0287_c2",
+  "ptr": 20480,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0287",
+  "ptr": 20466,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「残念でした、{cmd4}{cmd5}Ｏ型です」{cmd6}「Ａ型はきちょうめんっていうから、{cmd4}菜々子もそうだと思ったんだけどな」{cmd6}{cmd7}{cmd2}{cmd8}「きちょうめんって言われたの初めてです」{cmd9}「さあ授業にしよう」{cmd9}{cmd10}{cmd2}{cmd11}「はい」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZC|FG:|girlName:|XA:|TCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0288",
+  "ptr": 20631,
+  "jp": "Ｂ型かな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0289_c2",
+  "ptr": 20653,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0289",
+  "ptr": 20638,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「違います。{cmd4}Ｏ型です」{cmd5}「Ｂ型はマイペースっていうから、{cmd6}菜々子もそうだと思ったんだけどな」{cmd7}{cmd8}{cmd2}{cmd9}「わたし、{cmd6}マイペースじゃありませんよ」{cmd10}「ゴメン、{cmd6}スローペースの間違いだった」{cmd10}{cmd11}{cmd2}{cmd12}「・・・授業お願いします」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|KCWAIT|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0290",
+  "ptr": 20827,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0291",
+  "ptr": 20827,
+  "jp": "「家族は何人？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "ON_12_0292_c1",
+  "ptr": 20853,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0292",
+  "ptr": 20842,
+  "jp": "{cmd0}{cmd1}{cmd2}「お父さん、{cmd3}お母さん、{cmd3}おばあちゃん、{cmd3}わたしの４人です」{cmd4}{cmd5} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|WAITXA|newLine"
+ },
+ {
+  "id": "ON_12_0293",
+  "ptr": 20899,
+  "jp": "一人っ子って寂しくない？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "ON_12_0294_c2",
+  "ptr": 20932,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0294",
+  "ptr": 20918,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「全然平気です。{cmd4}一人で遊ぶの得意なんですよ」{cmd5}「実は俺も一人っ子なんだ」{cmd5}{cmd6}{cmd2}{cmd7}「そうなんですか、{cmd8}わたしたち気が合うかもしれませんね」{cmd9}「ヨシッ、{cmd8}授業始めよう」{cmd9}{cmd10}{cmd2}{cmd11}「はい、{cmd8}先生お願いします」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZE|FG:|girlName:|XA:|KCWAIT|hitAnyKey|FG:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0295",
+  "ptr": 21094,
+  "jp": "おばあちゃん、{cmd0}優しそうだよね",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT"
+ },
+ {
+  "id": "ON_12_0296_c2",
+  "ptr": 21126,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0296",
+  "ptr": 21112,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「はい、{cmd4}大好きです」{cmd5}「俺もあんなおばあちゃん欲しいなあ」{cmd5}{cmd6}{cmd2}{cmd7}「おばあちゃんも先生のこと気に入ったみたいですよ」{cmd8}「そうか、{cmd4}好きな物聞いといてよ。{cmd9}買ってくるから」{cmd10}{cmd11}{cmd2}{cmd12}「はい」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZC|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0297",
+  "ptr": 21271,
+  "jp": "姉妹ほしくない？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "ON_12_0298_c2",
+  "ptr": 21298,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0298",
+  "ptr": 21284,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「双子の妹がいればいいなあ」{cmd4}「どうして？」{cmd4}{cmd5}{cmd2}{cmd6}「なんでも代わりにしてくれそうじゃないですか」{cmd7}「・・・あのねえ召し使いじゃないんだから」{cmd7}{cmd8}{cmd2}{cmd9}「先生、{cmd10}授業お願いします」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZO|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0299",
+  "ptr": 21435,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0300",
+  "ptr": 21435,
+  "jp": "「好きな食べ物は？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "ON_12_0301_c2",
+  "ptr": 21480,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0301",
+  "ptr": 21451,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「カップ麺が最高です」{cmd4}{cmd5} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZEN:|FG:|girlName:|XA:|WAITXA|newLine"
+ },
+ {
+  "id": "ON_12_0302",
+  "ptr": 21511,
+  "jp": "えっ意外だなあ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0303_c2",
+  "ptr": 21535,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0303",
+  "ptr": 21521,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「学校でも食べているんですよ」{cmd4}「・・・周りから白い目で見られない？」{cmd4}{cmd5}{cmd2}{cmd6}「そういえば・・・  わたしが食べているとき、{cmd7}だれも話しかけてこないんです」{cmd8}「・・・そりゃそうかもな」{cmd8}{cmd9}{cmd2}{cmd10}「先生、{cmd7}授業にしましょう」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZR|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0304",
+  "ptr": 21693,
+  "jp": "俺も大好きだよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0305_c2",
+  "ptr": 21718,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0305",
+  "ptr": 21704,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「おいしいですよねえ、{cmd4}便利だし」{cmd5}「そうだなあ」{cmd5}{cmd6}{cmd2}{cmd7}「先生はどこのメーカーのファンですか」{cmd8}「特にこだわらないけど」{cmd8}{cmd9}{cmd2}{cmd10}「わたし、{cmd4}カップ麺とポテトチップだけはブランドにこだわるんです」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0306",
+  "ptr": 21875,
+  "jp": "安上がりだなあ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0307_c2",
+  "ptr": 21899,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0307",
+  "ptr": 21885,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「今度ごちそうしてください」{cmd4}「好きなだけ食べていいよ」{cmd4}{cmd5}{cmd2}{cmd6}「じゃあ図書館で一緒に食べましょう」{cmd7}「そんな静かな場所で食べるのか？」{cmd7}{cmd8}{cmd2}{cmd9}「いけませんかぁ？」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZQ|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0308",
+  "ptr": 22035,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0309",
+  "ptr": 22035,
+  "jp": "「嫌いな食べ物ってあるの？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "ON_12_0310_c1",
+  "ptr": 22066,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0310",
+  "ptr": 22055,
+  "jp": "{cmd0}{cmd1}{cmd2}「わたし、{cmd3}好き嫌いはありません」{cmd4}{cmd5} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|WAITXA|newLine"
+ },
+ {
+  "id": "ON_12_0311",
+  "ptr": 22097,
+  "jp": "えらいなあ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0312_c2",
+  "ptr": 22117,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0312",
+  "ptr": 22103,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「わたしどんなものでもおいしく食べられるんです」{cmd4}「へえ」{cmd4}{cmd5}{cmd2}{cmd6}「ほんとタバスコって便利ですよね。{cmd7}何にかけても合うから」{cmd8}「タバスコをか」{cmd8}{cmd9}{cmd2}{cmd10}「そのうち先生に手料理作って差し上げますね」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZE|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0313",
+  "ptr": 22270,
+  "jp": "俺はレーズンとトウモロコシが苦手なんだ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0314_c2",
+  "ptr": 22317,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0314",
+  "ptr": 22302,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「駄目ですよ、{cmd4}何でも食べなきゃ」{cmd5}「そうだよなあ、{cmd4}それだけ残すのって、{cmd4}かっこ悪いしなあ」{cmd5}{cmd6}{cmd2}{cmd7}「じゃあ今度、{cmd4}レーズン入りコーンスープを作ってあげます。{cmd8}特訓しましょう」{cmd9}「・・・菜々子の味つけでだよな、{cmd4}きっと」{cmd9}{cmd10}{cmd2}{cmd11}「何か言いました？」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0315",
+  "ptr": 22504,
+  "jp": "本当に何でも食べるんだな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0316_c2",
+  "ptr": 22535,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0316",
+  "ptr": 22521,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「はい」{cmd4}「よし、{cmd5}カエルの刺身は？」{cmd6}{cmd7}{cmd2}{cmd8}「好物です」{cmd9}「じゃあ、{cmd5}クサヤは？」{cmd9}{cmd10}{cmd2}{cmd11}「いい匂いがしますよねえ」{cmd12}「・・・どういう感覚してるんだ」{cmd12}{cmd13}{cmd2}{cmd14}「はあ、{cmd5}それより授業始めましょう」{cmd15}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZQ|FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0317",
+  "ptr": 22704,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0318",
+  "ptr": 22704,
+  "jp": "「ペット飼ってるんだっけ？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "ON_12_0319_c1",
+  "ptr": 22736,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0319",
+  "ptr": 22725,
+  "jp": "{cmd0}{cmd1}{cmd2}「はい、{cmd3}カナリアのカナちゃんです」{cmd4}{cmd5} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|WAITXA|newLine"
+ },
+ {
+  "id": "ON_12_0320",
+  "ptr": 22774,
+  "jp": "随分安易な名前だなぁ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0321_c2",
+  "ptr": 22805,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0321",
+  "ptr": 22791,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「わかりやすいほうがいいんですよ」{cmd4}「そう言われればそうだけど」{cmd4}{cmd5}{cmd2}{cmd6}「鳥の種類がわからなくなったら困るでしょう」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZN|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0322",
+  "ptr": 22893,
+  "jp": "カナリアってスズメより小さいんだろう？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "ON_12_0323_c2",
+  "ptr": 22937,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0323",
+  "ptr": 22923,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そうなんです。{cmd4}かわいいですよ」{cmd5}「俺も飼ってみようかな」{cmd5}{cmd6}{cmd2}{cmd7}「二人で協力して子供作りましょう」{cmd8}「そ・・・そうだな」{cmd8}{cmd9}{cmd2}{cmd10}「・・・先生？{cmd4}　なんで赤くなってるんですか」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|FG:|girlName:|XA:|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0324",
+  "ptr": 23076,
+  "jp": "カナちゃんはメスなの？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "ON_12_0325_c2",
+  "ptr": 23108,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0325",
+  "ptr": 23094,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「・・・そういえば、{cmd4}{cmd5}どっちなんでしょう・・・」{cmd6}「知らないの？」{cmd6}{cmd7}{cmd2}{cmd8}「細かいことは気にしませんから」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZO|FG:|girlName:|XA:|TCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0326",
+  "ptr": 23200,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0327",
+  "ptr": 23200,
+  "jp": "「苦手な動物っている？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "ON_12_0328_c1",
+  "ptr": 23230,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0328",
+  "ptr": 23219,
+  "jp": "{cmd0}{cmd1}{cmd2}「動物はみんな好きですよ」{cmd3}{cmd4} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|WAITXA|newLine"
+ },
+ {
+  "id": "ON_12_0329",
+  "ptr": 23259,
+  "jp": "俺はネコが苦手なんだ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0330_c2",
+  "ptr": 23289,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0330",
+  "ptr": 23275,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「どうして？{cmd4}　かわいいじゃないですか」{cmd5}「目がこわいんだよね。{cmd4}鳴き声も駄目だ」{cmd5}{cmd6}{cmd2}{cmd7}「ニャーニャー」{cmd8}「やっぱり。{cmd4}菜々子のことだから真似すると思ったよ」{cmd8}{cmd9}{cmd2}{cmd10}「ニャア・・・」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZO|FG:|girlName:|XA:|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0331",
+  "ptr": 23435,
+  "jp": "俺は犬が苦手なんだ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0332_c2",
+  "ptr": 23463,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0332",
+  "ptr": 23449,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「どうして？{cmd4}　かわいいじゃないですか」{cmd5}「吠えられるのがこわいんだよ」{cmd5}{cmd6}{cmd2}{cmd7}「ガルルルル、{cmd8}ワンワン」{cmd9}「やっぱり。{cmd4}菜々子のことだから真似すると思ったよ」{cmd9}{cmd10}{cmd2}{cmd11}「クーンクーン」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZO|FG:|girlName:|XA:|KCWAIT|hitAnyKey|FG:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0333",
+  "ptr": 23613,
+  "jp": "俺はアマガエルが苦手なんだ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0334_c2",
+  "ptr": 23649,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0334",
+  "ptr": 23635,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「どうして？{cmd4}　かわいいじゃないですか」{cmd5}「ヌルヌルしてて気持ち悪いじゃない」{cmd5}{cmd6}{cmd2}{cmd7}「わたし、{cmd8}子供のころ飼ってました。{cmd4}手の平に載せるとかわいいですよ」{cmd9}「・・・うーん、{cmd8}また一つ謎が増えた」{cmd9}{cmd10}{cmd2}{cmd11}「授業お願いします」{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZN|FG:|girlName:|XA:|KCWAIT|hitAnyKey|FG:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0335",
+  "ptr": 23820,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0336",
+  "ptr": 23820,
+  "jp": "「夏と冬、{cmd0}どっちが好き？」{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0337_c1",
+  "ptr": 23852,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0337",
+  "ptr": 23841,
+  "jp": "{cmd0}{cmd1}{cmd2}「もちろん冬ですよ」{cmd3}{cmd4} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|WAITXA|newLine"
+ },
+ {
+  "id": "ON_12_0338",
+  "ptr": 23876,
+  "jp": "どうして？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "ON_12_0339_c2",
+  "ptr": 23898,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0339",
+  "ptr": 23884,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「コタツに入るの好きなんです」{cmd4}「ネコみたいなやつだなあ」{cmd4}{cmd5}{cmd2}{cmd6}「ネコも大好きですね」{cmd7}「まあ俺も嫌いじゃないけど」{cmd7}{cmd8}{cmd2}{cmd9}「先生、{cmd10}わたしがネコだったら飼ってくれますぅ」{cmd11}「か、{cmd10}考えとくよ」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZC|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0340",
+  "ptr": 24050,
+  "jp": "俺は夏だな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0341_c2",
+  "ptr": 24072,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0341",
+  "ptr": 24058,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「女性が薄着になるからですね」{cmd4}「ばれたか」{cmd4}{cmd5}{cmd2}{cmd6}「・・・先生と会うときは夏でもコート着ていようかなぁ・・・」{cmd7}「おいおい、{cmd8}そこまでしなくても」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZJ|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0342",
+  "ptr": 24181,
+  "jp": "俺も冬だよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0343_c2",
+  "ptr": 24203,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0343",
+  "ptr": 24189,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「先生はてっきり夏だと思った」{cmd4}「どうして？」{cmd4}{cmd5}{cmd2}{cmd6}「女性が薄着になりますから」{cmd7}「そう言われれば夏もいいかもね」{cmd7}{cmd8}{cmd2}{cmd9}「うー、{cmd10}そんな目でこっち見ないでくださいよぉ・・・」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0344",
+  "ptr": 24342,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0345",
+  "ptr": 24342,
+  "jp": "「菜々子はルーズソックスはかないの？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "ON_12_0346_c1",
+  "ptr": 24379,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0346",
+  "ptr": 24368,
+  "jp": "{cmd0}{cmd1}{cmd2}「１回もはいたことありませんねぇ」{cmd3}{cmd4} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|WAITXA|newLine"
+ },
+ {
+  "id": "ON_12_0347",
+  "ptr": 24411,
+  "jp": "どうして？{cmd0}  はやってるじゃない",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "ON_12_0348_c2",
+  "ptr": 24444,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0348",
+  "ptr": 24430,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そうですねえ、{cmd4}みんな何のためにはいているんでしょうか」{cmd5}「特に意味はないんじゃないの」{cmd5}{cmd6}{cmd2}{cmd7}「そうなんですか。{cmd8}それじゃあなおさらわからないですね」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZJ|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0349",
+  "ptr": 24553,
+  "jp": "ファッションに興味ないの？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "ON_12_0350_c2",
+  "ptr": 24591,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0350",
+  "ptr": 24577,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「わたし、{cmd4}衣食住には無駄なお金使わない主義なんです」{cmd5}「へー、{cmd4}俺と同じだ」{cmd5}{cmd6}{cmd2}{cmd7}「ほかに買いたいものいっぱいありますから」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZC|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0351",
+  "ptr": 24691,
+  "jp": "周りと話が合わなくないか",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0352_c2",
+  "ptr": 24722,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0352",
+  "ptr": 24707,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そういえば・・・{cmd4}わたし、{cmd5}変なのかしら」{cmd6}「確かに普通じゃないな」{cmd6}{cmd7}{cmd2}{cmd8}「・・・でも普通って何なのかしら」{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|FG:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0353",
+  "ptr": 24819,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0354",
+  "ptr": 24819,
+  "jp": "「チャームポイントは？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "ON_12_0355_c1",
+  "ptr": 24852,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0355",
+  "ptr": 24841,
+  "jp": "{cmd0}{cmd1}{cmd2}「別にありませんねぇ」{cmd3}{cmd4} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|WAITXA|newLine"
+ },
+ {
+  "id": "ON_12_0356",
+  "ptr": 24877,
+  "jp": "俺は菜々子の大きな目が好きだよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0357_c2",
+  "ptr": 24909,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0357",
+  "ptr": 24895,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「またぁ・・・{cmd4}でも最近視力が落ちてきたみたいなんです」{cmd5}「ゲームのやり過ぎだろ」{cmd5}{cmd6}{cmd2}{cmd7}「お世辞でも勉強のしすぎって言ってほしかったですねぇ」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZQ|FG:|girlName:|XA:|FG:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0358",
+  "ptr": 25028,
+  "jp": "俺は菜々子の大きな胸が好きだよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0359_c2",
+  "ptr": 25061,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0359",
+  "ptr": 25046,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「・・・先生！」{cmd4}「ゴメン、{cmd5}ゴメン、{cmd5}もちろん冗談だよ」{cmd6}{cmd7}{cmd2}{cmd8}「・・・目立ちますよねえ、{cmd5}・・・{cmd9}自分では嫌いなんですけど」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZN|FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0360",
+  "ptr": 25176,
+  "jp": "俺は菜々子の寝顔が好きだよ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0361_c2",
+  "ptr": 25206,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0361",
+  "ptr": 25192,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「えっ、{cmd4}先生の前で寝たことありましたっけ？」{cmd5}「バイトの最中によく寝てたじゃないか」{cmd5}{cmd6}{cmd2}{cmd7}「・・・見てたなら起こしてくださいよ」{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZP|FG:|girlName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0362",
+  "ptr": 25308,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0363",
+  "ptr": 25308,
+  "jp": "「スリーサイズ教えてよ？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "ON_12_0364_c1",
+  "ptr": 25342,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0364",
+  "ptr": 25330,
+  "jp": "{cmd0}{cmd1}{cmd2}「な・・・なんですか、{cmd3}いきなり」{cmd4}{cmd5} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|WAITXA|newLine"
+ },
+ {
+  "id": "ON_12_0365",
+  "ptr": 25373,
+  "jp": "やっぱり駄目か",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0366_c2",
+  "ptr": 25397,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0366",
+  "ptr": 25383,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「当たり前です」{cmd4}「まあまあ気を静めて」{cmd4}{cmd5}{cmd2}{cmd6}「計ったことないから答えられません」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZJ|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0367",
+  "ptr": 25471,
+  "jp": "ゴメン、{cmd0}ゴメン",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT"
+ },
+ {
+  "id": "ON_12_0368_c2",
+  "ptr": 25502,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0368",
+  "ptr": 25487,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「嫌いなんです」{cmd4}「そんなに怒るなよ」{cmd4}{cmd5}{cmd2}{cmd6}「・・・自分のスタイルが」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZF|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0369",
+  "ptr": 25572,
+  "jp": "今度素敵な服をプレゼントしようと思ってさ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0370_c2",
+  "ptr": 25618,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0370",
+  "ptr": 25604,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「ほんとうですか？{cmd4}  上から８６、{cmd5}５８、{cmd5}８４です」{cmd6}{cmd7}「・・・菜々子って、{cmd5}人にだまされやすいタイプだな」{cmd8}{cmd9}{cmd2}{cmd10}「そうですか？」{cmd11}{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZD|FG:|girlName:|XA:|KCWAIT|TCWAIT|hitAnyKey|BWH知った|hitAnyKey|FG:|XA:|hitAnyKey|ZIC:"
+ },
+ {
+  "id": "ON_12_0371",
+  "ptr": 25747,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0372_c2",
+  "ptr": 25761,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0372",
+  "ptr": 25747,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そんなことより授業にしましょう」{cmd4}「うん、{cmd5}わかった」{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0373_c2",
+  "ptr": 25818,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0373",
+  "ptr": 25804,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「上から８６、{cmd4}５８、{cmd4}８４です」{cmd5}{cmd6}「へー、{cmd4}意外にグラマーだなぁ」{cmd7}{cmd8}{cmd2}{cmd9}「教えたのは男の人では先生だけですよ」{cmd10}「ありがとう」{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZQ|FG:|girlName:|XA:|TCWAIT|hitAnyKey|BWH知った|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0374",
+  "ptr": 25928,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0375",
+  "ptr": 25928,
+  "jp": "「最近太ったんじゃない？」{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "ON_12_0376_c1",
+  "ptr": 25959,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0376",
+  "ptr": 25947,
+  "jp": "{cmd0}{cmd1}{cmd2}「えっ、{cmd3}わかりますか？」{cmd4}{cmd5} ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|girlName:|XA:|TCWAIT|WAITXA|newLine"
+ },
+ {
+  "id": "ON_12_0377",
+  "ptr": 25986,
+  "jp": "運動不足だろ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0378_c2",
+  "ptr": 26011,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0378",
+  "ptr": 25997,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そうですねえ」{cmd4}「今度スポーツしに行こうよ」{cmd4}{cmd5}{cmd2}{cmd6}「またデートの誘いですか」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZR|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0379",
+  "ptr": 26085,
+  "jp": "夜食は大敵だぞ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0380_c2",
+  "ptr": 26112,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0380",
+  "ptr": 26097,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「カップ麺の食べ過ぎかしら」{cmd4}「そりゃあまずいよ」{cmd4}{cmd5}{cmd2}{cmd6}「これからスープだけは残すようにしようっと」{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZO|FG:|girlName:|XA:|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0381",
+  "ptr": 26197,
+  "jp": "気にしてるの？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "ON_12_0382_c2",
+  "ptr": 26223,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0382",
+  "ptr": 26208,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「わたしだって年ごろの女の子なんですよ」{cmd4}「そうだよな、{cmd5}菜々子も年ごろの女の子だったよな」{cmd6}{cmd7}{cmd2}{cmd8}「・・・馬鹿にしてませんか？」{cmd9}「鋭くなったなあ。{cmd10}個人教授の成果だな」{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "ON_12_0383",
+  "ptr": 26350,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "ON_12_0384_c2",
+  "ptr": 26365,
+  "jp": "菜々子",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "ON_12_0384",
+  "ptr": 26350,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「そんなことより授業お願いします」{cmd4}「ああ」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ZI|FG:|girlName:|XA:|hitAnyKey"
+ }
+]

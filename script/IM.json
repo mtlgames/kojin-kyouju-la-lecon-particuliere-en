@@ -1,0 +1,6182 @@
+[
+ {
+  "id": "IM_2573",
+  "ptr": 2573,
+  "jp": "水瓶座",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5460:1 value"
+ },
+ {
+  "id": "IM_2580",
+  "ptr": 2580,
+  "jp": "沢の水大学生活科学部",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:75, 6000:0, 6077:0 key, 8415:0 push 志望校上げ"
+ },
+ {
+  "id": "IM_2581",
+  "ptr": 2581,
+  "jp": "プレイヤー",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5295:0 key, 6336:0"
+ },
+ {
+  "id": "IM_2584",
+  "ptr": 2584,
+  "jp": "遥",
+  "en": "",
+  "max": null,
+  "box": "name",
+  "status": "todo",
+  "notes": "Symbol 5296:0 key, 5373:16, 6416:0"
+ },
+ {
+  "id": "IM_2585",
+  "ptr": 2585,
+  "jp": "中庸大学文学部",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:76, 5842:0 push 上位志望校, 6000:1, 6079:0 key (+1)"
+ },
+ {
+  "id": "IM_2587",
+  "ptr": 2587,
+  "jp": "菜々子",
+  "en": "",
+  "max": null,
+  "box": "name",
+  "status": "todo",
+  "notes": "Symbol 5298:0 key, 5373:17, 5865:0 push 菜々子冠, 6423:0"
+ },
+ {
+  "id": "IM_2589",
+  "ptr": 2589,
+  "jp": "西条大学文学部",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:77, 6000:2, 6081:0 key"
+ },
+ {
+  "id": "IM_2590",
+  "ptr": 2590,
+  "jp": "有希",
+  "en": "",
+  "max": null,
+  "box": "name",
+  "status": "todo",
+  "notes": "Symbol 5299:0 key, 5373:18, 6456:0"
+ },
+ {
+  "id": "IM_2594",
+  "ptr": 2594,
+  "jp": "沙絵",
+  "en": "",
+  "max": null,
+  "box": "name",
+  "status": "todo",
+  "notes": "Symbol 5301:0 key, 5373:19, 6480:0"
+ },
+ {
+  "id": "IM_2595",
+  "ptr": 2595,
+  "jp": "研修大学文学部",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:78, 6000:3, 6083:0 key"
+ },
+ {
+  "id": "IM_2597",
+  "ptr": 2597,
+  "jp": "麗美",
+  "en": "",
+  "max": null,
+  "box": "name",
+  "status": "todo",
+  "notes": "Symbol 5302:0 key, 5373:20, 6516:0"
+ },
+ {
+  "id": "IM_2599",
+  "ptr": 2599,
+  "jp": "東西大学文学部",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:79, 6000:4, 6085:0 key"
+ },
+ {
+  "id": "IM_2600",
+  "ptr": 2600,
+  "jp": "ちひろ",
+  "en": "",
+  "max": null,
+  "box": "name",
+  "status": "todo",
+  "notes": "Symbol 5304:0 key, 5373:21, 6532:0"
+ },
+ {
+  "id": "IM_2602",
+  "ptr": 2602,
+  "jp": "魚座",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5461:1 value"
+ },
+ {
+  "id": "IM_2603",
+  "ptr": 2603,
+  "jp": "由美子",
+  "en": "",
+  "max": null,
+  "box": "name",
+  "status": "todo",
+  "notes": "Symbol 5305:0 key, 5373:22, 6571:0"
+ },
+ {
+  "id": "IM_2604",
+  "ptr": 2604,
+  "jp": "東上大学理学部",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:80, 6005:0, 6087:0 key, 8572:0 push 志望校上げ"
+ },
+ {
+  "id": "IM_2605",
+  "ptr": 2605,
+  "jp": "誕生日",
+  "en": "",
+  "max": null,
+  "box": "profile",
+  "status": "todo",
+  "notes": "Symbol (selector) 5676:1 send/variable 星座, 5677:1 send/variable 今年の誕生日, 7608:27 push getBirthdayBy:voices:on:, 9718:1 (+1)"
+ },
+ {
+  "id": "IM_2607",
+  "ptr": 2607,
+  "jp": "亜弓",
+  "en": "",
+  "max": null,
+  "box": "name",
+  "status": "todo",
+  "notes": "Symbol 5306:0 key, 5373:23, 6600:0"
+ },
+ {
+  "id": "IM_2608",
+  "ptr": 2608,
+  "jp": "羽根田大学理学部",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:82, 6005:2, 6091:0 key"
+ },
+ {
+  "id": "IM_2614",
+  "ptr": 2614,
+  "jp": "立法大学理学部",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:83, 6005:3, 6093:0 key"
+ },
+ {
+  "id": "IM_2616",
+  "ptr": 2616,
+  "jp": "Ａ型",
+  "en": "",
+  "max": null,
+  "box": "profile",
+  "status": "todo",
+  "notes": "Symbol 5311:3, 5457:0, 6336:16"
+ },
+ {
+  "id": "IM_2618",
+  "ptr": 2618,
+  "jp": "愛蘭学院大学理学部",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:84, 6005:4, 6095:0 key"
+ },
+ {
+  "id": "IM_2620",
+  "ptr": 2620,
+  "jp": "Ｂ型",
+  "en": "",
+  "max": null,
+  "box": "profile",
+  "status": "todo",
+  "notes": "Symbol 5311:4, 5457:1"
+ },
+ {
+  "id": "IM_2623",
+  "ptr": 2623,
+  "jp": "攻撃大学校",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:85, 6009:0, 6097:0 key, 8716:0 push 志望校上げ"
+ },
+ {
+  "id": "IM_2624",
+  "ptr": 2624,
+  "jp": "Ｏ型",
+  "en": "",
+  "max": null,
+  "box": "profile",
+  "status": "todo",
+  "notes": "Symbol 5311:5, 5457:2"
+ },
+ {
+  "id": "IM_2626",
+  "ptr": 2626,
+  "jp": "牡羊座",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5462:1 value"
+ },
+ {
+  "id": "IM_2628",
+  "ptr": 2628,
+  "jp": "ＡＢ型",
+  "en": "",
+  "max": null,
+  "box": "profile",
+  "status": "todo",
+  "notes": "Symbol 5311:6, 5457:3"
+ },
+ {
+  "id": "IM_2630",
+  "ptr": 2630,
+  "jp": "日陽大学体育学部",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:86, 5881:0 push 上位志望校, 6009:1, 6099:0 key (+1)"
+ },
+ {
+  "id": "IM_2637",
+  "ptr": 2637,
+  "jp": "日山体育大学体育学部",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:87, 6009:2, 6101:0 key"
+ },
+ {
+  "id": "IM_2643",
+  "ptr": 2643,
+  "jp": "マボロシ大学",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:9, 5614:0 push 大学のランク, 6336:15, 7613:0 key (+1)"
+ },
+ {
+  "id": "IM_2644",
+  "ptr": 2644,
+  "jp": "東西大学体育学部",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:88, 6009:3, 6103:0 key"
+ },
+ {
+  "id": "IM_2646",
+  "ptr": 2646,
+  "jp": "東上大学",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:10, 5614:1 push 大学のランク, 7615:0 key, 7628:9 push getUnivNameBy:voices:on:"
+ },
+ {
+  "id": "IM_2648",
+  "ptr": 2648,
+  "jp": "牡牛座",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5463:1 value"
+ },
+ {
+  "id": "IM_2649",
+  "ptr": 2649,
+  "jp": "国利館大学体育学部",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:89, 6009:4, 6105:0 key"
+ },
+ {
+  "id": "IM_2650",
+  "ptr": 2650,
+  "jp": "羽根田大学",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:11, 7619:0 key, 7628:28 push getUnivNameBy:voices:on:"
+ },
+ {
+  "id": "IM_2654",
+  "ptr": 2654,
+  "jp": "良知大学外国語学部",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:90, 6013:0, 6107:0 key, 8882:0 push 志望校上げ"
+ },
+ {
+  "id": "IM_2656",
+  "ptr": 2656,
+  "jp": "立法大学",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:13, 7621:0 key, 7628:16 push getUnivNameBy:voices:on:"
+ },
+ {
+  "id": "IM_2659",
+  "ptr": 2659,
+  "jp": "日山体育大学",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:14, 7625:0 key, 7628:31 push getUnivNameBy:voices:on:"
+ },
+ {
+  "id": "IM_2661",
+  "ptr": 2661,
+  "jp": "ファミール女子大学文学部",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:91, 5898:0 push 上位志望校, 6013:1, 6109:0 key (+1)"
+ },
+ {
+  "id": "IM_2663",
+  "ptr": 2663,
+  "jp": "良政大学",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:15, 7623:0 key, 7628:25 push getUnivNameBy:voices:on:"
+ },
+ {
+  "id": "IM_2666",
+  "ptr": 2666,
+  "jp": "縞百合女子大学文学部",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:92, 6013:2, 6111:0 key"
+ },
+ {
+  "id": "IM_2669",
+  "ptr": 2669,
+  "jp": "裁定大学",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:16, 5614:2 push 大学のランク, 7627:0 key, 7628:33 push getUnivNameBy:voices:on:"
+ },
+ {
+  "id": "IM_2671",
+  "ptr": 2671,
+  "jp": "麗心女子大学文学部",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:93, 6013:3, 6113:0 key"
+ },
+ {
+  "id": "IM_2674",
+  "ptr": 2674,
+  "jp": "双子座",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5464:1 value"
+ },
+ {
+  "id": "IM_2675",
+  "ptr": 2675,
+  "jp": "ゲーム研究会",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:17, 5585:0 key, 6336:8"
+ },
+ {
+  "id": "IM_2676",
+  "ptr": 2676,
+  "jp": "麗心女子大学経済学部",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:94, 6013:4, 6115:0 key"
+ },
+ {
+  "id": "IM_2681",
+  "ptr": 2681,
+  "jp": "ＳＦ研究会",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:18, 5586:0 key"
+ },
+ {
+  "id": "IM_2682",
+  "ptr": 2682,
+  "jp": "沢の水大学教育学部",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:95, 6017:0, 6117:0 key, 9013:0 push 志望校上げ"
+ },
+ {
+  "id": "IM_2685",
+  "ptr": 2685,
+  "jp": "コンピューター同好会",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:19, 5587:0 key"
+ },
+ {
+  "id": "IM_2688",
+  "ptr": 2688,
+  "jp": "一ツ波大学経済学部",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:96, 5918:0 push 上位志望校, 6017:1, 6119:0 key (+1)"
+ },
+ {
+  "id": "IM_2691",
+  "ptr": 2691,
+  "jp": "鉄道研究会",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:20, 5588:0 key"
+ },
+ {
+  "id": "IM_2693",
+  "ptr": 2693,
+  "jp": "東洋共立大学経済学部",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:97, 6017:2, 6121:0 key"
+ },
+ {
+  "id": "IM_2697",
+  "ptr": 2697,
+  "jp": "中庸大学経済学部",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:98, 6017:3, 6123:0 key"
+ },
+ {
+  "id": "IM_2698",
+  "ptr": 2698,
+  "jp": "ダンス部",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:21, 5589:0 key"
+ },
+ {
+  "id": "IM_2701",
+  "ptr": 2701,
+  "jp": "蟹座",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5465:1 value"
+ },
+ {
+  "id": "IM_2703",
+  "ptr": 2703,
+  "jp": "アウトドア研究会",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:22, 5590:0 key"
+ },
+ {
+  "id": "IM_2704",
+  "ptr": 2704,
+  "jp": "芳賀美術大学芸術学部",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:99, 6017:4, 6125:0 key"
+ },
+ {
+  "id": "IM_2708",
+  "ptr": 2708,
+  "jp": "スキー同好会",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:23, 5591:0 key"
+ },
+ {
+  "id": "IM_2709",
+  "ptr": 2709,
+  "jp": "東上大学法学部",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:100, 6021:0, 6127:0 key, 9198:0 push 志望校上げ"
+ },
+ {
+  "id": "IM_2713",
+  "ptr": 2713,
+  "jp": "テニス同好会",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:24, 5592:0 key"
+ },
+ {
+  "id": "IM_2714",
+  "ptr": 2714,
+  "jp": "一ツ波大学法学部",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:101, 5937:0 push 上位志望校, 6021:1, 6129:0 key (+1)"
+ },
+ {
+  "id": "IM_2718",
+  "ptr": 2718,
+  "jp": "羽根田大学法学部",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:102, 6021:2, 6131:0 key"
+ },
+ {
+  "id": "IM_2720",
+  "ptr": 2720,
+  "jp": "麻雀研究会",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:25, 5593:0 key"
+ },
+ {
+  "id": "IM_2722",
+  "ptr": 2722,
+  "jp": "獅子座",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5466:1 value"
+ },
+ {
+  "id": "IM_2724",
+  "ptr": 2724,
+  "jp": "東洋共立大学法学部",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:103, 6021:3, 6133:0 key"
+ },
+ {
+  "id": "IM_2725",
+  "ptr": 2725,
+  "jp": "将棋同好会",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:26, 5594:0 key"
+ },
+ {
+  "id": "IM_2729",
+  "ptr": 2729,
+  "jp": "学署院大学法学部",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:104, 6021:4, 6135:0 key"
+ },
+ {
+  "id": "IM_2731",
+  "ptr": 2731,
+  "jp": "歴史研究会",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:27, 5595:0 key"
+ },
+ {
+  "id": "IM_2736",
+  "ptr": 2736,
+  "jp": "心理研究会",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:28, 5596:0 key"
+ },
+ {
+  "id": "IM_2749",
+  "ptr": 2749,
+  "jp": "乙女座",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5467:1 value"
+ },
+ {
+  "id": "IM_2767",
+  "ptr": 2767,
+  "jp": "↑↑↑↑↑↑",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5430:1 value"
+ },
+ {
+  "id": "IM_2768",
+  "ptr": 2768,
+  "jp": "天秤座",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5468:1 value"
+ },
+ {
+  "id": "IM_2772",
+  "ptr": 2772,
+  "jp": "↑↑↑↑↑",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5429:1 value"
+ },
+ {
+  "id": "IM_2777",
+  "ptr": 2777,
+  "jp": "↑↑↑↑",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5428:1 value"
+ },
+ {
+  "id": "IM_2782",
+  "ptr": 2782,
+  "jp": "↑↑↑",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5426:1 value, 5965:0 push 帰ってしまう？"
+ },
+ {
+  "id": "IM_2788",
+  "ptr": 2788,
+  "jp": "↑↑",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5424:1 value"
+ },
+ {
+  "id": "IM_2794",
+  "ptr": 2794,
+  "jp": "↑",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5423:1 value"
+ },
+ {
+  "id": "IM_2796",
+  "ptr": 2796,
+  "jp": "さそり座",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5469:1 value"
+ },
+ {
+  "id": "IM_2798",
+  "ptr": 2798,
+  "jp": "↓",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5431:1 value"
+ },
+ {
+  "id": "IM_2800",
+  "ptr": 2800,
+  "jp": "シルバー・フォトスタンド",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7249:0 key"
+ },
+ {
+  "id": "IM_2803",
+  "ptr": 2803,
+  "jp": "↓↓",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5432:1 value"
+ },
+ {
+  "id": "IM_2810",
+  "ptr": 2810,
+  "jp": "↓↓↓",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5433:1 value, 5821:0 push 帰ってしまう？"
+ },
+ {
+  "id": "IM_2812",
+  "ptr": 2812,
+  "jp": "近所の公園",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol (selector) 5651:0, 6138:0 key, 8303:0 push 近所の公園, 8460:0 push 近所の公園 (+22)"
+ },
+ {
+  "id": "IM_2815",
+  "ptr": 2815,
+  "jp": "↓↓↓↓",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5434:1 value"
+ },
+ {
+  "id": "IM_2820",
+  "ptr": 2820,
+  "jp": "↓↓↓↓↓",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5435:1 value"
+ },
+ {
+  "id": "IM_2822",
+  "ptr": 2822,
+  "jp": "射手座",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5470:1 value"
+ },
+ {
+  "id": "IM_2825",
+  "ptr": 2825,
+  "jp": "↓↓↓↓↓↓",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5436:1 value"
+ },
+ {
+  "id": "IM_2834",
+  "ptr": 2834,
+  "jp": "海浜公園",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol (selector) 5649:0, 5651:1, 5682:6 push デート待ち合わせ場所, 5924:1 (+35)"
+ },
+ {
+  "id": "IM_2839",
+  "ptr": 2839,
+  "jp": "水曜日",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5226:1 value, 5513:3, 5644:1 push デート曜日値:, 6330:3 (+13)"
+ },
+ {
+  "id": "IM_2848",
+  "ptr": 2848,
+  "jp": "１８時",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5227:1 value"
+ },
+ {
+  "id": "IM_2849",
+  "ptr": 2849,
+  "jp": "名前",
+  "en": "",
+  "max": null,
+  "box": "profile",
+  "status": "todo",
+  "notes": "Symbol (selector) 5403:1 send/variable プレイヤーの名前, 5953:3 send/variable ＧＦからの呼び名, 7594:8 push updateCharacterName:, 7595:1 push addCharacterName:with: (+7)"
+ },
+ {
+  "id": "IM_2864",
+  "ptr": 2864,
+  "jp": "自然公園",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol (selector) 5649:1, 5651:2, 5682:10 push デート待ち合わせ場所, 5982:0 (+28)"
+ },
+ {
+  "id": "IM_2869",
+  "ptr": 2869,
+  "jp": "名字",
+  "en": "",
+  "max": null,
+  "box": "profile",
+  "status": "todo",
+  "notes": "Symbol (selector) 5404:1 send/variable プレイヤーの名字, 5953:4 send/variable ＧＦからの呼び名, 7606:54 push getCharacterNameBy:voices:, 9231:239 (+1)"
+ },
+ {
+  "id": "IM_2881",
+  "ptr": 2881,
+  "jp": "映画",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol (selector) 5649:9, 5651:3, 5682:9 push デート待ち合わせ場所, 6144:0 key (+17)"
+ },
+ {
+  "id": "IM_2905",
+  "ptr": 2905,
+  "jp": "大学",
+  "en": "",
+  "max": null,
+  "box": "profile",
+  "status": "todo",
+  "notes": "Symbol (selector) 5406:2 send/variable プレイヤーの大学, 7628:36 push getUnivNameBy:voices:on:, 9231:275"
+ },
+ {
+  "id": "IM_2906",
+  "ptr": 2906,
+  "jp": "ショッピング",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol (selector) 5649:3, 5651:4, 5682:7 push デート待ち合わせ場所, 6146:0 key (+25)"
+ },
+ {
+  "id": "IM_2927",
+  "ptr": 2927,
+  "jp": "動物園",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol (selector) 5649:4, 5651:5, 5924:0, 6148:0 key (+26)"
+ },
+ {
+  "id": "IM_2943",
+  "ptr": 2943,
+  "jp": "科学館",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol (selector) 5649:2, 5651:6, 6150:0 key, 6177:0 key (+24)"
+ },
+ {
+  "id": "IM_2956",
+  "ptr": 2956,
+  "jp": "遊園地",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol (selector) 5649:5, 5651:7, 6152:0 key, 6178:0 key (+25)"
+ },
+ {
+  "id": "IM_2966",
+  "ptr": 2966,
+  "jp": "カラオケ",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol (selector) 5649:10, 5651:8, 5670:0 push updateSystem, 5681:3 push デート待ち合わせ時間 (+33)"
+ },
+ {
+  "id": "IM_2976",
+  "ptr": 2976,
+  "jp": "美術館",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol (selector) 5649:6, 5651:9, 6156:0 key, 6180:0 key (+24)"
+ },
+ {
+  "id": "IM_2992",
+  "ptr": 2992,
+  "jp": "博物館",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol (selector) 5649:7, 5651:10, 6158:0 key, 6181:0 key (+24)"
+ },
+ {
+  "id": "IM_3002",
+  "ptr": 3002,
+  "jp": "水族館",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol (selector) 5649:8, 5651:11, 6160:0 key, 6182:0 key (+24)"
+ },
+ {
+  "id": "IM_3003",
+  "ptr": 3003,
+  "jp": "１４時",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5681:2 push デート待ち合わせ時間"
+ },
+ {
+  "id": "IM_3010",
+  "ptr": 3010,
+  "jp": "スキー",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol (selector) 5649:13, 5650:0, 5651:12, 5663:0 (+25)"
+ },
+ {
+  "id": "IM_3018",
+  "ptr": 3018,
+  "jp": "スケート",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol (selector) 5649:14, 5651:13, 5663:1, 5682:14 push デート待ち合わせ場所 (+27)"
+ },
+ {
+  "id": "IM_3030",
+  "ptr": 3030,
+  "jp": "プール",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol (selector) 5649:11, 5651:14, 5662:0, 6166:0 key (+25)"
+ },
+ {
+  "id": "IM_3034",
+  "ptr": 3034,
+  "jp": "１０時",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5681:0 push デート待ち合わせ時間"
+ },
+ {
+  "id": "IM_3037",
+  "ptr": 3037,
+  "jp": "海",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol (selector) 5649:12, 5651:15, 5662:1, 5682:1 push デート待ち合わせ場所 (+29)"
+ },
+ {
+  "id": "IM_3046",
+  "ptr": 3046,
+  "jp": "俺の大学の学園祭",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol (selector) 5651:16, 6170:0 key, 7970:15 send/variable 学祭訪問, 8168:4 push デート (+6)"
+ },
+ {
+  "id": "IM_3056",
+  "ptr": 3056,
+  "jp": "１２時",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5681:1 push デート待ち合わせ時間"
+ },
+ {
+  "id": "IM_3064",
+  "ptr": 3064,
+  "jp": "ラーメン屋",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol 5653:0, 6193:0 key, 9226:2 push デート終了～食事前"
+ },
+ {
+  "id": "IM_3072",
+  "ptr": 3072,
+  "jp": "定食屋",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol 5653:1, 6197:0 key"
+ },
+ {
+  "id": "IM_3080",
+  "ptr": 3080,
+  "jp": "ファーストフード",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol (selector) 5653:2, 6201:0 key, 7817:5, 8481:7 push デート終了～食事 (+1)"
+ },
+ {
+  "id": "IM_3089",
+  "ptr": 3089,
+  "jp": "洋食屋",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol 5653:3, 6205:0 key"
+ },
+ {
+  "id": "IM_3095",
+  "ptr": 3095,
+  "jp": "家",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5682:3 push デート待ち合わせ場所"
+ },
+ {
+  "id": "IM_3098",
+  "ptr": 3098,
+  "jp": "パスタハウス",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol 5653:5, 6213:0 key"
+ },
+ {
+  "id": "IM_3105",
+  "ptr": 3105,
+  "jp": "食い放題",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol 5653:6, 6217:0 key"
+ },
+ {
+  "id": "IM_3109",
+  "ptr": 3109,
+  "jp": "革製ブックカバー",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7253:0 key"
+ },
+ {
+  "id": "IM_3115",
+  "ptr": 3115,
+  "jp": "ファミリーレストラン",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol 5653:7, 6221:0 key, 8481:6 push デート終了～食事"
+ },
+ {
+  "id": "IM_3119",
+  "ptr": 3119,
+  "jp": "中華料理",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol 5653:8, 6225:0 key, 9226:3 push デート終了～食事前"
+ },
+ {
+  "id": "IM_3122",
+  "ptr": 3122,
+  "jp": "血液型",
+  "en": "",
+  "max": null,
+  "box": "profile",
+  "status": "todo",
+  "notes": "Symbol (selector) 7607:3 push getBloodTypeBy:voices:on:, 8166:7 send/variable 着任時相性, 9231:492"
+ },
+ {
+  "id": "IM_3125",
+  "ptr": 3125,
+  "jp": "公園の入り口",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5682:0 push デート待ち合わせ場所"
+ },
+ {
+  "id": "IM_3131",
+  "ptr": 3131,
+  "jp": "焼肉屋",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol 5653:9, 6229:0 key"
+ },
+ {
+  "id": "IM_3138",
+  "ptr": 3138,
+  "jp": "フランス料理",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol 5653:11, 6237:0 key"
+ },
+ {
+  "id": "IM_3145",
+  "ptr": 3145,
+  "jp": "懐石料理",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol 5653:12, 6241:0 key"
+ },
+ {
+  "id": "IM_3146",
+  "ptr": 3146,
+  "jp": "はい",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 7104:15 push editSchedule, 7638:1 push msgTest:if:then:if:then:"
+ },
+ {
+  "id": "IM_3149",
+  "ptr": 3149,
+  "jp": "いいえ",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 7104:16 push editSchedule, 7638:0 push msgTest:if:then:if:then:"
+ },
+ {
+  "id": "IM_3152",
+  "ptr": 3152,
+  "jp": "山羊座",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5459:1 value, 5471:1 push 星座:"
+ },
+ {
+  "id": "IM_3158",
+  "ptr": 3158,
+  "jp": "ショッピングセンター",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5682:11 push デート待ち合わせ場所"
+ },
+ {
+  "id": "IM_3160",
+  "ptr": 3160,
+  "jp": "ホラー",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol 5655:0, 7998:1, 8009:1, 8022:1 (+6)"
+ },
+ {
+  "id": "IM_3164",
+  "ptr": 3164,
+  "jp": "アニメ",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol 5655:1, 7994:1, 8007:1, 8008:1 (+7)"
+ },
+ {
+  "id": "IM_3170",
+  "ptr": 3170,
+  "jp": "青春",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol 5655:2, 8011:1, 8021:1, 8029:1 (+9)"
+ },
+ {
+  "id": "IM_3171",
+  "ptr": 3171,
+  "jp": "カラオケハウス",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5682:4 push デート待ち合わせ場所"
+ },
+ {
+  "id": "IM_3176",
+  "ptr": 3176,
+  "jp": "ヒューマン・ドラマ",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol 5655:3, 7997:1, 8003:1, 8017:1 (+7)"
+ },
+ {
+  "id": "IM_3181",
+  "ptr": 3181,
+  "jp": "サスペンス",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol 5655:4, 8002:1, 8010:1, 8015:1 (+11)"
+ },
+ {
+  "id": "IM_3182",
+  "ptr": 3182,
+  "jp": "日曜日",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5513:0, 5513:7, 5783:4 push クビだ, 6330:0 (+16)"
+ },
+ {
+  "id": "IM_3185",
+  "ptr": 3185,
+  "jp": "月曜日",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5513:1, 5644:2 push デート曜日値:, 6330:1, 9349:2 push 電話曜日言い換え (+2)"
+ },
+ {
+  "id": "IM_3187",
+  "ptr": 3187,
+  "jp": "コメディ",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol 5655:5, 8004:1, 8019:1, 8020:1 (+9)"
+ },
+ {
+  "id": "IM_3188",
+  "ptr": 3188,
+  "jp": "火曜日",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5513:2, 5644:3 push デート曜日値:, 6330:2, 9349:3 push 電話曜日言い換え (+2)"
+ },
+ {
+  "id": "IM_3189",
+  "ptr": 3189,
+  "jp": "ロッジ",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5682:13 push デート待ち合わせ場所"
+ },
+ {
+  "id": "IM_3192",
+  "ptr": 3192,
+  "jp": "木曜日",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5513:4, 5644:5 push デート曜日値:, 6330:4, 9349:5 push 電話曜日言い換え (+2)"
+ },
+ {
+  "id": "IM_3193",
+  "ptr": 3193,
+  "jp": "アクション",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol 5655:6, 8001:1, 8005:1, 8013:1 (+9)"
+ },
+ {
+  "id": "IM_3194",
+  "ptr": 3194,
+  "jp": "有希っていつもラフな格好なの？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8630:0 push 有希っていつもラフな格好なの？, 8709:0 push 雑談, 9601:12, 9606:137"
+ },
+ {
+  "id": "IM_3195",
+  "ptr": 3195,
+  "jp": "金曜日",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5513:5, 5644:4 push デート曜日値:, 6330:5, 9349:4 push 電話曜日言い換え (+2)"
+ },
+ {
+  "id": "IM_3197",
+  "ptr": 3197,
+  "jp": "ロマンス",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol 5655:7, 7995:1, 8000:1, 8012:1 (+10)"
+ },
+ {
+  "id": "IM_3198",
+  "ptr": 3198,
+  "jp": "土曜日",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5513:6, 5644:0 push デート曜日値:, 6330:6, 9236:0 push 遥と一緒にカラオケお誘い (+3)"
+ },
+ {
+  "id": "IM_3203",
+  "ptr": 3203,
+  "jp": "スケート場",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5682:15 push デート待ち合わせ場所"
+ },
+ {
+  "id": "IM_3204",
+  "ptr": 3204,
+  "jp": "ドキュメンタリー",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol 5655:8, 7996:1, 8016:1, 8025:1 (+8)"
+ },
+ {
+  "id": "IM_3210",
+  "ptr": 3210,
+  "jp": "ＳＦ",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol 5655:9, 7993:1, 7999:1, 8006:1 (+9)"
+ },
+ {
+  "id": "IM_3216",
+  "ptr": 3216,
+  "jp": "海水浴場",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5682:5 push デート待ち合わせ場所"
+ },
+ {
+  "id": "IM_3220",
+  "ptr": 3220,
+  "jp": "ラブ・ファントム",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol 5657:0, 7498:0 key, 8317:7 push カラオケ, 8474:7 push カラオケ (+6)"
+ },
+ {
+  "id": "IM_3226",
+  "ptr": 3226,
+  "jp": "バラの花束",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7257:0 key"
+ },
+ {
+  "id": "IM_3228",
+  "ptr": 3228,
+  "jp": "ラララ・ラブソング",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol 5657:1, 7500:0 key, 8317:2 push カラオケ, 8474:2 push カラオケ (+6)"
+ },
+ {
+  "id": "IM_3233",
+  "ptr": 3233,
+  "jp": "誰だ！",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol 5657:2, 7502:0 key, 8317:16 push カラオケ, 8474:16 push カラオケ (+6)"
+ },
+ {
+  "id": "IM_3238",
+  "ptr": 3238,
+  "jp": "愛しのエリー",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol 5657:3, 7506:0 key, 8317:4 push カラオケ, 8474:4 push カラオケ (+6)"
+ },
+ {
+  "id": "IM_3241",
+  "ptr": 3241,
+  "jp": "国語",
+  "en": "",
+  "max": null,
+  "box": "profile",
+  "status": "todo",
+  "notes": "Symbol (selector) 5207:1 value, 5208:1 value, 5886:4 send/variable 着任条件, 5890:6 send/variable 復帰条件 (+26)"
+ },
+ {
+  "id": "IM_3243",
+  "ptr": 3243,
+  "jp": "マリオネット",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol 5657:4, 7508:0 key, 8317:14 push カラオケ, 8474:14 push カラオケ (+6)"
+ },
+ {
+  "id": "IM_3249",
+  "ptr": 3249,
+  "jp": "レット・イット・ビー",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol 5657:6, 7514:0 key, 8317:8 push カラオケ, 8474:8 push カラオケ (+6)"
+ },
+ {
+  "id": "IM_3252",
+  "ptr": 3252,
+  "jp": "嫌いな科目って何？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8518:0 push 嫌いな科目って何？, 8622:0 push 嫌いな科目って何？, 9580:4, 9585:82 (+2)"
+ },
+ {
+  "id": "IM_3255",
+  "ptr": 3255,
+  "jp": "オネスティ",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol 5657:7, 7516:0 key, 8317:3 push カラオケ, 8474:3 push カラオケ (+6)"
+ },
+ {
+  "id": "IM_3258",
+  "ptr": 3258,
+  "jp": "数学",
+  "en": "",
+  "max": null,
+  "box": "profile",
+  "status": "todo",
+  "notes": "Symbol (selector) 5223:1 value, 5869:3 send/variable 着任条件, 5927:3 send/variable 着任条件, 5942:4 send/variable 着任条件 (+21)"
+ },
+ {
+  "id": "IM_3261",
+  "ptr": 3261,
+  "jp": "テイク・オン・ミー",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol 5657:8, 7518:0 key, 8317:1 push カラオケ, 8474:1 push カラオケ (+6)"
+ },
+ {
+  "id": "IM_3265",
+  "ptr": 3265,
+  "jp": "初めてのチュウ",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol 5657:9, 7532:0 key, 8317:11 push カラオケ, 8474:11 push カラオケ (+6)"
+ },
+ {
+  "id": "IM_3272",
+  "ptr": 3272,
+  "jp": "めぐり逢い・宇宙",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol 5657:10, 7534:0 key, 8317:9 push カラオケ, 8474:9 push カラオケ (+6)"
+ },
+ {
+  "id": "IM_3274",
+  "ptr": 3274,
+  "jp": "英語",
+  "en": "",
+  "max": null,
+  "box": "profile",
+  "status": "todo",
+  "notes": "Symbol (selector) 5869:2 send/variable 着任条件, 5886:3 send/variable 着任条件, 5890:5 send/variable 復帰条件, 5905:2 send/variable 着任条件 (+29)"
+ },
+ {
+  "id": "IM_3278",
+  "ptr": 3278,
+  "jp": "明日を手に入れろ",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol 5657:11, 7530:0 key, 8317:13 push カラオケ, 8474:13 push カラオケ (+6)"
+ },
+ {
+  "id": "IM_3282",
+  "ptr": 3282,
+  "jp": "戦え！仮面ライダーＶ３",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol 5657:12, 7538:0 key, 8317:6 push カラオケ, 8474:6 push カラオケ (+6)"
+ },
+ {
+  "id": "IM_3288",
+  "ptr": 3288,
+  "jp": "宇宙刑事シャリバン",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol 5657:13, 7540:0 key, 8317:12 push カラオケ, 8474:12 push カラオケ (+6)"
+ },
+ {
+  "id": "IM_3297",
+  "ptr": 3297,
+  "jp": "理科",
+  "en": "",
+  "max": null,
+  "box": "profile",
+  "status": "todo",
+  "notes": "Symbol (selector) 5869:4 send/variable 着任条件, 5927:5 send/variable 着任条件, 5942:6 send/variable 着任条件, 6067:3 (+17)"
+ },
+ {
+  "id": "IM_3298",
+  "ptr": 3298,
+  "jp": "ダイレンジャー",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol 5657:14, 7542:0 key, 8317:10 push カラオケ, 8474:10 push カラオケ (+6)"
+ },
+ {
+  "id": "IM_3304",
+  "ptr": 3304,
+  "jp": "よこはまたそがれ",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol 5657:15, 7526:0 key"
+ },
+ {
+  "id": "IM_3310",
+  "ptr": 3310,
+  "jp": "冬のリビエラ",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol 5657:16, 7524:0 key"
+ },
+ {
+  "id": "IM_3313",
+  "ptr": 3313,
+  "jp": "社会",
+  "en": "",
+  "max": null,
+  "box": "profile",
+  "status": "todo",
+  "notes": "Symbol (selector) 5886:5 send/variable 着任条件, 5890:7 send/variable 復帰条件, 5905:4 send/variable 着任条件, 5907:7 send/variable 復帰条件 (+24)"
+ },
+ {
+  "id": "IM_3316",
+  "ptr": 3316,
+  "jp": "酒よ",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol 5657:17, 7522:0 key"
+ },
+ {
+  "id": "IM_3318",
+  "ptr": 3318,
+  "jp": "かすみ草の花束",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7261:0 key"
+ },
+ {
+  "id": "IM_3341",
+  "ptr": 3341,
+  "jp": "西村",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5865:1 push 菜々子冠"
+ },
+ {
+  "id": "IM_3359",
+  "ptr": 3359,
+  "jp": "チューリップの花束",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7265:0 key"
+ },
+ {
+  "id": "IM_3418",
+  "ptr": 3418,
+  "jp": "将棋はいつ覚えたの？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8646:0 push 将棋はいつ覚えたの？, 9601:26, 9606:158"
+ },
+ {
+  "id": "IM_3423",
+  "ptr": 3423,
+  "jp": "鉄アレイ",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7269:0 key"
+ },
+ {
+  "id": "IM_3425",
+  "ptr": 3425,
+  "jp": "ラジオとかよく聞く？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8357:0 push ラジオとかよく聞く？, 9558:22, 9563:205"
+ },
+ {
+  "id": "IM_3435",
+  "ptr": 3435,
+  "jp": "文化祭っていつ？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8512:7 push 雑談, 8520:0 push 文化祭っていつ？, 8620:0 push 文化祭っていつ？, 8709:2 push 雑談 (+8)"
+ },
+ {
+  "id": "IM_3437",
+  "ptr": 3437,
+  "jp": "来週",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5735:0 push 家庭教師次回"
+ },
+ {
+  "id": "IM_3440",
+  "ptr": 3440,
+  "jp": "次回",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5735:1 push 家庭教師次回"
+ },
+ {
+  "id": "IM_3455",
+  "ptr": 3455,
+  "jp": "ハンドグリップ",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7273:0 key"
+ },
+ {
+  "id": "IM_3474",
+  "ptr": 3474,
+  "jp": "◎",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5699:7 push helpVal, 5824:1 push 土産好き, 5825:2 push 土産普通, 7111:0 (+86)"
+ },
+ {
+  "id": "IM_3483",
+  "ptr": 3483,
+  "jp": "○",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5699:4 push helpVal, 5824:2 push 土産好き, 5825:1 push 土産普通, 7111:1 (+170)"
+ },
+ {
+  "id": "IM_3484",
+  "ptr": 3484,
+  "jp": "鉄ゲタ",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7277:0 key"
+ },
+ {
+  "id": "IM_3500",
+  "ptr": 3500,
+  "jp": "×",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5699:3 push helpVal, 5825:4 push 土産普通, 5826:2 push 土産嫌い, 7115:2 (+31)"
+ },
+ {
+  "id": "IM_3519",
+  "ptr": 3519,
+  "jp": "ハニワのぬいぐるみ",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7281:0 key"
+ },
+ {
+  "id": "IM_3563",
+  "ptr": 3563,
+  "jp": "心臓の模型",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7285:0 key"
+ },
+ {
+  "id": "IM_3580",
+  "ptr": 3580,
+  "jp": "水飲み鳥",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7289:0 key"
+ },
+ {
+  "id": "IM_3593",
+  "ptr": 3593,
+  "jp": "嫌いな食べ物は？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 9172:0 push 嫌いな食べ物は？, 9664:46, 9669:209"
+ },
+ {
+  "id": "IM_3605",
+  "ptr": 3605,
+  "jp": "しあわせのつぼ",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7293:0 key"
+ },
+ {
+  "id": "IM_3613",
+  "ptr": 3613,
+  "jp": "本屋",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": "Symbol (selector) 5956:0, 7817:7, 7900:7 push 教え子と出会う, 8308:2 (+24)"
+ },
+ {
+  "id": "IM_3617",
+  "ptr": 3617,
+  "jp": "生協",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol 5956:1"
+ },
+ {
+  "id": "IM_3620",
+  "ptr": 3620,
+  "jp": "学食",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol 5956:2"
+ },
+ {
+  "id": "IM_3621",
+  "ptr": 3621,
+  "jp": "４ＭＢ　ＳＩＭＭメモリ",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7297:0 key"
+ },
+ {
+  "id": "IM_3631",
+  "ptr": 3631,
+  "jp": "ひとりっこでさみしくない？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8346:0 push ひとりっこでさみしくない？, 9558:9, 9563:182"
+ },
+ {
+  "id": "IM_3647",
+  "ptr": 3647,
+  "jp": "睡眠学習器",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7301:0 key"
+ },
+ {
+  "id": "IM_3671",
+  "ptr": 3671,
+  "jp": "マグカップ",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7305:0 key"
+ },
+ {
+  "id": "IM_3693",
+  "ptr": 3693,
+  "jp": "レアもののスニーカー",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7309:0 key"
+ },
+ {
+  "id": "IM_3706",
+  "ptr": 3706,
+  "jp": "青竹ふみ",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7313:0 key"
+ },
+ {
+  "id": "IM_3730",
+  "ptr": 3730,
+  "jp": "ティーガーＩのプラモデル",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7317:0 key"
+ },
+ {
+  "id": "IM_3745",
+  "ptr": 3745,
+  "jp": "ベレッタのモデルガン",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7321:0 key"
+ },
+ {
+  "id": "IM_3751",
+  "ptr": 3751,
+  "jp": "レットスター",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": "Symbol (selector) 7867:0, 7874:1 push レットスター, 8252:3 push 車の説明:, 8300:3 push 待ち合わせ・車あり (+7)"
+ },
+ {
+  "id": "IM_3755",
+  "ptr": 3755,
+  "jp": "国語入試問題・必勝虎の巻",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7377:0 key"
+ },
+ {
+  "id": "IM_3764",
+  "ptr": 3764,
+  "jp": "お土産金額",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 7702:13 push ScR:"
+ },
+ {
+  "id": "IM_3768",
+  "ptr": 3768,
+  "jp": "マンガで読む名作",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7380:0 key"
+ },
+ {
+  "id": "IM_3772",
+  "ptr": 3772,
+  "jp": "遥の担任の先生ってどんな人？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8343:0 push 遥の担任の先生ってどんな人？, 9558:5, 9563:93"
+ },
+ {
+  "id": "IM_3779",
+  "ptr": 3779,
+  "jp": "グロリック",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": "Symbol (selector) 7867:1, 7875:2 push グロリック, 8252:6 push 車の説明:, 8300:5 push 待ち合わせ・車あり (+7)"
+ },
+ {
+  "id": "IM_3782",
+  "ptr": 3782,
+  "jp": "数学・実践例題９９",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7386:0 key"
+ },
+ {
+  "id": "IM_3791",
+  "ptr": 3791,
+  "jp": "かんたんすうがく",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7389:0 key"
+ },
+ {
+  "id": "IM_3799",
+  "ptr": 3799,
+  "jp": "オールカラー・ベスト理科",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7395:0 key"
+ },
+ {
+  "id": "IM_3806",
+  "ptr": 3806,
+  "jp": "正しい理科実験",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7398:0 key"
+ },
+ {
+  "id": "IM_3814",
+  "ptr": 3814,
+  "jp": "ＢＷＭ５１２",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": "Symbol (selector) 7867:2, 7876:0 push ＢＷＭ５１２, 8245:1 push 車で移動:, 8252:1 push 車の説明: (+9)"
+ },
+ {
+  "id": "IM_3817",
+  "ptr": 3817,
+  "jp": "学校でのあだ名を教えてよ？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8522:0 push 学校でのあだ名を教えてよ？, 9580:8, 9585:160"
+ },
+ {
+  "id": "IM_3818",
+  "ptr": 3818,
+  "jp": "社会・過去問題集２０００",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7404:0 key"
+ },
+ {
+  "id": "IM_3828",
+  "ptr": 3828,
+  "jp": "これでバッチリ！社会編",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7407:0 key"
+ },
+ {
+  "id": "IM_3840",
+  "ptr": 3840,
+  "jp": "英構文読解",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7413:0 key"
+ },
+ {
+  "id": "IM_3847",
+  "ptr": 3847,
+  "jp": "歌って覚える英単語",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7416:0 key"
+ },
+ {
+  "id": "IM_3851",
+  "ptr": 3851,
+  "jp": "遥は長電話するほう？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8347:0 push 遥は長電話するほう？, 9558:10, 9563:197"
+ },
+ {
+  "id": "IM_3858",
+  "ptr": 3858,
+  "jp": "スーパーエリクサーＺ",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7437:0 key"
+ },
+ {
+  "id": "IM_3869",
+  "ptr": 3869,
+  "jp": "サンクララ・ゼリー",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7440:0 key"
+ },
+ {
+  "id": "IM_3876",
+  "ptr": 3876,
+  "jp": "ゴールドまむしキング",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7443:0 key"
+ },
+ {
+  "id": "IM_3886",
+  "ptr": 3886,
+  "jp": "デパート",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7466:0 key"
+ },
+ {
+  "id": "IM_3899",
+  "ptr": 3899,
+  "jp": "ショッピング街",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7469:0 key"
+ },
+ {
+  "id": "IM_3903",
+  "ptr": 3903,
+  "jp": "ＣＢＺ４００",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 7871:1 push 車・高坂から借りる, 8245:2 push 車で移動:, 8252:4 push 車の説明:, 8264:1 push 車を返す (+7)"
+ },
+ {
+  "id": "IM_3909",
+  "ptr": 3909,
+  "jp": "コンビニエンスストア",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7472:0 key"
+ },
+ {
+  "id": "IM_3913",
+  "ptr": 3913,
+  "jp": "月",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 7664:2 push mcrdHeader:with:"
+ },
+ {
+  "id": "IM_3923",
+  "ptr": 3923,
+  "jp": "時",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 7077:7 push showScheduleMessage:r:c:disabled:"
+ },
+ {
+  "id": "IM_3931",
+  "ptr": 3931,
+  "jp": "ダジェロ",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 7872:0 push 車・山本から借りる, 8252:2 push 車の説明:, 8264:4 push 車を返す, 8300:2 push 待ち合わせ・車あり (+6)"
+ },
+ {
+  "id": "IM_3934",
+  "ptr": 3934,
+  "jp": "遥の尊敬する人は？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 9558:11, 9563:24"
+ },
+ {
+  "id": "IM_3940",
+  "ptr": 3940,
+  "jp": "　",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 7664:0 push mcrdHeader:with:"
+ },
+ {
+  "id": "IM_3946",
+  "ptr": 3946,
+  "jp": "自分の体についてどう思う？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8632:0 push 自分の体についてどう思う？, 9601:14, 9606:72"
+ },
+ {
+  "id": "IM_3950",
+  "ptr": 3950,
+  "jp": "ハインラインＧＴＲ",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 7873:0 push 車・仲居から借りる, 8245:0 push 車で移動:, 8252:0 push 車の説明:, 8264:6 push 車を返す (+8)"
+ },
+ {
+  "id": "IM_3961",
+  "ptr": 3961,
+  "jp": "受験勉強の具合はどう？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 9664:42, 9669:145"
+ },
+ {
+  "id": "IM_3962",
+  "ptr": 3962,
+  "jp": "カリム",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 7877:1 push 車・穂高家から借りる, 8168:6 push デート, 8252:5 push 車の説明:, 8264:2 push 車を返す"
+ },
+ {
+  "id": "IM_3968",
+  "ptr": 3968,
+  "jp": "遥は料理は得意？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8349:0 push 遥は料理は得意？, 9558:13, 9563:59"
+ },
+ {
+  "id": "IM_3984",
+  "ptr": 3984,
+  "jp": "しばらくお待ちください。",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 7665:1 push saveSelect, 7668:4 push saveSchedule:with:, 7672:4 push loadSchedule, 7675:2 push saveSystemFile:create:"
+ },
+ {
+  "id": "IM_3989",
+  "ptr": 3989,
+  "jp": "小型天体望遠鏡",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7346:0 key"
+ },
+ {
+  "id": "IM_3997",
+  "ptr": 3997,
+  "jp": "担任はどんな先生？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8524:0 push 担任はどんな先生？, 8624:0 push 担任はどんな先生？, 9580:9, 9585:93 (+2)"
+ },
+ {
+  "id": "IM_4013",
+  "ptr": 4013,
+  "jp": "漢字",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 7593:14 push updateCmScreen:of:, 7605:7 push selOnCV:, 7606:10 push getCharacterNameBy:voices:"
+ },
+ {
+  "id": "IM_4015",
+  "ptr": 4015,
+  "jp": "遥の好きな音楽って何？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8355:0 push 遥の好きな音楽って何？, 9558:20, 9563:106"
+ },
+ {
+  "id": "IM_4020",
+  "ptr": 4020,
+  "jp": "いつにしようかな・・・",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 7812:1 push 曜日選択"
+ },
+ {
+  "id": "IM_4028",
+  "ptr": 4028,
+  "jp": "決定",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 7594:1 push updateCharacterName:, 7606:14 push getCharacterNameBy:voices:, 7608:48 push getBirthdayBy:voices:on:"
+ },
+ {
+  "id": "IM_4029",
+  "ptr": 4029,
+  "jp": "カードを差し替え",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 7673:2 push loadStartCheck, 7674:3 push newStartCheck"
+ },
+ {
+  "id": "IM_4043",
+  "ptr": 4043,
+  "jp": "シフォンケーキ",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7117:0 key"
+ },
+ {
+  "id": "IM_4044",
+  "ptr": 4044,
+  "jp": "テストのヤマをはる",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": "Symbol (selector) 7813:1, 9563:134, 9585:140, 9606:188 (+3)"
+ },
+ {
+  "id": "IM_4045",
+  "ptr": 4045,
+  "jp": "仲居",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 7883:0 push 断る:, 7941:0"
+ },
+ {
+  "id": "IM_4047",
+  "ptr": 4047,
+  "jp": "遥はマンガ読む？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8356:0 push 遥はマンガ読む？, 9558:21, 9563:137"
+ },
+ {
+  "id": "IM_4049",
+  "ptr": 4049,
+  "jp": "－",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5215:1 value, 5699:2 push helpVal, 7115:4, 7123:4 (+67)"
+ },
+ {
+  "id": "IM_4052",
+  "ptr": 4052,
+  "jp": "チーズケーキ",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7121:0 key"
+ },
+ {
+  "id": "IM_4055",
+  "ptr": 4055,
+  "jp": "クッキーセット",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7129:0 key"
+ },
+ {
+  "id": "IM_4057",
+  "ptr": 4057,
+  "jp": "オレのことどう思う？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 9664:64, 9669:30"
+ },
+ {
+  "id": "IM_4058",
+  "ptr": 4058,
+  "jp": "ＤＨＡ入りクッキー",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7133:0 key"
+ },
+ {
+  "id": "IM_4059",
+  "ptr": 4059,
+  "jp": "家族旅行は行かないの？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 9181:0 push 家族旅行は行かないの？, 9664:55, 9669:31"
+ },
+ {
+  "id": "IM_4062",
+  "ptr": 4062,
+  "jp": "クリームビスケット",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7137:0 key"
+ },
+ {
+  "id": "IM_4065",
+  "ptr": 4065,
+  "jp": "ハーブキャンディ",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7141:0 key"
+ },
+ {
+  "id": "IM_4067",
+  "ptr": 4067,
+  "jp": "結婚したら子どもは何人ほしい？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8363:0 push 結婚したら子どもは何人ほしい？, 9558:28, 9563:161"
+ },
+ {
+  "id": "IM_4068",
+  "ptr": 4068,
+  "jp": "スティックチョコレート",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7145:0 key"
+ },
+ {
+  "id": "IM_4071",
+  "ptr": 4071,
+  "jp": "せんべい",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7149:0 key"
+ },
+ {
+  "id": "IM_4072",
+  "ptr": 4072,
+  "jp": "仮名",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 7606:7 push getCharacterNameBy:voices:"
+ },
+ {
+  "id": "IM_4075",
+  "ptr": 4075,
+  "jp": "高級新巻鮭",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7153:0 key"
+ },
+ {
+  "id": "IM_4078",
+  "ptr": 4078,
+  "jp": "みたらし団子",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7157:0 key"
+ },
+ {
+  "id": "IM_4079",
+  "ptr": 4079,
+  "jp": "英数字",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 7606:11 push getCharacterNameBy:voices:"
+ },
+ {
+  "id": "IM_4081",
+  "ptr": 4081,
+  "jp": "どら焼き",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7161:0 key"
+ },
+ {
+  "id": "IM_4084",
+  "ptr": 4084,
+  "jp": "ようかん",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7165:0 key"
+ },
+ {
+  "id": "IM_4087",
+  "ptr": 4087,
+  "jp": "記号",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 7606:9 push getCharacterNameBy:voices:"
+ },
+ {
+  "id": "IM_4088",
+  "ptr": 4088,
+  "jp": "しゅうまい",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7169:0 key"
+ },
+ {
+  "id": "IM_4091",
+  "ptr": 4091,
+  "jp": "ごま団子",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7173:0 key"
+ },
+ {
+  "id": "IM_4094",
+  "ptr": 4094,
+  "jp": "アイスクリーム",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7177:0 key"
+ },
+ {
+  "id": "IM_4097",
+  "ptr": 4097,
+  "jp": "テディ・ベア",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7181:0 key"
+ },
+ {
+  "id": "IM_4101",
+  "ptr": 4101,
+  "jp": "ピアノ型オルゴール",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7185:0 key"
+ },
+ {
+  "id": "IM_4103",
+  "ptr": 4103,
+  "jp": "ＣＤ屋",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": "Symbol (selector) 7817:8, 7900:8 push 教え子と出会う, 8308:0, 8309:1 push ショッピング (+31)"
+ },
+ {
+  "id": "IM_4104",
+  "ptr": 4104,
+  "jp": "室内用プラネタリウム",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7189:0 key"
+ },
+ {
+  "id": "IM_4107",
+  "ptr": 4107,
+  "jp": "トーキング・ウォッチ",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7193:0 key"
+ },
+ {
+  "id": "IM_4110",
+  "ptr": 4110,
+  "jp": "キャラクター手帳",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7197:0 key"
+ },
+ {
+  "id": "IM_4113",
+  "ptr": 4113,
+  "jp": "誕生月",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 7608:21 push getBirthdayBy:voices:on:"
+ },
+ {
+  "id": "IM_4114",
+  "ptr": 4114,
+  "jp": "本革システム手帳",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7201:0 key"
+ },
+ {
+  "id": "IM_4117",
+  "ptr": 4117,
+  "jp": "色鉛筆１００色セット",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7205:0 key"
+ },
+ {
+  "id": "IM_4118",
+  "ptr": 4118,
+  "jp": "エメラルドのネックレス",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7351:0 key"
+ },
+ {
+  "id": "IM_4120",
+  "ptr": 4120,
+  "jp": "ドイツ製鉛筆削り",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7209:0 key"
+ },
+ {
+  "id": "IM_4121",
+  "ptr": 4121,
+  "jp": "日",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 7608:13 push getBirthdayBy:voices:on:, 7664:4 push mcrdHeader:with:"
+ },
+ {
+  "id": "IM_4123",
+  "ptr": 4123,
+  "jp": "ジュエリー・ボックス",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7213:0 key"
+ },
+ {
+  "id": "IM_4127",
+  "ptr": 4127,
+  "jp": "バニティ・ケース",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7217:0 key"
+ },
+ {
+  "id": "IM_4130",
+  "ptr": 4130,
+  "jp": "ポーチ",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7221:0 key"
+ },
+ {
+  "id": "IM_4133",
+  "ptr": 4133,
+  "jp": "花柄のハンカチ",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7225:0 key"
+ },
+ {
+  "id": "IM_4134",
+  "ptr": 4134,
+  "jp": "洋服はどこで買うの？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 9185:0 push 洋服はどこで買うの？, 9664:59, 9669:106"
+ },
+ {
+  "id": "IM_4136",
+  "ptr": 4136,
+  "jp": "シルクのスカーフ",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7230:0 key"
+ },
+ {
+  "id": "IM_4137",
+  "ptr": 4137,
+  "jp": "理想の女性はどんなタイプ？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8629:0 push 理想の女性はどんなタイプ？, 9601:11, 9606:57"
+ },
+ {
+  "id": "IM_4140",
+  "ptr": 4140,
+  "jp": "スポーツ・タオル",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7237:0 key"
+ },
+ {
+  "id": "IM_4143",
+  "ptr": 4143,
+  "jp": "香水（フローラル系）",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7241:0 key"
+ },
+ {
+  "id": "IM_4146",
+  "ptr": 4146,
+  "jp": "香水（グリーン系）",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7245:0 key"
+ },
+ {
+  "id": "IM_4158",
+  "ptr": 4158,
+  "jp": "サークル",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 7629:8 push getCircleNameBy:voices:on:"
+ },
+ {
+  "id": "IM_4159",
+  "ptr": 4159,
+  "jp": "音楽と美術、どっちを選択しているの？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8521:0 push 音楽と美術、どっちを選択しているの？, 9580:7, 9585:175"
+ },
+ {
+  "id": "IM_4162",
+  "ptr": 4162,
+  "jp": "進級",
+  "en": "",
+  "max": null,
+  "box": "profile",
+  "status": "todo",
+  "notes": "Symbol (selector) 7725:2 push showFriendsResult, 7727:1 push showPlayerResult, 8078:10 send/variable タイプ７群, 8080:6 send/variable タイプ９群 (+1)"
+ },
+ {
+  "id": "IM_4167",
+  "ptr": 4167,
+  "jp": "１７歳の地図",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol 5657:5, 7510:0 key, 8317:5 push カラオケ, 8474:5 push カラオケ (+6)"
+ },
+ {
+  "id": "IM_4180",
+  "ptr": 4180,
+  "jp": "英語の調子はどう？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8525:0 push 英語の調子はどう？, 9580:10, 9585:32"
+ },
+ {
+  "id": "IM_4181",
+  "ptr": 4181,
+  "jp": "除籍",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 7729:3 push showSeniorResult"
+ },
+ {
+  "id": "IM_4184",
+  "ptr": 4184,
+  "jp": "卒業",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 7729:6 push showSeniorResult"
+ },
+ {
+  "id": "IM_4186",
+  "ptr": 4186,
+  "jp": "沙耶さんとケンカなんかするの？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8794:0 push 沙耶さんとケンカなんかするの？, 9622:12, 9627:46"
+ },
+ {
+  "id": "IM_4206",
+  "ptr": 4206,
+  "jp": "受験勉強ははかどっている？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8633:0 push 受験勉強ははかどっている？, 8634:0 push 受験勉強ははかどっている？・３回目, 8635:0 push 受験勉強ははかどっている？・４回目, 9601:15 (+1)"
+ },
+ {
+  "id": "IM_4219",
+  "ptr": 4219,
+  "jp": "理科の調子はどう？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8526:0 push 理科の調子はどう？, 9580:11, 9585:80"
+ },
+ {
+  "id": "IM_4224",
+  "ptr": 4224,
+  "jp": "海外は行ったことあるの？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 9180:0 push 海外は行ったことあるの？, 9664:54, 9669:207"
+ },
+ {
+  "id": "IM_4260",
+  "ptr": 4260,
+  "jp": "トパーズのペンダント",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7359:0 key"
+ },
+ {
+  "id": "IM_4266",
+  "ptr": 4266,
+  "jp": "国語の調子はどう？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8527:0 push 国語の調子はどう？, 9580:12, 9585:128"
+ },
+ {
+  "id": "IM_4310",
+  "ptr": 4310,
+  "jp": "家族は何人？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8530:0 push 家族は何人？, 8628:0 push 家族は何人？, 9170:0 push 家族は何人？, 9580:15 (+5)"
+ },
+ {
+  "id": "IM_4335",
+  "ptr": 4335,
+  "jp": "血液型を教えてよ？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8529:0 push 血液型を教えてよ？, 9580:14, 9585:187"
+ },
+ {
+  "id": "IM_4348",
+  "ptr": 4348,
+  "jp": "好きな食べ物は？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8531:0 push 好きな食べ物は？, 8789:0 push 好きな食べ物は？, 9580:16, 9585:200 (+2)"
+ },
+ {
+  "id": "IM_4351",
+  "ptr": 4351,
+  "jp": "サファイアのネックレス",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7363:0 key"
+ },
+ {
+  "id": "IM_4360",
+  "ptr": 4360,
+  "jp": "嫌いな食べ物ってあるの？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8532:0 push 嫌いな食べ物ってあるの？, 9580:17, 9585:1"
+ },
+ {
+  "id": "IM_4368",
+  "ptr": 4368,
+  "jp": "沙絵の嫌いなタイプって？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8807:0 push 沙絵の嫌いなタイプって？, 9622:25, 9627:21"
+ },
+ {
+  "id": "IM_4371",
+  "ptr": 4371,
+  "jp": "苦手な動物っている？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8534:0 push 苦手な動物っている？, 9580:19, 9585:223"
+ },
+ {
+  "id": "IM_4389",
+  "ptr": 4389,
+  "jp": "夏と冬、どっちが好き？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8535:0 push 夏と冬、どっちが好き？, 9580:20, 9585:7"
+ },
+ {
+  "id": "IM_4399",
+  "ptr": 4399,
+  "jp": "いつもどんなテレビ見ているの？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8549:0 push いつもどんなテレビ見ているの？, 8644:0 push いつもどんなテレビ見ているの？, 9580:33, 9585:168 (+2)"
+ },
+ {
+  "id": "IM_4404",
+  "ptr": 4404,
+  "jp": "ターコイズのブローチ",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7367:0 key"
+ },
+ {
+  "id": "IM_4407",
+  "ptr": 4407,
+  "jp": "ペット飼ってるんだっけ？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8533:0 push ペット飼ってるんだっけ？, 9580:18, 9585:18"
+ },
+ {
+  "id": "IM_4418",
+  "ptr": 4418,
+  "jp": "菜々子はルーズソックスはかないの？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8536:0 push 菜々子はルーズソックスはかないの？, 9580:21, 9585:27"
+ },
+ {
+  "id": "IM_4427",
+  "ptr": 4427,
+  "jp": "チャームポイントは？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8537:0 push チャームポイントは？, 8631:0 push チャームポイントは？, 9580:22, 9585:35 (+4)"
+ },
+ {
+  "id": "IM_4434",
+  "ptr": 4434,
+  "jp": "ダイヤのイヤリング",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7371:0 key"
+ },
+ {
+  "id": "IM_4435",
+  "ptr": 4435,
+  "jp": "好きな人はいるの？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8550:0 push 好きな人はいるの？, 8648:0 push 好きな人はいるの？, 8810:0 push 好きな人はいるの？, 9580:34 (+7)"
+ },
+ {
+  "id": "IM_4461",
+  "ptr": 4461,
+  "jp": "どんなタイプの男が好き？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8554:0 push どんなタイプの男が好き？, 8652:0 push どんなタイプの男が好き？, 9580:36, 9585:69 (+4)"
+ },
+ {
+  "id": "IM_4473",
+  "ptr": 4473,
+  "jp": "１００円",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": "Symbol 8253:0"
+ },
+ {
+  "id": "IM_4480",
+  "ptr": 4480,
+  "jp": "嫌いな男のタイプは？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8556:0 push 嫌いな男のタイプは？, 8654:0 push 嫌いな男のタイプは？, 9580:37, 9585:88 (+2)"
+ },
+ {
+  "id": "IM_4482",
+  "ptr": 4482,
+  "jp": "文意理解の技術",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7374:0 key"
+ },
+ {
+  "id": "IM_4484",
+  "ptr": 4484,
+  "jp": "苦手な科目は？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8981:0 push 苦手な科目は？, 9166:0 push 苦手な科目は？, 9643:39, 9648:44 (+2)"
+ },
+ {
+  "id": "IM_4495",
+  "ptr": 4495,
+  "jp": "１０００円",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": "Symbol 8254:0"
+ },
+ {
+  "id": "IM_4496",
+  "ptr": 4496,
+  "jp": "スリーサイズ教えてよ？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8538:0 push スリーサイズ教えてよ？, 9580:23, 9585:104"
+ },
+ {
+  "id": "IM_4513",
+  "ptr": 4513,
+  "jp": "最近太ったんじゃない？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8540:0 push 最近太ったんじゃない？, 9580:24, 9585:121"
+ },
+ {
+  "id": "IM_4516",
+  "ptr": 4516,
+  "jp": "どんなスポーツが好き？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8997:0 push どんなスポーツが好き？, 9643:55, 9648:111"
+ },
+ {
+  "id": "IM_4522",
+  "ptr": 4522,
+  "jp": "数学応用公式集",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7383:0 key"
+ },
+ {
+  "id": "IM_4523",
+  "ptr": 4523,
+  "jp": "１００００円",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": "Symbol 8255:0"
+ },
+ {
+  "id": "IM_4528",
+  "ptr": 4528,
+  "jp": "麗美の初恋はいつ？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 9004:0 push 麗美の初恋はいつ？, 9643:62, 9648:89"
+ },
+ {
+  "id": "IM_4532",
+  "ptr": 4532,
+  "jp": "趣味を教えてよ？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8541:0 push 趣味を教えてよ？, 8636:0 push 趣味を教えてよ？, 9176:0 push 趣味を教えてよ？, 9580:25 (+5)"
+ },
+ {
+  "id": "IM_4536",
+  "ptr": 4536,
+  "jp": "１０００００円",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": "Symbol 8256:0"
+ },
+ {
+  "id": "IM_4539",
+  "ptr": 4539,
+  "jp": "スポーツは好き？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8542:0 push スポーツは好き？, 8637:0 push スポーツは好き？, 9177:0 push スポーツは好き？, 9580:26 (+5)"
+ },
+ {
+  "id": "IM_4544",
+  "ptr": 4544,
+  "jp": "俺のことどう思う？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8655:0 push 俺のことどう思う？, 9601:32, 9606:58, 9643:61 (+1)"
+ },
+ {
+  "id": "IM_4547",
+  "ptr": 4547,
+  "jp": "旅行は好き？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8543:0 push 旅行は好き？, 8639:0 push 旅行は好き？, 9179:0 push 旅行は好き？, 9580:27 (+5)"
+ },
+ {
+  "id": "IM_4549",
+  "ptr": 4549,
+  "jp": "理科・必ず出る例題集",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7392:0 key"
+ },
+ {
+  "id": "IM_4551",
+  "ptr": 4551,
+  "jp": "全員",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": "Symbol 8259:0"
+ },
+ {
+  "id": "IM_4554",
+  "ptr": 4554,
+  "jp": "どんな音楽が好きなの？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8544:0 push どんな音楽が好きなの？, 8640:0 push どんな音楽が好きなの？, 9580:28, 9585:162 (+2)"
+ },
+ {
+  "id": "IM_4561",
+  "ptr": 4561,
+  "jp": "麗美の好きなタイプは？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 9643:59, 9648:121"
+ },
+ {
+  "id": "IM_4562",
+  "ptr": 4562,
+  "jp": "どんな映画が好きなの？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8545:0 push どんな映画が好きなの？, 8641:0 push どんな映画が好きなの？, 9580:29, 9585:170 (+2)"
+ },
+ {
+  "id": "IM_4568",
+  "ptr": 4568,
+  "jp": "どんな本が好きなの？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8546:0 push どんな本が好きなの？, 8642:0 push どんな本が好きなの？, 9580:30, 9585:176 (+2)"
+ },
+ {
+  "id": "IM_4574",
+  "ptr": 4574,
+  "jp": "麗美の嫌いなタイプは？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 9643:60, 9648:134"
+ },
+ {
+  "id": "IM_4575",
+  "ptr": 4575,
+  "jp": "ゲームは好き？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8547:0 push ゲームは好き？, 8645:0 push ゲームは好き？, 9580:31, 9585:183 (+2)"
+ },
+ {
+  "id": "IM_4579",
+  "ptr": 4579,
+  "jp": "社会・重要キーワード事典",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7401:0 key"
+ },
+ {
+  "id": "IM_4581",
+  "ptr": 4581,
+  "jp": "競馬は好き？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8548:0 push 競馬は好き？, 9580:32, 9585:190"
+ },
+ {
+  "id": "IM_4582",
+  "ptr": 4582,
+  "jp": "麗美の好きな食べ物は？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8985:0 push 麗美の好きな食べ物は？, 9643:43, 9648:142"
+ },
+ {
+  "id": "IM_4586",
+  "ptr": 4586,
+  "jp": "ブティック",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": "Symbol (selector) 8308:1, 8309:2 push ショッピング, 8310:0 push ブティック, 8465:3 (+28)"
+ },
+ {
+  "id": "IM_4590",
+  "ptr": 4590,
+  "jp": "アクセサリーショップ",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": "Symbol (selector) 8308:3, 8309:0 push ショッピング, 8311:0 push アクセサリーショップ, 8465:1 (+28)"
+ },
+ {
+  "id": "IM_4592",
+  "ptr": 4592,
+  "jp": "麗美のお父さんって何してる人？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8984:0 push 麗美のお父さんって何してる人？, 9643:42, 9648:152"
+ },
+ {
+  "id": "IM_4601",
+  "ptr": 4601,
+  "jp": "どんな本を読むの？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8994:0 push どんな本を読むの？, 9184:0 push どんな本を読むの？, 9643:52, 9648:161 (+2)"
+ },
+ {
+  "id": "IM_4613",
+  "ptr": 4613,
+  "jp": "麗美はテレビ見るの？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8998:0 push 麗美はテレビ見るの？, 9643:56, 9648:185"
+ },
+ {
+  "id": "IM_4614",
+  "ptr": 4614,
+  "jp": "英長文解答法",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7410:0 key"
+ },
+ {
+  "id": "IM_4623",
+  "ptr": 4623,
+  "jp": "小遣いはどのくらいもらっているの？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8991:0 push 小遣いはどのくらいもらっているの？, 9643:49, 9648:183"
+ },
+ {
+  "id": "IM_4630",
+  "ptr": 4630,
+  "jp": "麗美ってモテる？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 9000:0 push 麗美ってモテる？, 9643:58, 9648:191"
+ },
+ {
+  "id": "IM_4636",
+  "ptr": 4636,
+  "jp": "有名文系大合格への道",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7419:0 key"
+ },
+ {
+  "id": "IM_4640",
+  "ptr": 4640,
+  "jp": "誕生日はいつ？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8987:0 push 誕生日はいつ？, 9006:9 push 雑談, 9643:45, 9648:200"
+ },
+ {
+  "id": "IM_4647",
+  "ptr": 4647,
+  "jp": "今好きな人はいる？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 9643:63, 9648:209"
+ },
+ {
+  "id": "IM_4654",
+  "ptr": 4654,
+  "jp": "憧れのキャンパス・文系編",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7422:0 key"
+ },
+ {
+  "id": "IM_4657",
+  "ptr": 4657,
+  "jp": "麗美は休みの日は何してるの？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8993:0 push 麗美は休みの日は何してるの？, 9643:51, 9648:217"
+ },
+ {
+  "id": "IM_4663",
+  "ptr": 4663,
+  "jp": "家事なんかやることあるの？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8992:0 push 家事なんかやることあるの？, 9643:50, 9648:1"
+ },
+ {
+  "id": "IM_4669",
+  "ptr": 4669,
+  "jp": "難関理系大過去問題集",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7425:0 key"
+ },
+ {
+  "id": "IM_4676",
+  "ptr": 4676,
+  "jp": "麗美はゲームはやらないの？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8999:0 push 麗美はゲームはやらないの？, 9643:57, 9648:17"
+ },
+ {
+  "id": "IM_4677",
+  "ptr": 4677,
+  "jp": "誕生日はいつだっけ",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8337:7 push 雑談, 8352:0 push 誕生日はいつだっけ, 9558:16, 9563:97"
+ },
+ {
+  "id": "IM_4683",
+  "ptr": 4683,
+  "jp": "麗美の弟･･･、亘君っていったっけ･･･、どんな子？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8988:0 push 麗美の弟･･･、亘君っていったっけ･･･、どんな子？, 9006:8 push 雑談, 9643:46, 9648:21"
+ },
+ {
+  "id": "IM_4687",
+  "ptr": 4687,
+  "jp": "遥って学校どこだっけ？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8339:0 push 遥って学校どこだっけ？, 9558:1, 9563:99"
+ },
+ {
+  "id": "IM_4690",
+  "ptr": 4690,
+  "jp": "遥は英語が苦手なんだよな",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8340:0 push 遥は英語が苦手なんだよな, 9558:2, 9563:100"
+ },
+ {
+  "id": "IM_4692",
+  "ptr": 4692,
+  "jp": "麗美の学校の先生ってどんな人？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8983:0 push 麗美の学校の先生ってどんな人？, 9643:41, 9648:39"
+ },
+ {
+  "id": "IM_4694",
+  "ptr": 4694,
+  "jp": "遥の好きな食べ物は？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8345:0 push 遥の好きな食べ物は？, 9558:7, 9563:118"
+ },
+ {
+  "id": "IM_4695",
+  "ptr": 4695,
+  "jp": "理系的思考のススメ",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7428:0 key"
+ },
+ {
+  "id": "IM_4697",
+  "ptr": 4697,
+  "jp": "どんなテレビが好き？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8354:0 push どんなテレビが好き？, 8803:0 push どんなテレビが好き？, 9558:19, 9563:103 (+2)"
+ },
+ {
+  "id": "IM_4699",
+  "ptr": 4699,
+  "jp": "麗美の好きな音楽は？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8995:0 push 麗美の好きな音楽は？, 9643:53, 9648:38"
+ },
+ {
+  "id": "IM_4700",
+  "ptr": 4700,
+  "jp": "初恋はいつ？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8552:0 push 初恋はいつ？, 8650:0 push 初恋はいつ？, 8809:0 push 初恋はいつ？, 9558:26 (+9)"
+ },
+ {
+  "id": "IM_4703",
+  "ptr": 4703,
+  "jp": "部活は何？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8341:1 push 部活は何？, 8982:0 push 部活は何？, 9558:3, 9563:117 (+2)"
+ },
+ {
+  "id": "IM_4707",
+  "ptr": 4707,
+  "jp": "ボーイフレンドは多いの？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8358:0 push ボーイフレンドは多いの？, 9558:23, 9563:128"
+ },
+ {
+  "id": "IM_4710",
+  "ptr": 4710,
+  "jp": "どんな本が好き？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8353:0 push どんな本が好き？, 9558:18, 9563:141"
+ },
+ {
+  "id": "IM_4713",
+  "ptr": 4713,
+  "jp": "自分のチャームポイントってどこだと思う？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8351:0 push 自分のチャームポイントってどこだと思う？, 9558:15, 9563:143"
+ },
+ {
+  "id": "IM_4716",
+  "ptr": 4716,
+  "jp": "外国に行くとしたらどこがいい？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8348:0 push 外国に行くとしたらどこがいい？, 9558:12, 9563:120"
+ },
+ {
+  "id": "IM_4719",
+  "ptr": 4719,
+  "jp": "出題者の意図を読む",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7431:0 key"
+ },
+ {
+  "id": "IM_4720",
+  "ptr": 4720,
+  "jp": "遥の好きなタイプって？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 9558:24, 9563:124"
+ },
+ {
+  "id": "IM_4723",
+  "ptr": 4723,
+  "jp": "遥の嫌いなタイプは？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8360:0 push 遥の嫌いなタイプは？, 9558:25, 9563:147"
+ },
+ {
+  "id": "IM_4726",
+  "ptr": 4726,
+  "jp": "おじさんは元気？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8344:0 push おじさんは元気？, 9558:6, 9563:151"
+ },
+ {
+  "id": "IM_4727",
+  "ptr": 4727,
+  "jp": "部活動は？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8785:0 push 部活動は？, 9622:3, 9627:173"
+ },
+ {
+  "id": "IM_4729",
+  "ptr": 4729,
+  "jp": "いくつぐらいで結婚したい？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 9558:27, 9563:130"
+ },
+ {
+  "id": "IM_4733",
+  "ptr": 4733,
+  "jp": "水泳部での種目は？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8342:0 push 水泳部での種目は？, 9558:4, 9563:166"
+ },
+ {
+  "id": "IM_4736",
+  "ptr": 4736,
+  "jp": "好きな動物は？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8643:0 push 好きな動物は？, 9558:8, 9563:138, 9601:23 (+1)"
+ },
+ {
+  "id": "IM_4739",
+  "ptr": 4739,
+  "jp": "マークシートのぬり方",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7434:0 key"
+ },
+ {
+  "id": "IM_4743",
+  "ptr": 4743,
+  "jp": "体育祭っていつ？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8512:2 push 雑談, 8519:0 push 体育祭っていつ？, 9580:5, 9585:107"
+ },
+ {
+  "id": "IM_4744",
+  "ptr": 4744,
+  "jp": "英語は得意なんだっけ？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8783:0 push 英語は得意なんだっけ？, 9622:1, 9627:1"
+ },
+ {
+  "id": "IM_4746",
+  "ptr": 4746,
+  "jp": "誕生日を教えて？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8512:4 push 雑談, 8528:0 push 誕生日を教えて？, 8626:0 push 誕生日を教えて？, 8709:4 push 雑談 (+8)"
+ },
+ {
+  "id": "IM_4751",
+  "ptr": 4751,
+  "jp": "濃縮メランジ２００％",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7446:0 key"
+ },
+ {
+  "id": "IM_4753",
+  "ptr": 4753,
+  "jp": "どこの学校？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8514:1 push どこの学校？, 9580:1, 9585:117"
+ },
+ {
+  "id": "IM_4759",
+  "ptr": 4759,
+  "jp": "何か部活やってるの？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8516:1 push 何か部活やってるの？, 8619:0 push 何か部活やってるの？, 9164:0 push 何か部活やってるの？, 9580:2 (+5)"
+ },
+ {
+  "id": "IM_4760",
+  "ptr": 4760,
+  "jp": "国語がキライなんだっけ？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8784:0 push 国語がキライなんだっけ？, 9622:2, 9627:206"
+ },
+ {
+  "id": "IM_4762",
+  "ptr": 4762,
+  "jp": "好きな科目って何？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8517:0 push 好きな科目って何？, 8621:0 push 好きな科目って何？, 9580:3, 9585:138 (+2)"
+ },
+ {
+  "id": "IM_4768",
+  "ptr": 4768,
+  "jp": "明日",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5680:2 push デート曜日"
+ },
+ {
+  "id": "IM_4770",
+  "ptr": 4770,
+  "jp": "どうして新体操部に入ったの？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8786:0 push どうして新体操部に入ったの？, 9622:4, 9627:11"
+ },
+ {
+  "id": "IM_4776",
+  "ptr": 4776,
+  "jp": "学校はどこ？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8618:0 push 学校はどこ？, 8782:0 push 学校はどこ？, 8979:0 push 学校はどこ？, 9601:0 (+5)"
+ },
+ {
+  "id": "IM_4779",
+  "ptr": 4779,
+  "jp": "有希の学校は制服ないの？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8623:0 push 有希の学校は制服ないの？, 9601:5, 9606:88"
+ },
+ {
+  "id": "IM_4782",
+  "ptr": 4782,
+  "jp": "放課後は学校で何してるんだい？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8625:0 push 放課後は学校で何してるんだい？, 9601:7, 9606:90"
+ },
+ {
+  "id": "IM_4786",
+  "ptr": 4786,
+  "jp": "血液型を教えて？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8627:0 push 血液型を教えて？, 9601:9, 9606:94"
+ },
+ {
+  "id": "IM_4787",
+  "ptr": 4787,
+  "jp": "部活での成績はどうだったの？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8787:1 push 部活での成績はどうだったの？, 9622:5, 9627:26"
+ },
+ {
+  "id": "IM_4789",
+  "ptr": 4789,
+  "jp": "格闘技好きってコトはプロレスも好きなのかい？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8638:0 push 格闘技好きってコトはプロレスも好きなのかい？, 9601:18, 9606:101"
+ },
+ {
+  "id": "IM_4792",
+  "ptr": 4792,
+  "jp": "ボクシングはどうして始めたの？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8647:0 push ボクシングはどうして始めたの？, 9601:27, 9606:103"
+ },
+ {
+  "id": "IM_4796",
+  "ptr": 4796,
+  "jp": "休みの日は何してる？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8797:0 push 休みの日は何してる？, 9622:15, 9627:35"
+ },
+ {
+  "id": "IM_4799",
+  "ptr": 4799,
+  "jp": "新体操のほかに得意なスポーツは？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8800:0 push 新体操のほかに得意なスポーツは？, 9622:18, 9627:38"
+ },
+ {
+  "id": "IM_4802",
+  "ptr": 4802,
+  "jp": "映画は好き？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8799:0 push 映画は好き？, 8996:0 push 映画は好き？, 9622:17, 9627:41 (+2)"
+ },
+ {
+  "id": "IM_4806",
+  "ptr": 4806,
+  "jp": "スポーツ観るのは好き？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8801:0 push スポーツ観るのは好き？, 9622:19, 9627:53"
+ },
+ {
+  "id": "IM_4809",
+  "ptr": 4809,
+  "jp": "料理は得意？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8804:0 push 料理は得意？, 9622:22, 9627:55"
+ },
+ {
+  "id": "IM_4812",
+  "ptr": 4812,
+  "jp": "好きな音楽は？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8798:0 push 好きな音楽は？, 9622:16, 9627:56"
+ },
+ {
+  "id": "IM_4815",
+  "ptr": 4815,
+  "jp": "どんなゲームが好き？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8802:0 push どんなゲームが好き？, 9622:20, 9627:57"
+ },
+ {
+  "id": "IM_4819",
+  "ptr": 4819,
+  "jp": "好きなタイプは？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8806:0 push 好きなタイプは？, 9622:24, 9627:66"
+ },
+ {
+  "id": "IM_4822",
+  "ptr": 4822,
+  "jp": "ボーイフレンドは多い？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8805:0 push ボーイフレンドは多い？, 9622:23, 9627:61"
+ },
+ {
+  "id": "IM_4825",
+  "ptr": 4825,
+  "jp": "俺のこと、どう思う？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 9622:26, 9627:70"
+ },
+ {
+  "id": "IM_4828",
+  "ptr": 4828,
+  "jp": "きょうだいなのに顔以外は似てないよね？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8791:0 push きょうだいなのに顔以外は似てないよね？, 9622:9, 9627:71"
+ },
+ {
+  "id": "IM_4832",
+  "ptr": 4832,
+  "jp": "将来の夢は？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8792:0 push 将来の夢は？, 8986:0 push 将来の夢は？, 9622:10, 9627:78 (+2)"
+ },
+ {
+  "id": "IM_4835",
+  "ptr": 4835,
+  "jp": "子どものころどんな子だった？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8793:0 push 子どものころどんな子だった？, 9622:11, 9627:80"
+ },
+ {
+  "id": "IM_4838",
+  "ptr": 4838,
+  "jp": "大学に受かったら何がしたい？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8796:0 push 大学に受かったら何がしたい？, 9622:14, 9627:81"
+ },
+ {
+  "id": "IM_4841",
+  "ptr": 4841,
+  "jp": "何時間くらい勉強してる？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8790:0 push 何時間くらい勉強してる？, 9622:8, 9627:94"
+ },
+ {
+  "id": "IM_4843",
+  "ptr": 4843,
+  "jp": "文系",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 6366:4 push 学力UP:with:, 7417:6, 7420:6, 7628:35 push getUnivNameBy:voices:on:"
+ },
+ {
+  "id": "IM_4853",
+  "ptr": 4853,
+  "jp": "理系",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 6366:3 push 学力UP:with:, 7423:6, 7426:6, 7628:34 push getUnivNameBy:voices:on:"
+ },
+ {
+  "id": "IM_4865",
+  "ptr": 4865,
+  "jp": "スロット１",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 7676:2 push newSystemFile, 7677:2 push saveSystemFile:, 7678:4 push loadSystemFile$"
+ },
+ {
+  "id": "IM_4886",
+  "ptr": 4886,
+  "jp": "スロット２",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 7676:3 push newSystemFile, 7677:3 push saveSystemFile:, 7678:5 push loadSystemFile$"
+ },
+ {
+  "id": "IM_4892",
+  "ptr": 4892,
+  "jp": "どっちもしない",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": "Symbol (selector) 7756:2, 7757:2, 9231:323"
+ },
+ {
+  "id": "IM_4911",
+  "ptr": 4911,
+  "jp": "教え子の勉強を見よう",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": "Symbol 7756:0"
+ },
+ {
+  "id": "IM_4921",
+  "ptr": 4921,
+  "jp": "女の子をデートに誘おう",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": "Symbol 7756:1"
+ },
+ {
+  "id": "IM_4935",
+  "ptr": 4935,
+  "jp": "どこの学校だったっけ？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 9163:0 push どこの学校だったっけ？, 9664:37, 9669:67"
+ },
+ {
+  "id": "IM_4943",
+  "ptr": 4943,
+  "jp": "ボーイフレンドはいるの？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 9186:0 push ボーイフレンドはいるの？, 9664:60, 9669:114"
+ },
+ {
+  "id": "IM_4954",
+  "ptr": 4954,
+  "jp": "好きな食べ物は何？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 9171:0 push 好きな食べ物は何？, 9664:45, 9669:78"
+ },
+ {
+  "id": "IM_4957",
+  "ptr": 4957,
+  "jp": "マリンスポーツは好き？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 9178:0 push マリンスポーツは好き？, 9664:52, 9669:90"
+ },
+ {
+  "id": "IM_4960",
+  "ptr": 4960,
+  "jp": "競馬って好き？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 9182:0 push 競馬って好き？, 9664:56, 9669:91"
+ },
+ {
+  "id": "IM_4963",
+  "ptr": 4963,
+  "jp": "将来は何になりたいの？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 9173:0 push 将来は何になりたいの？, 9664:47, 9669:97"
+ },
+ {
+  "id": "IM_4967",
+  "ptr": 4967,
+  "jp": "どんなテレビが好きなの",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 9183:0 push どんなテレビが好きなの, 9664:57, 9669:109"
+ },
+ {
+  "id": "IM_4970",
+  "ptr": 4970,
+  "jp": "どんな恋愛がしてみたいの？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 9191:0 push どんな恋愛がしてみたいの？, 9664:65, 9669:111"
+ },
+ {
+  "id": "IM_4973",
+  "ptr": 4973,
+  "jp": "遥とはいつ知り合ったの？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 9167:0 push 遥とはいつ知り合ったの？, 9664:41, 9669:116"
+ },
+ {
+  "id": "IM_4976",
+  "ptr": 4976,
+  "jp": "兄弟ってほしかった？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 9174:0 push 兄弟ってほしかった？, 9664:48, 9669:117"
+ },
+ {
+  "id": "IM_5024",
+  "ptr": 5024,
+  "jp": "芸能義塾大学",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:12, 7617:0 key, 7628:24 push getUnivNameBy:voices:on:"
+ },
+ {
+  "id": "IM_5026",
+  "ptr": 5026,
+  "jp": "ワッフル",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7113:0 key"
+ },
+ {
+  "id": "IM_5029",
+  "ptr": 5029,
+  "jp": "カヌレ",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7125:0 key"
+ },
+ {
+  "id": "IM_5031",
+  "ptr": 5031,
+  "jp": "芸能義塾大学理学部",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5311:81, 5861:0 push 上位志望校, 6005:1, 6089:0 key (+1)"
+ },
+ {
+  "id": "IM_5033",
+  "ptr": 5033,
+  "jp": "留年",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 7725:3 push showFriendsResult, 7727:5 push showPlayerResult"
+ },
+ {
+  "id": "IM_5040",
+  "ptr": 5040,
+  "jp": "麗美って友だちは多い？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8989:0 push 麗美って友だちは多い？, 9643:47, 9648:157"
+ },
+ {
+  "id": "IM_5048",
+  "ptr": 5048,
+  "jp": "何もしない",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": "Symbol (selector) 7813:3, 9724:182"
+ },
+ {
+  "id": "IM_5051",
+  "ptr": 5051,
+  "jp": "？？？？？？？？",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 7490:7 push showInfo, 7691:0 key"
+ },
+ {
+  "id": "IM_5052",
+  "ptr": 5052,
+  "jp": "回転寿司",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol 5653:4, 6209:0 key"
+ },
+ {
+  "id": "IM_5055",
+  "ptr": 5055,
+  "jp": "寿司屋",
+  "en": "",
+  "max": null,
+  "box": "date",
+  "status": "todo",
+  "notes": "Symbol 5653:10, 6233:0 key"
+ },
+ {
+  "id": "IM_5056",
+  "ptr": 5056,
+  "jp": "回",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 7490:14 push showInfo, 7702:12 push ScR:"
+ },
+ {
+  "id": "IM_5058",
+  "ptr": 5058,
+  "jp": "最近頑張っているみたいだね",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8337:3 push 雑談, 8350:0 push 最近頑張っているみたいだね, 8795:0 push 最近頑張っているみたいだね, 8875:1 push 雑談 (+8)"
+ },
+ {
+  "id": "IM_5059",
+  "ptr": 5059,
+  "jp": "山本",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 7942:0"
+ },
+ {
+  "id": "IM_5060",
+  "ptr": 5060,
+  "jp": "円",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 7490:11 push showInfo, 7702:5 push ScR:"
+ },
+ {
+  "id": "IM_5062",
+  "ptr": 5062,
+  "jp": "高坂",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 7943:0"
+ },
+ {
+  "id": "IM_5064",
+  "ptr": 5064,
+  "jp": "デート先情報",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 7490:16 push showInfo"
+ },
+ {
+  "id": "IM_5070",
+  "ptr": 5070,
+  "jp": "デート食事先情報",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 7490:22 push showInfo"
+ },
+ {
+  "id": "IM_5074",
+  "ptr": 5074,
+  "jp": "彼女のことについて",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": "Symbol (selector) 7945:0, 7946:3 push ヘルプ人物選択, 9231:380"
+ },
+ {
+  "id": "IM_5077",
+  "ptr": 5077,
+  "jp": "お土産の選びかた",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": "Symbol (selector) 7945:1, 9231:371"
+ },
+ {
+  "id": "IM_5079",
+  "ptr": 5079,
+  "jp": "恋人ができたら何を期待する？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8558:0 push 恋人ができたら何を期待する？, 9580:38, 9585:215"
+ },
+ {
+  "id": "IM_5080",
+  "ptr": 5080,
+  "jp": "デートするときのこと",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": "Symbol (selector) 7945:2, 9231:377"
+ },
+ {
+  "id": "IM_5083",
+  "ptr": 5083,
+  "jp": "松田さん",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 7944:0"
+ },
+ {
+  "id": "IM_5085",
+  "ptr": 5085,
+  "jp": "俺のこと男としてどう思う？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8559:0 push 俺のこと男としてどう思う？, 9580:39, 9585:227"
+ },
+ {
+  "id": "IM_5105",
+  "ptr": 5105,
+  "jp": "最近頑張っいてるみたいだね",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 8875:2 push 雑談"
+ },
+ {
+  "id": "IM_5119",
+  "ptr": 5119,
+  "jp": "次回までに予習をしてもらう",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": "Symbol (selector) 7813:0, 9563:74, 9585:242, 9606:19 (+3)"
+ },
+ {
+  "id": "IM_5122",
+  "ptr": 5122,
+  "jp": "日曜日デートに誘う",
+  "en": "",
+  "max": null,
+  "box": "choice",
+  "status": "todo",
+  "notes": "Symbol (selector) 7813:2, 9563:81, 9585:5, 9606:22 (+3)"
+ },
+ {
+  "id": "IM_5142",
+  "ptr": 5142,
+  "jp": "中退",
+  "en": "",
+  "max": null,
+  "box": "profile",
+  "status": "todo",
+  "notes": "Symbol (selector) 7727:2 push showPlayerResult, 8072:12 send/variable タイプ１群, 8073:9 send/variable タイプ２群, 8074:12 send/variable タイプ３群 (+6)"
+ },
+ {
+  "id": "IM_5152",
+  "ptr": 5152,
+  "jp": "デート回数",
+  "en": "",
+  "max": null,
+  "box": "profile",
+  "status": "todo",
+  "notes": "Symbol (selector) 7490:28 push showInfo, 7702:17 push ScR:, 7725:24 send/variable showFriendsResult, 7799:32 send/variable 雑談: (+1)"
+ },
+ {
+  "id": "IM_5155",
+  "ptr": 5155,
+  "jp": "限定版スイス製ウォッチ",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7325:0 key"
+ },
+ {
+  "id": "IM_5158",
+  "ptr": 5158,
+  "jp": "イギリス製革ハンドバッグ",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7329:0 key"
+ },
+ {
+  "id": "IM_5161",
+  "ptr": 5161,
+  "jp": "イタリア製万年筆",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7333:0 key"
+ },
+ {
+  "id": "IM_5165",
+  "ptr": 5165,
+  "jp": "壁掛けオルゴール時計",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7338:0 key"
+ },
+ {
+  "id": "IM_5168",
+  "ptr": 5168,
+  "jp": "ドイツ製双眼鏡",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7342:0 key"
+ },
+ {
+  "id": "IM_5176",
+  "ptr": 5176,
+  "jp": "：",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 7664:7 push mcrdHeader:with:"
+ },
+ {
+  "id": "IM_5183",
+  "ptr": 5183,
+  "jp": "ｽﾛｯﾄ1:",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 7639:0 push mcrdSlotName:"
+ },
+ {
+  "id": "IM_5189",
+  "ptr": 5189,
+  "jp": "ｽﾛｯﾄ2:",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 7639:1 push mcrdSlotName:"
+ },
+ {
+  "id": "IM_5196",
+  "ptr": 5196,
+  "jp": "沙絵の担任の先生ってどんな人？",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "candidate",
+  "notes": "Symbol (selector) 8788:0 push 沙絵の担任の先生ってどんな人？, 9622:6, 9627:28"
+ },
+ {
+  "id": "IM_5203",
+  "ptr": 5203,
+  "jp": "△",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 5699:8 push helpVal"
+ },
+ {
+  "id": "IM_5206",
+  "ptr": 5206,
+  "jp": "家庭教師代",
+  "en": "",
+  "max": null,
+  "box": "profile",
+  "status": "todo",
+  "notes": "Symbol (selector) 7490:9 push showInfo, 8128:4 send/variable 家庭教師正常終了, 9726:6"
+ },
+ {
+  "id": "IM_5271",
+  "ptr": 5271,
+  "jp": "赤縞メノウのカフスボタン",
+  "en": "",
+  "max": null,
+  "box": "shop",
+  "status": "todo",
+  "notes": "Symbol 7355:0 key"
+ },
+ {
+  "id": "IM_5313",
+  "ptr": 5313,
+  "jp": "／",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 7694:11 push EvV:"
+ },
+ {
+  "id": "IM_5346",
+  "ptr": 5346,
+  "jp": "オート",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 7695:0 key"
+ },
+ {
+  "id": "IM_5348",
+  "ptr": 5348,
+  "jp": "－",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5362:1 push asKanjiString"
+ },
+ {
+  "id": "IM_5351",
+  "ptr": 5351,
+  "jp": "０",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5350:0"
+ },
+ {
+  "id": "IM_5352",
+  "ptr": 5352,
+  "jp": "デート総費用",
+  "en": "",
+  "max": null,
+  "box": "symbol",
+  "status": "todo",
+  "notes": "Symbol 7702:16 push ScR:"
+ },
+ {
+  "id": "IM_5353",
+  "ptr": 5353,
+  "jp": "１",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5350:1"
+ },
+ {
+  "id": "IM_5354",
+  "ptr": 5354,
+  "jp": "２",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5350:2"
+ },
+ {
+  "id": "IM_5355",
+  "ptr": 5355,
+  "jp": "３",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5350:3"
+ },
+ {
+  "id": "IM_5356",
+  "ptr": 5356,
+  "jp": "４",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5350:4"
+ },
+ {
+  "id": "IM_5357",
+  "ptr": 5357,
+  "jp": "５",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5350:5"
+ },
+ {
+  "id": "IM_5358",
+  "ptr": 5358,
+  "jp": "６",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5350:6"
+ },
+ {
+  "id": "IM_5359",
+  "ptr": 5359,
+  "jp": "７",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5350:7"
+ },
+ {
+  "id": "IM_5360",
+  "ptr": 5360,
+  "jp": "８",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5350:8"
+ },
+ {
+  "id": "IM_5361",
+  "ptr": 5361,
+  "jp": "９",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5350:9"
+ },
+ {
+  "id": "IM_5363",
+  "ptr": 5363,
+  "jp": "　",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5364:0 push asKanjiString:"
+ },
+ {
+  "id": "IM_5409",
+  "ptr": 5409,
+  "jp": "曜日",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5410:0 push キャンセルする日"
+ },
+ {
+  "id": "IM_5412",
+  "ptr": 5412,
+  "jp": "・",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5413:0 push 無言:"
+ },
+ {
+  "id": "IM_5500",
+  "ptr": 5500,
+  "jp": "日",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5499:0"
+ },
+ {
+  "id": "IM_5501",
+  "ptr": 5501,
+  "jp": "月",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5499:1"
+ },
+ {
+  "id": "IM_5502",
+  "ptr": 5502,
+  "jp": "火",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5499:2"
+ },
+ {
+  "id": "IM_5505",
+  "ptr": 5505,
+  "jp": "水",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5499:3"
+ },
+ {
+  "id": "IM_5506",
+  "ptr": 5506,
+  "jp": "木",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5499:4"
+ },
+ {
+  "id": "IM_5507",
+  "ptr": 5507,
+  "jp": "金",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5499:5"
+ },
+ {
+  "id": "IM_5510",
+  "ptr": 5510,
+  "jp": "土",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5499:6"
+ },
+ {
+  "id": "IM_5511",
+  "ptr": 5511,
+  "jp": "日",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5499:7"
+ },
+ {
+  "id": "IM_5516",
+  "ptr": 5516,
+  "jp": "１０",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5515:0"
+ },
+ {
+  "id": "IM_5517",
+  "ptr": 5517,
+  "jp": "１２",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5515:1"
+ },
+ {
+  "id": "IM_5518",
+  "ptr": 5518,
+  "jp": "１４",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5515:2"
+ },
+ {
+  "id": "IM_5519",
+  "ptr": 5519,
+  "jp": "１６",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5515:3"
+ },
+ {
+  "id": "IM_5520",
+  "ptr": 5520,
+  "jp": "１８",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5515:4"
+ },
+ {
+  "id": "IM_5521",
+  "ptr": 5521,
+  "jp": "２０",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5515:5"
+ },
+ {
+  "id": "IM_5522",
+  "ptr": 5522,
+  "jp": "２２",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5515:6"
+ },
+ {
+  "id": "IM_5523",
+  "ptr": 5523,
+  "jp": "２４",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5515:7"
+ },
+ {
+  "id": "IM_5524",
+  "ptr": 5524,
+  "jp": "２６",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5515:8"
+ },
+ {
+  "id": "IM_5525",
+  "ptr": 5525,
+  "jp": "２８",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5515:9"
+ },
+ {
+  "id": "IM_5528",
+  "ptr": 5528,
+  "jp": "３０",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5515:10"
+ },
+ {
+  "id": "IM_5529",
+  "ptr": 5529,
+  "jp": "３２",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5515:11"
+ },
+ {
+  "id": "IM_5620",
+  "ptr": 5620,
+  "jp": "曜日",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5621:1 push 後日合コン曜日"
+ },
+ {
+  "id": "IM_5737",
+  "ptr": 5737,
+  "jp": "曜日",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5738:0 push 教える曜日"
+ },
+ {
+  "id": "IM_5739",
+  "ptr": 5739,
+  "jp": "時",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5740:0 push 教える時間"
+ },
+ {
+  "id": "IM_5741",
+  "ptr": 5741,
+  "jp": "曜日",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5742:0 push 増加枠曜日"
+ },
+ {
+  "id": "IM_5743",
+  "ptr": 5743,
+  "jp": "時",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5744:0 push 増加枠時間"
+ },
+ {
+  "id": "IM_5843",
+  "ptr": 5843,
+  "jp": "穂高遥",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5844:0 push fullName"
+ },
+ {
+  "id": "IM_5862",
+  "ptr": 5862,
+  "jp": "西村菜々子",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5863:0 push fullName"
+ },
+ {
+  "id": "IM_5882",
+  "ptr": 5882,
+  "jp": "山代有希",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5883:0 push fullName"
+ },
+ {
+  "id": "IM_5899",
+  "ptr": 5899,
+  "jp": "皇沙絵",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5900:0 push fullName"
+ },
+ {
+  "id": "IM_5919",
+  "ptr": 5919,
+  "jp": "龍宮寺麗美",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5920:0 push fullName"
+ },
+ {
+  "id": "IM_5938",
+  "ptr": 5938,
+  "jp": "千葉ちひろ",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5939:0 push fullName"
+ },
+ {
+  "id": "IM_5952",
+  "ptr": 5952,
+  "jp": "君",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5953:1 push ＧＦからの呼び名"
+ },
+ {
+  "id": "IM_5976",
+  "ptr": 5976,
+  "jp": "吉村さん",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5977:0 push ＧＦの呼び方"
+ },
+ {
+  "id": "IM_5978",
+  "ptr": 5978,
+  "jp": "吉村",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5979:0 push 由美子冠"
+ },
+ {
+  "id": "IM_5980",
+  "ptr": 5980,
+  "jp": "吉村由美子",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5981:0 push fullName"
+ },
+ {
+  "id": "IM_5989",
+  "ptr": 5989,
+  "jp": "大貫さん",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5990:0 push ＧＦの呼び方"
+ },
+ {
+  "id": "IM_5991",
+  "ptr": 5991,
+  "jp": "大貫",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5992:0 push 亜弓冠"
+ },
+ {
+  "id": "IM_5993",
+  "ptr": 5993,
+  "jp": "大貫亜弓",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 5994:0 push fullName"
+ },
+ {
+  "id": "IM_6191",
+  "ptr": 6191,
+  "jp": "ラーメン",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 6190:0"
+ },
+ {
+  "id": "IM_6195",
+  "ptr": 6195,
+  "jp": "定食",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 6194:0"
+ },
+ {
+  "id": "IM_6199",
+  "ptr": 6199,
+  "jp": "ファーストフード",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 6198:0"
+ },
+ {
+  "id": "IM_6203",
+  "ptr": 6203,
+  "jp": "洋食",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 6202:0"
+ },
+ {
+  "id": "IM_6207",
+  "ptr": 6207,
+  "jp": "回転寿司",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 6206:0"
+ },
+ {
+  "id": "IM_6211",
+  "ptr": 6211,
+  "jp": "パスタハウス",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 6210:0"
+ },
+ {
+  "id": "IM_6215",
+  "ptr": 6215,
+  "jp": "食い放題",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 6214:0"
+ },
+ {
+  "id": "IM_6219",
+  "ptr": 6219,
+  "jp": "ファミリーレストラン",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 6218:0"
+ },
+ {
+  "id": "IM_6223",
+  "ptr": 6223,
+  "jp": "中華料理",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 6222:0"
+ },
+ {
+  "id": "IM_6227",
+  "ptr": 6227,
+  "jp": "焼肉",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 6226:0"
+ },
+ {
+  "id": "IM_6231",
+  "ptr": 6231,
+  "jp": "寿司",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 6230:0"
+ },
+ {
+  "id": "IM_6235",
+  "ptr": 6235,
+  "jp": "フランス料理",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 6234:0"
+ },
+ {
+  "id": "IM_6239",
+  "ptr": 6239,
+  "jp": "懐石料理",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 6238:0"
+ },
+ {
+  "id": "IM_6365",
+  "ptr": 6365,
+  "jp": "＋:",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 6366:0 push 学力UP:with:"
+ },
+ {
+  "id": "IM_6783",
+  "ptr": 6783,
+  "jp": " がありません",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 6784:12 push FG2:"
+ },
+ {
+  "id": "IM_6789",
+  "ptr": 6789,
+  "jp": " がありません",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 6790:13 push FG:"
+ },
+ {
+  "id": "IM_6799",
+  "ptr": 6799,
+  "jp": "背景: ",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 6801:2 push CheckBG:hideFg:"
+ },
+ {
+  "id": "IM_6800",
+  "ptr": 6800,
+  "jp": " がありません",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 6801:5 push CheckBG:hideFg:"
+ },
+ {
+  "id": "IM_6922",
+  "ptr": 6922,
+  "jp": "大学の講義です",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 6921:2"
+ },
+ {
+  "id": "IM_6925",
+  "ptr": 6925,
+  "jp": "からだを休めます",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 6924:2"
+ },
+ {
+  "id": "IM_6928",
+  "ptr": 6928,
+  "jp": "自宅や図書館で勉強します",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 6927:2"
+ },
+ {
+  "id": "IM_6931",
+  "ptr": 6931,
+  "jp": "買物に出かけます",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 6930:2"
+ },
+ {
+  "id": "IM_6934",
+  "ptr": 6934,
+  "jp": "街をぶらつきます(２０００円)",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 6933:2"
+ },
+ {
+  "id": "IM_6937",
+  "ptr": 6937,
+  "jp": "古本屋でアルバイトをします(２時間８００円)",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 6936:2"
+ },
+ {
+  "id": "IM_6940",
+  "ptr": 6940,
+  "jp": "コンビニエンスストアでアルバイトをします。{nl}２ブロック必要です(４時間３２００円)",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 6939:2"
+ },
+ {
+  "id": "IM_6943",
+  "ptr": 6943,
+  "jp": "土木作業のアルバイトをします。{nl}３ブロック必要です(６時間９０００円)",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 6942:2"
+ },
+ {
+  "id": "IM_6946",
+  "ptr": 6946,
+  "jp": "サークル活動を行います",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 6945:2"
+ },
+ {
+  "id": "IM_7076",
+  "ptr": 7076,
+  "jp": "{clear}スケジュールを変更する場所に移動して{nl}○ボタンを押してください",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 7077:5 push showScheduleMessage:r:c:disabled:"
+ },
+ {
+  "id": "IM_7082",
+  "ptr": 7082,
+  "jp": "{clear}このブロックのスケジュールは変更できません",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 7083:8 push selectScheduleGroup:width:fence:check:with:cancel:"
+ },
+ {
+  "id": "IM_7085",
+  "ptr": 7085,
+  "jp": "セーブ中です",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 7088:6 push selectPopUpGroup:and:"
+ },
+ {
+  "id": "IM_7086",
+  "ptr": 7086,
+  "jp": "スケジュールを決定します",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 7088:13 push selectPopUpGroup:and:"
+ },
+ {
+  "id": "IM_7087",
+  "ptr": 7087,
+  "jp": "セーブします",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 7088:9 push selectPopUpGroup:and:"
+ },
+ {
+  "id": "IM_7098",
+  "ptr": 7098,
+  "jp": "だれのパラメーターを見ますか？",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 7099:3 push checkStatus:and:"
+ },
+ {
+  "id": "IM_7102",
+  "ptr": 7102,
+  "jp": "{clear}今週のスケジュール結果です。{nl}確認したら○ボタンを押してください。",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 7104:7 push editSchedule"
+ },
+ {
+  "id": "IM_7103",
+  "ptr": 7103,
+  "jp": "を置き換えているスケジュールを元に戻しますか？",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 7104:17 push editSchedule"
+ },
+ {
+  "id": "IM_7600",
+  "ptr": 7600,
+  "jp": "真鍋",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 7603:3 push chkOnNN:"
+ },
+ {
+  "id": "IM_7601",
+  "ptr": 7601,
+  "jp": "学",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 7603:1 push chkOnNN:"
+ },
+ {
+  "id": "IM_7657",
+  "ptr": 7657,
+  "jp": "セーブが完了しました。",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 7659:3 push saveMcrd:file:header:with:done:"
+ },
+ {
+  "id": "IM_7658",
+  "ptr": 7658,
+  "jp": "セーブに失敗しました。",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 7659:2 push saveMcrd:file:header:with:done:"
+ },
+ {
+  "id": "IM_7662",
+  "ptr": 7662,
+  "jp": "個人教授　",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 7664:6 push mcrdHeader:with:"
+ },
+ {
+  "id": "IM_7663",
+  "ptr": 7663,
+  "jp": "システムファイル",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 7664:5 push mcrdHeader:with:"
+ },
+ {
+  "id": "IM_7669",
+  "ptr": 7669,
+  "jp": "どれをロードしますか",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 7672:2 push loadSchedule"
+ },
+ {
+  "id": "IM_7670",
+  "ptr": 7670,
+  "jp": "セーブデータが壊れています。",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 7672:0 push loadSchedule"
+ },
+ {
+  "id": "IM_7671",
+  "ptr": 7671,
+  "jp": "セーブデータのバージョンが違います。",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 7672:3 push loadSchedule"
+ },
+ {
+  "id": "IM_7722",
+  "ptr": 7722,
+  "jp": "仲居  満哉",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 7725:9 push showFriendsResult"
+ },
+ {
+  "id": "IM_7723",
+  "ptr": 7723,
+  "jp": "山本  順久",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 7725:17 push showFriendsResult"
+ },
+ {
+  "id": "IM_7724",
+  "ptr": 7724,
+  "jp": "高坂  武",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 7725:10 push showFriendsResult"
+ },
+ {
+  "id": "IM_7728",
+  "ptr": 7728,
+  "jp": "松田  章",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 7729:4 push showSeniorResult"
+ },
+ {
+  "id": "IM_7758",
+  "ptr": 7758,
+  "jp": "明日はどうしようかな・・・",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 7759:0 push ２月処理"
+ },
+ {
+  "id": "IM_7760",
+  "ptr": 7760,
+  "jp": "誰の勉強をみようかな・・・",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 7761:3 push ２月処理・家庭教師"
+ },
+ {
+  "id": "IM_7762",
+  "ptr": 7762,
+  "jp": "誰を誘おうかな・・・",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 7763:4 push ２月処理・デート"
+ },
+ {
+  "id": "IM_7791",
+  "ptr": 7791,
+  "jp": "学校のことについて",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 7799:2 push 雑談:"
+ },
+ {
+  "id": "IM_7792",
+  "ptr": 7792,
+  "jp": "のことについて",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 7799:10 push 雑談:"
+ },
+ {
+  "id": "IM_7793",
+  "ptr": 7793,
+  "jp": "趣味のことについて",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 7799:13 push 雑談:"
+ },
+ {
+  "id": "IM_7794",
+  "ptr": 7794,
+  "jp": "恋愛のことについて",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 7799:11 push 雑談:"
+ },
+ {
+  "id": "IM_7795",
+  "ptr": 7795,
+  "jp": "定期テストについて聞く",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 7799:5 push 雑談:"
+ },
+ {
+  "id": "IM_7796",
+  "ptr": 7796,
+  "jp": "やっぱり黙っていよう",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 7799:12 push 雑談:"
+ },
+ {
+  "id": "IM_7797",
+  "ptr": 7797,
+  "jp": "何か話をしてみようかな",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 7799:9 push 雑談:"
+ },
+ {
+  "id": "IM_7798",
+  "ptr": 7798,
+  "jp": "何について聞いてみようかな",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 7799:6 push 雑談:"
+ },
+ {
+  "id": "IM_7802",
+  "ptr": 7802,
+  "jp": "あの子",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 7803:1 push 教え子名"
+ },
+ {
+  "id": "IM_7805",
+  "ptr": 7805,
+  "jp": "えーと、どこへ誘おうかな・・・",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 7806:0 push デート先選択"
+ },
+ {
+  "id": "IM_7826",
+  "ptr": 7826,
+  "jp": "円)",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 7827:2 push 語り合い費用"
+ },
+ {
+  "id": "IM_7832",
+  "ptr": 7832,
+  "jp": "円)",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 7833:1 push 麻雀費用"
+ },
+ {
+  "id": "IM_7835",
+  "ptr": 7835,
+  "jp": "(6000円)",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 7836:0 push 合コン費用"
+ },
+ {
+  "id": "IM_7868",
+  "ptr": 7868,
+  "jp": "どこから借りようかな・・・",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 7869:6 push 車を借りる"
+ },
+ {
+  "id": "IM_8049",
+  "ptr": 8049,
+  "jp": "何を見ようか",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 8050:6 push selEiga:with:"
+ },
+ {
+  "id": "IM_8084",
+  "ptr": 8084,
+  "jp": "１",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 8083:0"
+ },
+ {
+  "id": "IM_8085",
+  "ptr": 8085,
+  "jp": "２",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 8083:1"
+ },
+ {
+  "id": "IM_8086",
+  "ptr": 8086,
+  "jp": "３",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 8083:2"
+ },
+ {
+  "id": "IM_8087",
+  "ptr": 8087,
+  "jp": "４",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 8083:3"
+ },
+ {
+  "id": "IM_8088",
+  "ptr": 8088,
+  "jp": "５",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 8083:4"
+ },
+ {
+  "id": "IM_8089",
+  "ptr": 8089,
+  "jp": "６",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 8083:5"
+ },
+ {
+  "id": "IM_8132",
+  "ptr": 8132,
+  "jp": "「はい、これお土産」",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 8134:1 push 土産通常会話"
+ },
+ {
+  "id": "IM_8133",
+  "ptr": 8133,
+  "jp": "「はい、これ」",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 8134:0 push 土産通常会話"
+ },
+ {
+  "id": "IM_8149",
+  "ptr": 8149,
+  "jp": "あれ？~空いている枠がないぞ",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 8151:6 push 家庭教師枠決定"
+ },
+ {
+  "id": "IM_8150",
+  "ptr": 8150,
+  "jp": "どの時間にしようか・・・",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 8151:10 push 家庭教師枠決定"
+ },
+ {
+  "id": "IM_8152",
+  "ptr": 8152,
+  "jp": "あれ？空いている枠がないぞ",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 8154:7 push 家庭教師枠２決定"
+ },
+ {
+  "id": "IM_8153",
+  "ptr": 8153,
+  "jp": "どの時間にしようか・・・",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 8154:6 push 家庭教師枠２決定"
+ },
+ {
+  "id": "IM_8158",
+  "ptr": 8158,
+  "jp": "明日の",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 8160:1 push 家庭教師可能曜日群"
+ },
+ {
+  "id": "IM_8159",
+  "ptr": 8159,
+  "jp": "から",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 8160:0 push 家庭教師可能曜日群"
+ },
+ {
+  "id": "IM_8162",
+  "ptr": 8162,
+  "jp": "あれ？空いている枠がないぞ",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 8164:8 push ２月家庭教師枠決定"
+ },
+ {
+  "id": "IM_8163",
+  "ptr": 8163,
+  "jp": "どの時間にしようか・・・",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 8164:6 push ２月家庭教師枠決定"
+ },
+ {
+  "id": "IM_8216",
+  "ptr": 8216,
+  "jp": "（",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 8218:0 push 欲しい物の値段"
+ },
+ {
+  "id": "IM_8217",
+  "ptr": 8217,
+  "jp": "円）か…",
+  "en": "",
+  "max": null,
+  "box": "string",
+  "status": "todo",
+  "notes": "String 8218:1 push 欲しい物の値段"
+ }
+]

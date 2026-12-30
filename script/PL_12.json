@@ -1,0 +1,10132 @@
+[
+ {
+  "id": "PL_12_0000",
+  "ptr": 2028,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0001",
+  "ptr": 2028,
+  "jp": "スロット１のメモリーカード",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0002",
+  "ptr": 2052,
+  "jp": "スロット２のメモリーカード",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0003",
+  "ptr": 2076,
+  "jp": "が接続されていません。",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0004",
+  "ptr": 2090,
+  "jp": "が壊れています。",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0005",
+  "ptr": 2100,
+  "jp": "で原因不明の/エラーが発生しました。",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0006",
+  "ptr": 2127,
+  "jp": "が交換されています。/",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0007",
+  "ptr": 2141,
+  "jp": "が抜かれました。",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0008",
+  "ptr": 2151,
+  "jp": "はフォーマットされていません。/フォーマットしますか？",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0009",
+  "ptr": 2189,
+  "jp": "本当にフォーマットしますか？",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0010",
+  "ptr": 2211,
+  "jp": "をフォーマット中です。/しばらくお待ちください。",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0011",
+  "ptr": 2243,
+  "jp": "をフォーマットしました。",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0012",
+  "ptr": 2261,
+  "jp": "をチェック中です。",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0013",
+  "ptr": 2276,
+  "jp": "が抜かれました。/",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0014",
+  "ptr": 2287,
+  "jp": "が差されました。/",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0015",
+  "ptr": 2298,
+  "jp": "メモリーカードを正しく差してください。",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0016",
+  "ptr": 2325,
+  "jp": "新しいセーブデータ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0017",
+  "ptr": 2340,
+  "jp": "メモリーカードが異常です。/もう一度やり直してください。",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0018",
+  "ptr": 2379,
+  "jp": "どこにセーブしますか",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0019",
+  "ptr": 2392,
+  "jp": "もう一度やり直してください。",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0020",
+  "ptr": 2410,
+  "jp": "以前のデータを上書きしますか？",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0021",
+  "ptr": 2432,
+  "jp": "セーブデータが作成できません。/もう一度やり直してください。",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0022",
+  "ptr": 2472,
+  "jp": "スロット１とスロット２のどちらにもメモリーカードが差さ/れていませんのでセーブできません。/メモリーカードを差してやり直してください。",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0023",
+  "ptr": 2565,
+  "jp": "メモリーカードが壊れていますのでセーブできません。/別のメモリーカードを差してやり直してください。",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0024",
+  "ptr": 2631,
+  "jp": "メモリーカードがフォーマットされていませんので/セーブできません。/別のメモリーカードを差してやり直してください。",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0025",
+  "ptr": 2709,
+  "jp": "スロット１のメモリーカードに空き領域がありませんので/セーブできません。/別のメモリーカードを差してやり直してください。",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0026",
+  "ptr": 2793,
+  "jp": "スロット２のメモリーカードに空き領域がありませんので/セーブできません。/別のメモリーカードを差してやり直してください。",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0027",
+  "ptr": 2877,
+  "jp": "スロット１とスロット２のどちらのメモリーカードにも空き/領域がありませんのでセーブできません。/別のメモリーカードを差してやり直してください。",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0028",
+  "ptr": 2977,
+  "jp": "スロット１とスロット２のどちらにもメモリーカードが差さ/れていません。/初期画面にもどりますか？",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0029",
+  "ptr": 3046,
+  "jp": "メモリーカードが壊れています。/初期画面にもどりますか？",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0030",
+  "ptr": 3085,
+  "jp": "メモリーカードがフォーマットされていません。/初期画面にもどりますか？",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0031",
+  "ptr": 3135,
+  "jp": "スロット１のメモリーカードに個人教授のデータが/ありません。/初期画面にもどりますか？",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0032",
+  "ptr": 3199,
+  "jp": "スロット２のメモリーカードに個人教授のデータが/ありません。/初期画面にもどりますか？",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0033",
+  "ptr": 3263,
+  "jp": "スロット１とスロット２のどちらのメモリーカードにも/個人教授のデータがありません。/初期画面にもどりますか？",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0034",
+  "ptr": 3343,
+  "jp": "スロット１とスロット２のどちらにもメモリーカードが差さ/れていませんのでこのままではセーブできません。/このままゲームを始めますか？",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0035",
+  "ptr": 3431,
+  "jp": "メモリーカードが壊れていますのでこのままではセーブ/できません。/このままゲームを始めますか？",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0036",
+  "ptr": 3490,
+  "jp": "メモリーカードがフォーマットされていませんのでこのまま/ではセーブできません。/このままゲームを始めますか？",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0037",
+  "ptr": 3560,
+  "jp": "スロット１のメモリーカードの空き領域がありませんので/このままではセーブできません。/このままゲームを始めますか？",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0038",
+  "ptr": 3636,
+  "jp": "スロット２のメモリーカードの空き領域がありませんので/このままではセーブできません。/このままゲームを始めますか？",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0039",
+  "ptr": 3712,
+  "jp": "スロット１とスロット２のどちらのメモリーカードにも空き/領域がありませんのでこのままではセーブできません。/このままゲームを始めますか？",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0040",
+  "ptr": 3804,
+  "jp": "スロット１のメモリーカードに新しいデータをセーブする領域/がありませんので以前のデータを上書きする必要があります。/このままゲームを始めますか？",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0041",
+  "ptr": 3905,
+  "jp": "スロット２のメモリーカードに新しいデータをセーブする領域/がありませんので以前のデータを上書きする必要があります。/このままゲームを始めますか？",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0042",
+  "ptr": 4006,
+  "jp": "スロット１とスロット２のどちらのメモリーカードにも新しい/データをセーブする領域がありませんので以前のデータを上書/きする必要があります。このままゲームを始めますか？",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0043",
+  "ptr": 4123,
+  "jp": "にシステムファイルを/作成中です。",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0044",
+  "ptr": 4152,
+  "jp": "のシステムファイルに/セーブ中です。",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0045",
+  "ptr": 4182,
+  "jp": "にシステムファイルが/作成できません。",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0046",
+  "ptr": 4212,
+  "jp": "のシステムファイルの/セーブに失敗しました。",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0047",
+  "ptr": 4247,
+  "jp": "スロット１とスロット２のどちらにもメモリーカードが差さ/れていませんので個人教授のシステムファイルを作成できま/せん。メモリーカードを差し替えますか？",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0048",
+  "ptr": 4360,
+  "jp": "メモリーカードが壊れていますので個人教授のシステム/ファイルを作成できません。/メモリーカードを差し替えますか？",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0049",
+  "ptr": 4444,
+  "jp": "メモリーカードがフォーマットされていませんので/個人教授のシステムファイルを作成できません。/メモリーカードを差し替えますか？",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0050",
+  "ptr": 4539,
+  "jp": "スロット１のメモリーカードに空き領域がありませんので/個人教授のシステムファイルを作成できません。/メモリーカードを差し替えますか？",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0051",
+  "ptr": 4640,
+  "jp": "スロット２のメモリーカードに空き領域がありませんので/個人教授のシステムファイルを作成できません。/メモリーカードを差し替えますか？",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0052",
+  "ptr": 4741,
+  "jp": "スロット１とスロット２のどちらのメモリーカードにも空き/領域がありませんので個人教授のシステムファイルを作成で/きません。メモリーカードを差し替えますか？",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0053",
+  "ptr": 4858,
+  "jp": "スロット１のメモリーカードに個人教授のシステムファイル/がありません。スロット１のメモリーカードに個人教授の/システムファイルを作成しますか？",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0054",
+  "ptr": 4976,
+  "jp": "スロット２のメモリーカードに個人教授のシステムファイル/がありません。スロット２のメモリーカードに個人教授の/システムファイルを作成しますか？",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0055",
+  "ptr": 5094,
+  "jp": "スロット１とスロット２のどちらのメモリーカードにも/個人教授のシステムファイルがありません。/個人教授のシステムファイルを作成しますか？",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0056",
+  "ptr": 5204,
+  "jp": "スロット１とスロット２のどちらのメモリーカードに/個人教授のシステムファイルを作成しますか？",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0057",
+  "ptr": 5280,
+  "jp": "ゲームクリアの結果を個人教授のシステムファイルに/セーブしますか？",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0058",
+  "ptr": 5335,
+  "jp": "オプションの変更を個人教授のシステムファイルに/セーブしますか？",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0059",
+  "ptr": 5389,
+  "jp": "システムファイルにセーブしないとゲームクリアの結果が/失われます。/セーブしなくてよろしいですか？",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0060",
+  "ptr": 5459,
+  "jp": "スロット１とスロット２のどちらのメモリーカードにも/個人教授のシステムファイルがあります。/どちらのシステムファイルにセーブしますか？",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0061",
+  "ptr": 5564,
+  "jp": "スロット１の個人教授のシステムファイルにセーブして/よろしいですか？",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0062",
+  "ptr": 5618,
+  "jp": "スロット２の個人教授のシステムファイルにセーブして/よろしいですか？",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0063",
+  "ptr": 5672,
+  "jp": "スロット１とスロット２のどちらのメモリーカードにも/個人教授のシステムファイルがあります。/どちらのシステムファイルをロードしますか？",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0064",
+  "ptr": 5777,
+  "jp": "のシステムファイルを/ロード中です。",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0065",
+  "ptr": 5807,
+  "jp": "のシステムファイルが/壊れています。",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_12_0066",
+  "ptr": 5835,
+  "jp": "{cmd0}０１：通常進行・春／個人生活　－プランタン－{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BGM:|BG:"
+ },
+ {
+  "id": "PL_12_0067",
+  "ptr": 5904,
+  "jp": "{cmd0}０２：通常進行・夏／個人生活　－エテ－{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BGM:|BG:"
+ },
+ {
+  "id": "PL_12_0068",
+  "ptr": 5967,
+  "jp": "{cmd0}０３：通常進行・秋／個人生活　－オトンヌ－{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BGM:|BG:"
+ },
+ {
+  "id": "PL_12_0069",
+  "ptr": 6034,
+  "jp": "{cmd0}０４：通常進行・冬／個人生活　－イヴェール－{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BGM:|BG:"
+ },
+ {
+  "id": "PL_12_0070",
+  "ptr": 6099,
+  "jp": "{cmd0}０５：デート・春／まじめに愛して　－プランタン－{cmd1}{cmd2}{cmd3}{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BGM:|BG:|BG:|BG:|BG:"
+ },
+ {
+  "id": "PL_12_0071",
+  "ptr": 6204,
+  "jp": "{cmd0}０６：デート・夏／優しく愛して　　－エテ－{cmd1}{cmd2}{cmd3}{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BGM:|BG:|BG:|BG:|BG:"
+ },
+ {
+  "id": "PL_12_0072",
+  "ptr": 6305,
+  "jp": "{cmd0}０７：デート・秋／まじめに愛して　－オトンヌ－{cmd1}{cmd2}{cmd3}{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BGM:|BG:|BG:|BG:|BG:"
+ },
+ {
+  "id": "PL_12_0073",
+  "ptr": 6408,
+  "jp": "{cmd0}０８：デート・冬／優しく愛して　　－イヴェール－{cmd1}{cmd2}{cmd3}{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BGM:|BG:|BG:|BG:|BG:"
+ },
+ {
+  "id": "PL_12_0074",
+  "ptr": 6514,
+  "jp": "{cmd0}０９：遥・テーマ／気分を出してもう一度{cmd1}{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BGM:|BG:|BG:|BG:"
+ },
+ {
+  "id": "PL_12_0075",
+  "ptr": 6590,
+  "jp": "{cmd0}１０：穂高家・テーマ／ピエース・ブラン　－遥－{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BGM:|BG:"
+ },
+ {
+  "id": "PL_12_0076",
+  "ptr": 6654,
+  "jp": "{cmd0}１１：菜々子・テーマ／何がなんでも首ったけ{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BGM:|BG:"
+ },
+ {
+  "id": "PL_12_0077",
+  "ptr": 6705,
+  "jp": "{cmd0}１２：西村家・テーマ／ピエース・ヴェール　－菜々子－{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BGM:|BG:"
+ },
+ {
+  "id": "PL_12_0078",
+  "ptr": 6770,
+  "jp": "{cmd0}１３：有希・テーマ／この神聖なお転婆娘{cmd1}{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BGM:|BG:|BG:|BG:"
+ },
+ {
+  "id": "PL_12_0079",
+  "ptr": 6845,
+  "jp": "{cmd0}１４：山代家・テーマ／ピエース・ルージュ　－有希－{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BGM:|BG:"
+ },
+ {
+  "id": "PL_12_0080",
+  "ptr": 6910,
+  "jp": "{cmd0}１５：沙絵・テーマ／殿方ご免遊ばせ{cmd1}{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BGM:|BG:|BG:|BG:"
+ },
+ {
+  "id": "PL_12_0081",
+  "ptr": 6982,
+  "jp": "{cmd0}１６：皇家・テーマ／ピエース・ヴィオレ　－沙絵－{cmd1}{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BGM:|BG:|BG:|BG:"
+ },
+ {
+  "id": "PL_12_0082",
+  "ptr": 7066,
+  "jp": "{cmd0}１７：麗美・テーマ／素直な悪女{cmd1}{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BGM:|BG:|BG:|BG:"
+ },
+ {
+  "id": "PL_12_0083",
+  "ptr": 7130,
+  "jp": "{cmd0}１８：龍宮寺家・テーマ／ピエース・ノワール　－麗美－{cmd1}{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BGM:|BG:|BG:|BG:"
+ },
+ {
+  "id": "PL_12_0084",
+  "ptr": 7211,
+  "jp": "{cmd0}１９：ちひろ・テーマ／気まぐれに愛して{cmd1}{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BGM:|BG:|BG:|BG:"
+ },
+ {
+  "id": "PL_12_0085",
+  "ptr": 7282,
+  "jp": "{cmd0}２０：千葉家・テーマ／ピエース・ブリュ　　－ちひろ－{cmd1}{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BGM:|BG:|BG:|BG:"
+ },
+ {
+  "id": "PL_12_0086",
+  "ptr": 7368,
+  "jp": "{cmd0}２１：家庭教師中／個人教授{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}{cmd7}{cmd8}{cmd9}{cmd10}{cmd11}{cmd12}{cmd13}{cmd14}{cmd15}{cmd16}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BGM:|BG:|BG:|BG:|BG:|BG:|BG:|BG:|BG:|BG:|BG:|BG:|BG:|BG:|BG:|BG:|BG:"
+ },
+ {
+  "id": "PL_12_0087",
+  "ptr": 7567,
+  "jp": "{cmd0}２２：由美子・テーマ／恋にくちづけ{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BGM:|BG:"
+ },
+ {
+  "id": "PL_12_0088",
+  "ptr": 7614,
+  "jp": "{cmd0}２３：亜弓・テーマ／愛のめぐりあい{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BGM:|BG:"
+ },
+ {
+  "id": "PL_12_0089",
+  "ptr": 7662,
+  "jp": "{cmd0}２４：仲居・テーマ／七人目に賭ける男{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BGM:|BG:"
+ },
+ {
+  "id": "PL_12_0090",
+  "ptr": 7719,
+  "jp": "{cmd0}２５：山本・テーマ／うたかたの日々{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BGM:|BG:"
+ },
+ {
+  "id": "PL_12_0091",
+  "ptr": 7772,
+  "jp": "{cmd0}２６：高坂・テーマ／聖なる酔っぱらいの伝説{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BGM:|BG:"
+ },
+ {
+  "id": "PL_12_0092",
+  "ptr": 7831,
+  "jp": "{cmd0}２７：松田・テーマ／素晴らしき放浪者{cmd1}{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BGM:|BG:|BG:|BG:"
+ },
+ {
+  "id": "PL_12_0093",
+  "ptr": 7911,
+  "jp": "{cmd0}２８：プレイヤー登録／ぐうたらバンザイ！{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BGM:|BG:"
+ },
+ {
+  "id": "PL_12_0094",
+  "ptr": 7968,
+  "jp": "{cmd0}２９：プレイヤー自宅／しあわせはどこに{cmd1}{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BGM:|BG:|BG:|BG:"
+ },
+ {
+  "id": "PL_12_0095",
+  "ptr": 8046,
+  "jp": "{cmd0}３０：思い出の曲／眼を閉じて{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BGM:|BG:"
+ },
+ {
+  "id": "PL_12_0096",
+  "ptr": 8094,
+  "jp": "{cmd0}３１：悲しい曲／さよならの微笑み{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BGM:|BG:"
+ },
+ {
+  "id": "PL_12_0097",
+  "ptr": 8143,
+  "jp": "{cmd0}３２：明るい曲／そしてぼくは恋をする{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BGM:|BG:"
+ },
+ {
+  "id": "PL_12_0098",
+  "ptr": 8192,
+  "jp": "{cmd0}３３：最終日／特別な一日{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BGM:|BG:"
+ },
+ {
+  "id": "PL_12_0099",
+  "ptr": 8242,
+  "jp": "{cmd0}３４：合格発表／女神がそっと微笑んで{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BGM:|BG:"
+ },
+ {
+  "id": "PL_12_0100",
+  "ptr": 8296,
+  "jp": "{cmd0}３５：エピローグ／人生は長く静かな河{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EDBGM:|BG:"
+ },
+ {
+  "id": "PL_12_0101",
+  "ptr": 8349,
+  "jp": "{cmd0}３６：BAD ENDING／お嬢さん、{cmd1}お手やわらかに！{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EDBGM:|TCWAIT|BG:"
+ },
+ {
+  "id": "PL_12_0102",
+  "ptr": 8402,
+  "jp": "{cmd0}３７：OPENING ALBUM SIZE／恋のトビラ{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "OP378|BG:"
+ },
+ {
+  "id": "PL_12_0103",
+  "ptr": 8451,
+  "jp": "{cmd0}３８：ENDING／ＣＬＯＳＥ ＴＯ ＹＯＵ ～雨のち晴れ～{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "ED378|BG:"
+ },
+ {
+  "id": "PL_12_0104",
+  "ptr": 8514,
+  "jp": "{cmd0}さてと・・・  何歌おうかな・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll"
+ },
+ {
+  "id": "PL_12_0105",
+  "ptr": 8536,
+  "jp": "{cmd0}えーと、{cmd1}次、{cmd1}何にしようかなぁ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|TCWAIT"
+ },
+ {
+  "id": "PL_12_0106",
+  "ptr": 8561,
+  "jp": "{cmd0}さて、{cmd1}そろそろ帰るか・・・{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "PL_12_0107",
+  "ptr": 8582,
+  "jp": "{cmd0}Ｅｔｅｒｎｉｔｙ{cmd1}反街はいい男だよなぁ・・・  うんうん。{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|newLine|KCWAIT"
+ },
+ {
+  "id": "PL_12_0108",
+  "ptr": 8628,
+  "jp": "{cmd0}今宵の星のように{cmd1}やっぱ、{cmd2}ドラマの主題歌って言うのはキッチュでキャッチーだなぁ",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|newLine|TCWAIT"
+ },
+ {
+  "id": "PL_12_0109",
+  "ptr": 8691,
+  "jp": "{cmd0}ＳＡＮＧＥＲＩ－ＲＡ{cmd1}テクノかぁ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|newLine"
+ },
+ {
+  "id": "PL_12_0110",
+  "ptr": 8727,
+  "jp": "{cmd0}愛しのサリー{cmd1}胸に染みるなぁ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|newLine"
+ },
+ {
+  "id": "PL_12_0111",
+  "ptr": 8753,
+  "jp": "{cmd0}カスタネット{cmd1}解散しちゃったんだよなぁ・・・好きだったんだけどなぁ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|newLine"
+ },
+ {
+  "id": "PL_12_0112",
+  "ptr": 8802,
+  "jp": "{cmd0}１７歳の地図帳{cmd1}懐かしいなぁ・・・よく聴いたっけ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|newLine"
+ },
+ {
+  "id": "PL_12_0113",
+  "ptr": 8841,
+  "jp": "{cmd0}レット・イット・ゴー{cmd1}名曲だなぁ・・・  やっぱりロートルズはいいなぁ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|newLine"
+ },
+ {
+  "id": "PL_12_0114",
+  "ptr": 8896,
+  "jp": "{cmd0}アイスティ{cmd1}もはやスタンダードだよな。{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|newLine|KCWAIT"
+ },
+ {
+  "id": "PL_12_0115",
+  "ptr": 8931,
+  "jp": "{cmd0}テイク・オン・ユー{cmd1}ふ・・・ふる～。{cmd2}懐かしすぎるな。{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|newLine|KCWAIT"
+ },
+ {
+  "id": "PL_12_0116",
+  "ptr": 8972,
+  "jp": "{cmd0}はじめてのキュン{cmd1}終わっちゃったんだよなぁ・・・結構好きだったんだけど・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|newLine"
+ },
+ {
+  "id": "PL_12_0117",
+  "ptr": 9021,
+  "jp": "{cmd0}猛者王誕生{cmd1}このシリーズでは久々に燃えたよな。{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|newLine|KCWAIT"
+ },
+ {
+  "id": "PL_12_0118",
+  "ptr": 9061,
+  "jp": "{cmd0}残酷な女神のベーゼ{cmd1}終わり方に難があるって言うけど・・・あれはあれかな。{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|newLine|KCWAIT"
+ },
+ {
+  "id": "PL_12_0119",
+  "ptr": 9113,
+  "jp": "{cmd0}戦え！仮面サンダーＶ三{cmd1}・・・たぶんリアルタイムじゃ見てないぞ、{cmd2}これは。{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|newLine|TCWAIT|KCWAIT"
+ },
+ {
+  "id": "PL_12_0120",
+  "ptr": 9173,
+  "jp": "{cmd0}宇宙検事　シャリバーン{cmd1}子供の頃、{cmd2}よく観てたよなぁ・・・ナツカシー。{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|newLine|TCWAIT|KCWAIT"
+ },
+ {
+  "id": "PL_12_0121",
+  "ptr": 9233,
+  "jp": "{cmd0}個性戦隊タイヘンジャー{cmd1}このシリーズも長いよなぁ・・・まだ続いてたっけ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|newLine"
+ },
+ {
+  "id": "PL_12_0122",
+  "ptr": 9290,
+  "jp": "{cmd0}よこすかたそがれ{cmd1}心に故郷を感じさせるなぁ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|newLine"
+ },
+ {
+  "id": "PL_12_0123",
+  "ptr": 9322,
+  "jp": "{cmd0}冬のカポエラ{cmd1}・・・関係ないけど、{cmd2}格闘技としてのカポエラを見てみたいなぁ。{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|newLine|TCWAIT|KCWAIT"
+ },
+ {
+  "id": "PL_12_0124",
+  "ptr": 9382,
+  "jp": "{cmd0}酒へ{cmd1}やっぱり日本人は演歌だよなぁ・・・",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|newLine"
+ },
+ {
+  "id": "PL_12_0125",
+  "ptr": 9412,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0126",
+  "ptr": 9435,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0127",
+  "ptr": 9458,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0128",
+  "ptr": 9481,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0129",
+  "ptr": 9504,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0130",
+  "ptr": 9527,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0131",
+  "ptr": 9550,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0132",
+  "ptr": 9573,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0133",
+  "ptr": 9596,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0134",
+  "ptr": 9619,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0135",
+  "ptr": 9642,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0136",
+  "ptr": 9670,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0137",
+  "ptr": 9698,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0138",
+  "ptr": 9726,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0139",
+  "ptr": 9754,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0140",
+  "ptr": 9782,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0141",
+  "ptr": 9810,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0142",
+  "ptr": 9838,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0143",
+  "ptr": 9866,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0144",
+  "ptr": 9894,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0145",
+  "ptr": 9922,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0146",
+  "ptr": 9950,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0147",
+  "ptr": 9978,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0148",
+  "ptr": 10006,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0149",
+  "ptr": 10034,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0150",
+  "ptr": 10062,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0151",
+  "ptr": 10090,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0152",
+  "ptr": 10118,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0153",
+  "ptr": 10146,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0154",
+  "ptr": 10174,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0155",
+  "ptr": 10202,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0156",
+  "ptr": 10230,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0157",
+  "ptr": 10258,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0158",
+  "ptr": 10286,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0159",
+  "ptr": 10314,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0160",
+  "ptr": 10339,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0161",
+  "ptr": 10364,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0162",
+  "ptr": 10389,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0163",
+  "ptr": 10414,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0164",
+  "ptr": 10439,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0165",
+  "ptr": 10464,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0166",
+  "ptr": 10489,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0167",
+  "ptr": 10514,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0168",
+  "ptr": 10539,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0169",
+  "ptr": 10564,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0170",
+  "ptr": 10589,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0171",
+  "ptr": 10614,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0172",
+  "ptr": 10642,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0173",
+  "ptr": 10670,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0174",
+  "ptr": 10698,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0175",
+  "ptr": 10726,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0176",
+  "ptr": 10754,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0177",
+  "ptr": 10782,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0178",
+  "ptr": 10810,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0179",
+  "ptr": 10838,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0180",
+  "ptr": 10866,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0181",
+  "ptr": 10894,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0182",
+  "ptr": 10922,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0183",
+  "ptr": 10950,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0184",
+  "ptr": 10978,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0185",
+  "ptr": 11006,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0186",
+  "ptr": 11034,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0187",
+  "ptr": 11062,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0188",
+  "ptr": 11090,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0189",
+  "ptr": 11118,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0190",
+  "ptr": 11145,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0191",
+  "ptr": 11172,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0192",
+  "ptr": 11195,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0193",
+  "ptr": 11218,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0194",
+  "ptr": 11241,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0195",
+  "ptr": 11265,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0196",
+  "ptr": 11288,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0197",
+  "ptr": 11312,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0198",
+  "ptr": 11335,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0199",
+  "ptr": 11358,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0200",
+  "ptr": 11381,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0201",
+  "ptr": 11404,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0202",
+  "ptr": 11428,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0203",
+  "ptr": 11451,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0204",
+  "ptr": 11474,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0205",
+  "ptr": 11497,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0206",
+  "ptr": 11521,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0207",
+  "ptr": 11544,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0208",
+  "ptr": 11567,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0209",
+  "ptr": 11590,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0210",
+  "ptr": 11614,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0211",
+  "ptr": 11637,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0212",
+  "ptr": 11661,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0213",
+  "ptr": 11684,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0214",
+  "ptr": 11707,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0215",
+  "ptr": 11730,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0216",
+  "ptr": 11753,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0217",
+  "ptr": 11777,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0218",
+  "ptr": 11800,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0219",
+  "ptr": 11823,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0220",
+  "ptr": 11846,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0221",
+  "ptr": 11870,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0222",
+  "ptr": 11903,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0223",
+  "ptr": 11936,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0224",
+  "ptr": 11969,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0225",
+  "ptr": 12002,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0226",
+  "ptr": 12035,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0227",
+  "ptr": 12068,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0228",
+  "ptr": 12101,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0229",
+  "ptr": 12134,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0230",
+  "ptr": 12168,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0231",
+  "ptr": 12201,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0232",
+  "ptr": 12234,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0233",
+  "ptr": 12267,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0234",
+  "ptr": 12300,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0235",
+  "ptr": 12333,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0236",
+  "ptr": 12366,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0237",
+  "ptr": 12399,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0238",
+  "ptr": 12432,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0239",
+  "ptr": 12465,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0240",
+  "ptr": 12499,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0241",
+  "ptr": 12532,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0242",
+  "ptr": 12559,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0243",
+  "ptr": 12586,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0244",
+  "ptr": 12613,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0245",
+  "ptr": 12640,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0246",
+  "ptr": 12667,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0247",
+  "ptr": 12695,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0248",
+  "ptr": 12722,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0249",
+  "ptr": 12749,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0250",
+  "ptr": 12776,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0251",
+  "ptr": 12803,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0252",
+  "ptr": 12830,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0253",
+  "ptr": 12857,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0254",
+  "ptr": 12884,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0255",
+  "ptr": 12910,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0256",
+  "ptr": 12933,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0257",
+  "ptr": 12956,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0258",
+  "ptr": 12979,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0259",
+  "ptr": 13002,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0260",
+  "ptr": 13025,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0261",
+  "ptr": 13048,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0262",
+  "ptr": 13071,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0263",
+  "ptr": 13094,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0264",
+  "ptr": 13119,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0265",
+  "ptr": 13144,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0266",
+  "ptr": 13169,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0267",
+  "ptr": 13194,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0268",
+  "ptr": 13222,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0269",
+  "ptr": 13250,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0270",
+  "ptr": 13278,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0271",
+  "ptr": 13306,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0272",
+  "ptr": 13334,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0273",
+  "ptr": 13362,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0274",
+  "ptr": 13390,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0275",
+  "ptr": 13418,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0276",
+  "ptr": 13446,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0277",
+  "ptr": 13474,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0278",
+  "ptr": 13502,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0279",
+  "ptr": 13530,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0280",
+  "ptr": 13558,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0281",
+  "ptr": 13586,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0282",
+  "ptr": 13614,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0283",
+  "ptr": 13642,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0284",
+  "ptr": 13670,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0285",
+  "ptr": 13698,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0286",
+  "ptr": 13723,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0287",
+  "ptr": 13748,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0288",
+  "ptr": 13773,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0289",
+  "ptr": 13798,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0290",
+  "ptr": 13823,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0291",
+  "ptr": 13848,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0292",
+  "ptr": 13873,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0293",
+  "ptr": 13898,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0294",
+  "ptr": 13923,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0295",
+  "ptr": 13948,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0296",
+  "ptr": 13973,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0297",
+  "ptr": 13998,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0298",
+  "ptr": 14026,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0299",
+  "ptr": 14054,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0300",
+  "ptr": 14082,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0301",
+  "ptr": 14110,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0302",
+  "ptr": 14138,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0303",
+  "ptr": 14166,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0304",
+  "ptr": 14192,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0305",
+  "ptr": 14218,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0306",
+  "ptr": 14244,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0307",
+  "ptr": 14270,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0308",
+  "ptr": 14296,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0309",
+  "ptr": 14322,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0310",
+  "ptr": 14348,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0311",
+  "ptr": 14374,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0312",
+  "ptr": 14400,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0313",
+  "ptr": 14426,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0314",
+  "ptr": 14452,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0315",
+  "ptr": 14478,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0316",
+  "ptr": 14501,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0317",
+  "ptr": 14524,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0318",
+  "ptr": 14547,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0319",
+  "ptr": 14571,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0320",
+  "ptr": 14594,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0321",
+  "ptr": 14618,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0322",
+  "ptr": 14641,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0323",
+  "ptr": 14664,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0324",
+  "ptr": 14687,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0325",
+  "ptr": 14710,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0326",
+  "ptr": 14734,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0327",
+  "ptr": 14757,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0328",
+  "ptr": 14780,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0329",
+  "ptr": 14803,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0330",
+  "ptr": 14827,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0331",
+  "ptr": 14850,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0332",
+  "ptr": 14873,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0333",
+  "ptr": 14896,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0334",
+  "ptr": 14920,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0335",
+  "ptr": 14943,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0336",
+  "ptr": 14967,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0337",
+  "ptr": 14990,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0338",
+  "ptr": 15013,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0339",
+  "ptr": 15036,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0340",
+  "ptr": 15059,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0341",
+  "ptr": 15083,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0342",
+  "ptr": 15106,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0343",
+  "ptr": 15129,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0344",
+  "ptr": 15152,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0345",
+  "ptr": 15176,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0346",
+  "ptr": 15209,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0347",
+  "ptr": 15242,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0348",
+  "ptr": 15275,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0349",
+  "ptr": 15308,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0350",
+  "ptr": 15341,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0351",
+  "ptr": 15374,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0352",
+  "ptr": 15407,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0353",
+  "ptr": 15440,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0354",
+  "ptr": 15474,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0355",
+  "ptr": 15507,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0356",
+  "ptr": 15540,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0357",
+  "ptr": 15573,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0358",
+  "ptr": 15606,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0359",
+  "ptr": 15639,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0360",
+  "ptr": 15672,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0361",
+  "ptr": 15705,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0362",
+  "ptr": 15738,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0363",
+  "ptr": 15771,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0364",
+  "ptr": 15805,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0365",
+  "ptr": 15838,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0366",
+  "ptr": 15865,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0367",
+  "ptr": 15892,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0368",
+  "ptr": 15919,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0369",
+  "ptr": 15946,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0370",
+  "ptr": 15973,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0371",
+  "ptr": 16000,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0372",
+  "ptr": 16027,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0373",
+  "ptr": 16054,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0374",
+  "ptr": 16081,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0375",
+  "ptr": 16108,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0376",
+  "ptr": 16135,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0377",
+  "ptr": 16158,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0378",
+  "ptr": 16181,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0379",
+  "ptr": 16204,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0380",
+  "ptr": 16227,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0381",
+  "ptr": 16250,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0382",
+  "ptr": 16274,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0383",
+  "ptr": 16298,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0384",
+  "ptr": 16326,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0385",
+  "ptr": 16354,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0386",
+  "ptr": 16382,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0387",
+  "ptr": 16410,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0388",
+  "ptr": 16438,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0389",
+  "ptr": 16466,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0390",
+  "ptr": 16494,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0391",
+  "ptr": 16522,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0392",
+  "ptr": 16550,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0393",
+  "ptr": 16578,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0394",
+  "ptr": 16606,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0395",
+  "ptr": 16634,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0396",
+  "ptr": 16662,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0397",
+  "ptr": 16690,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0398",
+  "ptr": 16718,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0399",
+  "ptr": 16746,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0400",
+  "ptr": 16774,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0401",
+  "ptr": 16802,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0402",
+  "ptr": 16830,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0403",
+  "ptr": 16858,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0404",
+  "ptr": 16886,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0405",
+  "ptr": 16914,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0406",
+  "ptr": 16942,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0407",
+  "ptr": 16970,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0408",
+  "ptr": 16993,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0409",
+  "ptr": 17016,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0410",
+  "ptr": 17039,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0411",
+  "ptr": 17063,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0412",
+  "ptr": 17086,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0413",
+  "ptr": 17110,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0414",
+  "ptr": 17133,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0415",
+  "ptr": 17156,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0416",
+  "ptr": 17179,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0417",
+  "ptr": 17202,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0418",
+  "ptr": 17226,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0419",
+  "ptr": 17249,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0420",
+  "ptr": 17272,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0421",
+  "ptr": 17295,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0422",
+  "ptr": 17319,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0423",
+  "ptr": 17342,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0424",
+  "ptr": 17365,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0425",
+  "ptr": 17388,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0426",
+  "ptr": 17412,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0427",
+  "ptr": 17435,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0428",
+  "ptr": 17459,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0429",
+  "ptr": 17482,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0430",
+  "ptr": 17505,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0431",
+  "ptr": 17528,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0432",
+  "ptr": 17551,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0433",
+  "ptr": 17575,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0434",
+  "ptr": 17598,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0435",
+  "ptr": 17621,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0436",
+  "ptr": 17644,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0437",
+  "ptr": 17668,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0438",
+  "ptr": 17701,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0439",
+  "ptr": 17734,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0440",
+  "ptr": 17767,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0441",
+  "ptr": 17800,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0442",
+  "ptr": 17833,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0443",
+  "ptr": 17866,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0444",
+  "ptr": 17899,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0445",
+  "ptr": 17932,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0446",
+  "ptr": 17966,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0447",
+  "ptr": 17999,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0448",
+  "ptr": 18032,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0449",
+  "ptr": 18065,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0450",
+  "ptr": 18098,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0451",
+  "ptr": 18131,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0452",
+  "ptr": 18164,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0453",
+  "ptr": 18197,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0454",
+  "ptr": 18230,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0455",
+  "ptr": 18263,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0456",
+  "ptr": 18297,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0457",
+  "ptr": 18330,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0458",
+  "ptr": 18357,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0459",
+  "ptr": 18384,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0460",
+  "ptr": 18411,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0461",
+  "ptr": 18438,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0462",
+  "ptr": 18465,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0463",
+  "ptr": 18492,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0464",
+  "ptr": 18519,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0465",
+  "ptr": 18546,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0466",
+  "ptr": 18573,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0467",
+  "ptr": 18600,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0468",
+  "ptr": 18628,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0469",
+  "ptr": 18656,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0470",
+  "ptr": 18684,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0471",
+  "ptr": 18712,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0472",
+  "ptr": 18740,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0473",
+  "ptr": 18768,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0474",
+  "ptr": 18796,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0475",
+  "ptr": 18824,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0476",
+  "ptr": 18852,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0477",
+  "ptr": 18880,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0478",
+  "ptr": 18908,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0479",
+  "ptr": 18936,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0480",
+  "ptr": 18964,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0481",
+  "ptr": 18992,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0482",
+  "ptr": 19020,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0483",
+  "ptr": 19048,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0484",
+  "ptr": 19076,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0485",
+  "ptr": 19104,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0486",
+  "ptr": 19132,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0487",
+  "ptr": 19160,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0488",
+  "ptr": 19183,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0489",
+  "ptr": 19206,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0490",
+  "ptr": 19229,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0491",
+  "ptr": 19252,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0492",
+  "ptr": 19275,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0493",
+  "ptr": 19298,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0494",
+  "ptr": 19326,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0495",
+  "ptr": 19354,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0496",
+  "ptr": 19382,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0497",
+  "ptr": 19410,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0498",
+  "ptr": 19438,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0499",
+  "ptr": 19466,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0500",
+  "ptr": 19494,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0501",
+  "ptr": 19522,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0502",
+  "ptr": 19550,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0503",
+  "ptr": 19578,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0504",
+  "ptr": 19606,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0505",
+  "ptr": 19634,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0506",
+  "ptr": 19659,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0507",
+  "ptr": 19684,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0508",
+  "ptr": 19709,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0509",
+  "ptr": 19734,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0510",
+  "ptr": 19759,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0511",
+  "ptr": 19784,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0512",
+  "ptr": 19809,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0513",
+  "ptr": 19833,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0514",
+  "ptr": 19857,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0515",
+  "ptr": 19881,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0516",
+  "ptr": 19905,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0517",
+  "ptr": 19929,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0518",
+  "ptr": 19954,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0519",
+  "ptr": 19982,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0520",
+  "ptr": 20010,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0521",
+  "ptr": 20038,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0522",
+  "ptr": 20066,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0523",
+  "ptr": 20094,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0524",
+  "ptr": 20122,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0525",
+  "ptr": 20150,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0526",
+  "ptr": 20178,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0527",
+  "ptr": 20206,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0528",
+  "ptr": 20234,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0529",
+  "ptr": 20262,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0530",
+  "ptr": 20290,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0531",
+  "ptr": 20318,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0532",
+  "ptr": 20346,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0533",
+  "ptr": 20374,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0534",
+  "ptr": 20402,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0535",
+  "ptr": 20430,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0536",
+  "ptr": 20458,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0537",
+  "ptr": 20481,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0538",
+  "ptr": 20504,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0539",
+  "ptr": 20527,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0540",
+  "ptr": 20550,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0541",
+  "ptr": 20573,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0542",
+  "ptr": 20596,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0543",
+  "ptr": 20619,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0544",
+  "ptr": 20641,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0545",
+  "ptr": 20664,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0546",
+  "ptr": 20687,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0547",
+  "ptr": 20710,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0548",
+  "ptr": 20734,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0549",
+  "ptr": 20757,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0550",
+  "ptr": 20781,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0551",
+  "ptr": 20804,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0552",
+  "ptr": 20827,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0553",
+  "ptr": 20850,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0554",
+  "ptr": 20873,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0555",
+  "ptr": 20897,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0556",
+  "ptr": 20920,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0557",
+  "ptr": 20943,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0558",
+  "ptr": 20966,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0559",
+  "ptr": 20990,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0560",
+  "ptr": 21013,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0561",
+  "ptr": 21046,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0562",
+  "ptr": 21079,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0563",
+  "ptr": 21112,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0564",
+  "ptr": 21145,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0565",
+  "ptr": 21178,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0566",
+  "ptr": 21211,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0567",
+  "ptr": 21244,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0568",
+  "ptr": 21277,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0569",
+  "ptr": 21311,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0570",
+  "ptr": 21344,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0571",
+  "ptr": 21371,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0572",
+  "ptr": 21398,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0573",
+  "ptr": 21425,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0574",
+  "ptr": 21452,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0575",
+  "ptr": 21479,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0576",
+  "ptr": 21507,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0577",
+  "ptr": 21534,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0578",
+  "ptr": 21561,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0579",
+  "ptr": 21588,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0580",
+  "ptr": 21615,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0581",
+  "ptr": 21642,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0582",
+  "ptr": 21669,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0583",
+  "ptr": 21691,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0584",
+  "ptr": 21713,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0585",
+  "ptr": 21735,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0586",
+  "ptr": 21757,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0587",
+  "ptr": 21779,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0588",
+  "ptr": 21801,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0589",
+  "ptr": 21823,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0590",
+  "ptr": 21845,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0591",
+  "ptr": 21867,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0592",
+  "ptr": 21889,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0593",
+  "ptr": 21911,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0594",
+  "ptr": 21933,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0595",
+  "ptr": 21959,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0596",
+  "ptr": 21985,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0597",
+  "ptr": 22011,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0598",
+  "ptr": 22037,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0599",
+  "ptr": 22063,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0600",
+  "ptr": 22089,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0601",
+  "ptr": 22115,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0602",
+  "ptr": 22141,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0603",
+  "ptr": 22167,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0604",
+  "ptr": 22193,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0605",
+  "ptr": 22219,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0606",
+  "ptr": 22245,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0607",
+  "ptr": 22271,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0608",
+  "ptr": 22297,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0609",
+  "ptr": 22323,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0610",
+  "ptr": 22349,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0611",
+  "ptr": 22375,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0612",
+  "ptr": 22401,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0613",
+  "ptr": 22427,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0614",
+  "ptr": 22453,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0615",
+  "ptr": 22479,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0616",
+  "ptr": 22505,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0617",
+  "ptr": 22531,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0618",
+  "ptr": 22557,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0619",
+  "ptr": 22580,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0620",
+  "ptr": 22603,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0621",
+  "ptr": 22626,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0622",
+  "ptr": 22649,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0623",
+  "ptr": 22672,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0624",
+  "ptr": 22695,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0625",
+  "ptr": 22718,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0626",
+  "ptr": 22741,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0627",
+  "ptr": 22764,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0628",
+  "ptr": 22787,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0629",
+  "ptr": 22810,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0630",
+  "ptr": 22833,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0631",
+  "ptr": 22859,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0632",
+  "ptr": 22885,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0633",
+  "ptr": 22911,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0634",
+  "ptr": 22937,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0635",
+  "ptr": 22963,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0636",
+  "ptr": 22989,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0637",
+  "ptr": 23015,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0638",
+  "ptr": 23041,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0639",
+  "ptr": 23067,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0640",
+  "ptr": 23093,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0641",
+  "ptr": 23119,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0642",
+  "ptr": 23145,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0643",
+  "ptr": 23171,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0644",
+  "ptr": 23197,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0645",
+  "ptr": 23223,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0646",
+  "ptr": 23249,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0647",
+  "ptr": 23275,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0648",
+  "ptr": 23301,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0649",
+  "ptr": 23322,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0650",
+  "ptr": 23341,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0651",
+  "ptr": 23360,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0652",
+  "ptr": 23379,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0653",
+  "ptr": 23399,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0654",
+  "ptr": 23418,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0655",
+  "ptr": 23438,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0656",
+  "ptr": 23457,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0657",
+  "ptr": 23476,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0658",
+  "ptr": 23495,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0659",
+  "ptr": 23514,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0660",
+  "ptr": 23534,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0661",
+  "ptr": 23553,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0662",
+  "ptr": 23572,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0663",
+  "ptr": 23591,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0664",
+  "ptr": 23611,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0665",
+  "ptr": 23630,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0666",
+  "ptr": 23649,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0667",
+  "ptr": 23668,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0668",
+  "ptr": 23688,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0669",
+  "ptr": 23707,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0670",
+  "ptr": 23727,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0671",
+  "ptr": 23746,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0672",
+  "ptr": 23765,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0673",
+  "ptr": 23784,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0674",
+  "ptr": 23803,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0675",
+  "ptr": 23823,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0676",
+  "ptr": 23842,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0677",
+  "ptr": 23861,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0678",
+  "ptr": 23880,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0679",
+  "ptr": 23900,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0680",
+  "ptr": 23927,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0681",
+  "ptr": 23954,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0682",
+  "ptr": 23981,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0683",
+  "ptr": 24008,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0684",
+  "ptr": 24035,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0685",
+  "ptr": 24062,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0686",
+  "ptr": 24089,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0687",
+  "ptr": 24116,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0688",
+  "ptr": 24144,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0689",
+  "ptr": 24171,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0690",
+  "ptr": 24198,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0691",
+  "ptr": 24225,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0692",
+  "ptr": 24252,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0693",
+  "ptr": 24279,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0694",
+  "ptr": 24306,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0695",
+  "ptr": 24333,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0696",
+  "ptr": 24360,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0697",
+  "ptr": 24387,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0698",
+  "ptr": 24415,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0699",
+  "ptr": 24442,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0700",
+  "ptr": 24469,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0701",
+  "ptr": 24496,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0702",
+  "ptr": 24523,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0703",
+  "ptr": 24550,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0704",
+  "ptr": 24577,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0705",
+  "ptr": 24604,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0706",
+  "ptr": 24631,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0707",
+  "ptr": 24658,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0708",
+  "ptr": 24685,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0709",
+  "ptr": 24712,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0710",
+  "ptr": 24739,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0711",
+  "ptr": 24766,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0712",
+  "ptr": 24789,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0713",
+  "ptr": 24812,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0714",
+  "ptr": 24835,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0715",
+  "ptr": 24858,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0716",
+  "ptr": 24881,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0717",
+  "ptr": 24904,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0718",
+  "ptr": 24927,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0719",
+  "ptr": 24950,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0720",
+  "ptr": 24978,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0721",
+  "ptr": 25006,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0722",
+  "ptr": 25034,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0723",
+  "ptr": 25062,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0724",
+  "ptr": 25090,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0725",
+  "ptr": 25118,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0726",
+  "ptr": 25146,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0727",
+  "ptr": 25173,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0728",
+  "ptr": 25200,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0729",
+  "ptr": 25228,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0730",
+  "ptr": 25256,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0731",
+  "ptr": 25284,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0732",
+  "ptr": 25312,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0733",
+  "ptr": 25340,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0734",
+  "ptr": 25368,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0735",
+  "ptr": 25396,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0736",
+  "ptr": 25423,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0737",
+  "ptr": 25450,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0738",
+  "ptr": 25478,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0739",
+  "ptr": 25506,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0740",
+  "ptr": 25534,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0741",
+  "ptr": 25562,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0742",
+  "ptr": 25590,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0743",
+  "ptr": 25618,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0744",
+  "ptr": 25646,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0745",
+  "ptr": 25673,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0746",
+  "ptr": 25700,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0747",
+  "ptr": 25728,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0748",
+  "ptr": 25756,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0749",
+  "ptr": 25784,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0750",
+  "ptr": 25812,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0751",
+  "ptr": 25840,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0752",
+  "ptr": 25868,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0753",
+  "ptr": 25896,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0754",
+  "ptr": 25923,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0755",
+  "ptr": 25950,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0756",
+  "ptr": 25975,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0757",
+  "ptr": 26000,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0758",
+  "ptr": 26025,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0759",
+  "ptr": 26050,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0760",
+  "ptr": 26075,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0761",
+  "ptr": 26100,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0762",
+  "ptr": 26125,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0763",
+  "ptr": 26149,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0764",
+  "ptr": 26173,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0765",
+  "ptr": 26198,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0766",
+  "ptr": 26223,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0767",
+  "ptr": 26248,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0768",
+  "ptr": 26273,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0769",
+  "ptr": 26298,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0770",
+  "ptr": 26323,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0771",
+  "ptr": 26348,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0772",
+  "ptr": 26372,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0773",
+  "ptr": 26396,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0774",
+  "ptr": 26424,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0775",
+  "ptr": 26452,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0776",
+  "ptr": 26480,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0777",
+  "ptr": 26508,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0778",
+  "ptr": 26536,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0779",
+  "ptr": 26564,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0780",
+  "ptr": 26592,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0781",
+  "ptr": 26619,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0782",
+  "ptr": 26646,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0783",
+  "ptr": 26674,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0784",
+  "ptr": 26702,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0785",
+  "ptr": 26730,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0786",
+  "ptr": 26758,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0787",
+  "ptr": 26786,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0788",
+  "ptr": 26814,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0789",
+  "ptr": 26842,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0790",
+  "ptr": 26869,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0791",
+  "ptr": 26896,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0792",
+  "ptr": 26924,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0793",
+  "ptr": 26952,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0794",
+  "ptr": 26980,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0795",
+  "ptr": 27008,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0796",
+  "ptr": 27036,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0797",
+  "ptr": 27064,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0798",
+  "ptr": 27092,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0799",
+  "ptr": 27119,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0800",
+  "ptr": 27146,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0801",
+  "ptr": 27174,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0802",
+  "ptr": 27202,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0803",
+  "ptr": 27230,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0804",
+  "ptr": 27258,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0805",
+  "ptr": 27286,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0806",
+  "ptr": 27314,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0807",
+  "ptr": 27342,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0808",
+  "ptr": 27369,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0809",
+  "ptr": 27396,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0810",
+  "ptr": 27419,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0811",
+  "ptr": 27442,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0812",
+  "ptr": 27465,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0813",
+  "ptr": 27489,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0814",
+  "ptr": 27512,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0815",
+  "ptr": 27536,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0816",
+  "ptr": 27559,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0817",
+  "ptr": 27582,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0818",
+  "ptr": 27605,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0819",
+  "ptr": 27628,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0820",
+  "ptr": 27651,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0821",
+  "ptr": 27674,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0822",
+  "ptr": 27698,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0823",
+  "ptr": 27721,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0824",
+  "ptr": 27744,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0825",
+  "ptr": 27767,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0826",
+  "ptr": 27790,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0827",
+  "ptr": 27813,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0828",
+  "ptr": 27837,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0829",
+  "ptr": 27860,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0830",
+  "ptr": 27884,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0831",
+  "ptr": 27907,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0832",
+  "ptr": 27930,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0833",
+  "ptr": 27953,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0834",
+  "ptr": 27976,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0835",
+  "ptr": 27999,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0836",
+  "ptr": 28022,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0837",
+  "ptr": 28046,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0838",
+  "ptr": 28069,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0839",
+  "ptr": 28092,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0840",
+  "ptr": 28125,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0841",
+  "ptr": 28158,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0842",
+  "ptr": 28191,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0843",
+  "ptr": 28224,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0844",
+  "ptr": 28257,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0845",
+  "ptr": 28290,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0846",
+  "ptr": 28323,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0847",
+  "ptr": 28356,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0848",
+  "ptr": 28390,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0849",
+  "ptr": 28423,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0850",
+  "ptr": 28457,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0851",
+  "ptr": 28490,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0852",
+  "ptr": 28523,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0853",
+  "ptr": 28556,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0854",
+  "ptr": 28589,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0855",
+  "ptr": 28622,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0856",
+  "ptr": 28655,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0857",
+  "ptr": 28688,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0858",
+  "ptr": 28721,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0859",
+  "ptr": 28754,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0860",
+  "ptr": 28788,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0861",
+  "ptr": 28821,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0862",
+  "ptr": 28855,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0863",
+  "ptr": 28888,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0864",
+  "ptr": 28915,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0865",
+  "ptr": 28942,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0866",
+  "ptr": 28969,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0867",
+  "ptr": 28996,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0868",
+  "ptr": 29023,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0869",
+  "ptr": 29050,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0870",
+  "ptr": 29077,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0871",
+  "ptr": 29104,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0872",
+  "ptr": 29131,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0873",
+  "ptr": 29158,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0874",
+  "ptr": 29185,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0875",
+  "ptr": 29212,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0876",
+  "ptr": 29239,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0877",
+  "ptr": 29266,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0878",
+  "ptr": 29293,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0879",
+  "ptr": 29320,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0880",
+  "ptr": 29347,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0881",
+  "ptr": 29374,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0882",
+  "ptr": 29400,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0883",
+  "ptr": 29426,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0884",
+  "ptr": 29452,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0885",
+  "ptr": 29478,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0886",
+  "ptr": 29504,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0887",
+  "ptr": 29531,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0888",
+  "ptr": 29557,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0889",
+  "ptr": 29584,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0890",
+  "ptr": 29611,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0891",
+  "ptr": 29638,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0892",
+  "ptr": 29665,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0893",
+  "ptr": 29692,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0894",
+  "ptr": 29719,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0895",
+  "ptr": 29746,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0896",
+  "ptr": 29772,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0897",
+  "ptr": 29798,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0898",
+  "ptr": 29824,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0899",
+  "ptr": 29850,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0900",
+  "ptr": 29876,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0901",
+  "ptr": 29903,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0902",
+  "ptr": 29929,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0903",
+  "ptr": 29956,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0904",
+  "ptr": 29983,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0905",
+  "ptr": 30010,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0906",
+  "ptr": 30037,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0907",
+  "ptr": 30064,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0908",
+  "ptr": 30091,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0909",
+  "ptr": 30118,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0910",
+  "ptr": 30144,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0911",
+  "ptr": 30170,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0912",
+  "ptr": 30196,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0913",
+  "ptr": 30222,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0914",
+  "ptr": 30248,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0915",
+  "ptr": 30275,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0916",
+  "ptr": 30301,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0917",
+  "ptr": 30328,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0918",
+  "ptr": 30355,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0919",
+  "ptr": 30382,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0920",
+  "ptr": 30409,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0921",
+  "ptr": 30436,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0922",
+  "ptr": 30463,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0923",
+  "ptr": 30490,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0924",
+  "ptr": 30516,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0925",
+  "ptr": 30542,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0926",
+  "ptr": 30568,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0927",
+  "ptr": 30594,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0928",
+  "ptr": 30620,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0929",
+  "ptr": 30647,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0930",
+  "ptr": 30673,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0931",
+  "ptr": 30700,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0932",
+  "ptr": 30727,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0933",
+  "ptr": 30754,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0934",
+  "ptr": 30781,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0935",
+  "ptr": 30808,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0936",
+  "ptr": 30835,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0937",
+  "ptr": 30862,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0938",
+  "ptr": 30888,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0939",
+  "ptr": 30914,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0940",
+  "ptr": 30940,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0941",
+  "ptr": 30966,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0942",
+  "ptr": 30992,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0943",
+  "ptr": 31019,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0944",
+  "ptr": 31045,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0945",
+  "ptr": 31070,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0946",
+  "ptr": 31095,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0947",
+  "ptr": 31120,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0948",
+  "ptr": 31145,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0949",
+  "ptr": 31170,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0950",
+  "ptr": 31195,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0951",
+  "ptr": 31220,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0952",
+  "ptr": 31244,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0953",
+  "ptr": 31268,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0954",
+  "ptr": 31292,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0955",
+  "ptr": 31317,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0956",
+  "ptr": 31342,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0957",
+  "ptr": 31367,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0958",
+  "ptr": 31392,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0959",
+  "ptr": 31417,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0960",
+  "ptr": 31442,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0961",
+  "ptr": 31467,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0962",
+  "ptr": 31491,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0963",
+  "ptr": 31515,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0964",
+  "ptr": 31539,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0965",
+  "ptr": 31564,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0966",
+  "ptr": 31589,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0967",
+  "ptr": 31614,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0968",
+  "ptr": 31639,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0969",
+  "ptr": 31664,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0970",
+  "ptr": 31689,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0971",
+  "ptr": 31714,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0972",
+  "ptr": 31738,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0973",
+  "ptr": 31762,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0974",
+  "ptr": 31786,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0975",
+  "ptr": 31811,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0976",
+  "ptr": 31836,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0977",
+  "ptr": 31861,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0978",
+  "ptr": 31886,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0979",
+  "ptr": 31911,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0980",
+  "ptr": 31936,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0981",
+  "ptr": 31961,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0982",
+  "ptr": 31985,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0983",
+  "ptr": 32009,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0984",
+  "ptr": 32033,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0985",
+  "ptr": 32058,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0986",
+  "ptr": 32083,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0987",
+  "ptr": 32108,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0988",
+  "ptr": 32133,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0989",
+  "ptr": 32158,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0990",
+  "ptr": 32183,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0991",
+  "ptr": 32208,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0992",
+  "ptr": 32232,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0993",
+  "ptr": 32256,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0994",
+  "ptr": 32280,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0995",
+  "ptr": 32305,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0996",
+  "ptr": 32330,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0997",
+  "ptr": 32355,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0998",
+  "ptr": 32380,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_0999",
+  "ptr": 32405,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_1000",
+  "ptr": 32430,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_1001",
+  "ptr": 32455,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_1002",
+  "ptr": 32480,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_1003",
+  "ptr": 32506,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_1004",
+  "ptr": 32532,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_1005",
+  "ptr": 32558,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_1006",
+  "ptr": 32584,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_1007",
+  "ptr": 32611,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_1008",
+  "ptr": 32638,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_1009",
+  "ptr": 32665,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_1010",
+  "ptr": 32692,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_1011",
+  "ptr": 32718,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ },
+ {
+  "id": "PL_12_1012",
+  "ptr": 32744,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|FG:|FG2:"
+ }
+]

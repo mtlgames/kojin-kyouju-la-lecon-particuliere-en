@@ -1,0 +1,3692 @@
+[
+ {
+  "id": "PL_15_0000",
+  "ptr": 636,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}あれほど“勉強など無意味”と言っていたくせに、{cmd4}少しは努力していたんだろうなあ。{cmd5}麗美は第一志望には落ちてしまった{cmd6}が、{cmd4}第三志望には合格することができた。{cmd5}{cmd7}本人は『まあ、{cmd4}努力などしなくても、{cmd4}この程度なら余裕だわ。{cmd5}べつに、{cmd4}先生のおかげじゃなくてよ』と言っている。{cmd5}{cmd6}もう勉強はしたくないようで、{cmd4}大学にはほとんど通っていないようだ。{cmd5}{cmd7}美術大学に入り直そうとか、{cmd4}フランスに留学しようとか考えていたみたいが、{cmd4}どうなったのだろう。{cmd5}確かに芸術の才能はあるみたいなんだし、{cmd4}そちらにも挑戦し続けてほしいなあ・・・{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_15_0001",
+  "ptr": 992,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}あれほど“勉強など無意味”と言っていたくせに、{cmd4}やるべきことはやっていたんだろうなあ。{cmd5}麗美は、{cmd4}第四志望には合格することができた。{cmd5}{cmd6}本人は『他の大学に受かったって、{cmd4}ここを選んだと思うわ』と言っている。{cmd5}親の意向よりも、{cmd4}麗美が行きたい大学に合格できたのだから、{cmd4}これで良かったんだろうな。{cmd5}芸術学部に受かったということは、{cmd4}そちらの才能があるってことなんだし・・・{cmd6}麗美は今、{cmd4}毎日好きなことをして暮らしているようだ。{cmd5}そのうち、{cmd4}本当にフランス留学でもするだろう・・・{cmd6}{cmd7}{cmd8}{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_15_0002",
+  "ptr": 1319,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}麗美はやはり、{cmd4}どこの大学にも受からなかった。{cmd5}本人にあまり行く気がなかったんだから、{cmd4}仕方がないだろう。{cmd5}{cmd6}麗美は今、{cmd4}フランスで芸術の勉強をしているらしい。{cmd5}なんでも向こうでできた友人たちと、{cmd4}小さな展覧会を開いたそうだ。{cmd5}パンフレットが送られてきたけ{cmd7}ど、{cmd4}フランス語で書いてたために良くわからなかった。{cmd5}{cmd8}どうやら麗美は、{cmd4}夢の実現に向けて頑張っているようだ。{cmd5}{cmd7}俺は、{cmd4}何のために家庭教師をしていたのかなあ・・・{cmd8}{cmd9}{cmd10}{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|hitAnyKey|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_15_0003",
+  "ptr": 1612,
+  "jp": "{cmd0}{cmd1}俺はあれから、{cmd2}麗美と付き合い続けている。{cmd3}{cmd4}麗美といっしょに、{cmd2}美術館にもよく出かけるようになった。{cmd3}芸術センスの方は相変わらずみたいだけど、{cmd2}それでも少しは良さもわかってきたかな。{cmd3}{cmd5}麗美はもうすぐ、{cmd2}友人たちと小さいながらも作品展を開く。{cmd3}{cmd4}俺は花束を持って、{cmd2}お祝いに行くつもりだ。{cmd3}{cmd4}麗美は今、{cmd2}そのために俺をモデルにして絵を描いている。{cmd3}フランス留学も考えてるそうだが、{cmd2}これはまだまだ先のことらしい。{cmd3}{cmd5}『だって、{cmd2}あなたが卒業するのは二年後でしょ？{cmd3}』{cmd4}俺は今、{cmd2}必死にフランス語を勉強している・・・{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|WAIT:|TCWAIT|KCWAIT|newLine|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0004",
+  "ptr": 1942,
+  "jp": "{cmd0}{cmd1}俺はあれから、{cmd2}麗美と付き合い続けている。{cmd3}{cmd4}麗美の家にもよく顔を出してるけど、{cmd2}弟の方にはなんだか嫌われてるみたいだ。{cmd3}俺は仲良くしたいんだけどなあ。{cmd3}{cmd4}麗美は麗美で、{cmd2}今、{cmd2}デートよりも絵を描くことに熱心だ。{cmd3}{cmd4}『フランス留学するつもりだったんじゃないの？{cmd3}』と聞いたら、{cmd2}『まだ絵が完成してないでしょ！』と叱られてしまった。{cmd3}{cmd4}麗美は今、{cmd2}俺をモデルにして描いているのだ。{cmd3}{cmd5}『あなたが卒業したら、{cmd2}フランス留学するつもりよ。{cmd3}もちろん、{cmd2}モデルも一緒にね』{cmd4}俺は今、{cmd2}必死にフランス語を勉強している・・・{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|WAIT:|TCWAIT|KCWAIT|newLine|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0005",
+  "ptr": 2273,
+  "jp": "          千葉  ちひろ                                                                                                            第一志望校                                              東上大学  法学部  合格                                                                        ",
+  "en": "",
+  "max": 280,
+  "box": "results",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0006",
+  "ptr": 2549,
+  "jp": "          千葉  ちひろ                                                                                                            第一志望校                                              一ツ波大学  法学部  合格                                                                      ",
+  "en": "",
+  "max": 280,
+  "box": "results",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0007",
+  "ptr": 2825,
+  "jp": "          千葉  ちひろ                                                                                                            第二志望校                                              羽根田大学  法学部  合格                                                                      ",
+  "en": "",
+  "max": 280,
+  "box": "results",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0008",
+  "ptr": 3101,
+  "jp": "          千葉  ちひろ                                                                                                            第三志望校                                              東洋共立大学  法学部  合格                                                                    ",
+  "en": "",
+  "max": 280,
+  "box": "results",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0009",
+  "ptr": 3377,
+  "jp": "          千葉  ちひろ                                                                                                            第四志望校                                              学署院大学  法学部  合格                                                                      ",
+  "en": "",
+  "max": 280,
+  "box": "results",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0010",
+  "ptr": 3653,
+  "jp": "          千葉  ちひろ                                                                                                                  全て不合格                                                                                                                                      ",
+  "en": "",
+  "max": 280,
+  "box": "results",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0011",
+  "ptr": 3928,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}やっぱり、{cmd4}ちひろは凄い。{cmd5}{cmd6}あんなに難しい第一志望の大学に、{cmd4}ストレートで合格するなんて・・・{cmd7}もちろん将来は弁護士になるつもりだが、{cmd4}しばらくは遊びとアルバイトに励むらしい。{cmd5}『法律に詳しくても、{cmd4}人間を知らない弁護士なんていやですから』ちひ{sep}ろはそう言っている。{cmd5}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|EBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_15_0012",
+  "ptr": 4139,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}さすがに第一志望は無理だったものの、{cmd4}ちひろは無事に第二志望の大学には合格することができた。{cmd5}{cmd6}それだって立派な成績なのだ{cmd7}が、{cmd4}ちひろはどこの大学にも入学届けを出さなかった。{cmd5}どうやら大学よりも、{cmd4}テストの成績が不満だったらしい。{cmd5}{cmd8}{cmd9}{cmd10}{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|hitAnyKey|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_15_0013",
+  "ptr": 4329,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}さすがに第一志望は無理だったものの、{cmd4}ちひろは無事に第三志望の大学には合格することができた。{cmd5}{cmd6}それだって立派な成績なのだ{cmd7}が、{cmd4}ちひろはどこの大学にも入学届けを出さなかった。{cmd5}どうやら大学よりも、{cmd4}テストの成績が不満だったらしい。{cmd5}{cmd8}{cmd9}{cmd10}{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|hitAnyKey|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_15_0014",
+  "ptr": 4519,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}さすがに第一志望は無理だったものの、{cmd4}第四志望の大学には合格することができた。{cmd5}{cmd6}それだって立派な成績なのだ{cmd7}が、{cmd4}ちひろはどこの大学にも入学届けを出さなかった。{cmd5}どうやら大学よりも、{cmd4}テストの成績が不満だったらしい。{cmd5}{cmd8}{cmd9}{cmd10}{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|hitAnyKey|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_15_0015",
+  "ptr": 4702,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}ちひろは、{cmd4}どこの大学にも合格できなかった。{cmd5}{cmd6}普段の成績なら、{cmd4}決してそんなはずはないのに・・・{cmd7}最初の失敗のあと、{cmd4}“次はがんばらなきゃ”と思い込むあまりに、{cmd4}あせってしまったらしい。{cmd5}{cmd7}俺はちひろに勉強だけじゃなく精神的なことも教えてやるべきだったんだろうなあ。{cmd5}今年こそは、{cmd4}きっと志望の大学に合格してくれるだろう。{cmd5}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_15_0016",
+  "ptr": 4935,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}やっぱり、{cmd4}ちひろは凄い。{cmd5}{cmd6}あんなに難しい第一志望の大学に、{cmd4}ストレートで合格するなんて・・・{cmd7}もちろん将来は弁護士になるつもりだけど、{cmd4}しばらくは遊んだりアルバイトしたり、{cmd4}社会勉強をするつもりらしい。{cmd5}“法律に詳しくても、{cmd4}人間を知らない弁護士なんていやだもの”ちひろはそう言っている。{cmd5}{cmd7}どうやら大学でも、{cmd4}すぐに友人ができたらしい。{cmd5}社会勉強ということで、{cmd4}一緒に遊びに繰り出してるんだとか。{cmd5}俺も“先生”ということで、{cmd4}何度か付き合ったけど・・・{cmd7}ちひろなら、{cmd4}悪い虫が付く心配はないだろう。{cmd5}きっといつか、{cmd4}立派な弁護士になってくれるはずだ。{cmd5}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|EBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_15_0017",
+  "ptr": 5319,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}さすがに第一志望は無理だったものの、{cmd4}ちひろは無事に第二志望の大学には合格することができた。{cmd5}{cmd6}それだって立派な成績だ。{cmd5}何も恥じることなんてない。{cmd5}{cmd7}もちろん将来は弁護士になるつもりだが、{cmd4}しばらくは遊びとアルバイトに励むらしい。{cmd5}“法律に詳しくても、{cmd4}人間を知らない弁護士なんていやだもの”ちひ{sep}ろはそう言っている。{cmd5}{cmd7}どうやら大学でも、{cmd4}すぐに友人ができたらしい。{cmd5}社会勉強ということで、{cmd4}一緒に遊びに繰り出してるんだとか。{cmd5}俺も“先生”ということで、{cmd4}何度か付き合ったけど・・・{cmd7}ちひろに悪い虫が付かないか心配なんだけど、{cmd4}本人は“子供扱いしないでください！”って言うし・・・{cmd6}まあ、{cmd4}いつかきっと立派な弁護士になってくれるだろう。{cmd5}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_15_0018",
+  "ptr": 5760,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}さすがに第一志望は無理だったものの、{cmd4}ちひろは無事に第三志望の大学には合格することができた。{cmd5}{cmd6}それだって立派な成績だ。{cmd5}何も恥じることなんてない。{cmd5}{cmd7}もちろん将来は弁護士になるつもりだが、{cmd4}しばらくは遊びとアルバイトに励むらしい。{cmd5}“法律に詳しくても、{cmd4}人間を知らない弁護士なんていやだもの”ちひ{sep}ろはそう言っている。{cmd5}{cmd7}どうやら大学でも、{cmd4}すぐに友人ができたらしい。{cmd5}社会勉強ということで、{cmd4}一緒に遊びに繰り出してるんだとか。{cmd5}俺も“先生”ということで、{cmd4}何度か付き合ったけど・・・{cmd7}ちひろに悪い虫が付かないか心配なんだけど、{cmd4}本人は“子供扱いしないでください！”って言うし・・・{cmd6}まあ、{cmd4}いつかきっと立派な弁護士になってくれるだろう。{cmd5}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_15_0019",
+  "ptr": 6201,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}さすがに第一志望は無理だったものの、{cmd4}ちひろは無事に第四志望の大学には合格することができた。{cmd5}{cmd6}それだって立派な成績だ。{cmd5}何も恥じることなんてない。{cmd5}{cmd7}もちろん将来は弁護士になるつもりだが、{cmd4}しばらくは遊びとアルバイトに励むらしい。{cmd5}“法律に詳しくても、{cmd4}人間を知らない弁護士なんていやだもの”ちひ{sep}ろはそう言っている。{cmd5}{cmd7}どうやら大学でも、{cmd4}すぐに友人ができたらしい。{cmd5}社会勉強ということで、{cmd4}一緒に遊びに繰り出してるんだとか。{cmd5}俺も“先生”ということで、{cmd4}何度か付き合ったけど・・・{cmd7}ちひろに悪い虫が付かないか心配なんだけど、{cmd4}本人は“子供扱いしないでください！”って言うし・・・{cmd6}まあ、{cmd4}いつかきっと立派な弁護士になってくれるだろう。{cmd5}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_15_0020",
+  "ptr": 6642,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}やっぱり、{cmd4}ちひろは凄い。{cmd5}{cmd6}あんなに難しい第一志望の大学に、{cmd4}ストレートで合格するなんて・・・{cmd7}もちろん将来は弁護士になるつもりだけど、{cmd4}しばらくは遊んだりアルバイトしたり、{cmd4}社会勉強をするつもりらしい。{cmd5}“法律に詳しくても、{cmd4}人間を知らない弁護士なんていやだもの”ちひろはそう言っている。{cmd5}{cmd7}どうやら大学でも、{cmd4}すぐに友人ができたらしい。{cmd5}社会勉強ということで、{cmd4}一緒に遊びに繰り出してるんだとか。{cmd5}{cmd6}ちひろなら、{cmd4}悪い虫が付く心配はないだろう。{cmd5}きっといつか、{cmd4}立派な弁護士になってくれるはずだ。{cmd5}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|EBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_15_0021",
+  "ptr": 6993,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}さすがに第一志望は無理だったものの、{cmd4}ちひろは無事に第二志望の大学には合格することができた。{cmd5}{cmd6}それだって立派な成績だ。{cmd5}何も恥じることなんてない。{cmd5}{cmd7}もちろん将来は弁護士になるつもりだが、{cmd4}しばらくは遊びとアルバイトに励むらしい。{cmd5}“法律に詳しくても、{cmd4}人間を知らない弁護士なんていやだもの”ちひ{sep}ろはそう言っている。{cmd5}{cmd7}どうやら大学でも、{cmd4}すぐに友人ができたらしい。{cmd5}社会勉強ということで、{cmd4}一緒に遊びに繰り出してるんだとか。{cmd5}俺も“先生”ということで、{cmd4}何度か付き合ったけど・・・{cmd7}ちひろに悪い虫が付かないか心配なんだけど、{cmd4}本人は“子供扱いしないでください！”って言うし・・・{cmd6}まあ、{cmd4}いつかきっと立派な弁護士になってくれるだろう。{cmd5}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_15_0022",
+  "ptr": 7434,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}さすがに第一志望は無理だったものの、{cmd4}ちひろは無事に第三志望の大学には合格することができた。{cmd5}{cmd6}それだって立派な成績だ。{cmd5}何も恥じることなんてない。{cmd5}{cmd7}もちろん将来は弁護士になるつもりだが、{cmd4}しばらくは遊びとアルバイトに励むらしい。{cmd5}“法律に詳しくても、{cmd4}人間を知らない弁護士なんていやだもの”ちひ{sep}ろはそう言っている。{cmd5}{cmd7}どうやら大学でも、{cmd4}すぐに友人ができたらしい。{cmd5}社会勉強ということで、{cmd4}一緒に遊びに繰り出してるんだとか。{cmd5}俺も“先生”ということで、{cmd4}何度か付き合ったけど・・・{cmd7}ちひろに悪い虫が付かないか心配なんだけど、{cmd4}本人は“子供扱いしないでください！”って言うし・・・{cmd6}まあ、{cmd4}いつかきっと立派な弁護士になってくれるだろう。{cmd5}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_15_0023",
+  "ptr": 7875,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}さすがに第一志望は無理だったものの、{cmd4}ちひろは無事に第四志望の大学には合格することができた。{cmd5}{cmd6}それだって立派な成績だ。{cmd5}何も恥じることなんてない。{cmd5}{cmd7}もちろん将来は弁護士になるつもりだが、{cmd4}しばらくは遊びとアルバイトに励むらしい。{cmd5}“法律に詳しくても、{cmd4}人間を知らない弁護士なんていやだもの”ちひ{sep}ろはそう言っている。{cmd5}{cmd7}どうやら大学でも、{cmd4}すぐに友人ができたらしい。{cmd5}社会勉強ということで、{cmd4}一緒に遊びに繰り出してるんだとか。{cmd5}俺も“先生”ということで、{cmd4}何度か付き合ったけど・・・{cmd7}ちひろに悪い虫が付かないか心配なんだけど、{cmd4}本人は“子供扱いしないでください！”って言うし・・・{cmd6}まあ、{cmd4}いつかきっと立派な弁護士になってくれるだろう。{cmd5}{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_15_0024",
+  "ptr": 8316,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}ちひろは、{cmd4}どこの大学にも合格できなかった・・・普段の成績なら、{cmd4}決してそんなはずはないのに。{cmd5}{cmd6}どうやら最初の失敗のあと、{cmd4}{cmd6}“次は頑張らなきゃ”と思い込むあまり、{cmd4}あせってしまったらしい。{cmd5}{cmd7}俺はちひろに、{cmd4}余計なプレッシャーを与えていたのかなあ。{cmd5}勉強のことだけじゃなく、{cmd4}精神的なこともアドバイスするべきだったんだろうか。{cmd5}{cmd7}ちひろは今、{cmd4}予備校に通ってがんばってるそうだ。{cmd5}{cmd6}来年の春には、{cmd4}いい報せが聞けるだろう・・・{cmd7}{cmd8}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "EplM|SLOWBG:|WAIT:|SHOWMSG|TCWAIT|KCWAIT|newLine|hitAnyKey|HIDEMSG|WAIT:|SLOWBG:"
+ },
+ {
+  "id": "PL_15_0025",
+  "ptr": 8615,
+  "jp": "{cmd0}{cmd1}俺はあれから、{cmd2}ちひろと付き合い続けている。{cmd3}{cmd4}『これからも勉強を教えてくださいね』{cmd4}そう言われたけど、{cmd2}俺にはもう教えることなんてないんだよなあ。{cmd3}{cmd5}『遊びだって、{cmd2}大事な勉強ですよ』ちひろは、{cmd2}そう言って笑う。{cmd3}確かに、{cmd2}俺が教えられることなんて今ではそれぐらいだ・・・俺たちはパチンコ屋みたいな、{cmd2}ふつうのデートでは行かないようなところにも出かけている。{cmd3}{cmd5}平日もよくデートに出かけてるし、{cmd2}帰りも遅くなりがちなことに父親は怒っていたそうだ。{cmd3}でも、{cmd2}お母さんが説得してくれたおかげで何ごともなく済んだ。{cmd3}お母さんは、{cmd2}俺たちを応援してくれているのだ。{cmd3}{cmd5}『ちひろをよろしくお願いね』とも言われている。{cmd3}{cmd4}俺はもちろん、{cmd2}「はい」と答えた・・・{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|WAIT:|TCWAIT|KCWAIT|newLine|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0026",
+  "ptr": 9006,
+  "jp": "{cmd0}{cmd1}俺はあれから、{cmd2}ちひろと付き合い続けている。{cmd3}{cmd4}『これからも勉強を教えてくださいね』{cmd4}そう言われたけど、{cmd2}俺にはもう教えることなんてないんだよなあ。{cmd3}{cmd5}『遊びだって、{cmd2}大事な勉強ですよ』ちひろは、{cmd2}そう言って笑う。{cmd3}確かに、{cmd2}俺が教えられることなんて今ではそれぐらいだ・・・{cmd5}平日もよくデートに出かけ、{cmd2}帰りも遅くなりがちなことに両親は心配していたそうだ。{cmd3}まあ、{cmd2}ちひろを大事に思ってるからなんだろうけど、{cmd2}ちひろは『箱入り娘』にはなりたくないと珍しく怒っていた。{cmd3}{cmd5}今後はもう少し、{cmd2}気を使うことにしよう・・・{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|WAIT:|TCWAIT|KCWAIT|newLine|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0027",
+  "ptr": 9318,
+  "jp": "{cmd0}結果としては、{cmd1}カンペキと言ってもいい。{cmd2}{var:03}人も教えて、{cmd1}全員が第一志望に合格したのだ。{cmd2}少しはうぬぼれたっていいだろ？{cmd2}{cmd4}{cmd5}{cmd6}俺個人は今、{cmd1}バイトよりも勉強に力を入れている。{cmd2}それは、{cmd1}教職免許を取るためだ。{cmd2}{cmd7}彼女たちの笑顔を見て、{cmd1}俺は思った。{cmd2}俺は教師に向いてるのかもしれない。{cmd2}と言うより、{cmd1}教師が天職なんじゃないかと。{cmd2}{cmd8}もちろん実際の教師は、{cmd1}四十人以上もの人間に一度に教えるのだ。{cmd2}数が違うだけじゃないってことは、{cmd1}俺にだってわかってる。{cmd2}{cmd8}今から教師を目指すには、{cmd1}少し遅すぎるってことも承知している。{cmd2}{cmd9}でも、{cmd1}でも。{cmd2}{cmd8}俺は教えてやりたい。{cmd2}{cmd8}頑張れば、{cmd1}きっと夢はかなうんだってことを。{cmd2}{cmd8}そのことを俺は、{cmd1}彼女たちに教えてもらったんだ。{cmd2}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "WAIT:|TCWAIT|KCWAIT|教え子人数|hitAnyKey|教え子エピローグ|WAIT:|hitAnyKey|newLine|hitAnyKey|恋愛パート"
+ },
+ {
+  "id": "PL_15_0028",
+  "ptr": 9761,
+  "jp": "{cmd0}結果としては、{cmd1}カンペキじゃないだろうか。{cmd2}教えたのがたったの{var:03}人とは言え、{cmd1}みなが第一志望に合格したのだから。{cmd2}{cmd4}{cmd5}{cmd6}俺個人は今、{cmd1}家庭教師のバイトを続けている。{cmd2}塾講師も考えてみたのだが、{cmd1}やはり大人数に教えるのは難しいだろう。{cmd2}どうせ俺は、{cmd1}教師を目指してるわけじゃないんだし。{cmd2}{cmd7}去年の経験を生かして、{cmd1}今年はもう少し多くの生徒を、{cmd1}もっと上の大学に合格させるのが目標だ。{cmd2}{cmd8}まだ卒業後どうするのかは、{cmd1}決めていない。{cmd2}だが、{cmd1}俺は自分に自信を持った。{cmd2}どんな職業に就いたって、{cmd1}頑張っていけるだろう。{cmd2}{cmd7}俺が家庭教師で身に付けたのは、{cmd1}この自信だろうな。{cmd2}{cmd8}{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "WAIT:|TCWAIT|KCWAIT|教え子人数|hitAnyKey|教え子エピローグ|WAIT:|newLine|hitAnyKey|恋愛パート"
+ },
+ {
+  "id": "PL_15_0029",
+  "ptr": 10138,
+  "jp": "{cmd0}結果としては、{cmd1}カンペキじゃないだろうか。{cmd2}教えたのがたったの一人とは言え、{cmd1}第一志望に合格したのだから。{cmd2}{cmd3}{cmd4}{cmd5}俺個人は今、{cmd1}家庭教師のバイトを続けている。{cmd2}塾講師も考えてみたのだが、{cmd1}やはり大人数に教えるのは難しいだろう。{cmd2}どうせ俺は、{cmd1}教師を目指してるわけじゃないんだし。{cmd2}{cmd6}去年の経験を生かして、{cmd1}今年はもう少し多くの生徒を、{cmd1}もう少し上の大学に合格させるのが目標だ。{cmd2}{cmd7}まだ卒業後どうするのかは、{cmd1}決めていない。{cmd2}だが、{cmd1}俺は自分に自信を持った。{cmd2}どんな職業に就いたって、{cmd1}頑張っていけるだろう。{cmd2}{cmd6}俺が家庭教師で身に付けたのは、{cmd1}この自信だろうな。{cmd2}{cmd7}{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "WAIT:|TCWAIT|KCWAIT|hitAnyKey|教え子エピローグ|WAIT:|newLine|hitAnyKey|恋愛パート"
+ },
+ {
+  "id": "PL_15_0030",
+  "ptr": 10511,
+  "jp": "{cmd0}結果としては、{cmd1}全員とはいかなかったものの、{cmd1}過半数が第一志望に合格することができた。{cmd2}まあ{var:03}人も教えてたんだから、{cmd1}悪くはない成績なんだけど。{cmd2}{cmd4}{cmd5}{cmd6}俺は今、{cmd1}塾講師のアルバイトに励んでいる。{cmd2}さすがに、{cmd1}大人数に一度に教えるのは大変だ。{cmd2}家庭教師と、{cmd1}まったく違う。{cmd2}{cmd7}それでも俺は、{cmd1}充実した毎日を過ごしている。{cmd2}俺の力で、{cmd1}一人でも多くの生徒が志望の大学に行けたなら、{cmd1}こんなに嬉しいことはない。{cmd2}{cmd8}卒業したら教師か、{cmd1}このまま塾講師になろうと考えている。{cmd2}{cmd7}将来の目標を決められたのだから、{cmd1}家庭教師をして正解だったな。{cmd2}{cmd8}{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "WAIT:|TCWAIT|KCWAIT|教え子人数|hitAnyKey|教え子エピローグ|WAIT:|newLine|hitAnyKey|恋愛パート"
+ },
+ {
+  "id": "PL_15_0031",
+  "ptr": 10868,
+  "jp": "{cmd0}結果としては、{cmd1}教え子の半分以上が第一志望に合格することができた。{cmd2}もう少し俺が頑張ればひょっとして、{cmd1}という気はするが、{cmd1}それは高望みなのかなあ。{cmd2}{cmd3}{cmd4}{cmd5}俺個人は今、{cmd1}家庭教師のバイトを続けている。{cmd2}教えるコツみたいなものはつかめたから、{cmd1}今年はもっといい結果を出せるだろう。{cmd2}{cmd6}このバイトで納得できる結果を出さないと、{cmd1}次のステップに進めない気がする。{cmd2}{cmd7}将来はどうするかわからないが、{cmd1}これからも頑張っていくつもりだ。{cmd2}{cmd8}{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "WAIT:|TCWAIT|KCWAIT|hitAnyKey|教え子エピローグ|WAIT:|hitAnyKey|newLine|hitAnyKey|恋愛パート"
+ },
+ {
+  "id": "PL_15_0032",
+  "ptr": 11156,
+  "jp": "{cmd0}結果としては、{cmd1}教え子のちょうど半分が第一志望に合格した。{cmd2}教師に向いてるのかどうかは、{cmd1}わからない。{cmd2}教える面白さ、{cmd1}みたいなのは感じられたけど。{cmd2}{cmd3}{cmd4}{cmd5}俺個人は、{cmd1}まだ将来を決めていない。{cmd2}{cmd6}それでも、{cmd1}もう少し考えてみようか。{cmd2}{cmd6}大学三年から将来を考えるなんて、{cmd1}遅すぎるだろう。{cmd2}でも俺は、{cmd1}自分が納得できる仕事につきたいんだ。{cmd2}それが甘い考えだと言われることはわかってる。{cmd2}{cmd7}俺はまた、{cmd1}家庭教師をやっている。{cmd2}{cmd6}次こそは、{cmd1}もっとたくさんの教え子を第一志望に合格させてやるつもりだ。{cmd2}{cmd6}そしてその結果次第で、{cmd1}将来を決めることにしよう。{cmd2}{cmd7}{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "WAIT:|TCWAIT|KCWAIT|hitAnyKey|教え子エピローグ|WAIT:|newLine|hitAnyKey|恋愛パート"
+ },
+ {
+  "id": "PL_15_0033",
+  "ptr": 11511,
+  "jp": "{cmd0}結果としては、{cmd1}教え子の二人のうち一人が第一志望に合格した。{cmd2}教師に向いてるのかどうかは、{cmd1}わからない。{cmd2}教える面白さ、{cmd1}みたいなのは感じられたけど。{cmd2}{cmd3}{cmd4}{cmd5}俺個人は、{cmd1}まだ将来を決めていない。{cmd2}{cmd6}それでも、{cmd1}もう少し考えてみようか。{cmd2}{cmd6}大学三年から将来を考えるなんて、{cmd1}遅すぎるだろう。{cmd2}でも俺は、{cmd1}自分が納得できる仕事につきたいんだ。{cmd2}それが甘い考えだと言われることはわかってる。{cmd2}{cmd7}俺はまた、{cmd1}家庭教師をやっている。{cmd2}{cmd6}次こそは、{cmd1}もっとたくさんの教え子を第一志望に合格させてやるつもりだ。{cmd2}{cmd6}そしてその結果次第で、{cmd1}将来を決めることにしよう。{cmd2}{cmd7}{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "WAIT:|TCWAIT|KCWAIT|hitAnyKey|教え子エピローグ|WAIT:|newLine|hitAnyKey|恋愛パート"
+ },
+ {
+  "id": "PL_15_0034",
+  "ptr": 11869,
+  "jp": "{cmd0}結果としては、{cmd1}半分以上の教え子が第一志望に落ちてしまった。{cmd2}全敗しなかっただけでも良かったが、{cmd1}俺は教師には向いてないのだろう。{cmd2}{cmd3}{cmd4}{cmd5}俺は今、{cmd1}普通にコンビニで働いている。{cmd2}将来のことはまだわからないが、{cmd1}教師にだけはならないだろう。{cmd2}{cmd6}・・・ああ、{cmd1}何か自分に向いた仕事を見つけなきゃなあ。{cmd2}{cmd6}{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "WAIT:|TCWAIT|KCWAIT|hitAnyKey|教え子エピローグ|WAIT:|hitAnyKey|恋愛パート"
+ },
+ {
+  "id": "PL_15_0035",
+  "ptr": 12078,
+  "jp": "{cmd0}結果としては、{cmd1}悲惨なものだ。{cmd2}{var:03}人も教えていながら、{cmd1}第一志望に合格したのはたったの一人だけなのだから。{cmd2}{cmd4}{cmd5}{cmd6}俺は今、{cmd1}普通にコンビニで働いている。{cmd2}将来のことは、{cmd1}まだ決めかねている。{cmd2}教える喜びみたいなものは感じたけど、{cmd1}教師には向いてないようだし。{cmd2}{cmd7}相変わらず俺は仲間たちと、{cmd1}気ままな学生生活を送っている。{cmd2}{cmd8}・・・流れにまかせて、{cmd1}入れた会社で頑張ることになるのかなあ。{cmd2}{cmd9}{cmd10}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "WAIT:|TCWAIT|KCWAIT|教え子人数|hitAnyKey|教え子エピローグ|WAIT:|hitAnyKey|newLine|hitAnyKey|恋愛パート"
+ },
+ {
+  "id": "PL_15_0036",
+  "ptr": 12347,
+  "jp": "{cmd0}全敗。{cmd1}まったくだめ。{cmd1}{cmd2}たったの{var:03}人しか教えてないのに、{cmd4}一人も第一志望に合格しないとは。{cmd1}俺には教師の才能がないんだな。{cmd1}{cmd2}もう人に教えるのはやめにしよう。{cmd1}教師に向いてないとわかっただけでも、{cmd4}役に立ったと思おう。{cmd1}彼女たちには悪かったけど。{cmd1}{cmd5}{cmd6}{cmd7}俺は今、{cmd4}普通にコンビニで働いている。{cmd1}{cmd2}相変わらず、{cmd4}仲間たちとバカなことをして過ごす毎日だ。{cmd1}{cmd2}俺は将来、{cmd4}どうするんだろうなあ。{cmd1}{cmd8}{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "WAIT:|KCWAIT|newLine|教え子人数|TCWAIT|hitAnyKey|教え子エピローグ|WAIT:|hitAnyKey|恋愛パート"
+ },
+ {
+  "id": "PL_15_0037",
+  "ptr": 12617,
+  "jp": "{cmd0}全敗してしまった。{cmd1}{var:02}人も教えておいて、{cmd3}一人も第一志望に合格しなかったのだ。{cmd1}{cmd4}確かにバイトとしては良かったけど、{cmd3}その成績となると教師失格だな。{cmd1}人数が増えすぎて、{cmd3}俺の能力を越えていたのだろう。{cmd1}{cmd5}{cmd6}{cmd7}俺は今では家庭教師をやめて、{cmd3}普通にコンビニで働いている。{cmd1}{cmd4}仲間たちと、{cmd3}相変わらずバカをして過ごす毎日だ。{cmd1}{cmd4}俺は将来、{cmd3}どうするんだろうなあ。{cmd1}{cmd4}松田さんみたいに、{cmd3}のんびりと大学に通ってみようか・・・{cmd8}{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "WAIT:|KCWAIT|教え子人数|TCWAIT|newLine|hitAnyKey|教え子エピローグ|WAIT:|hitAnyKey|恋愛パート"
+ },
+ {
+  "id": "PL_15_0038",
+  "ptr": 12903,
+  "jp": "俺はこの一年間、{cmd0}何をやってたんだろうな。{cmd1}{cmd2}貴重な時間を、{cmd0}すっごくムダにした気がする。{cmd1}{cmd2}来年こそは、{cmd0}もう少しまともになろう。{cmd1}{cmd2}はあ・・・{cmd3}{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|KCWAIT|newLine|hitAnyKey|恋愛パート"
+ },
+ {
+  "id": "PL_15_0039",
+  "ptr": 13001,
+  "jp": "{cmd0}{cmd1}俺はあれから、{cmd2}由美子と付き合い続けている。{cmd3}{cmd4}最近では就職活動で忙しく飛び回ってるようで、{cmd2}平日は夜ぐらいにしか会うことがない。{cmd3}と言うより、{cmd2}夜になると電話をかけてきて、{cmd2}そのまま飲みに引っ張り出されるのだ。{cmd3}{cmd5}そこで、{cmd2}どこの会社ではこんなくだらないことを聞かれたとか、{cmd2}もうあの会社の商品は買わないとか、{cmd2}さんざんグチを聞かされる。{cmd3}そしていつも最後には、{cmd2}俺の話になってしまう。{cmd3}{cmd5}のんびりとやってる俺を見ると、{cmd2}イライラするらしい。{cmd3}気持ちはわかるけど、{cmd2}俺だって別に考えてないわけじゃあ・・・{cmd5}『言っとくけど、{cmd2}私の給料じゃ、{cmd2}{var:06}を養えないんだからね！』{cmd4}専業主夫になる気もないんだけどね・・・{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|WAIT:|TCWAIT|KCWAIT|newLine|hitAnyKey|名前|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0040",
+  "ptr": 13384,
+  "jp": "{cmd0}俺はあれから、{cmd1}亜弓と付き合い続けている。{cmd2}{cmd3}まだ三年になったばかりだというのにもう就職活動を始めている。{cmd2}{cmd3}おっとりしているように見えるけどしっかりしてるよなあ。{cmd2}{cmd3}『いいのよ。{cmd2}大事なことですもの、{cmd1}{var:04}はゆっくり考えてね』{cmd3}亜弓はそう言ってくれるけど、{cmd1}俺だって焦ってないわけじゃあ・・・{cmd5}『大丈夫よ。{cmd2}わたしが頑張れば、{cmd1}{var:04}は少しのバイトだけで生活できるわよ』{cmd3}専業主夫になる気もないんだけどね・・・{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "WAIT:|TCWAIT|KCWAIT|newLine|名前|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0041",
+  "ptr": 13636,
+  "jp": "{cmd0}さて、{cmd1}１週間が終わったな{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0042",
+  "ptr": 13659,
+  "jp": "今持ってるのはこれだけか",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0043",
+  "ptr": 13674,
+  "jp": "{cmd0}さて、{cmd1}どこに買物に行こうかな",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|TCWAIT"
+ },
+ {
+  "id": "PL_15_0044",
+  "ptr": 13696,
+  "jp": "何を買おうかなあ・・・",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0045",
+  "ptr": 13710,
+  "jp": "ちょっとお金が足りないか・・・",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0046",
+  "ptr": 13728,
+  "jp": "{cmd0}買物よしっと{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0047",
+  "ptr": 13741,
+  "jp": "{cmd0}やっぱりやめた{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0048",
+  "ptr": 13753,
+  "jp": "今日から前期試験だ{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "PL_15_0049",
+  "ptr": 13771,
+  "jp": "試験も最終日か・・・{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "PL_15_0050",
+  "ptr": 13789,
+  "jp": "今日から大学は夏休みか・・・{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "PL_15_0051",
+  "ptr": 13812,
+  "jp": "今日からまた、{cmd0}大学が始まるな{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0052",
+  "ptr": 13836,
+  "jp": "今週は学祭の準備で忙しいぞ・・・{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "PL_15_0053",
+  "ptr": 13862,
+  "jp": "今日は学祭だ！{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "PL_15_0054",
+  "ptr": 13877,
+  "jp": "学祭も今日で終わりか・・・{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "PL_15_0055",
+  "ptr": 13898,
+  "jp": "今日から大学は冬休みか・・・{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "PL_15_0056",
+  "ptr": 13921,
+  "jp": "・・・クリスマスイブ、{cmd0}か{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0057",
+  "ptr": 13945,
+  "jp": "今年はいろいろあったな・・・{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "PL_15_0058",
+  "ptr": 13964,
+  "jp": "元旦か。{cmd0}今年も頑張ろう！{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0059",
+  "ptr": 13988,
+  "jp": "今日からまた、{cmd0}大学が始まるな{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0060",
+  "ptr": 14012,
+  "jp": "今日はセンター試験１日めだ・・・{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "PL_15_0061",
+  "ptr": 14040,
+  "jp": "今日も頑張るか・・・{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "PL_15_0062",
+  "ptr": 14057,
+  "jp": "今日はセンター試験２日めだ・・・{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "PL_15_0063",
+  "ptr": 14085,
+  "jp": "今日も頑張るか・・・{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "PL_15_0064",
+  "ptr": 14102,
+  "jp": "今日から後期試験だ{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "PL_15_0065",
+  "ptr": 14120,
+  "jp": "試験も最終日か・・・{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "PL_15_0066",
+  "ptr": 14138,
+  "jp": "おっ、{cmd0}今日はバレンタインか・・・{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0067",
+  "ptr": 14167,
+  "jp": "今日も頑張るか・・・{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "PL_15_0068",
+  "ptr": 14184,
+  "jp": "{cmd0}{cmd1}今日も安静にしていなきゃなぁ・・・{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BG:|clearAll|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0069",
+  "ptr": 14221,
+  "jp": "{cmd0}{cmd1}さあ、{cmd2}今日も頑張るぞ！{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BG:|clearAll|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0070",
+  "ptr": 14255,
+  "jp": "{cmd0}さて、{cmd1}もう寝るとするか・・・。{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|TCWAIT|KCWAIT|newLine"
+ },
+ {
+  "id": "PL_15_0071",
+  "ptr": 14280,
+  "jp": "やれやれ、{cmd0}こんな日に病気なんて・・・{cmd1}{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|疲労度＋:|UPDATESTAT|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0072",
+  "ptr": 14321,
+  "jp": "{cmd0}{cmd1}こんな日に入院とは・・・{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BG:|clearAll|newLine|BG:"
+ },
+ {
+  "id": "PL_15_0073",
+  "ptr": 14354,
+  "jp": "{cmd0}{cmd1}・・・バレンタイン、{cmd2}か。{cmd3}{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BG:|clearAll|TCWAIT|KCWAIT|newLine"
+ },
+ {
+  "id": "PL_15_0074",
+  "ptr": 14392,
+  "jp": "ちょっとは良くなったみたいだ{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "疲労度＋:|UPDATESTAT|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0075",
+  "ptr": 14425,
+  "jp": "{cmd0}{cmd1}入院かぁ・・・つまらんなぁ・・・{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BG:|clearAll|newLine|BG:"
+ },
+ {
+  "id": "PL_15_0076",
+  "ptr": 14461,
+  "jp": "{cmd0}{cmd1}今日も終わったな・・・{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BG:|clearAll|newLine"
+ },
+ {
+  "id": "PL_15_0077",
+  "ptr": 14491,
+  "jp": "{cmd0}{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "疲労度＋:|UPDATESTAT"
+ },
+ {
+  "id": "PL_15_0078",
+  "ptr": 14507,
+  "jp": "{cmd0}さて、{cmd1}もう寝るかな・・・{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|TCWAIT|newLine"
+ },
+ {
+  "id": "PL_15_0079",
+  "ptr": 14527,
+  "jp": "{cmd0}そういえば水曜日はクリスマスイブだな、{cmd1}{var:02}をデートに誘おうか・・・{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|TCWAIT|ＧＦの呼び方|newLine"
+ },
+ {
+  "id": "PL_15_0080",
+  "ptr": 14583,
+  "jp": "電話をかける",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0081",
+  "ptr": 14592,
+  "jp": "やめとこう",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0082",
+  "ptr": 14598,
+  "jp": "{cmd0}{var:01}をデートにでも誘おうか・・・{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|ＧＦの呼び方|newLine"
+ },
+ {
+  "id": "PL_15_0083",
+  "ptr": 14625,
+  "jp": "電話をかける",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0084",
+  "ptr": 14634,
+  "jp": "今日はやめとく",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0085",
+  "ptr": 14644,
+  "jp": "{cmd0}{cmd1}さてと、{cmd2}単位を落とさないように頑張らないと・・・{cmd3}{cmd4}{cmd5}{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BG:|clearAll|TCWAIT|hitAnyKey|試験問題|疲労度＋:|UPDATESTAT"
+ },
+ {
+  "id": "PL_15_0086",
+  "ptr": 14708,
+  "jp": "{cmd0}{cmd1}{cmd2}とりあえず、{cmd3}一区切りか・・・{cmd4}{cmd5}{cmd6}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BG:|clearAll|試験問題|TCWAIT|hitAnyKey|疲労度＋:|UPDATESTAT"
+ },
+ {
+  "id": "PL_15_0087",
+  "ptr": 14760,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|clearAll|試験問題|疲労度＋:|UPDATESTAT"
+ },
+ {
+  "id": "PL_15_0088",
+  "ptr": 14791,
+  "jp": "{cmd0}{cmd1}さて、{cmd2}何を勉強しようかな・・・{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BG:|clearAll|TCWAIT|ENABLESTAT"
+ },
+ {
+  "id": "PL_15_0089",
+  "ptr": 14829,
+  "jp": "{cmd0}{cmd1}さて、{cmd2}何を勉強しようかな・・・{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BG:|clearAll|TCWAIT|ENABLESTAT"
+ },
+ {
+  "id": "PL_15_0090",
+  "ptr": 14867,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "DISABLESTAT|NOWIN|WAIT:"
+ },
+ {
+  "id": "PL_15_0091",
+  "ptr": 14880,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "WAIT:|疲労度＋:|UPDATESTAT|WAIT:"
+ },
+ {
+  "id": "PL_15_0092",
+  "ptr": 14901,
+  "jp": "{cmd0}{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "疲労度＋:|UPDATESTAT"
+ },
+ {
+  "id": "PL_15_0093",
+  "ptr": 14914,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0094",
+  "ptr": 14914,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}もう一度プロローグを見ますか？{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "HIDEDODAI|clearAll|SHOWMSG|BG:|KCWAIT"
+ },
+ {
+  "id": "PL_15_0095",
+  "ptr": 14951,
+  "jp": "はい",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0096",
+  "ptr": 14954,
+  "jp": "いいえ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0097_c1",
+  "ptr": 14961,
+  "jp": "遥の母",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0097",
+  "ptr": 14958,
+  "jp": "{cmd0}{cmd1}{cmd2}「それじゃあ、{cmd3}いつがいいかしら・・・」{cmd4}{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|parentName:|XA:|TCWAIT|hitAnyKey|LEFTDODAI"
+ },
+ {
+  "id": "PL_15_0098_c0",
+  "ptr": 15001,
+  "jp": "遥の母",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0098",
+  "ptr": 14999,
+  "jp": "{cmd0}{cmd1}「じゃ、{cmd2}早速今週からお願いね。{cmd3}待ってるわよ」{cmd4}こうして俺の新たな生活が幕を開けたのだ・・・{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "parentName:|XA:|TCWAIT|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0099_c7",
+  "ptr": 15087,
+  "jp": "？？？",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0099_c14",
+  "ptr": 15128,
+  "jp": "高坂",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0099",
+  "ptr": 15074,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}俺の楽しい憩のキャンパスライフも、{cmd4}はや２年目に突入しようとしていた。{cmd5}{cmd6}なんの問題もなく淡々と単位を取り続けていた真面目な俺は、{cmd4}更に増えることになるであろう無意味な時間を如何にうまく有意義な時間にするかを考えていた。{cmd5}{cmd6}{cmd7}{cmd8}「やあ、{cmd4}どうしたんだい、{cmd4}ボーッとして？」{cmd9}ん？{cmd5}　誰だ、{cmd4}俺の貴重な思考タイムを邪魔するヤツは・・・{cmd9}{cmd10}{cmd11}{cmd12}{cmd13}{cmd14}{cmd15}「ヒマそうだねぇ。{cmd5}ちょうどいいや、{cmd4}おいらもヒマだったんだ。{cmd5}一緒に飲みに行かないか？{cmd5}　また一緒に語り合おうよ」{cmd16}っと・・・、{cmd4}こいつの名前は高坂武。{cmd5}{cmd16}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "HIDEDODAI|clearAll|SHOWMSG|BG:|TCWAIT|KCWAIT|hitAnyKey|parentName:|XA:|hitAnyKey|BGM:|BG:|BOKE|FG:|parentName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0100",
+  "ptr": 15470,
+  "jp": "同じサークルってこともあり、{cmd0}よく付き合ってる友人の一人ってヤツだ。{cmd1}{cmd2}まあ、{cmd0}同じ方向性の趣向を持っていることもあり、{cmd0}話も面白くていいのだが・・・{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0101",
+  "ptr": 15572,
+  "jp": "同じ専攻ってこともあり、{cmd0}度々顔を合わせているうちに意気投合、{cmd0}最近では親しい友人ってヤツの一人だ。{cmd1}{cmd2}入っているサークルが性格を表しているんだろう、{cmd0}話はちょっとマニアックなものになる傾向がある。{cmd1}まあ、{cmd0}内容は結構面白くていいんだが・・・{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0102_c4",
+  "ptr": 15752,
+  "jp": "高坂",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0102_c22",
+  "ptr": 15811,
+  "jp": "山本",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0102",
+  "ptr": 15739,
+  "jp": "いかんせんその話が長すぎてなぁ・・・{cmd0}一度語り始めると翌朝まで・・・なんてざらだ。{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「この間の続きなんだけどさ・・・」{cmd6}「わっ、{cmd7}悪い、{cmd7}ちょっと俺教授に呼ばれてるんだ、{cmd7}また今度な」{cmd8}{cmd9}{cmd4}{cmd10}「おっ、{cmd7}おい・・・」{cmd11}{cmd12}{cmd13}{cmd14}{cmd15}{cmd16}ちょっと今日はそんな気分じゃないのだ。{cmd1}さて・・・{cmd17}{cmd18}{cmd19}{cmd20}{cmd21}{cmd22}{cmd23}「おぉ、{cmd7}いたいた。{cmd1}探してたんだぞ」{cmd24}{cmd25}うわっ、{cmd7}今度はこいつか。{cmd1}{cmd26}・・・こいつの名前は山本順久。{cmd1}同じく友人の一人だ。{cmd1}{cmd26}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey|KCWAIT|hitAnyKey|FG:|parentName:|XA:|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|WAITXA|WAIT:|BG:|clearAll|reset|BG:|newLine|reset|WAIT:|BOKE|FG:|parentName:|XA:|hitAnyKey|resetName|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0103",
+  "ptr": 16072,
+  "jp": "サークルで初めて会って、{cmd0}話をしてみたら意気投合、{cmd0}それ以来の付き合いってワケだ。{cmd1}{cmd2}ただサークルの方は俺には向いていなかったようであまり最近は行っていないが・・・{cmd2}山本は今でもしょっちゅう行ってるらしいからさぞかし頭を使うことが好きなんだろうな。{cmd1}ケドな・・・{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0104",
+  "ptr": 16242,
+  "jp": "専攻もサークルも違うから、{cmd0}そうそう顔を合わせているわけじゃあないんだけど、{cmd0}なんか馬が合うらしくよく遊ぶヤツではあるな。{cmd1}{cmd2}まあ、{cmd0}将棋同好会なんてのに入ってるぐらいだからさぞかし頭を使うことが好きなんだろうけど・・・{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0105_c1",
+  "ptr": 16387,
+  "jp": "山本",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0105",
+  "ptr": 16379,
+  "jp": "{cmd0}{cmd1}{cmd2}「なにブツブツ言ってんだよ。{cmd3}{cmd4}{cmd5}いやぁ、{cmd6}ところでさ、{cmd6}メンツが一人たんなくてさ・・・{cmd4}{cmd7}どうだい、{cmd6}今晩？」{cmd8}やっぱり、{cmd6}これだ。{cmd3}{cmd8}普通に頭を使うだけじゃあ飽き足らず、{cmd6}ヒマそうなヤツを見つける度に麻雀に誘うのがなぁ・・・{cmd8}{cmd9}{cmd1}{cmd10}「おいってばよ！」{cmd11}「えっ・・・あぁ・・・{cmd4}いや、{cmd6}ちょっと今夜は用事があって・・・」{cmd11}{cmd1}{cmd12}「ちっ、{cmd6}しょうがねえなあ。{cmd3}{cmd4}{cmd13}また今度頼むぜ？{cmd3}　な、{cmd6}なっ？」{cmd14}「お・・・おぅ・・・」{cmd14}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|parentName:|XA:|KCWAIT|newLine|FG:|TCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey|XA:|FG:|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0106_c6",
+  "ptr": 16709,
+  "jp": "仲居",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0106",
+  "ptr": 16683,
+  "jp": "{cmd0}まあ悪いヤツじゃあないんだけどな・・・{cmd1}っと、{cmd2}向こうから来るのは・・・{cmd3}「よお、{cmd2}仲居」{cmd3}{cmd4}{cmd5}{cmd6}{cmd7}「おぅ。{cmd8}どうした、{cmd2}こんなところで？」{cmd9}こいつは仲居満哉。{cmd8}{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BG:|newLine|TCWAIT|hitAnyKey|BOKE|FG:|parentName:|XA:|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0107",
+  "ptr": 16813,
+  "jp": "サークルで会ってからの腐れ縁、{cmd0}って感じで、{cmd0}俺は女と遊び回るために大学に入ったんだ・・・と言ってはばからない俗に言う『軟派』一直線なヤツだ。{cmd1}{cmd2}学外サークル活動でいろんな女の子を口説いているが、{cmd0}思うように行かないらしく、{cmd0}最近では合コンをよくやっている。{cmd1}{cmd2}で、{cmd0}メンツが足りなくなると、{cmd0}俺を誘いに来るのだ。{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0108",
+  "ptr": 17027,
+  "jp": "一年の時に偶然図書室で知り合ってからの仲だ。{cmd0}{cmd1}仲居が図書室なんぞにいるのは非常に珍しいらしくそんなところで見ず知らずの人間と知り合ったのも何かの縁とかいってそれ以来親しく付き合っている。{cmd0}{cmd1}ちなみに仲居は図書室で寝てたんだが・・・{cmd2}最近・・・というかちょっと前から合コンに凝り出してメンツが足りないからとよく俺を誘いに来るのだ。{cmd0}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|hitAnyKey|newLine|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0109_c1",
+  "ptr": 17262,
+  "jp": "仲居",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0109",
+  "ptr": 17252,
+  "jp": "{cmd0}{cmd1}{cmd2}「そうそう、{cmd3}この間は助かったよ。{cmd4}{cmd5}また、{cmd3}足んなかったら頼むぜ」{cmd6}「ん、{cmd3}あぁ」{cmd6}{cmd1}{cmd7}「ま、{cmd3}お前もいい思いしてたわけだしなっ」{cmd8}「ははは・・・まあね」{cmd8}{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "FG:|parentName:|XA:|TCWAIT|KCWAIT|newLine|hitAnyKey|XA:|hitAnyKey|FG:"
+ },
+ {
+  "id": "PL_15_0110_c0",
+  "ptr": 17378,
+  "jp": "仲居",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0110",
+  "ptr": 17376,
+  "jp": "{cmd0}{cmd1}「・・・ああ、{cmd2}そうだ、{cmd2}思い出した。{cmd3}{cmd4}由美子ちゃん、{cmd2}探してたぜ、{cmd2}お前のこと」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "parentName:|XA:|TCWAIT|KCWAIT|newLine|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0111_c0",
+  "ptr": 17439,
+  "jp": "仲居",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0111",
+  "ptr": 17437,
+  "jp": "{cmd0}{cmd1}「・・・ああ、{cmd2}そうだ、{cmd2}思い出した。{cmd3}{cmd4}亜弓ちゃん、{cmd2}探してたぜ、{cmd2}お前のこと」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "parentName:|XA:|TCWAIT|KCWAIT|newLine|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0112_c2",
+  "ptr": 17509,
+  "jp": "仲居",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0112",
+  "ptr": 17498,
+  "jp": "「どこで？」{cmd0}{cmd1}{cmd2}{cmd3}「ああ・・・あっちの方で」{cmd4}{cmd5}{var:06}って言うのは俺の彼女・・・{cmd7}というよりはガールフレンドってとこだな、{cmd8}{cmd7}{var:09}がフルネームだ。{cmd10}{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey|FG:|parentName:|XA:|hitAnyKey|BG:|ＧＦの名前|newLine|TCWAIT|ＧＦのフルネーム|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0113_c3",
+  "ptr": 17642,
+  "jp": "吉村",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "PL_15_0113_c9",
+  "ptr": 17661,
+  "jp": "吉村",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "PL_15_0113_c16",
+  "ptr": 17689,
+  "jp": "吉村",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "PL_15_0113",
+  "ptr": 17619,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「あーっ、{cmd5}いたいた。{cmd6}探してたんだぞ」{cmd7}「どうしたの？」{cmd7}{cmd8}{cmd9}{cmd10}「亜弓が、{cmd5}おいしい店見つけたって言うからさ、{cmd5}{cmd11}夜にでも食べに行かない？{cmd6}{cmd12}{cmd13}他の子たちみーんな行っちゃったらしくて、{cmd5}{cmd11}他に相手がいないのよ」{cmd14}「ああ、{cmd5}いいよ」{cmd14}{cmd15}{cmd16}{cmd17}「５時ぐらいにいつもの所で。{cmd6}ね？」{cmd18}「ああ、{cmd5}わかった」{cmd18}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BG:|BOKE|FG:|girlName:|XA:|TCWAIT|KCWAIT|hitAnyKey|FG:|girlName:|XA:|newLine|hitAnyKeyIfNoXA|FG:|hitAnyKey|FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0114_c3",
+  "ptr": 17892,
+  "jp": "大貫",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "PL_15_0114_c10",
+  "ptr": 17916,
+  "jp": "大貫",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "PL_15_0114_c14",
+  "ptr": 17935,
+  "jp": "大貫",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "PL_15_0114_c20",
+  "ptr": 17966,
+  "jp": "大貫",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "PL_15_0114_c24",
+  "ptr": 17985,
+  "jp": "大貫",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "girlName:"
+ },
+ {
+  "id": "PL_15_0114",
+  "ptr": 17868,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「あっ、{cmd5}{var:06}君。{cmd7}よかった」{cmd8}「探してたんだって？{cmd7}　ごめんね」{cmd8}{cmd9}{cmd10}{cmd11}「ううん、{cmd5}いいの」{cmd12}「どうしたの？」{cmd12}{cmd13}{cmd14}{cmd15}「たいしたことじゃないんだけど・・・今晩・・・食事でも行かない？{cmd7}{cmd16}吉村さんがおすすめの店を見つけてきたって言うから{cmd17}・・・他の子と行こうと思ったんだけどみんなもう行っちゃったらしくて・・・」{cmd18}「ああ、{cmd5}いいよ」{cmd18}{cmd19}{cmd20}{cmd21}「じゃあ、{cmd5}ええと・・・」{cmd22}「５時半に図書室で待ち合わせでどう？」{cmd22}{cmd23}{cmd24}{cmd25}「うん、{cmd5}じゃあそれで」{cmd26}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BG:|BOKE|FG:|girlName:|XA:|TCWAIT|名字|KCWAIT|hitAnyKey|FG:|girlName:|XA:|hitAnyKey|FG:|girlName:|XA:|hitAnyKeyIfNoXA|FG:|hitAnyKey|FG:|girlName:|XA:|hitAnyKey|FG:|girlName:|XA:|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0115_c11",
+  "ptr": 18273,
+  "jp": "？？？",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0115_c17",
+  "ptr": 18290,
+  "jp": "穂高",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0115_c29",
+  "ptr": 18321,
+  "jp": "遥の母",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0115",
+  "ptr": 18245,
+  "jp": "{cmd0}{cmd1}{cmd2}そんなせわしない生活を送っていた俺の元に{cmd3}突然の電話がかかってきた。{cmd4}{cmd5}{cmd6}{cmd7}「はい、{cmd8}{var:09}ですけど」{cmd10}{cmd11}{cmd12}「あっ、{cmd8}{var:0D}くん、{cmd8}久しぶりねぇ」{cmd14}「はっ？{cmd4}・・・どなた・・・ですか？」{cmd14}{cmd11}{cmd15}「あら、{cmd8}ごめんなさいね。{cmd4}覚えてないかしら、{cmd8}穂高だけど・・・」{cmd16}「ほだか・・・穂だか・・・穂高？{cmd4}{cmd16}・・・あぁ、{cmd8}博美叔母さん？」{cmd16}{cmd17}{cmd18}「そうよぉ、{cmd8}思い出してくれた？」{cmd19}「えぇ、{cmd8}お久しぶりですね・・・もうかれこれ・・・」{cmd19}{cmd17}{cmd20}「・・・８年くらいかしら。{cmd4}{var:0D}くんが引っ越しちゃってから」{cmd21}「そうですねぇ・・・うん、{cmd8}そうそう」{cmd21}{cmd17}{cmd22}「水くさいわねぇ、{cmd8}こっちに来てるなら連絡してくれればいいのに・・・どおぉ？{cmd4}　元気してる？」{cmd23}「ええ、{cmd8}ま、{cmd8}なんとか・・・{cmd3}ところでどうしたんです？{cmd4}　突然？」{cmd23}{cmd17}{cmd24}「久しぶりに声を聞きたかったっていうこともあるんだけど・・・{cmd25}実はちょっと相談があるのよ」{cmd26}「えっ？{cmd4}　なんですか？」{cmd26}{cmd17}{cmd27}「遥・・・覚えてるわよね？」{cmd28}「ええ、{cmd8}遥ちゃんも大きくなったでしょうね。{cmd4}{cmd3}たしか僕より２つ下・・・」{cmd28}{call:1D}{call:1E}「そう、{cmd8}つまり・・・」{call:1F}「・・・来年、{cmd8}高校卒業・・・・・・ですよね？」{call:1F}{call:1D}{call:20}「そう・・・で、{cmd8}遥ったら大学に行く気らしいんだけど、{cmd8}{cmd3}塾はいやって言うのよね」{call:21}「じゃあ、{cmd8}結構楽勝なんですか？」{call:21}{call:1D}{call:22}「うーん、{cmd8}ちょっと危ないかもって感じらしいのよ。{cmd4}{cmd3}で、{cmd8}相談って言うのはそのことなんだけど・・・」{call:23}「はあ・・・？」{call:23}{call:1D}{call:24}「{var:0D}くん、{cmd8}家庭教師に来てくれないかしら？」{call:25}「え？」{call:25}{call:1D}{call:26}「週一回くらいでいいのよ。{cmd4}{cmd3}期間は来年の１月いっぱいまででいいの。{cmd4}{call:27}あなたなら遥も安心して勉強できると思うし、{cmd8}私たちも安心だし、{cmd8}うちに遊びに来るような感覚でいいのよ、{cmd8}昔のように、{cmd8}ねっ、{cmd8}ねっ？{cmd4}{call:27}あ、{cmd8}もちろんアルバイト代としてお金もお支払いするわ、{cmd8}{cmd3}・・・どう？{cmd4}　やってくれない？」{call:28}「はあ・・・」{call:28}{call:1D}{call:29}「それじゃあ、{cmd8}いつがいいかしら・・・」{call:2A}{call:2B}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BG:|clearAll|BG:|newLine|KCWAIT|hitAnyKey|SE電話呼ばれる|SE受話器取る|TCWAIT|名字|hitAnyKey|parentName:|XA:|名前|hitAnyKey|XA:|hitAnyKey|parentName:|XA:|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|XA:|KCWAIT|hitAnyKey|XA:|hitAnyKey|parentName:|XA:|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKeyIfNoXA|hitAnyKey|XA:|hitAnyKey|LEFTDODAI"
+ },
+ {
+  "id": "PL_15_0116_c0",
+  "ptr": 19337,
+  "jp": "遥の母",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0116",
+  "ptr": 19335,
+  "jp": "{cmd0}{cmd1}「じゃ、{cmd2}早速今週からお願いね。{cmd3}待ってるわよ」{cmd4}{cmd5}「あっ、{cmd2}いや・・・・・・{cmd6}ま、{cmd2}いいか」{cmd7}久しぶりに叔母さんや遥たちに会うのも楽しみだし、{cmd2}なにより自分が先生という立場を一回くらい経験するのも面白いものかもしれない・・・{cmd7}{cmd8}こうして俺の新たな生活が幕を開けたのだ・・・{cmd9}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "parentName:|XA:|TCWAIT|KCWAIT|hitAnyKey|SE電話切られる|newLine|hitAnyKey|BG:|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0117",
+  "ptr": 19521,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0118",
+  "ptr": 19521,
+  "jp": "{cmd0}{cmd1}さてと、{cmd2}バイトの時間だな{cmd3}{cmd4}「こんにちはー」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BG:|clearAll|TCWAIT|hitAnyKey|BG:|newLine"
+ },
+ {
+  "id": "PL_15_0119",
+  "ptr": 19575,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0120",
+  "ptr": 19575,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "NOWIN|BG:|WAIT:"
+ },
+ {
+  "id": "PL_15_0121",
+  "ptr": 19594,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0122",
+  "ptr": 19594,
+  "jp": "{cmd0}{cmd1}{cmd2}そろそろ終わりだな・・・{cmd3}{cmd4}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BG:|WAIT:|clearAll|newLine|BG:"
+ },
+ {
+  "id": "PL_15_0123",
+  "ptr": 19637,
+  "jp": "{cmd0}{cmd1}バイトの時間だったな・・・{cmd2}{cmd3}「おはようございまーす」{cmd4}{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BG:|clearAll|hitAnyKey|BG:|newLine|WAIT:"
+ },
+ {
+  "id": "PL_15_0124",
+  "ptr": 19698,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0125",
+  "ptr": 19698,
+  "jp": "{cmd0}{cmd1}バイトの時間だったな・・・{cmd2}{cmd3}「おはようございまーす」{cmd4}{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BG:|clearAll|hitAnyKey|BG:|newLine|WAIT:"
+ },
+ {
+  "id": "PL_15_0126",
+  "ptr": 19759,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0127",
+  "ptr": 19759,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd1}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "BG:|clearAll|NOWIN|WAIT:"
+ },
+ {
+  "id": "PL_15_0128",
+  "ptr": 19781,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0129",
+  "ptr": 19781,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}おっ、{cmd4}終わりの時間か。{cmd5}{cmd6}「おつかれさまでしたー」{cmd6}{cmd7}{cmd8}{cmd9}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BG:|WAIT:|BG:|clearAll|TCWAIT|KCWAIT|newLine|WAIT:|BG:|WAIT:"
+ },
+ {
+  "id": "PL_15_0130",
+  "ptr": 19852,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0131",
+  "ptr": 19852,
+  "jp": "{cmd0}{cmd1}土木作業か・・・よしっ！　ひとかせぎするぞ！{cmd2}{cmd3}{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BG:|clearAll|hitAnyKey|BG:"
+ },
+ {
+  "id": "PL_15_0132",
+  "ptr": 19907,
+  "jp": "{cmd0}{cmd1}とっても疲れた・・・{cmd2}{cmd3}{cmd4}でも、{cmd5}お金は稼いだぞ、{cmd5}と。{cmd6}{cmd2}{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BG:|clearAll|newLine|WAIT:|BG:|TCWAIT|KCWAIT|WAIT:"
+ },
+ {
+  "id": "PL_15_0133",
+  "ptr": 19972,
+  "jp": "ステータスを見る",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0134",
+  "ptr": 19986,
+  "jp": "土産を準備",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0135",
+  "ptr": 19996,
+  "jp": "準備完了！",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0136",
+  "ptr": 20007,
+  "jp": "よし、{cmd0}と・・・{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|hitAnyKey|DISABLESTAT"
+ },
+ {
+  "id": "PL_15_0137",
+  "ptr": 20023,
+  "jp": "何をお土産に持って行こうかな",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0138",
+  "ptr": 20043,
+  "jp": "やっぱりやめた{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "PL_15_0139",
+  "ptr": 20053,
+  "jp": "お土産も持ったし。{cmd0}{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0140",
+  "ptr": 20070,
+  "jp": "{cmd0}えーと、{cmd1}どうするかな。{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|TCWAIT|KCWAIT"
+ },
+ {
+  "id": "PL_15_0141",
+  "ptr": 20088,
+  "jp": "{cmd0}ま、{cmd1}初回はこんなもんかな・・・{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0142",
+  "ptr": 20112,
+  "jp": "{cmd0}これでひとまず{var:01}の家庭教師も終了か・・・{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|教え子名|hitAnyKey|疲労度＋:"
+ },
+ {
+  "id": "PL_15_0143",
+  "ptr": 20148,
+  "jp": "{cmd0}今日はよく頑張ってくれたなぁ。{cmd1}{cmd2}本番もこんな調子だということないよな・・・{cmd3}{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|KCWAIT|newLine|hitAnyKey|疲労度＋:"
+ },
+ {
+  "id": "PL_15_0144",
+  "ptr": 20209,
+  "jp": "{cmd0}今日はよく頑張ってくれたなぁ。{cmd1}{cmd2}毎回こんな調子だということないよな・・・{cmd3}{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|KCWAIT|newLine|hitAnyKey|疲労度＋:"
+ },
+ {
+  "id": "PL_15_0145",
+  "ptr": 20269,
+  "jp": "{cmd0}今日はよく頑張ってくれたなぁ。{cmd1}{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|KCWAIT|hitAnyKey|疲労度＋:"
+ },
+ {
+  "id": "PL_15_0146",
+  "ptr": 20303,
+  "jp": "{cmd0}この調子なら問題ないだろうな・・・{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|hitAnyKey|疲労度＋:"
+ },
+ {
+  "id": "PL_15_0147",
+  "ptr": 20337,
+  "jp": "{cmd0}もう少し頑張ってほしいな・・・{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|hitAnyKey|疲労度＋:"
+ },
+ {
+  "id": "PL_15_0148",
+  "ptr": 20368,
+  "jp": "{cmd0}あのままじゃあダメかもしれないな・・・{cmd1}もっと頑張ってもらわないと！・・・{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|newLine|hitAnyKey|疲労度＋:"
+ },
+ {
+  "id": "PL_15_0149",
+  "ptr": 20424,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0150",
+  "ptr": 20424,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0151",
+  "ptr": 20424,
+  "jp": "{cmd0}・・・高校生は休みが終わるから、{cmd1}今週からは通常どおりで良かったんだっけ。{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|TCWAIT|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0152",
+  "ptr": 20479,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0153",
+  "ptr": 20479,
+  "jp": "{cmd0}・・・お正月は家庭教師を休みにしてくれって{cmd1}言われてたんだっけ。{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|newLine|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0154",
+  "ptr": 20520,
+  "jp": "{cmd0}・・・お正月は家庭教師を休みにしてくれって{cmd1}言われてたんだっけ。{cmd2}{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|newLine|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0155",
+  "ptr": 20561,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0156",
+  "ptr": 20561,
+  "jp": "{cmd0}・・・いつまでもお正月気分じゃあいけないな。{cmd1}{cmd2}今週から、{cmd3}また家庭教師だ！{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|KCWAIT|newLine|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0157",
+  "ptr": 20611,
+  "jp": "{cmd0}・・・いつまでもお正月気分じゃあいけないな。{cmd1}{cmd2}今週から、{cmd3}また家庭教師だ！{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|KCWAIT|newLine|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0158",
+  "ptr": 20661,
+  "jp": "{cmd0}・・・これで家庭教師も一段落か。{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0159",
+  "ptr": 20684,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0160",
+  "ptr": 20684,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0161",
+  "ptr": 20684,
+  "jp": "{cmd0}さてっと・・・どうするかな",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll"
+ },
+ {
+  "id": "PL_15_0162",
+  "ptr": 20700,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0163",
+  "ptr": 20700,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0164",
+  "ptr": 20700,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "NOWIN|BG:|疲労度＋:"
+ },
+ {
+  "id": "PL_15_0165",
+  "ptr": 20723,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0166",
+  "ptr": 20723,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "NOWIN|BG:|疲労度＋:"
+ },
+ {
+  "id": "PL_15_0167",
+  "ptr": 20746,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0168",
+  "ptr": 20746,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "NOWIN|BG:|疲労度＋:"
+ },
+ {
+  "id": "PL_15_0169",
+  "ptr": 20769,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0170",
+  "ptr": 20769,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "NOWIN|BG:|疲労度＋:"
+ },
+ {
+  "id": "PL_15_0171",
+  "ptr": 20790,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0172",
+  "ptr": 20790,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "NOWIN|BG:|疲労度＋:"
+ },
+ {
+  "id": "PL_15_0173",
+  "ptr": 20813,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0174",
+  "ptr": 20813,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "NOWIN|BG:|疲労度＋:"
+ },
+ {
+  "id": "PL_15_0175",
+  "ptr": 20836,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0176",
+  "ptr": 20836,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "NOWIN|BG:|疲労度＋:"
+ },
+ {
+  "id": "PL_15_0177",
+  "ptr": 20857,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0178",
+  "ptr": 20857,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "NOWIN|BG:|疲労度＋:"
+ },
+ {
+  "id": "PL_15_0179",
+  "ptr": 20879,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0180",
+  "ptr": 20879,
+  "jp": "{cmd0}{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "commands",
+  "status": "data",
+  "notes": "NOWIN|BG:|疲労度＋:"
+ },
+ {
+  "id": "PL_15_0181",
+  "ptr": 20901,
+  "jp": "{cmd0}{cmd1}（うぅぅ・・・話がくどい・・・）{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|WAIT:|newLine"
+ },
+ {
+  "id": "PL_15_0182",
+  "ptr": 20929,
+  "jp": "{cmd0}{cmd1}（またその話か・・・バターになるぞ・・・）{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|WAIT:|newLine"
+ },
+ {
+  "id": "PL_15_0183",
+  "ptr": 20964,
+  "jp": "{cmd0}{cmd1}（なんとかしてくれー！）{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|WAIT:|newLine"
+ },
+ {
+  "id": "PL_15_0184",
+  "ptr": 20988,
+  "jp": "・・・{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "PL_15_0185",
+  "ptr": 20994,
+  "jp": "{cmd0}{cmd1}（あっ・・・これはさっき捨てた・・・）{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|WAIT:|newLine"
+ },
+ {
+  "id": "PL_15_0186",
+  "ptr": 21025,
+  "jp": "{cmd0}{cmd1}（うぅぅ・・・アタマばっかし・・・）{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|WAIT:|newLine"
+ },
+ {
+  "id": "PL_15_0187",
+  "ptr": 21057,
+  "jp": "{cmd0}{cmd1}（あれとあれを捨てなきゃ今ごろは・・・）{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|WAIT:|newLine"
+ },
+ {
+  "id": "PL_15_0188",
+  "ptr": 21090,
+  "jp": "・・・{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "PL_15_0189",
+  "ptr": 21096,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0190_c4",
+  "ptr": 21115,
+  "jp": "高坂",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0190",
+  "ptr": 21096,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「やぁ、{cmd6}お疲れー」{cmd7}「あれ、{cmd6}高坂。{cmd8}もう上がりか？」{cmd9}{cmd10}{cmd4}{cmd11}「うん、{cmd6}昨日から泊まりなんだよね。{cmd8}会長がなかなか帰らせてくれなくてさぁ。{cmd8}{cmd12}ようやく許可がおりたとこなんだ」{cmd13}「そうか。{cmd8}お疲れ」{cmd13}{cmd14}{cmd4}{cmd15}「ああ、{cmd6}{cmd16}じゃあね」{cmd17}{cmd18}{cmd19}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "誘われ度＋:|BOKE|clearAll|FG:|parentName:|XA:|TCWAIT|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|FG:|hitAnyKey|FG:|XA:|FG:|hitAnyKey|FG:|NOBOKE"
+ },
+ {
+  "id": "PL_15_0191_c4",
+  "ptr": 21328,
+  "jp": "高坂",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0191",
+  "ptr": 21309,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「やぁ、{cmd6}お疲れー」{cmd7}「よぉ、{cmd6}高坂。{cmd8}帰るのか？」{cmd9}{cmd10}{cmd4}{cmd11}「うん、{cmd6}{cmd12}朝から会長に呼ばれちゃってさぁ。{cmd8}{cmd13}今まで付き合わされてたんだ」{cmd14}「そうか。{cmd8}お疲れ」{cmd14}{cmd15}{cmd4}{cmd16}「ああ、{cmd6}{cmd17}じゃあね」{cmd18}{cmd19}{cmd20}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "誘われ度＋:|BOKE|clearAll|FG:|parentName:|XA:|TCWAIT|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|FG:|FG:|hitAnyKey|FG:|XA:|FG:|hitAnyKey|FG:|NOBOKE"
+ },
+ {
+  "id": "PL_15_0192",
+  "ptr": 21509,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0193_c3",
+  "ptr": 21523,
+  "jp": "高坂",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0193",
+  "ptr": 21509,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「やぁ。{cmd5}ヒマそうだねぇ、{cmd6}{var:07}。{cmd5}{cmd8}ちょうどいいや、{cmd6}ちょっと一杯やりながら{cmd8}この間の続き、{cmd6}語り合わないか？{cmd5} {cmd9}{cmd10}{var:0B}」{cmd12}{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BOKE|clearAll|FG:|parentName:|XA:|KCWAIT|TCWAIT|プレイヤーの名前|newLine|WAITXA|FSAD|語り合い費用|スケジュール見せる:"
+ },
+ {
+  "id": "PL_15_0194",
+  "ptr": 21630,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0195_c3",
+  "ptr": 21644,
+  "jp": "高坂",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0195",
+  "ptr": 21630,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「やぁ。{cmd5}{var:06}。{cmd5}こんなとこで何してんだ？{cmd5}{cmd7}ちょうどいいや、{cmd8}ちょっと一杯やりながらこの間の続き、{cmd8}語り合わないか？{cmd5} {cmd9}{cmd10}{var:0B}」{cmd12}{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BOKE|clearAll|FG:|parentName:|XA:|KCWAIT|プレイヤーの名前|newLine|TCWAIT|WAITXA|FSAD|語り合い費用|スケジュール見せる:"
+ },
+ {
+  "id": "PL_15_0196",
+  "ptr": 21753,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0197",
+  "ptr": 21753,
+  "jp": "いいぞ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0198_c6",
+  "ptr": 21788,
+  "jp": "高坂",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0198",
+  "ptr": 21757,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}{cmd7}「そうきてもらわないとねぇ。{cmd8}{cmd9}{cmd10}この間の最後の話は君の方がふったんだし。{cmd8}{cmd9}なんとか今日中に結論出したかったんだよねぇ」{cmd11}{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "語り合いＯＫ|スケジュール更新|スケジュール隠す|誘われ度＋:|疲労度＋:|FG:|parentName:|XA:|KCWAIT|newLine|FG:|hitAnyKey|語り合い一言"
+ },
+ {
+  "id": "PL_15_0199",
+  "ptr": 21893,
+  "jp": "やめとく",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0200_c3",
+  "ptr": 21919,
+  "jp": "高坂",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0200",
+  "ptr": 21898,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「えー、{cmd5}なんでだよぉ」{cmd6}「ちょっと、{cmd5}今日、{cmd5}このあと用事があってさ・・・」{cmd6}{cmd7}{cmd3}{cmd8}「そうかぁ・・・じゃあしょうがないなぁ・・・{cmd9}今度またゆっくり語り合おうぜ」{cmd10}「ああ、{cmd5}またな」{cmd10}{cmd11}{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "スケジュール隠す|誘われ度＋:|FG:|parentName:|XA:|TCWAIT|hitAnyKey|FG:|XA:|newLine|hitAnyKey|FG:|NOBOKE"
+ },
+ {
+  "id": "PL_15_0201_c4",
+  "ptr": 22082,
+  "jp": "高坂",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0201",
+  "ptr": 22054,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「むー、{cmd6}じゃあいいよ、{cmd6}語り合わなくてもさ。{cmd7}{cmd8}おいらが一方的に話すから、{cmd6}それを聞いてくれ」{cmd9}「よけい、{cmd6}嫌な気がするぞ」{cmd9}{cmd10}{cmd4}{cmd11}「まぁまぁ。{cmd7}どうしても納得できないことがあってさぁ、{cmd6}{cmd8}とりあえず聞いてくれよ。{cmd7}それを聞いたら{cmd8}君も語りたくなるって。{cmd7}さぁ行こう！」{cmd12}{cmd13}{cmd14}{cmd15}{cmd16}（トホホ・・・）{cmd17}{cmd18}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "スケジュール隠す|誘われ度＋:|疲労度＋:|FG:|parentName:|XA:|TCWAIT|KCWAIT|newLine|hitAnyKey|FG:|XA:|hitAnyKey|スケジュール見せる:|語り合いＯＫ|スケジュール更新|スケジュール隠す|hitAnyKey|語り合い一言"
+ },
+ {
+  "id": "PL_15_0202",
+  "ptr": 22307,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0203_c4",
+  "ptr": 22324,
+  "jp": "山本",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0203",
+  "ptr": 22307,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「よぉ、{cmd6}{var:07}、{cmd6}ご苦労さん」{cmd8}「あれ？{cmd9}　山本、{cmd6}いたのか」{cmd10}{cmd11}{cmd4}{cmd12}「おいおい、{cmd6}そりゃないんじゃないのか？{cmd9}{cmd13}いくら俺だっていつも麻雀してるわけじゃないんだぜ」{cmd14}「でもこのあと行く気なんじゃないの？」{cmd14}{cmd15}{cmd4}{cmd16}「はっはっはっ・・・、{cmd6}ご名答。{cmd9}{cmd17}ま、{cmd6}とりあえず俺の今日の担当分を終わらせないと、{cmd6}行くに行けないんだけどな。{cmd9}{cmd18}さ、{cmd6}もうひと頑張りするか」{cmd19}{cmd20}{cmd21}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "誘われ度＋:|BOKE|clearAll|FG:|parentName:|XA:|TCWAIT|名字|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|newLine|hitAnyKey|FG:|XA:|FG:|FG:|hitAnyKey|FG:|NOBOKE"
+ },
+ {
+  "id": "PL_15_0204_c4",
+  "ptr": 22606,
+  "jp": "山本",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0204",
+  "ptr": 22589,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「よぉ、{cmd6}{var:07}、{cmd6}ご苦労さん」{cmd8}「あれ？{cmd9}　山本、{cmd6}いたのか」{cmd10}{cmd11}{cmd4}{cmd12}「まあな。{cmd9}{cmd13}ここにいるのも飽きたんで、{cmd6}そろそろ帰ろうと思ってな」{cmd14}「そうか。{cmd9}お疲れ」{cmd14}{cmd15}{cmd4}{cmd16}「ああ、{cmd6}それじゃな」{cmd17}{cmd18}{cmd19}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "誘われ度＋:|BOKE|clearAll|FG:|parentName:|XA:|TCWAIT|プレイヤーの名字|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|newLine|hitAnyKey|FG:|XA:|hitAnyKey|FG:|NOBOKE"
+ },
+ {
+  "id": "PL_15_0205",
+  "ptr": 22761,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0206_c3",
+  "ptr": 22773,
+  "jp": "山本",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0206",
+  "ptr": 22761,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「おぉ、{cmd5}いたいた。{cmd6}ここにいたのか。{cmd6}探してたんだぞ。{cmd6}{cmd7}{cmd8}どうだ、{cmd5}これから麻雀しにいかないか？{cmd6} {cmd9}{cmd10}{var:0B}」{cmd12}{cmd7}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BOKE|clearAll|FG:|parentName:|XA:|TCWAIT|KCWAIT|newLine|FG:|WAITXA|FSAD|麻雀費用|スケジュール見せる:"
+ },
+ {
+  "id": "PL_15_0207",
+  "ptr": 22872,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0208_c3",
+  "ptr": 22884,
+  "jp": "山本",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0208",
+  "ptr": 22872,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「よぉ、{cmd5}{var:06}。{cmd7}{cmd8}何してんだこんなところで？{cmd7}{cmd9}{cmd10}いやー、{cmd5}ちょうど良かったよ、{cmd5}これから麻雀しに行こうと思ってたんだけど、{cmd5}付き合わないか？{cmd7} {cmd11}{cmd12}{var:0D}」{cmd14}{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BOKE|clearAll|FG:|parentName:|XA:|TCWAIT|プレイヤーの名字|KCWAIT|newLine|hitAnyKeyIfNoXA|FG:|WAITXA|FSAD|麻雀費用|スケジュール見せる:"
+ },
+ {
+  "id": "PL_15_0209",
+  "ptr": 23016,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0210",
+  "ptr": 23016,
+  "jp": "いいぞ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0211_c6",
+  "ptr": 23049,
+  "jp": "山本",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0211",
+  "ptr": 23020,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}{cmd7}「本当か？{cmd8}　よかったよ。{cmd8}{cmd9}ちょうど１人面子たんなくて{cmd10}どうするかって言ってたんだよ。{cmd8}じゃあ行こうぜ、{cmd11}早速」{cmd12}{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "麻雀ＯＫ|スケジュール更新|スケジュール隠す|誘われ度＋:|疲労度＋:|FG:|parentName:|XA:|KCWAIT|FG:|newLine|TCWAIT|hitAnyKey|麻雀一言"
+ },
+ {
+  "id": "PL_15_0212",
+  "ptr": 23148,
+  "jp": "やめとく",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0213_c3",
+  "ptr": 23172,
+  "jp": "山本",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0213",
+  "ptr": 23153,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「なんだなんだ？{cmd5}　付き合い悪いなぁ」{cmd6}「ちょっと、{cmd7}今日、{cmd7}このあと用事があってさ・・・」{cmd8}{cmd9}{cmd3}{cmd10}「そうか・・・まぁ仕方ないか・・・{cmd11}{cmd12}この次は付き合ってくれよな？」{cmd13}「ああ、{cmd7}またな」{cmd13}{cmd14}{cmd15}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "スケジュール隠す|誘われ度＋:|FG:|parentName:|XA:|KCWAIT|hitAnyKey|TCWAIT|hitAnyKey|FG:|XA:|newLine|FG:|hitAnyKey|FG:|NOBOKE"
+ },
+ {
+  "id": "PL_15_0214_c4",
+  "ptr": 23347,
+  "jp": "山本",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0214",
+  "ptr": 23321,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「ははぁ、{cmd6}負けたときが怖いんだろ？{cmd7}　大丈夫だって。{cmd7}{cmd8}面子は全員、{cmd6}俺の知り合いだから、{cmd6}思いっ切り負けても{cmd8}裸で道路にほっぽり出すようなことはしないからさ」{cmd9}「いや、{cmd6}そうじゃなくて・・・」{cmd9}{cmd10}{cmd4}{cmd11}「まぁまぁ。{cmd7}やなのは最初のうちだけだよ。{cmd7}{cmd8}どうせ始めたら止まらなくなるんだから。{cmd7}{cmd8}{cmd12}二人は先にいって待たせてるから早く行こうぜ！」{cmd13}{cmd14}{cmd15}{cmd16}{cmd17}（トホホ・・・）{cmd18}{cmd19}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "スケジュール隠す|誘われ度＋:|疲労度＋:|FG:|parentName:|XA:|TCWAIT|KCWAIT|newLine|hitAnyKey|FG:|XA:|FG:|hitAnyKey|スケジュール見せる:|麻雀ＯＫ|スケジュール更新|スケジュール隠す|hitAnyKey|麻雀一言"
+ },
+ {
+  "id": "PL_15_0215",
+  "ptr": 23624,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0216_c4",
+  "ptr": 23643,
+  "jp": "仲居",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0216",
+  "ptr": 23624,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「おーぉ、{cmd6}来たのか？{cmd7}　{cmd8}感心感心」{cmd9}「まぁね」{cmd9}{cmd10}{cmd4}{cmd11}「ま、{cmd6}俺は今日の担当分は終わらせたから、{cmd6}これで引けっから」{cmd12}「そうか。{cmd7}お疲れ」{cmd12}{cmd13}{cmd4}{cmd14}「おぅ、{cmd6}じゃあな」{cmd15}{cmd16}{cmd17}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BOKE|clearAll|誘われ度＋:|FG:|parentName:|XA:|TCWAIT|KCWAIT|FG:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|NOBOKE"
+ },
+ {
+  "id": "PL_15_0217_c4",
+  "ptr": 23820,
+  "jp": "仲居",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0217",
+  "ptr": 23801,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「おぉ、{cmd6}{var:07}、{cmd6}お疲れぇ」{cmd8}「あれ？{cmd9}　仲居、{cmd6}いたのか」{cmd10}{cmd11}{cmd4}{cmd12}「ああ。{cmd9}もう引けるとこだけどな」{cmd13}「そうか。{cmd9}お疲れ」{cmd13}{cmd14}{cmd4}{cmd15}「おぅ、{cmd6}じゃあな」{cmd16}{cmd17}{cmd18}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BOKE|clearAll|誘われ度＋:|FG:|parentName:|XA:|TCWAIT|プレイヤーの名前|hitAnyKey|KCWAIT|hitAnyKey|FG:|XA:|hitAnyKey|FG:|XA:|hitAnyKey|FG:|NOBOKE"
+ },
+ {
+  "id": "PL_15_0218",
+  "ptr": 23956,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0219_c3",
+  "ptr": 23970,
+  "jp": "仲居",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0219",
+  "ptr": 23956,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「よぅ、{cmd5}ここにいたのか。{cmd6}{cmd7}あのさ、{cmd5}今日、{cmd5}合コンがあんだけど、{cmd5}予定してたヤツが１人来れなくなっちまってさぁ。{cmd6}わりいんだけど、{cmd5}来てくれねぇかな？{cmd6} {cmd8}{cmd9}{var:0A}」{cmd11}{cmd12}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BOKE|clearAll|FG:|parentName:|XA:|TCWAIT|KCWAIT|WAIT:|WAITXA|FSAD|合コン費用|スケジュール見せる:|newLine"
+ },
+ {
+  "id": "PL_15_0220",
+  "ptr": 24103,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0221_c3",
+  "ptr": 24117,
+  "jp": "仲居",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0221",
+  "ptr": 24103,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「よぅ、{cmd5}ここにいたのか。{cmd6}{cmd7}{cmd8}あのさ、{cmd5}{var:09}合コンがあんだけど、{cmd5}来てくれねぇかな？{cmd6} {cmd10}{cmd11}{var:0C}」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BOKE|clearAll|FG:|parentName:|XA:|TCWAIT|KCWAIT|FG:|WAIT:|後日合コン曜日|WAITXA|FSAD|合コン費用|newLine"
+ },
+ {
+  "id": "PL_15_0222",
+  "ptr": 24209,
+  "jp": "いいぞ",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0223_c5",
+  "ptr": 24239,
+  "jp": "仲居",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0223",
+  "ptr": 24213,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}{cmd6}「そうかぁ、{cmd7}助かるよぉ。{cmd8}じゃあよろしく頼むぜ」{cmd9}{cmd10}{cmd11}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "合コンＯＫ|スケジュール更新|スケジュール隠す|誘われ度＋:|FG:|parentName:|XA:|TCWAIT|KCWAIT|hitAnyKey|FG:|NOBOKE"
+ },
+ {
+  "id": "PL_15_0224",
+  "ptr": 24291,
+  "jp": "やめとく",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0225_c3",
+  "ptr": 24317,
+  "jp": "仲居",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0225",
+  "ptr": 24296,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「なんだよぉ、{cmd5}いいじゃねえかよぉ。{cmd6}{cmd7}なんかあんのか？」{cmd8}「ちょっと用事があってさ・・・」{cmd8}{cmd9}{cmd3}{cmd10}「・・・まぁ、{cmd5}予定があるんじゃしょうがねえなぁ・・・{cmd7}この次は頼むぜ？」{cmd11}「ああ、{cmd5}またな」{cmd11}{cmd12}{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "スケジュール隠す|誘われ度＋:|FG:|parentName:|XA:|TCWAIT|KCWAIT|newLine|hitAnyKey|FG:|XA:|hitAnyKey|FG:|NOBOKE"
+ },
+ {
+  "id": "PL_15_0226_c4",
+  "ptr": 24483,
+  "jp": "仲居",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0226",
+  "ptr": 24457,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「なんでぇ？{cmd6}　{cmd7}ははーん、{cmd8}わかったぞぉ。{cmd6}{cmd9}俺が女の子全員に好かれちまって、{cmd8}お前が相手してもらえないんじゃないかって思ってんだろ？」{cmd10}「いや、{cmd8}そうじゃなくて・・・」{cmd10}{cmd11}{cmd4}{cmd12}「大丈夫だって。{cmd6}{cmd9}お前にもまぁ１人くらいは回してやっからよぉ。{cmd6}{cmd9}じゃあ、{cmd8}待ってるから、{cmd8}よろしくな」{cmd13}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "スケジュール隠す|誘われ度＋:|疲労度＋:|FG:|parentName:|XA:|KCWAIT|FG:|TCWAIT|newLine|hitAnyKey|FG:|XA:|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0227",
+  "ptr": 24685,
+  "jp": "{cmd0}{cmd1}{cmd2}（トホホ・・・）{cmd3}{cmd4}{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "合コンＯＫ|スケジュール更新|スケジュール隠す|hitAnyKey|FG:|NOBOKE"
+ },
+ {
+  "id": "PL_15_0228",
+  "ptr": 24719,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0229",
+  "ptr": 24719,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0230_c4",
+  "ptr": 24738,
+  "jp": "仲居",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0230",
+  "ptr": 24719,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「はい、{cmd6}仲居ですけどぉ」{cmd7}「もしもし、{cmd6}{var:08}だけど」{cmd9}{cmd4}{cmd10}「なんだぁ、{cmd6}お前かぁ。{cmd11}なんか用か？」{cmd12}「あのさ、{cmd6}すまないんだけど、{cmd6}{var:0D}、{cmd6}用事ができちゃってさ・・・」{cmd14}{cmd4}{cmd15}「なんだとぉ？{cmd11}　しょうがねえなぁ・・・{cmd16}わかったよ、{cmd6}別のヤツに当たってみるわ」{cmd17}「ああ、{cmd6}申しわけないけどよろしく」{cmd17}{cmd4}{cmd18}「ああ。{cmd11}次ん時はちゃんと付き合ってくれよ。{cmd11}じゃあな」{cmd19}「ああ」{cmd19}{cmd20}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "誘われ度＋:|SE電話ダイヤル|SE電話呼び出す|SE相手受話器取る|parentName:|XA:|TCWAIT|hitAnyKey|プレイヤーの名字|hitAnyKey|XA:|KCWAIT|hitAnyKey|キャンセルする日|hitAnyKey|XA:|newLine|hitAnyKey|XA:|hitAnyKey|SE受話器置く"
+ },
+ {
+  "id": "PL_15_0231",
+  "ptr": 24984,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0232_c4",
+  "ptr": 25003,
+  "jp": "仲居",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0232",
+  "ptr": 24984,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}{cmd5}「はい、{cmd6}仲居ですけどぉ」{cmd7}「もしもし、{cmd6}{var:08}だけど」{cmd9}{cmd4}{cmd10}「なんだぁ、{cmd6}お前かぁ。{cmd11}なんかようか？」{cmd12}「あのさ、{cmd6}すまないんだけど、{cmd6}ちょっと体調崩しちゃってさ、{cmd6}{cmd13}{var:0E}、{cmd6}無理そうなんだよ」{cmd15}{cmd4}{cmd16}「ああ、{cmd6}松田さんに聞いたよ。{cmd11}{cmd13}結構ひどいんだってな。{cmd11}大丈夫か？」{cmd17}「そんなにひどくはないんだけど、{cmd6}{cmd13}今週は安静にしてろって言われてるんだよ」{cmd17}{cmd4}{cmd18}「そうかぁ。{cmd11}まぁ合コンの方は気にすんなって。{cmd11}{cmd13}ほかのヤツにあたってみっからよぉ。{cmd11}じゃあお大事にな」{cmd19}「ああ、{cmd6}よろしく」{cmd19}{cmd20}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "誘われ度＋:|SE電話ダイヤル|SE電話呼び出す|SE相手受話器取る|parentName:|XA:|TCWAIT|hitAnyKey|プレイヤーの名字|hitAnyKey|XA:|KCWAIT|hitAnyKey|newLine|キャンセルする日|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|SE受話器置く"
+ },
+ {
+  "id": "PL_15_0233",
+  "ptr": 25319,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0234_c2",
+  "ptr": 25334,
+  "jp": "仲居",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0234",
+  "ptr": 25319,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}「もしもしぃ、{cmd4}俺、{cmd4}仲居だけどよぉ、{cmd4}{cmd5}来れねえなら来れねえって、{cmd4}連絡ぐらいよこせよなぁ。{cmd6}{cmd5}こっちにだって都合はあるんだからよぉ。{cmd6}じゃあな」{cmd7}{cmd8}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "SE留守電開始|誘われ度＋:|parentName:|XA:|TCWAIT|newLine|KCWAIT|hitAnyKey|SE留守電終了"
+ },
+ {
+  "id": "PL_15_0235",
+  "ptr": 25438,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0236",
+  "ptr": 25438,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0237",
+  "ptr": 25438,
+  "jp": "高坂のバイクＶＲＴ  Ｉｃｅ Ｓｔｏｒｍを借りようか・・・",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0238",
+  "ptr": 25485,
+  "jp": "山本からリベンジャーでも借りるか",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0239",
+  "ptr": 25510,
+  "jp": "仲居にスカイライトＧＴＲを借りようか",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0240",
+  "ptr": 25541,
+  "jp": "スカーレット  ￥１０，０００",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0241",
+  "ptr": 25569,
+  "jp": "セドロック    ￥３０，０００",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0242",
+  "ptr": 25598,
+  "jp": "ＢＷＭ５３５  ￥５０，０００",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0243",
+  "ptr": 25627,
+  "jp": "友人に借りようか？{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT"
+ },
+ {
+  "id": "PL_15_0244",
+  "ptr": 25642,
+  "jp": "レンタカーを借りるか・・・",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0245",
+  "ptr": 25661,
+  "jp": "遥の家から借りるかな・・・",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0246",
+  "ptr": 25677,
+  "jp": "デートはやめておこう・・・",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0247",
+  "ptr": 25693,
+  "jp": "やっぱり車でデートはやめとくか・・・{cmd0}{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "車・断る|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0248",
+  "ptr": 25721,
+  "jp": "{cmd0}{var:01}が、{cmd2}車でデートに・・・とか言ってたな・・・{cmd3}どうしようかな・・・{cmd4}{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|車デートの相手|TCWAIT|newLine|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0249",
+  "ptr": 25771,
+  "jp": "最近あんまり付き合ってないから、{cmd0}あいつらから借りるわけにも行かないよなぁ・・・{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0250",
+  "ptr": 25821,
+  "jp": "{cmd0}高坂は貸してくれそうかなぁ・・・{cmd1}バイクだけど・・・{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|newLine|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0251",
+  "ptr": 25859,
+  "jp": "仲居はダメそうだよなぁ・・・{cmd0}あいつ車、{cmd1}大事そうにしてるし{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "newLine|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0252",
+  "ptr": 25901,
+  "jp": "金がないからレンタカーを借りることは出来ないし・・・{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "PL_15_0253",
+  "ptr": 25938,
+  "jp": "遥のところは・・・{cmd0}家庭教師クビになったし、{cmd1}あんまり会いにも行かないのに車だけ借りるってのもなぁ・・・{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "newLine|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0254",
+  "ptr": 25998,
+  "jp": "遥のところは・・・{cmd0}遥の成績がめちゃくちゃいいってわけでもないし・・・{cmd0}頼みにくいよなぁ・・・{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "newLine|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0255",
+  "ptr": 26052,
+  "jp": "{cmd0}・・・借りるあてがないなぁ。{cmd1}{cmd2}こりゃ断るしかないか。{cmd1}トホホ・・・{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|KCWAIT|newLine|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0256",
+  "ptr": 26098,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0257",
+  "ptr": 26098,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0258_c3",
+  "ptr": 26109,
+  "jp": "高坂",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0258",
+  "ptr": 26098,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「はい、{cmd5}高坂ですけど・・・」{cmd6}「もしもし、{cmd5}{var:07}だけど・・・」{cmd8}{cmd3}{cmd9}「やぁ、{cmd5}どうしたんだい、{cmd5}今日は？」{cmd10}「すまないんだけど、{cmd5}{cmd11}今度の{var:0C}バイク貸してくれないかな？」{cmd13}{cmd3}{cmd14}「んー？{cmd15}　ああ、{cmd5}その日は使わないと思うからいいよぉ」{cmd16}「ありがとう、{cmd5}助かったよ」{cmd16}{cmd3}{cmd17}「そのかわり今度また一緒に語り合ってくれよな」{cmd18}「ああ、{cmd5}わかった。{cmd15}それじゃよろしく」{cmd18}{cmd3}{cmd19}「んー」{cmd20}{cmd21}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "SE電話ダイヤル|SE電話呼び出す|SE相手受話器取る|parentName:|XA:|TCWAIT|hitAnyKey|プレイヤーの名前|hitAnyKey|XA:|hitAnyKey|newLine|車デート曜日|hitAnyKey|XA:|KCWAIT|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|SE受話器置く"
+ },
+ {
+  "id": "PL_15_0259",
+  "ptr": 26366,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0260_c3",
+  "ptr": 26377,
+  "jp": "山本",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0260",
+  "ptr": 26366,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「はい、{cmd5}山本ですが？」{cmd6}「もしもし、{cmd5}{var:07}だけど・・・」{cmd8}{cmd3}{cmd9}「よう、{cmd5}どうした、{cmd5}今日は？」{cmd10}「すまないんだけど、{cmd5}{cmd11}今度の{var:0C}リベンジャー貸してくれないかな？」{cmd13}{cmd3}{cmd14}「うーん、{cmd5}ちょっと待ってくれよ・・・{cmd11}ああ、{cmd5}その日は特に使わないから、{cmd5}別にいいぞ」{cmd15}「ありがとう、{cmd5}助かったよ」{cmd15}{cmd3}{cmd16}「なんだぁ、{cmd5}彼女とデートか？{cmd17}　妬けるなぁ・・・」{cmd18}「まぁ、{cmd5}ね・・・」{cmd18}{cmd3}{cmd19}「まぁ、{cmd5}気をつけて使ってくれよ。{cmd17}じゃあな」{cmd20}「ああ」{cmd20}{cmd21}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "SE電話ダイヤル|SE電話呼び出す|SE相手受話器取る|parentName:|XA:|TCWAIT|hitAnyKey|プレイヤーの名字|hitAnyKey|XA:|hitAnyKey|newLine|車デート曜日|hitAnyKey|XA:|hitAnyKey|XA:|KCWAIT|hitAnyKey|XA:|hitAnyKey|SE受話器置く"
+ },
+ {
+  "id": "PL_15_0261",
+  "ptr": 26669,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0262_c3",
+  "ptr": 26680,
+  "jp": "仲居",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0262",
+  "ptr": 26669,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「もしもし、{cmd5}仲居ですが？」{cmd6}「もしもし、{cmd5}{var:07}だけど・・・」{cmd8}{cmd3}{cmd9}「なんだ、{cmd5}{var:07}かあ。{cmd10}なんか用か？」{cmd11}「すまないんだけど、{cmd5}{cmd12}今度の{var:0D}スカイライトＧＴＲ、{cmd5}貸してくれないかな？」{cmd14}{cmd3}{cmd15}「うーん、{cmd5}待てよぉ・・・俺も忙しいからなぁ。{cmd10}{cmd12}・・・と、{cmd5}大丈夫だな、{cmd5}その日だったら」{cmd16}「ありがとう、{cmd5}助かったよ」{cmd16}{cmd3}{cmd17}「おっ、{cmd5}さては彼女とデートか？{cmd10}　そのうち紹介しろよ。{cmd10}{cmd12}じゃあな」{cmd18}「ああ」{cmd18}{cmd19}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "SE電話ダイヤル|SE電話呼び出す|SE相手受話器取る|parentName:|XA:|TCWAIT|hitAnyKey|プレイヤーの名前|hitAnyKey|XA:|KCWAIT|hitAnyKey|newLine|車デート曜日|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|SE受話器置く"
+ },
+ {
+  "id": "PL_15_0263",
+  "ptr": 26955,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0264",
+  "ptr": 26955,
+  "jp": "まぁ、{cmd0}こんなもんで十分だよな{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|newLine"
+ },
+ {
+  "id": "PL_15_0265",
+  "ptr": 26976,
+  "jp": "決める",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0266",
+  "ptr": 26981,
+  "jp": "{cmd0}ま、{cmd1}いいだろ・・・{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "UPDATEDODAI|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0267",
+  "ptr": 26999,
+  "jp": "考え直す",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0268",
+  "ptr": 27006,
+  "jp": "もうちょっと、{cmd0}考えてみるか・・・{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|hitAnyKey|clearAll"
+ },
+ {
+  "id": "PL_15_0269",
+  "ptr": 27030,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0270",
+  "ptr": 27030,
+  "jp": "これぐらいがいいかな{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "newLine"
+ },
+ {
+  "id": "PL_15_0271",
+  "ptr": 27043,
+  "jp": "決める",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0272",
+  "ptr": 27048,
+  "jp": "{cmd0}よし、{cmd1}これにしよう・・・{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "UPDATEDODAI|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0273",
+  "ptr": 27069,
+  "jp": "考え直す",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0274",
+  "ptr": 27076,
+  "jp": "決めかねるなぁ・・・{cmd0}{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey|clearAll"
+ },
+ {
+  "id": "PL_15_0275",
+  "ptr": 27092,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0276",
+  "ptr": 27092,
+  "jp": "奮発してこれにしてやろうか・・・{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "newLine"
+ },
+ {
+  "id": "PL_15_0277",
+  "ptr": 27113,
+  "jp": "決める",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0278",
+  "ptr": 27118,
+  "jp": "{cmd0}ええい、{cmd1}思い切って決めちゃえ！{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "UPDATEDODAI|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0279",
+  "ptr": 27146,
+  "jp": "考え直す",
+  "en": "",
+  "max": null,
+  "box": "prompt",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0280",
+  "ptr": 27153,
+  "jp": "考えちゃうよなぁ・・・{cmd0}{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey|clearAll"
+ },
+ {
+  "id": "PL_15_0281",
+  "ptr": 27170,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0282_c3",
+  "ptr": 27181,
+  "jp": "遥の母",
+  "en": "",
+  "max": 15,
+  "box": "speaker",
+  "status": "todo",
+  "notes": "parentName:"
+ },
+ {
+  "id": "PL_15_0282",
+  "ptr": 27170,
+  "jp": "{cmd0}{cmd1}{cmd2}{cmd3}{cmd4}「はい、{cmd5}穂高ですけど」{cmd6}「もしもし、{cmd5}{var:07}ですけど」{cmd8}{cmd3}{cmd9}「あら、{cmd5}どうしたの、{cmd5}今日は？」{cmd10}「すいません、{cmd5}実はお願いがあって・・・」{cmd10}{cmd3}{cmd11}「あら、{cmd5}何かしら？」{cmd12}「今度の{var:0D}、{cmd5}車を貸してもらえませんか？」{cmd14}{cmd3}{cmd15}「あら、{cmd5}そんなこと？{cmd16}{cmd17}その日は出かける用事もないから別にいいわよ」{cmd18}「じゃあ、{cmd5}すみませんが」{cmd18}{cmd3}{cmd19}「ええ」{cmd20}{cmd21}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "SE電話ダイヤル|SE電話呼び出す|SE相手受話器取る|parentName:|XA:|TCWAIT|hitAnyKey|プレイヤーの名前|hitAnyKey|XA:|hitAnyKey|XA:|hitAnyKey|車デート曜日|hitAnyKey|XA:|KCWAIT|newLine|hitAnyKey|XA:|hitAnyKey|SE受話器置く"
+ },
+ {
+  "id": "PL_15_0283",
+  "ptr": 27412,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0284",
+  "ptr": 27412,
+  "jp": "{cmd0}「結構いいバイトだったんだけどな・・・{cmd1}明日からは別のバイトでも始めるか・・・」{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|newLine|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0285",
+  "ptr": 27470,
+  "jp": "{cmd0}「これだけの人数教えているとやっぱり一人ぐらい手抜きになっちゃうのかなぁ・・・{cmd1}よし、{cmd2}せめて他の子たちはしっかり合格させるよう頑張らないとな」{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|hitAnyKey|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0286",
+  "ptr": 27562,
+  "jp": "{cmd0}「トホホ・・・{cmd1}あんだけ成績下げちゃあ辞めさせられもするか・・・{cmd2}よ～し、{cmd3}{var:04}だけはもっとしっかり教えないとな」{cmd5}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|newLine|hitAnyKey|TCWAIT|現在の教え子|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0287",
+  "ptr": 27639,
+  "jp": "あちゃー・・・。{cmd0}悪い！　仲居・・・{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "KCWAIT|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0288",
+  "ptr": 27666,
+  "jp": "「あらら・・・{cmd0}まあ、{cmd1}たまにだし大丈夫、{cmd1}大丈夫。{cmd2}・・・{cmd3}かな？」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "newLine|TCWAIT|KCWAIT|WAIT:|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0289",
+  "ptr": 27716,
+  "jp": "「うーん、{cmd0}そりゃ怒られるよなあ・・・{cmd1}今度からは注意しないとな・・・」{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|newLine|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0290",
+  "ptr": 27762,
+  "jp": "「うっ・・・まずいよなあ・・・{cmd0}今度からは気をつけないとやばいかも・・・」{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "newLine|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0291",
+  "ptr": 27806,
+  "jp": "「あらら・・・{cmd0}まあ、{cmd1}たまにだし大丈夫、{cmd1}大丈夫。{cmd2}・・・{cmd3}かな？」{cmd4}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "newLine|TCWAIT|KCWAIT|WAIT:|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0292",
+  "ptr": 27856,
+  "jp": "「うーん、{cmd0}そりゃ怒られるよなあ・・・{cmd1}今度からは注意しないとな・・・」{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|newLine|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0293",
+  "ptr": 27902,
+  "jp": "「うっ・・・まずいよなあ・・・{cmd0}今度からは気をつけないとやばいかも・・・」{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "newLine|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0294",
+  "ptr": 27946,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0295",
+  "ptr": 27946,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0296",
+  "ptr": 27946,
+  "jp": "{cmd0}{cmd1}・・・留守電でも聞いておくか・・・{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BG:|clearAll|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0297",
+  "ptr": 27983,
+  "jp": "おっ、{cmd0}留守録に何かメッセージが入っているな{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0298",
+  "ptr": 28018,
+  "jp": "{var:00}恒例の新歓コンパ・・・{cmd1}あの洗礼を受けてから、{cmd2}もう１年もたつのか・・・{cmd1}早いもんだな・・・{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "サークルの名前|newLine|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0299",
+  "ptr": 28087,
+  "jp": "おっ、{cmd0}留守録に何かメッセージが入っているな{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0300",
+  "ptr": 28122,
+  "jp": "いよいよ学祭かぁ・・・{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "PL_15_0301",
+  "ptr": 28138,
+  "jp": "おっ、{cmd0}留守録に何かメッセージが入っているな{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0302",
+  "ptr": 28173,
+  "jp": "もう、{cmd0}何も入ってないようだな・・・{cmd1}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|newLine"
+ },
+ {
+  "id": "PL_15_0303",
+  "ptr": 28197,
+  "jp": "何も入ってないか・・・{cmd0}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "hitAnyKey"
+ },
+ {
+  "id": "PL_15_0304",
+  "ptr": 28213,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0305",
+  "ptr": 28213,
+  "jp": "{cmd0}そうだ、{cmd1}断りの電話をかけなきゃな・・・{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "clearAll|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0306",
+  "ptr": 28242,
+  "jp": "{cmd0}{cmd1}このままじゃ、{cmd2}明日もだめだしなぁ・・・連絡しておくか{cmd3}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "BG:|clearAll|TCWAIT|hitAnyKey"
+ },
+ {
+  "id": "PL_15_0307",
+  "ptr": 28290,
+  "jp": "ひとまずこれでよし、{cmd0}と。{cmd1}{cmd2}",
+  "en": "",
+  "max": null,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": "TCWAIT|KCWAIT|newLine"
+ },
+ {
+  "id": "PL_15_0308",
+  "ptr": 28309,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0309",
+  "ptr": 28309,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0310",
+  "ptr": 28309,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0311",
+  "ptr": 28309,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0312",
+  "ptr": 28309,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0313",
+  "ptr": 28309,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0314",
+  "ptr": 28309,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0315",
+  "ptr": 28309,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "PL_15_0316",
+  "ptr": 28309,
+  "jp": "",
+  "en": "",
+  "max": null,
+  "box": "empty",
+  "status": "data",
+  "notes": ""
+ }
+]
