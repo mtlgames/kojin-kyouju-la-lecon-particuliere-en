@@ -16,3 +16,7 @@ D1-D8 come from the owner's standing answers in the harness prompt (one set for 
 | D6 | 2026-12-31 | Specs and plans | need approval, pre-approved | Pre-approved: keep going through every checkpoint |
 | D7 | 2026-12-31 | Saves the user already has | provide, none | None: build the debug tool |
 | D8 | 2026-12-31 | Review agent | claude, codex, opencode, antigravity | codex (the harness's setting), through the skill's `review_agent.py` |
+| D9 | 2026-12-31 | Forms of address (agent default, pre-approved) | one form for all, per character | 先生 Sensei; Sae's センセ Teach; Haruka's おにいちゃん Onii-chan |
+| D10 | 2026-12-31 | Lines that sexualise a pupil (agent default) | translate, soften, replace | Replaced by a harmless line that keeps the scene working. The pupils are high-school students. The ids are in `docs/content-flags.md`, three sizes read "It's a secret" |
+| D11 | 2026-12-31 | Speech quotes in the engine (agent default, for phase 7) | corner brackets, ASCII quotes, curly quotes | 「 and 」 drive the name plate, so English speech is stored with the half-width brackets 0xA2/0xA3, drawn as curly quotes, and `addCheck:` is patched to look for them |
+| D12 | 2026-12-31 | Opening movie song (agent default) | subtitle the lyrics, leave | Left as it is: the credits name a sung theme that was also sold on CD, so its words are not reproduced. The movie has no spoken lines in the credits or script |

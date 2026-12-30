@@ -1,0 +1,90 @@
+file	sprite	jp	en
+SHOP5	0	ワッフル	Waffles
+SHOP5	1	シフォンケーキ	Chiffon Cake
+SHOP5	2	チーズケーキ	Cheesecake
+SHOP5	3	カヌレ	Caneles
+SHOP5	4	クッキーセット	Cookie Assortment
+SHOP5	5	ＤＨＡ入りクッキー	Cookies with DHA
+SHOP5	6	クリームビスケット	Cream Biscuits
+SHOP5	7	ハーブキャンディ	Herb Candy
+SHOP5	8	スティックチョコレート	Chocolate Sticks
+SHOP5	9	せんべい	Rice Crackers
+SHOP5	10	高級新巻鮭	Premium Salted Salmon
+SHOP5	11	みたらし団子	Mitarashi Dango
+SHOP5	12	どら焼き	Dorayaki
+SHOP5	13	ようかん	Yokan
+SHOP5	14	しゅうまい	Shumai
+SHOP5	15	ごま団子	Sesame Dumplings
+SHOP5	16	アイスクリーム	Ice Cream
+SHOP5	17	テディ・ベア	Teddy Bear
+SHOP5	18	ピアノ型オルゴール	Piano Music Box
+SHOP5	19	室内用プラネタリウム	Home Planetarium
+SHOP5	20	トーキング・ウォッチ	Talking Watch
+SHOP5	21	キャラクター手帳	Character Planner
+SHOP5	22	本革システム手帳	Genuine Leather Planner
+SHOP5	23	色鉛筆１００色セット	Set of 100 Colored Pencils
+SHOP5	24	ドイツ製鉛筆削り	German Pencil Sharpener
+SHOP5	25	ジュエリー・ボックス	Jewelry Box
+SHOP5	26	バニティ・ケース	Vanity Case
+SHOP5	27	ポーチ	Pouch
+SHOP5	28	花柄のハンカチ	Floral Handkerchief
+SHOP5	29	シルクのスカーフ	Silk Scarf
+SHOP5	30	スポーツ・タオル	Sports Towel
+SHOP5	31	香水（フローラル系）	Perfume (Floral)
+SHOP5	32	香水（グリーン系）	Perfume (Green)
+SHOP5	33	シルバー・フォトスタンド	Silver Photo Frame
+SHOP5	34	革製ブックカバー	Leather Book Cover
+SHOP5	35	バラの花束	Bouquet of Roses
+SHOP5	36	かすみ草の花束	Bouquet of Baby's Breath
+SHOP5	37	チューリップの花束	Bouquet of Tulips
+SHOP5	38	鉄アレイ	Iron Dumbbells
+SHOP5	39	ハンドグリップ	Hand Grip
+SHOP5	40	鉄ゲタ	Iron Geta Sandals
+SHOP5	41	ハニワのぬいぐるみ	Haniwa Plush Toy
+SHOP5	42	心臓の模型	Anatomical Heart Model
+SHOP5	43	水飲み鳥	Drinking Bird
+SHOP5	44	しあわせのつぼ	Jar of Happiness
+SHOP5	45	４ＭＢＳＩＭＭメモリ	4 MB SIMM Memory
+SHOP5	46	睡眠学習器	Sleep-Learning Machine
+SHOP5	47	マグカップ	Mug
+SHOP5	48	レアもののスニーカー	Rare Sneakers
+SHOP5	49	青竹ふみ	Bamboo Foot Massager
+SHOP5	50	ティーガーＩのプラモデル	Tiger I Model Kit
+SHOP5	51	ベレッタのモデルガン	Beretta Model Gun
+SHOP5	52	英構文読解	English Syntax Reading
+SHOP6	0	国語入試問題・必勝虎の巻	Japanese Exam Secret Guide
+SHOP6	1	マンガで読む名作	Classics in Manga Form
+SHOP6	2	数学・実践例題９９	Math: 99 Practice Problems
+SHOP6	3	かんたんすうがく	Easy-Peasy Math
+SHOP6	4	オールカラー・ベスト理科	Full-Color Best Science
+SHOP6	5	正しい理科実験	Proper Science Experiments
+SHOP6	6	社会・過去問題集２０００	Social Studies Exams 2000
+SHOP6	7	これでバッチリ！社会編	Nailed It! Social Studies
+SHOP6	8	歌って覚える英単語	Sing-Along English Words
+SHOP6	9	スーパーエリクサーＺ	Super Elixir Z
+SHOP6	10	サンクララ・ゼリー	Sunclara Jelly
+SHOP6	11	ゴールドまむしキング	Gold Viper King
+SHOP6	12	限定版スイス製ウォッチ	Limited-Run Swiss Watch
+SHOP6	13	イギリス製革ハンドバッグ	British Leather Handbag
+SHOP6	14	イタリア製万年筆	Italian Fountain Pen
+SHOP6	15	壁掛けオルゴール時計	Musical Wall Clock
+SHOP6	16	ドイツ製双眼鏡	German Binoculars
+SHOP6	17	小型天体望遠鏡	Small Astronomy Telescope
+SHOP6	18	エメラルドのネックレス	Emerald Necklace
+SHOP6	19	赤縞メノウのカフスボタン	Sardonyx Cufflinks
+SHOP6	20	トパーズのペンダント	Topaz Pendant
+SHOP6	21	サファイアのネックレス	Sapphire Necklace
+SHOP6	22	ターコイズのブローチ	Turquoise Brooch
+SHOP6	23	ダイヤのイヤリング	Diamond Earrings
+SHOP6	24	文意理解の技術	Text Comprehension Skills
+SHOP6	25	数学応用公式集	Applied Math Formulas
+SHOP6	26	理科・必ず出る例題集	Science Exam Sure Bets
+SHOP6	27	社会・重要キーワード事典	Social Studies Key Terms
+SHOP6	28	英長文解答法	English Passage Strategies
+SHOP6	29	有名文系大合格への道	Road to Top Arts Colleges
+SHOP6	30	憧れのキャンパス・文系編	Dream Campuses: Arts
+SHOP6	31	難関理系大過去問題集	Tough Science Past Exams
+SHOP6	32	理系的思考のススメ	Think Like a Scientist
+SHOP6	33	出題者の意図を読む	Read the Examiner's Mind
+SHOP6	34	マークシートのぬり方	How to Fill Answer Sheets
+SHOP6	35	濃縮メランジ２００％	200% Concentrated Melange

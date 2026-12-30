@@ -11,3 +11,8 @@ One line each: the reference file it belongs in, then the fact.
 - `platform-ps1.md` — A populated 0x5C font slot can still draw yen. Test the whole ASCII range against actual bitmap shapes.
 - `pipeline.md` (Width gate) — A choice list can change from one column to two based on the number of options. Include the scroll arrow and the name-entry cursor when measuring the last column.
 - `platform-ps1.md` — Replacing a Play symbol at a fixed oop still changes its text in the packed dictionary. Preserve old expansions and sort the intern arrays by encoded bytes again.
+- `platform-ps1.md`: a text engine can open its name plate from a character in the text (here 「, tested in `Screen>>addCheck:`), so plain ASCII quotes lose the plate. Read what each punctuation test does before choosing English quotes.
+- `graphics.md`: sprite tables with an odd coordinate bit may carry extra bytes (repeat count or flat fill). If a composite looks scrambled, check the texture page formula against several sprites before blaming the packing.
+- `graphics.md`: lettering drawn glyph by glyph on whole pixels lets a tile deduplicator share letters. A 512×1024 credits page in English fits the texture its Japanese used.
+- `translation.md` (batches.py): `split` writes `build/terms_bNNN.txt` once. After a first wave fills the glossary, the terms files of batches not yet sent out are stale and need a refresh command.
+- `translation.md` (batches.py): copying one translation to identical rows is wrong for one-character rows (日 is a date suffix and Sunday). Check rows of one or two characters by use.

@@ -22,7 +22,10 @@ Concatenated 4-byte-aligned `PLZ\x1a` streams (`#separateAdditional` at `0x801B5
   - `+0x08`: `uint16 start_id`, `+0x0A`: `uint16 n_sprites`
   - `+0x0C + b5*8`: `uint32 sizes[n_sprites]`, followed immediately by `n_sprites` sprite blobs.
   - Each sprite blob: 16-byte header (`flags, R, G, B, attr, int16 bx, by, bw, bh`) + 1 or more strip groups (`uint16 count_and_end_bit, uint8 tpage_idx, uint8 clut_idx`), each containing `count` quads (`int16 x<<1|tiled, int16 y<<1|semi, uint8 u, v, w-1, h-1`, plus 4 extra bytes if `tiled`).
-  - **Important**: sprite textures are **band-packed** into 64-px/8-px strips in VRAM and reassembled by `Ptx` at draw time! Redrawing requires compositing via `Ptx` → editing → repacking back into the `PTI` strips (or regenerating `Ptx` + `PTI`).
+  - Exact fields (phase 6, `tools/ptx.py`: every in-scope pack re-encodes byte for byte):
+    - group: `uint16 count` (bit 15 = last group), `uint8 page`, `uint8 clut`. Texture byte x = `256 * (page // 4 + 1) + u`; `page % 4` is the blend mode. Palette row = CLUT row `2 * (clut - header[6])`.
+    - quad: `int16 x*2+extended`, `int16 y*2+semitransparent`, `u, v, w-1, h-1`. An extended quad has 4 more bytes: a `uint32 n` that repeats the tile n more times to the **left**, or, with a last byte of 1, a flat fill: `uint16 width, height` in place of `u, v, w, h`, then `R, G, B, 1`.
+  - Quads are 8×8 multiples, deduplicated over the file, so a sprite's texture is scattered: edit rendered sprites, then let `ptx.py` repack (`replace` for text on transparency, `patch` for text on a plate). Texture memory keeps its size and place.
 - **Stream 1**: `PTI\x1a` CLUT (`w_bytes = 0x200` = 256 RGB555 colors/row, `h = 2..12` rows).
 - **Stream 2 (and 3 in `COMMON.SP`)**: `PTI\x1a` 8bpp/4bpp pixel atlas (`w_bytes = 0x80..0x400`, `h = 32..256`).
 
@@ -57,3 +60,19 @@ Concatenated 4-byte-aligned `PLZ\x1a` streams (`#separateAdditional` at `0x801B5
 | `OH_EP_*.BG` .. `OY_EP_*.BG` (12), `OP_01_1.BG`, `ED_01/03_1.BG`, `GA/GY/HS_T*.BG` | 28+ | **No text**: Photo/CG scenes and epilogue corkboard collages. |
 | Remaining scene `.BG`s (~740) & character `.SP`s (934) | ~1,674 | **No UI text (guess for ~740 location BGs; verified `n_spr=23` portrait sheets for `.SP`s)**: Photographic backgrounds and character standing sprites. Any missed screen-drawn Japanese will be caught by the Phase 5 marker tour and Phase 8 `ocr_jp.py` tour. |
 | `OPENING.STR` | 1 | **FMV (320×240 @ 15 fps, ~95 s, stereo XA audio)**: Animated opening with no Japanese staff credits (ends on `La Leçon Particulière` logo). Check audio track in Phase 6 for sung vocals (per `translation.md` §Voiced FMV; note `platform-ps1.md` `patchaudit.py` carry limit if subtitling). |
+
+## Redraws (phase 6)
+
+`python -X utf8 tools/gfx.py [NAME ...] --compare` redraws the English sheets in memory from the player's disc and writes Japanese/English pairs, decoded again from the repacked bytes, to `work/gfx/en/`. `gfx.changes(archive)` gives the archive rebuild its streams; phase 7 wires it into `build.py`. No picture is committed: words are in `gfx/*.tsv`, fonts in `fonts/`.
+
+| Asset | Words | How | State |
+|---|---|---|---|
+| `SHOP1.SP`, `SHOP9.SP` | `gfx/menus.tsv` | Fredoka with outline; PT Serif slanted | English. EXIT, ???, ON, OFF and the logos untouched |
+| `SHOP5.SP`, `SHOP6.SP` | `gfx/items.tsv` (same names as the IM shop rows) | the game's own 8×16 letters on an 8-pixel grid | English, 89 bars |
+| `SHOP7.SP` | `gfx/songs.tsv` (same names as PL_12) | Arimo | English, 6 pages |
+| `STAT1.SP` to `STAT6.SP` | `gfx/plates.tsv`, `gfx/labels.tsv` | Arimo, PT Sans Narrow | English: name plate, two university plates, subject and score labels |
+| `ALT4.SP` to `ALT14.SP` | `gfx/films.tsv` (sprite number = film number, same titles as PL_19) | one font and colour per title | English, 38 titles |
+| `PAGE1.SP` to `PAGE8.SP` | `gfx/credits.tsv` | PT Serif, letter by letter so that equal letters share texture | English. Staff names are best-guess Hepburn readings |
+| `COMMON.SP` | `gfx/labels.tsv` | PT Sans Narrow, Anton | English: 2 (12月25日 becomes 12/25), 102 to 104, 106, 139, 162 to 166, 168, 175 to 177 |
+| `LOGO*.BG` | | | kept Japanese (D5) |
+| `OPENING.STR` | | | no Japanese lettering. The credits name a sung opening theme; see D12 |

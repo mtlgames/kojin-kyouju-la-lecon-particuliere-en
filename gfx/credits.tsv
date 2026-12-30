@@ -1,0 +1,190 @@
+page	y	style	second	text
+1	259	head		CAST
+1	328	cast	Kahoru Fujino	Haruka Hodaka
+1	349	cast	Fumie Kusachi	Nanako Nishimura
+1	369	cast	Chiharu Tezuka	Yuki Yamashiro
+1	389	cast	Sachiko Sugawara	Sae Sumeragi
+1	409	cast	Aya Hisakawa	Remi Ryuguji
+1	430	cast	Konami Yoshida	Chihiro Chiba
+1	470	cast	Mizuka Arima	Hiromi Hodaka
+1	490	cast	Masako Sugaya	Aiko Nishimura
+1	511	cast	Tomomichi Nishimura	Sokaku Yamashiro
+1	531	cast	Miho Yamada	Saya Sumeragi
+1	551	cast	Akira Sasanuma	Wataru Ryuguji
+1	571	cast	Miki Narahashi	Arimi Chiba
+1	632	cast	Miki Yoshino	Yumiko Yoshimura
+1	652	cast	Tomoe Hanba	Ayumi Onuki
+1	693	cast	Osamu Hosoi	Mitsuya Nakai
+1	713	cast	Soichiro Hoshi	Yorihisa Yamamoto
+1	733	cast	Katsuya Shiga	Takeshi Kosaka
+1	834	cast	Jin Yamanoi	Akira Matsuda
+2	56	head		STAFF
+2	117	one		Planning
+2	150	one		Mainichi Communications
+2	166	one		Scio
+2	183	one		Stingray
+2	265	one		General Manager
+2	298	one		Nobuyuki Nakagawa
+2	364	one		Producer
+2	397	one		Akihisa Ogawa
+2	463	one		Director
+2	496	one		Koichiro Demachi
+2	602	one		Scenario
+2	635	two	Hideaki Iwami	Hideaki Narita
+2	651	two	Hiroyuki Nakamura	Katsuya Iwamoto
+2	684	two	Ichiro Koi	Akihisa Ogawa
+2	750	one		Character Concepts
+2	783	one		Mainichi Communications
+2	800	one		Scio
+2	816	one		Stingray
+2	899	one		Programming
+2	932	two	Ikuya Azuma	Hidemitsu Akagi
+2	982	one		System Direction
+2	1015	one		Ikuya Azuma
+3	40	one		Graphic Direction
+3	73	two	Hajime Kamikura	Hideaki Iwami
+3	155	one		Character Design
+3	172	one		Animation Direction
+3	205	one		Futoshi Fujikawa
+3	255	one		Key Animation
+3	288	two	Masahiro Kimura	Norimoto Tokura
+3	304	two	Shuichi Shimamura	Mamoru Kurosawa
+3	321	two		Hideki Nimura
+3	354	two	Satoru Nakamura	Shinya Yamaoka
+3	370	two	Kanta Kamei	Nobutoshi Ogura
+3	387	two		Hirofumi Suzuki
+3	436	one		In-Between Animation
+3	469	two	Toshifumi Kusunose	Satoru Mochizuki
+3	502	two	Hisao Ishizaki	Shuji Ono
+3	519	two	Takuro Takahashi	Shinji Suetomi
+3	551	one		Studio Deen
+3	568	two	Kazuaki Sakurai	Fusako Kubota
+3	585	two	Akihiko Machida	Yukie Harada
+3	601	two	Shinji Watanabe	Haruhiko Sakuma
+3	618	two		Toru Sawamura
+3	650	one		Studio Need
+3	667	two	Izumi Kodama	Takaaki Suzuki
+3	684	two	Kenji Nagareda	Yoshifumi Nakamura
+3	764	one		CG Director
+3	797	one		Hideaki Iwami
+3	847	one		Main Character Color Design
+3	879	one		Takako Suzuki
+3	929	one		Color Coordination
+3	962	two	Tetsuo Matsuoka	Hideaki Iwami
+3	1012	one		Paint Inspection
+4	20	one		Tetsuo Matsuoka
+4	70	one		Digital Paint
+4	103	two	Hajime Kamikura	Tetsuo Matsuoka
+4	119	two	Yuko Saito	Masayuki Yoshiki
+4	136	two		Masao Shimazu
+4	202	one		Background CG
+4	235	one		Toshiro Sugiura
+4	260	one		Hisayoshi Tomita
+4	317	one		System CG
+4	350	two	Hideaki Iwami	Tetsuo Matsuoka
+4	416	one		Prop Design
+4	449	two	Shinki Yamada	Katsuya Iwamoto
+4	515	one		CG Data Conversion
+4	548	one		Yuko Saito
+4	620	one		Background Research
+4	653	one		Yuko Saito
+4	686	two	Seiji Fujiwara	AJABON
+4	703	two	Masayo Ito	Kyoko Motoki
+4	719	two	Mari Takahashi	Kazumi Takahashi
+4	736	two	Kazuhisa Koyama	Yayoi Noguchi
+4	785	one		Research Cooperation
+4	818	pair	AL PORTO	Mediterranean Cuisine
+4	834	pair	Joy-pops	Disc Shop
+4	851	pair	Hanamaru CLUB	Convenience Store
+4	867	pair	Gensenkan	Used Books
+4	884	pair	Ron	Mahjong
+4	917	two	Ben.	Tsuyoshi Maeda
+4	983	one		Quiz Writing
+4	1016	two	Ichiro Koi	Ryoteimei Shokatsu
+5	9	two		Isoroku Ichijo
+5	58	one		Title Logo Design
+5	91	one		Kenji Akioka
+5	170	one		Sound Producer
+5	203	one		Moriji Fujiwara
+5	253	one		Music Composition
+5	286	two	Noboru Hanai	Yayoi Kisaragi
+5	302	two	Atsuki Hachimori	Tatsuyuki Okawa
+5	319	two	Kiyokazu	Yuka Kitada
+5	335	two		Moriji Fujiwara
+5	385	one		Karaoke Composition
+5	418	one		Seiji 'King' Hirabayashi
+5	467	one		Music Data
+5	500	two	Kenji Yamanaka	Moriji Fujiwara
+5	550	one		Sound Effect Data
+5	583	one		Kenji Yamanaka
+5	632	one		Voice Recording Director
+5	665	one		Moriji Fujiwara
+5	715	one		Voice Editing
+5	748	two	Kei Kobayashi	Satoko Koshiyama
+5	765	two		Kenji Yamanaka
+5	814	one		Recording
+5	847	one		Koji Uchikado
+5	863	one		(Gate In Recording)
+5	896	two	Tadahiro Oda	Kuniharu Inazuki
+5	913	two		Manabu Numata
+5	929	one		(Best Media)
+5	979	one		Recording Studios
+5	1012	one		Studio Isaac
+6	5	one		Best Media
+6	105	one		Opening Theme
+6	138	one		'Door to Love'
+6	154	wide	Music: Yayoi Kisaragi	Lyrics: Natsumi Kobayashi
+6	171	one		Vocals: Kahoru Fujino
+6	189	small		From the music CD 'Kojin Kyouju', Mainichi Communications
+6	200	small		Pony Canyon / Scitron
+6	238	one		Ending Theme
+6	271	one		'CLOSE TO YOU: Rain, Then Sunshine'
+6	288	wide	Music: Yayoi Kisaragi	Lyrics: Natsumi Kobayashi
+6	304	one		Arrangement: Yayoi Kisaragi / Moriji Fujiwara
+6	321	one		Vocals: Sachiko Sugawara
+6	340	small		From the music CD 'Kojin Kyouju', Mainichi Communications
+6	351	small		Pony Canyon / Scitron
+6	405	one		Producers
+6	438	one		Yoshihiro Ono
+6	454	one		(Scitron and Art)
+6	480	one		Hiroshi Fukuda
+6	496	one		(Hormone)
+6	546	one		Recording Directors
+6	579	two	Kotaro Muroi	Keiichi Shiraishi
+6	629	one		Recording Engineers
+6	662	two	Noboru Hanai	Tatsuyuki Okawa
+6	711	one		Studio
+6	744	one		Studio Take One
+6	865	one		Opening Staff
+6	915	one		Storyboard
+6	948	one		Shinya Yamaoka
+6	997	one		Animation Direction
+7	6	one		Futoshi Fujikawa
+7	72	one		Key Animation
+7	105	two	Futoshi Fujikawa	Shinya Yamaoka
+7	155	one		In-Between Animation
+7	188	two	Hisao Ishizaki	Shuji Ono
+7	204	two	Takuro Takahashi	Shinji Suetomi
+7	237	two	Toshifumi Kusunose	Satoru Mochizuki
+7	287	one		Digital Paint
+7	320	two	Masayuki Yoshiki	Tetsuo Matsuoka
+7	336	two	Yuko Saito	Hajime Kamikura
+7	403	one		Music Editing
+7	436	one		Moriji Fujiwara
+7	502	one		Direction
+7	535	one		Hideaki Iwami
+7	805	one		Sales and Publicity
+7	838	one		Seiji Obata
+7	871	two	Yoshiyuki Kanno	Tsuneki Hayashi
+7	904	two	Jun Mita	Takashi Fujita
+7	921	two		Tetsuo Hada
+7	986	one		Special Thanks
+7	1016	one		Kanna
+8	29	three	Takashi Usami|Shinya Onoda	Norimitsu Akahoshi
+8	45	three	Fumiki Nukariya	Masaya Kajiwara
+8	177	one		Created by
+8	210	one		Mainichi Communications
+8	227	one		Scio
+8	243	one		Stingray
+8	358	one		Produced and Sold by
+8	391	one		Mainichi Communications
