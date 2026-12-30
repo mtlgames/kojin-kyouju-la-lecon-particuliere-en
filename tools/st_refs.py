@@ -4,6 +4,15 @@ from collections import defaultdict
 
 STRING, ASSOC, SYMBOL = 10, 374, 380
 
+# IM rows retained for reconstruction. Runtime identifiers, numeric formatter
+# glyphs, rating marks and separators. Object 5352 amid the digits is a label.
+FORMAT_DATA = {2581, 2767, 2772, 2777, 2782, 2788, 2794, 2798, 2803, 2810, 2815,
+               2820, 2825, 3474, 3483, 3500, 3940, 4049, 5176, 5203, 5313, 5348,
+               5363, 5412, 6365, 8216, 5351, *range(5353, 5362), *range(5516, 5526), 5528, 5529,
+               *range(8084, 8090),
+               # 5655 movie genre -> reaction indices
+               3160, 3164, 3170, 3176, 3181, 3187, 3193, 3197, 3204, 3210}
+
 
 def slots(obj):
     if obj.flags & 0x80:
@@ -108,11 +117,12 @@ class References:
                 raise ValueError(f'unexpected display literals in method {method}')
             for index in indices:
                 labels[index] = 'profile'
-        # zMap mixes conversational prompts with event names. Preserve identity
-        # for asSymbol lookups from ZIC:/ZEN:/ZKL: even for potential labels.
+        # Player>>雑談: (7799) offers zTypes 200..207, 209 and 210 as choices.
+        # The parallel byte arrays exclude event names, even without punctuation.
         for table in (9558, 9580, 9601, 9622, 9643, 9664):
-            for index in slots(self.objects[table]):
-                if '？' in self.text(index) or index in (5058, 4677, 4690, 4967):
+            types = self.objects[table + 1].data
+            for index, kind in zip(slots(self.objects[table]), types, strict=True):
+                if 200 <= kind <= 207 or kind in (209, 210):
                     labels[index] = 'topic'
         return labels
 

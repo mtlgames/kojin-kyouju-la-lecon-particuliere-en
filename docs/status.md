@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build is next. Phase 4 extraction passed on 2026-12-31.
+- **Phase:** 6. Batch translation and graphics redraws are next. Phase 5 passed on 2026-12-31.
 - **Done:**
   - Phase 0 (Setup): repo wired (`tools/skill.py`, hooks, `rom.sha1`), tools fetched (PCSX-Redux qa-3, armips, xdelta3, mkpsxiso 2.30), `tools/disc.py` unpacks/repacks byte-identical (`tests/test_identity.py`), emulator selfcheck passes on OpenBIOS.
   - Phase 1 (Research and recon): all subsystems reverse-engineered and documented in `docs/re/` (`disc-and-archive.md`, `smalltalk-image.md`, `text.md`, `font-and-rendering.md`, `graphics.md`):
@@ -18,9 +18,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `scene_states.py regen` passed **52/52** (50 scenes + 2 edited saves), 0 misses, 0 duplicate pictures; states + proof shots in `work/states/`.
   - Phase 3 (Identity build) passed all 11 tests in `tests/test_identity.py`. `build.py` now rebuilds both the Smalltalk image and the archive, including all 3,835 PLZ streams. The unedited BIN matches the dump (SHA-1 `070ee165143235d0101596950bd8eeb87523600c`, built 2026-12-31 02:15:41 local). PCSX-Redux cold boot reached the Japanese title menu (`work/qa/smoke/final.png`). Edited containers have roundtrip tests. In-game testing of changed content starts with the marker build.
   - Phase 4 (Extract) passed all 8 tests in `tests/test_extract.py`. The 46 JSON files in `script/` hold 19,925 rows. All 44 active banks agree with the nine class dispatch tables. Re-encoding the Japanese reproduces 1,091,897 bytes including 77,157 commands. The tests also cover 12,208 unused blocks, 19 empty files, all 4,050 IM strings and symbols, and the five padded EXE messages. The earlier counts were off by ten blocks. PL_13 includes 30 names.
-- **Next (phase 5 — Engine spike and marker build):**
-  - Read `docs/re/text.md` for the row format, viewer IDs and audit. Wire `tools/extract.py` and `tools/scenario.py` into the marker build. Measure each group in the cold-boot emulator and run the skill's width gate. Check keyboard tables, result grids, long speaker arguments, movie metadata and quiz delimiters.
-  - Trace shared symbol labels before replacing any interned objects. The 136 topic candidates require display confirmation. The static tests do not establish visibility or box sizes. The phase 3 Japanese identity build remains unchanged.
+  - Phase 5 passed `python -X utf8 tools/marker_check.py` with 33 cold boots, 49 measured groups and zero width problems. The zType audit added two topics, bringing the inventory to 19,927 rows. The gate marks all 16,924 text rows and retains 3,003 data rows. It checks visible marker pixels, printable ASCII, double spaces and three 54-cell lines. Fixed JIS yen at 0x5C in the diagnostic font. The 138 topic labels have separate display strings.
+  - `build/kojin_marker.bin` SHA-1 `1d631684d1cd5d21a83a228bb9a54120c341c114` built 2026-12-31 03:00:56 local. Proofs in `work/qa/marker/`, lookup in `work/marker/manifest.json`. Plain `build.py` remains the identity build.
+- **Next (phase 6 — Translate):**
+  - Read `docs/re/markers.md`, `docs/boxes.tsv` and `docs/re/text.md` before wiring batches. Use `tools/markers.py:group` for the limits and exclude data rows. Adapt the skill's batches tool, update the glossary and prepare translator and graphics briefs. Use codex through the skill's review agent for independent reviews. Include story review and the phase 1 graphics list in the phase check.
+  - Preserve topic lookup keys and dictionary expansions. Implement word wrapping, keyboard changes and Western name layout for the translated build. Verify actual variables, older saves, repeated labels and selection outcomes. Marker proofs cover sample windows, including isolated fields, not every use or the sprite text.
 - **Content note:** all-ages console dating sim (1998); the player is 2 years older than the pupils he tutors, who are high-school seniors. A 2019 Game*Spark review says nothing explicit happens. If the script has a scene that sexualises a pupil, flag it here instead of writing it up.
 - **Open bugs:** none.
 - **Not checked:** keyboard input in the emulator's GUI window (setup's last manual step); real SCPH-5500 BIOS compatibility on another emulator before release; `OPENING.STR` audio track (whether it has sung Japanese lyrics requiring subtitles).

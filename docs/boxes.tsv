@@ -1,0 +1,50 @@
+group	wrap	line_max	shot	note
+dialogue	self	54	work/qa/marker/glyph/final.png	8px cells from x32. Prewrap English at words. Three rows before wait in standard box, two in short prompts.
+speaker	none	14	work/qa/marker/speaker/final.png	x16..128 in title strip. Short form also has a 15 packed byte limit.
+choice	none	56	work/qa/marker/dlg_choice/final.png	One column at x32. Never use these widths for two-column or scrolling lists.
+wide	none	52	work/qa/marker/topics/final.png	Scrolling wide list. Reserve right edge for the arrow at x464.
+item	none	26	work/qa/marker/items/final.png	Names as text in a two-column list. SHOP5/6 pages are sprites.
+song	none	26	work/qa/marker/songs/final.png	Two-column list. SHOP7 has separate artwork.
+name	none	8	work/qa/marker/names/final.png	Short names also fit 14-cell speaker strip.
+zodiac	none	12	work/qa/marker/substitution/final.png	Reserved expansion within the dialogue line.
+birth-label	none	6	work/qa/marker/birthday/final.png	Calendar labels start at x20.
+blood	none	6	work/qa/marker/blood/final.png	probe
+college	none	18	work/qa/marker/campus/final.png	Campus field also used in player responses.
+school	none	26	work/qa/marker/school/final.png	At x32 and x264. STAT artwork is independent.
+name-label	none	5	work/qa/marker/name_entry/final.png	Cursor covers column six. Use five cells at x88.
+tab	none	6	work/qa/marker/name_entry/final.png	probe
+subject	none	8	work/qa/marker/subjects/final.png	Subject prompt. The five adjacent subject buttons themselves are artwork.
+score	none	22	work/qa/marker/score/final.png	x240 labels, amount on next line.
+info-stat	none	10	work/qa/marker/status_info/final.png	probe
+info-title	none	18	work/qa/marker/info/final.png	Header left of x386 inset.
+unknown	none	16	work/qa/marker/status_info/final.png	Final eight full-width placeholders on long lines. First three rows take ten bytes.
+outcome	none	12	work/qa/marker/epilogue_results/final.png	9px grid from x346.
+friend	none	26	work/qa/marker/epilogue_results/final.png	9px grid x94 before x346.
+default	none	6	work/qa/marker/birthday/final.png	Player family and given components. Test odd lengths Miles and Ray.
+card-name	none	16	work/qa/marker/cards/final.png	Each SC title component. Full title must be padded to 64 bytes.
+card	stored	56	work/qa/marker/save_menu/final.png	x32..480. Split on slash. Includes slot prefix where concatenated.
+schedule	stored	54	work/qa/marker/schedule/final.png	Two rows. Honor clear and LF.
+unit	none	2	work/qa/marker/score/final.png	One number suffix. Preserve the leading number.
+person	none	16	work/qa/marker/substitution/final.png	Dialogue variable. Friends result splits the full name after byte four.
+weekday	none	10	work/qa/marker/substitution/final.png	Expansion in dialogue. Leave space for time suffix.
+question	none	54	work/qa/marker/topics/final.png	One title row starting at x32.
+inline	none	30	work/qa/marker/substitution/final.png	Fragments share the dialogue budget after substitution.
+month	none	8	work/qa/marker/birthday/final.png	6 by 2 grid. Always pad each entry.
+day	none	6	work/qa/marker/birthday/final.png	8 by 4 grid. Keep the blank last entry.
+bio-short	none	18	work/qa/marker/bio/final.png	x230..374 before inset at x386.
+bio	none	32	work/qa/marker/bio/final.png	x230..486 below inset.
+quiz-label	none	8	work/qa/marker/track/final.png	Admissions counter at x160.
+quiz-q	self	56	work/qa/marker/quiz/final.png	Up to two lines. Slash forces a break, tilde inserts space.
+quiz-a	none	56	work/qa/marker/quiz/final.png	Three rows, one answer per row.
+disc	none	35	work/qa/marker/disc/final.png	Centered in 48 cells. Each of five slots has its own smaller NUL-terminated byte budget.
+results	none	56	work/qa/marker/results/final.png	Five consecutive 56-byte slices. 9px grid x4..508.
+roster	none	24	work/qa/marker/omake_event/final.png	At x48 before the event counter.
+movie	none	26	work/qa/marker/film/final.png	Title only. Five leading bytes feed logic. ALT marquees are sprites.
+column	none	26	work/qa/marker/club/final.png	Two-column list at x32 and x264. Leave room for the page arrow.
+track	none	8	work/qa/marker/track/final.png	Between admissions label and question counter.
+track-label	none	6	work/qa/marker/track/final.png	Admission preference at x48 before x96.
+destination	none	23	work/qa/marker/info/final.png	x246 before x438 rating. Also appears in dialogue.
+slot	none	8	work/qa/marker/cards/final.png	Slot prefix must share the line with save title.
+event	none	48	work/qa/marker/event/final.png	Event gallery list at x48. Leave room at right for scrolling.
+registration	none	8	work/qa/marker/registration/final.png	Registration summary labels start at x80 before the values at x176.
+missing	none	32	work/qa/marker/missing/final.png	Allow a six-byte BG prefix and filename before the diagnostic.

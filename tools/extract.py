@@ -56,7 +56,7 @@ def image_rows(refs, raw):
         notes = kind + ' ' + ', '.join(uses[:4])
         if len(uses) > 4:
             notes += f' (+{len(uses) - 4})'
-        status = 'candidate' if role == 'topic' else 'todo'
+        status = 'data' if index in st_refs.FORMAT_DATA else 'todo'
         yield row(f'IM_{index:04}', index, text, role, status=status, notes=notes)
 
 

@@ -5,5 +5,4 @@ per file; a font with no known licence doesn't go into a release.
 
 | File | Source (URL, version) | Licence | Redistributable in a patch | Used for | Changes made |
 |---|---|---|---|---|---|
-| <fonts/vwf_8px.png> | <drawn for this project> | <MIT, same as repo> | yes | <dialogue VWF> | <-> |
-| <fonts/Title.ttf> | <url, v1.2> | <OFL 1.1> | <yes, as rendered glyphs> | <typeset.py title cards> | <-> |
+| A8X16RK.FN | Player's original Japanese disc, KOJIN11.DAT | Original game asset | No standalone redistribution | Native 8×16 message and menu cells | The marker build mirrors slash for ASCII 0x5C at build time. No font file is included in the repo. |

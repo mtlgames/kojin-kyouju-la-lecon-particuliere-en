@@ -49,7 +49,7 @@ def test_complete_source(corpus):
             if want['status'] == 'data':
                 assert row['status'] == 'data' and not row['en']
             assert not re.search(r'\[[0-9A-F]{2}\]', row['jp']), row['id']
-    assert len(seen) == 19925
+    assert len(seen) == 19927
 
 
 def test_disc_errors(corpus):
@@ -70,7 +70,8 @@ def test_object_references_and_bytes(corpus):
     objects = refs.objects
     texts = {row['ptr']: row['jp'] for row in saved['IM']}
     roles = dict(refs.audit())
-    assert len(texts) == 618
+    assert len(texts) == 620
+    assert roles[5072] == roles[4502] == 'topic'
     assert set(texts) == {i for i, role in roles.items() if role not in st_refs.DATA}
     assert Counter(objects[i].cls for i in roles) == {10: 746, 380: 3304}
     assert roles[2520] == 'punctuation parser'

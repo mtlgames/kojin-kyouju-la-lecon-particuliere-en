@@ -1,5 +1,7 @@
 # Font, Text Rendering, and Wrapping
 
+Phase 5 resolved the font choice. Use the native grid with the ASCII backslash correction. See [marker measurements](markers.md) and [boxes.tsv](../boxes.tsv) for the tested limits and the difference between the input label and the speaker strip.
+
 ## Display Mode & Native Half-Width ASCII Support (**verified** via `0x801ADD80`, `0x801AE580`, `0x801AED88`)
 
 - **Screen resolution**: `512 × 240` (interlaced/high-res horizontal mode).
@@ -14,7 +16,7 @@
 
 - Format: `PLZ\x1a` (mode 2, 1,598 B) → `PTI\x1a` (4,112 B = 16 B header + 256 × 16 B raw 1bpp bitmaps, MSB = leftmost pixel, 8 px wide × 16 px tall).
 - Loaded at startup by `PsxSystem>>#initKojin` (`idx=6891`) into render struct offset `+0x1B400` (`0x801AE6B4`).
-- **Glyph coverage**: 190 non-empty glyphs (`0x01..0xDF`), including **100% of printable ASCII `0x21..0x7E` with ZERO missing glyphs**!
+- **Glyph coverage**: 190 non-empty glyphs (`0x01..0xDF`). The original JIS slot at `0x5C` draws yen. The diagnostic build mirrors the slash for a backslash. The emulator check matches all printable ASCII pixels after that change.
 - Glyphs are clean, legible 8×16 bitmaps (capitals ~13 px tall, lowercase ~9 px tall with descenders on `g`/`p`/`q`/`y`).
 - Rasterizer (`0x801AE580`, specifically `0x801AE6DC..0x801AE760`) expands each 1bpp row to 4bpp using LUT `0x801F15EC` and color mask table `0x801F166C` (16 colors), with optional bold/double-strike mode (`0x801AE728`), uploads to VRAM font cache, and `0x801AED88` emits `8 × 16` GPU `SPRT` packets spaced by the window's `fontSpace:` (`0x801AEE14` horizontal advance, `0x801AEDB4` vertical advance).
 

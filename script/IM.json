@@ -26,7 +26,7 @@
   "en": "",
   "max": null,
   "box": "symbol",
-  "status": "todo",
+  "status": "data",
   "notes": "Symbol 5295:0 key, 6336:0"
  },
  {
@@ -706,7 +706,7 @@
   "en": "",
   "max": null,
   "box": "symbol",
-  "status": "todo",
+  "status": "data",
   "notes": "Symbol 5430:1 value"
  },
  {
@@ -726,7 +726,7 @@
   "en": "",
   "max": null,
   "box": "symbol",
-  "status": "todo",
+  "status": "data",
   "notes": "Symbol 5429:1 value"
  },
  {
@@ -736,7 +736,7 @@
   "en": "",
   "max": null,
   "box": "symbol",
-  "status": "todo",
+  "status": "data",
   "notes": "Symbol 5428:1 value"
  },
  {
@@ -746,7 +746,7 @@
   "en": "",
   "max": null,
   "box": "symbol",
-  "status": "todo",
+  "status": "data",
   "notes": "Symbol 5426:1 value, 5965:0 push 帰ってしまう？"
  },
  {
@@ -756,7 +756,7 @@
   "en": "",
   "max": null,
   "box": "symbol",
-  "status": "todo",
+  "status": "data",
   "notes": "Symbol 5424:1 value"
  },
  {
@@ -766,7 +766,7 @@
   "en": "",
   "max": null,
   "box": "symbol",
-  "status": "todo",
+  "status": "data",
   "notes": "Symbol 5423:1 value"
  },
  {
@@ -786,7 +786,7 @@
   "en": "",
   "max": null,
   "box": "symbol",
-  "status": "todo",
+  "status": "data",
   "notes": "Symbol 5431:1 value"
  },
  {
@@ -806,7 +806,7 @@
   "en": "",
   "max": null,
   "box": "symbol",
-  "status": "todo",
+  "status": "data",
   "notes": "Symbol 5432:1 value"
  },
  {
@@ -816,7 +816,7 @@
   "en": "",
   "max": null,
   "box": "symbol",
-  "status": "todo",
+  "status": "data",
   "notes": "Symbol 5433:1 value, 5821:0 push 帰ってしまう？"
  },
  {
@@ -836,7 +836,7 @@
   "en": "",
   "max": null,
   "box": "symbol",
-  "status": "todo",
+  "status": "data",
   "notes": "Symbol 5434:1 value"
  },
  {
@@ -846,7 +846,7 @@
   "en": "",
   "max": null,
   "box": "symbol",
-  "status": "todo",
+  "status": "data",
   "notes": "Symbol 5435:1 value"
  },
  {
@@ -866,7 +866,7 @@
   "en": "",
   "max": null,
   "box": "symbol",
-  "status": "todo",
+  "status": "data",
   "notes": "Symbol 5436:1 value"
  },
  {
@@ -1306,7 +1306,7 @@
   "en": "",
   "max": null,
   "box": "date",
-  "status": "todo",
+  "status": "data",
   "notes": "Symbol 5655:0, 7998:1, 8009:1, 8022:1 (+6)"
  },
  {
@@ -1316,7 +1316,7 @@
   "en": "",
   "max": null,
   "box": "date",
-  "status": "todo",
+  "status": "data",
   "notes": "Symbol 5655:1, 7994:1, 8007:1, 8008:1 (+7)"
  },
  {
@@ -1326,7 +1326,7 @@
   "en": "",
   "max": null,
   "box": "date",
-  "status": "todo",
+  "status": "data",
   "notes": "Symbol 5655:2, 8011:1, 8021:1, 8029:1 (+9)"
  },
  {
@@ -1346,7 +1346,7 @@
   "en": "",
   "max": null,
   "box": "date",
-  "status": "todo",
+  "status": "data",
   "notes": "Symbol 5655:3, 7997:1, 8003:1, 8017:1 (+7)"
  },
  {
@@ -1356,7 +1356,7 @@
   "en": "",
   "max": null,
   "box": "date",
-  "status": "todo",
+  "status": "data",
   "notes": "Symbol 5655:4, 8002:1, 8010:1, 8015:1 (+11)"
  },
  {
@@ -1386,7 +1386,7 @@
   "en": "",
   "max": null,
   "box": "date",
-  "status": "todo",
+  "status": "data",
   "notes": "Symbol 5655:5, 8004:1, 8019:1, 8020:1 (+9)"
  },
  {
@@ -1426,7 +1426,7 @@
   "en": "",
   "max": null,
   "box": "date",
-  "status": "todo",
+  "status": "data",
   "notes": "Symbol 5655:6, 8001:1, 8005:1, 8013:1 (+9)"
  },
  {
@@ -1436,7 +1436,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8630:0 push 有希っていつもラフな格好なの？, 8709:0 push 雑談, 9601:12, 9606:137"
  },
  {
@@ -1456,7 +1456,7 @@
   "en": "",
   "max": null,
   "box": "date",
-  "status": "todo",
+  "status": "data",
   "notes": "Symbol 5655:7, 7995:1, 8000:1, 8012:1 (+10)"
  },
  {
@@ -1486,7 +1486,7 @@
   "en": "",
   "max": null,
   "box": "date",
-  "status": "todo",
+  "status": "data",
   "notes": "Symbol 5655:8, 7996:1, 8016:1, 8025:1 (+8)"
  },
  {
@@ -1496,7 +1496,7 @@
   "en": "",
   "max": null,
   "box": "date",
-  "status": "todo",
+  "status": "data",
   "notes": "Symbol 5655:9, 7993:1, 7999:1, 8006:1 (+9)"
  },
  {
@@ -1596,7 +1596,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8518:0 push 嫌いな科目って何？, 8622:0 push 嫌いな科目って何？, 9580:4, 9585:82 (+2)"
  },
  {
@@ -1786,7 +1786,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8646:0 push 将棋はいつ覚えたの？, 9601:26, 9606:158"
  },
  {
@@ -1806,7 +1806,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8357:0 push ラジオとかよく聞く？, 9558:22, 9563:205"
  },
  {
@@ -1816,7 +1816,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8512:7 push 雑談, 8520:0 push 文化祭っていつ？, 8620:0 push 文化祭っていつ？, 8709:2 push 雑談 (+8)"
  },
  {
@@ -1856,7 +1856,7 @@
   "en": "",
   "max": null,
   "box": "symbol",
-  "status": "todo",
+  "status": "data",
   "notes": "Symbol 5699:7 push helpVal, 5824:1 push 土産好き, 5825:2 push 土産普通, 7111:0 (+86)"
  },
  {
@@ -1866,7 +1866,7 @@
   "en": "",
   "max": null,
   "box": "symbol",
-  "status": "todo",
+  "status": "data",
   "notes": "Symbol 5699:4 push helpVal, 5824:2 push 土産好き, 5825:1 push 土産普通, 7111:1 (+170)"
  },
  {
@@ -1886,7 +1886,7 @@
   "en": "",
   "max": null,
   "box": "symbol",
-  "status": "todo",
+  "status": "data",
   "notes": "Symbol 5699:3 push helpVal, 5825:4 push 土産普通, 5826:2 push 土産嫌い, 7115:2 (+31)"
  },
  {
@@ -1926,7 +1926,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 9172:0 push 嫌いな食べ物は？, 9664:46, 9669:209"
  },
  {
@@ -1986,7 +1986,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8346:0 push ひとりっこでさみしくない？, 9558:9, 9563:182"
  },
  {
@@ -2096,7 +2096,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8343:0 push 遥の担任の先生ってどんな人？, 9558:5, 9563:93"
  },
  {
@@ -2166,7 +2166,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8522:0 push 学校でのあだ名を教えてよ？, 9580:8, 9585:160"
  },
  {
@@ -2216,7 +2216,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8347:0 push 遥は長電話するほう？, 9558:10, 9563:197"
  },
  {
@@ -2326,7 +2326,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 9558:11, 9563:24"
  },
  {
@@ -2336,7 +2336,7 @@
   "en": "",
   "max": null,
   "box": "symbol",
-  "status": "todo",
+  "status": "data",
   "notes": "Symbol 7664:0 push mcrdHeader:with:"
  },
  {
@@ -2346,7 +2346,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8632:0 push 自分の体についてどう思う？, 9601:14, 9606:72"
  },
  {
@@ -2366,7 +2366,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 9664:42, 9669:145"
  },
  {
@@ -2386,7 +2386,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8349:0 push 遥は料理は得意？, 9558:13, 9563:59"
  },
  {
@@ -2416,7 +2416,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8524:0 push 担任はどんな先生？, 8624:0 push 担任はどんな先生？, 9580:9, 9585:93 (+2)"
  },
  {
@@ -2436,7 +2436,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8355:0 push 遥の好きな音楽って何？, 9558:20, 9563:106"
  },
  {
@@ -2506,7 +2506,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8356:0 push 遥はマンガ読む？, 9558:21, 9563:137"
  },
  {
@@ -2516,7 +2516,7 @@
   "en": "",
   "max": null,
   "box": "symbol",
-  "status": "todo",
+  "status": "data",
   "notes": "Symbol 5215:1 value, 5699:2 push helpVal, 7115:4, 7123:4 (+67)"
  },
  {
@@ -2546,7 +2546,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 9664:64, 9669:30"
  },
  {
@@ -2566,7 +2566,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 9181:0 push 家族旅行は行かないの？, 9664:55, 9669:31"
  },
  {
@@ -2596,7 +2596,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8363:0 push 結婚したら子どもは何人ほしい？, 9558:28, 9563:161"
  },
  {
@@ -2886,7 +2886,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 9185:0 push 洋服はどこで買うの？, 9664:59, 9669:106"
  },
  {
@@ -2906,7 +2906,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8629:0 push 理想の女性はどんなタイプ？, 9601:11, 9606:57"
  },
  {
@@ -2956,7 +2956,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8521:0 push 音楽と美術、どっちを選択しているの？, 9580:7, 9585:175"
  },
  {
@@ -2986,7 +2986,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8525:0 push 英語の調子はどう？, 9580:10, 9585:32"
  },
  {
@@ -3016,7 +3016,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8794:0 push 沙耶さんとケンカなんかするの？, 9622:12, 9627:46"
  },
  {
@@ -3026,7 +3026,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8633:0 push 受験勉強ははかどっている？, 8634:0 push 受験勉強ははかどっている？・３回目, 8635:0 push 受験勉強ははかどっている？・４回目, 9601:15 (+1)"
  },
  {
@@ -3036,7 +3036,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8526:0 push 理科の調子はどう？, 9580:11, 9585:80"
  },
  {
@@ -3046,7 +3046,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 9180:0 push 海外は行ったことあるの？, 9664:54, 9669:207"
  },
  {
@@ -3066,7 +3066,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8527:0 push 国語の調子はどう？, 9580:12, 9585:128"
  },
  {
@@ -3076,7 +3076,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8530:0 push 家族は何人？, 8628:0 push 家族は何人？, 9170:0 push 家族は何人？, 9580:15 (+5)"
  },
  {
@@ -3086,7 +3086,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8529:0 push 血液型を教えてよ？, 9580:14, 9585:187"
  },
  {
@@ -3096,7 +3096,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8531:0 push 好きな食べ物は？, 8789:0 push 好きな食べ物は？, 9580:16, 9585:200 (+2)"
  },
  {
@@ -3116,7 +3116,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8532:0 push 嫌いな食べ物ってあるの？, 9580:17, 9585:1"
  },
  {
@@ -3126,7 +3126,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8807:0 push 沙絵の嫌いなタイプって？, 9622:25, 9627:21"
  },
  {
@@ -3136,7 +3136,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8534:0 push 苦手な動物っている？, 9580:19, 9585:223"
  },
  {
@@ -3146,7 +3146,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8535:0 push 夏と冬、どっちが好き？, 9580:20, 9585:7"
  },
  {
@@ -3156,7 +3156,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8549:0 push いつもどんなテレビ見ているの？, 8644:0 push いつもどんなテレビ見ているの？, 9580:33, 9585:168 (+2)"
  },
  {
@@ -3176,7 +3176,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8533:0 push ペット飼ってるんだっけ？, 9580:18, 9585:18"
  },
  {
@@ -3186,7 +3186,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8536:0 push 菜々子はルーズソックスはかないの？, 9580:21, 9585:27"
  },
  {
@@ -3196,7 +3196,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8537:0 push チャームポイントは？, 8631:0 push チャームポイントは？, 9580:22, 9585:35 (+4)"
  },
  {
@@ -3216,7 +3216,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8550:0 push 好きな人はいるの？, 8648:0 push 好きな人はいるの？, 8810:0 push 好きな人はいるの？, 9580:34 (+7)"
  },
  {
@@ -3226,7 +3226,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8554:0 push どんなタイプの男が好き？, 8652:0 push どんなタイプの男が好き？, 9580:36, 9585:69 (+4)"
  },
  {
@@ -3246,7 +3246,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8556:0 push 嫌いな男のタイプは？, 8654:0 push 嫌いな男のタイプは？, 9580:37, 9585:88 (+2)"
  },
  {
@@ -3266,7 +3266,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8981:0 push 苦手な科目は？, 9166:0 push 苦手な科目は？, 9643:39, 9648:44 (+2)"
  },
  {
@@ -3286,8 +3286,18 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8538:0 push スリーサイズ教えてよ？, 9580:23, 9585:104"
+ },
+ {
+  "id": "IM_4502",
+  "ptr": 4502,
+  "jp": "麗美は社会が得意なんだね",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "todo",
+  "notes": "Symbol (selector) 8980:0 push 麗美は社会が得意なんだね, 9643:38, 9648:63"
  },
  {
   "id": "IM_4513",
@@ -3296,7 +3306,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8540:0 push 最近太ったんじゃない？, 9580:24, 9585:121"
  },
  {
@@ -3306,7 +3316,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8997:0 push どんなスポーツが好き？, 9643:55, 9648:111"
  },
  {
@@ -3336,7 +3346,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 9004:0 push 麗美の初恋はいつ？, 9643:62, 9648:89"
  },
  {
@@ -3346,7 +3356,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8541:0 push 趣味を教えてよ？, 8636:0 push 趣味を教えてよ？, 9176:0 push 趣味を教えてよ？, 9580:25 (+5)"
  },
  {
@@ -3366,7 +3376,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8542:0 push スポーツは好き？, 8637:0 push スポーツは好き？, 9177:0 push スポーツは好き？, 9580:26 (+5)"
  },
  {
@@ -3376,7 +3386,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8655:0 push 俺のことどう思う？, 9601:32, 9606:58, 9643:61 (+1)"
  },
  {
@@ -3386,7 +3396,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8543:0 push 旅行は好き？, 8639:0 push 旅行は好き？, 9179:0 push 旅行は好き？, 9580:27 (+5)"
  },
  {
@@ -3416,7 +3426,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8544:0 push どんな音楽が好きなの？, 8640:0 push どんな音楽が好きなの？, 9580:28, 9585:162 (+2)"
  },
  {
@@ -3426,7 +3436,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 9643:59, 9648:121"
  },
  {
@@ -3436,7 +3446,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8545:0 push どんな映画が好きなの？, 8641:0 push どんな映画が好きなの？, 9580:29, 9585:170 (+2)"
  },
  {
@@ -3446,7 +3456,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8546:0 push どんな本が好きなの？, 8642:0 push どんな本が好きなの？, 9580:30, 9585:176 (+2)"
  },
  {
@@ -3456,7 +3466,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 9643:60, 9648:134"
  },
  {
@@ -3466,7 +3476,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8547:0 push ゲームは好き？, 8645:0 push ゲームは好き？, 9580:31, 9585:183 (+2)"
  },
  {
@@ -3486,7 +3496,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8548:0 push 競馬は好き？, 9580:32, 9585:190"
  },
  {
@@ -3496,7 +3506,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8985:0 push 麗美の好きな食べ物は？, 9643:43, 9648:142"
  },
  {
@@ -3526,7 +3536,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8984:0 push 麗美のお父さんって何してる人？, 9643:42, 9648:152"
  },
  {
@@ -3536,7 +3546,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8994:0 push どんな本を読むの？, 9184:0 push どんな本を読むの？, 9643:52, 9648:161 (+2)"
  },
  {
@@ -3546,7 +3556,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8998:0 push 麗美はテレビ見るの？, 9643:56, 9648:185"
  },
  {
@@ -3566,7 +3576,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8991:0 push 小遣いはどのくらいもらっているの？, 9643:49, 9648:183"
  },
  {
@@ -3576,7 +3586,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 9000:0 push 麗美ってモテる？, 9643:58, 9648:191"
  },
  {
@@ -3596,7 +3606,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8987:0 push 誕生日はいつ？, 9006:9 push 雑談, 9643:45, 9648:200"
  },
  {
@@ -3606,7 +3616,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 9643:63, 9648:209"
  },
  {
@@ -3626,7 +3636,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8993:0 push 麗美は休みの日は何してるの？, 9643:51, 9648:217"
  },
  {
@@ -3636,7 +3646,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8992:0 push 家事なんかやることあるの？, 9643:50, 9648:1"
  },
  {
@@ -3656,7 +3666,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8999:0 push 麗美はゲームはやらないの？, 9643:57, 9648:17"
  },
  {
@@ -3666,7 +3676,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8337:7 push 雑談, 8352:0 push 誕生日はいつだっけ, 9558:16, 9563:97"
  },
  {
@@ -3676,7 +3686,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8988:0 push 麗美の弟･･･、亘君っていったっけ･･･、どんな子？, 9006:8 push 雑談, 9643:46, 9648:21"
  },
  {
@@ -3686,7 +3696,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8339:0 push 遥って学校どこだっけ？, 9558:1, 9563:99"
  },
  {
@@ -3696,7 +3706,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8340:0 push 遥は英語が苦手なんだよな, 9558:2, 9563:100"
  },
  {
@@ -3706,7 +3716,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8983:0 push 麗美の学校の先生ってどんな人？, 9643:41, 9648:39"
  },
  {
@@ -3716,7 +3726,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8345:0 push 遥の好きな食べ物は？, 9558:7, 9563:118"
  },
  {
@@ -3736,7 +3746,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8354:0 push どんなテレビが好き？, 8803:0 push どんなテレビが好き？, 9558:19, 9563:103 (+2)"
  },
  {
@@ -3746,7 +3756,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8995:0 push 麗美の好きな音楽は？, 9643:53, 9648:38"
  },
  {
@@ -3756,7 +3766,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8552:0 push 初恋はいつ？, 8650:0 push 初恋はいつ？, 8809:0 push 初恋はいつ？, 9558:26 (+9)"
  },
  {
@@ -3766,7 +3776,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8341:1 push 部活は何？, 8982:0 push 部活は何？, 9558:3, 9563:117 (+2)"
  },
  {
@@ -3776,7 +3786,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8358:0 push ボーイフレンドは多いの？, 9558:23, 9563:128"
  },
  {
@@ -3786,7 +3796,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8353:0 push どんな本が好き？, 9558:18, 9563:141"
  },
  {
@@ -3796,7 +3806,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8351:0 push 自分のチャームポイントってどこだと思う？, 9558:15, 9563:143"
  },
  {
@@ -3806,7 +3816,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8348:0 push 外国に行くとしたらどこがいい？, 9558:12, 9563:120"
  },
  {
@@ -3826,7 +3836,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 9558:24, 9563:124"
  },
  {
@@ -3836,7 +3846,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8360:0 push 遥の嫌いなタイプは？, 9558:25, 9563:147"
  },
  {
@@ -3846,7 +3856,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8344:0 push おじさんは元気？, 9558:6, 9563:151"
  },
  {
@@ -3856,7 +3866,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8785:0 push 部活動は？, 9622:3, 9627:173"
  },
  {
@@ -3866,7 +3876,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 9558:27, 9563:130"
  },
  {
@@ -3876,7 +3886,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8342:0 push 水泳部での種目は？, 9558:4, 9563:166"
  },
  {
@@ -3886,7 +3896,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8643:0 push 好きな動物は？, 9558:8, 9563:138, 9601:23 (+1)"
  },
  {
@@ -3906,7 +3916,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8512:2 push 雑談, 8519:0 push 体育祭っていつ？, 9580:5, 9585:107"
  },
  {
@@ -3916,7 +3926,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8783:0 push 英語は得意なんだっけ？, 9622:1, 9627:1"
  },
  {
@@ -3926,7 +3936,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8512:4 push 雑談, 8528:0 push 誕生日を教えて？, 8626:0 push 誕生日を教えて？, 8709:4 push 雑談 (+8)"
  },
  {
@@ -3946,7 +3956,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8514:1 push どこの学校？, 9580:1, 9585:117"
  },
  {
@@ -3956,7 +3966,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8516:1 push 何か部活やってるの？, 8619:0 push 何か部活やってるの？, 9164:0 push 何か部活やってるの？, 9580:2 (+5)"
  },
  {
@@ -3966,7 +3976,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8784:0 push 国語がキライなんだっけ？, 9622:2, 9627:206"
  },
  {
@@ -3976,7 +3986,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8517:0 push 好きな科目って何？, 8621:0 push 好きな科目って何？, 9580:3, 9585:138 (+2)"
  },
  {
@@ -3996,7 +4006,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8786:0 push どうして新体操部に入ったの？, 9622:4, 9627:11"
  },
  {
@@ -4006,7 +4016,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8618:0 push 学校はどこ？, 8782:0 push 学校はどこ？, 8979:0 push 学校はどこ？, 9601:0 (+5)"
  },
  {
@@ -4016,7 +4026,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8623:0 push 有希の学校は制服ないの？, 9601:5, 9606:88"
  },
  {
@@ -4026,7 +4036,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8625:0 push 放課後は学校で何してるんだい？, 9601:7, 9606:90"
  },
  {
@@ -4036,7 +4046,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8627:0 push 血液型を教えて？, 9601:9, 9606:94"
  },
  {
@@ -4046,7 +4056,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8787:1 push 部活での成績はどうだったの？, 9622:5, 9627:26"
  },
  {
@@ -4056,7 +4066,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8638:0 push 格闘技好きってコトはプロレスも好きなのかい？, 9601:18, 9606:101"
  },
  {
@@ -4066,7 +4076,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8647:0 push ボクシングはどうして始めたの？, 9601:27, 9606:103"
  },
  {
@@ -4076,7 +4086,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8797:0 push 休みの日は何してる？, 9622:15, 9627:35"
  },
  {
@@ -4086,7 +4096,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8800:0 push 新体操のほかに得意なスポーツは？, 9622:18, 9627:38"
  },
  {
@@ -4096,7 +4106,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8799:0 push 映画は好き？, 8996:0 push 映画は好き？, 9622:17, 9627:41 (+2)"
  },
  {
@@ -4106,7 +4116,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8801:0 push スポーツ観るのは好き？, 9622:19, 9627:53"
  },
  {
@@ -4116,7 +4126,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8804:0 push 料理は得意？, 9622:22, 9627:55"
  },
  {
@@ -4126,7 +4136,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8798:0 push 好きな音楽は？, 9622:16, 9627:56"
  },
  {
@@ -4136,7 +4146,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8802:0 push どんなゲームが好き？, 9622:20, 9627:57"
  },
  {
@@ -4146,7 +4156,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8806:0 push 好きなタイプは？, 9622:24, 9627:66"
  },
  {
@@ -4156,7 +4166,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8805:0 push ボーイフレンドは多い？, 9622:23, 9627:61"
  },
  {
@@ -4166,7 +4176,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 9622:26, 9627:70"
  },
  {
@@ -4176,7 +4186,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8791:0 push きょうだいなのに顔以外は似てないよね？, 9622:9, 9627:71"
  },
  {
@@ -4186,7 +4196,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8792:0 push 将来の夢は？, 8986:0 push 将来の夢は？, 9622:10, 9627:78 (+2)"
  },
  {
@@ -4196,7 +4206,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8793:0 push 子どものころどんな子だった？, 9622:11, 9627:80"
  },
  {
@@ -4206,7 +4216,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8796:0 push 大学に受かったら何がしたい？, 9622:14, 9627:81"
  },
  {
@@ -4216,7 +4226,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8790:0 push 何時間くらい勉強してる？, 9622:8, 9627:94"
  },
  {
@@ -4296,7 +4306,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 9163:0 push どこの学校だったっけ？, 9664:37, 9669:67"
  },
  {
@@ -4306,7 +4316,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 9186:0 push ボーイフレンドはいるの？, 9664:60, 9669:114"
  },
  {
@@ -4316,7 +4326,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 9171:0 push 好きな食べ物は何？, 9664:45, 9669:78"
  },
  {
@@ -4326,7 +4336,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 9178:0 push マリンスポーツは好き？, 9664:52, 9669:90"
  },
  {
@@ -4336,7 +4346,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 9182:0 push 競馬って好き？, 9664:56, 9669:91"
  },
  {
@@ -4346,7 +4356,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 9173:0 push 将来は何になりたいの？, 9664:47, 9669:97"
  },
  {
@@ -4356,7 +4366,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 9183:0 push どんなテレビが好きなの, 9664:57, 9669:109"
  },
  {
@@ -4366,7 +4376,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 9191:0 push どんな恋愛がしてみたいの？, 9664:65, 9669:111"
  },
  {
@@ -4376,7 +4386,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 9167:0 push 遥とはいつ知り合ったの？, 9664:41, 9669:116"
  },
  {
@@ -4386,7 +4396,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 9174:0 push 兄弟ってほしかった？, 9664:48, 9669:117"
  },
  {
@@ -4446,7 +4456,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8989:0 push 麗美って友だちは多い？, 9643:47, 9648:157"
  },
  {
@@ -4506,7 +4516,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8337:3 push 雑談, 8350:0 push 最近頑張っているみたいだね, 8795:0 push 最近頑張っているみたいだね, 8875:1 push 雑談 (+8)"
  },
  {
@@ -4560,6 +4570,16 @@
   "notes": "Symbol 7490:22 push showInfo"
  },
  {
+  "id": "IM_5072",
+  "ptr": 5072,
+  "jp": "子供の頃の思い出話をする",
+  "en": "",
+  "max": null,
+  "box": "topic",
+  "status": "todo",
+  "notes": "Symbol (selector) 9558:17, 9563:13"
+ },
+ {
   "id": "IM_5074",
   "ptr": 5074,
   "jp": "彼女のことについて",
@@ -4586,7 +4606,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8558:0 push 恋人ができたら何を期待する？, 9580:38, 9585:215"
  },
  {
@@ -4616,7 +4636,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8559:0 push 俺のこと男としてどう思う？, 9580:39, 9585:227"
  },
  {
@@ -4726,7 +4746,7 @@
   "en": "",
   "max": null,
   "box": "symbol",
-  "status": "todo",
+  "status": "data",
   "notes": "Symbol 7664:7 push mcrdHeader:with:"
  },
  {
@@ -4756,7 +4776,7 @@
   "en": "",
   "max": null,
   "box": "topic",
-  "status": "candidate",
+  "status": "todo",
   "notes": "Symbol (selector) 8788:0 push 沙絵の担任の先生ってどんな人？, 9622:6, 9627:28"
  },
  {
@@ -4766,7 +4786,7 @@
   "en": "",
   "max": null,
   "box": "symbol",
-  "status": "todo",
+  "status": "data",
   "notes": "Symbol 5699:8 push helpVal"
  },
  {
@@ -4796,7 +4816,7 @@
   "en": "",
   "max": null,
   "box": "symbol",
-  "status": "todo",
+  "status": "data",
   "notes": "Symbol 7694:11 push EvV:"
  },
  {
@@ -4816,7 +4836,7 @@
   "en": "",
   "max": null,
   "box": "string",
-  "status": "todo",
+  "status": "data",
   "notes": "String 5362:1 push asKanjiString"
  },
  {
@@ -4826,7 +4846,7 @@
   "en": "",
   "max": null,
   "box": "string",
-  "status": "todo",
+  "status": "data",
   "notes": "String 5350:0"
  },
  {
@@ -4846,7 +4866,7 @@
   "en": "",
   "max": null,
   "box": "string",
-  "status": "todo",
+  "status": "data",
   "notes": "String 5350:1"
  },
  {
@@ -4856,7 +4876,7 @@
   "en": "",
   "max": null,
   "box": "string",
-  "status": "todo",
+  "status": "data",
   "notes": "String 5350:2"
  },
  {
@@ -4866,7 +4886,7 @@
   "en": "",
   "max": null,
   "box": "string",
-  "status": "todo",
+  "status": "data",
   "notes": "String 5350:3"
  },
  {
@@ -4876,7 +4896,7 @@
   "en": "",
   "max": null,
   "box": "string",
-  "status": "todo",
+  "status": "data",
   "notes": "String 5350:4"
  },
  {
@@ -4886,7 +4906,7 @@
   "en": "",
   "max": null,
   "box": "string",
-  "status": "todo",
+  "status": "data",
   "notes": "String 5350:5"
  },
  {
@@ -4896,7 +4916,7 @@
   "en": "",
   "max": null,
   "box": "string",
-  "status": "todo",
+  "status": "data",
   "notes": "String 5350:6"
  },
  {
@@ -4906,7 +4926,7 @@
   "en": "",
   "max": null,
   "box": "string",
-  "status": "todo",
+  "status": "data",
   "notes": "String 5350:7"
  },
  {
@@ -4916,7 +4936,7 @@
   "en": "",
   "max": null,
   "box": "string",
-  "status": "todo",
+  "status": "data",
   "notes": "String 5350:8"
  },
  {
@@ -4926,7 +4946,7 @@
   "en": "",
   "max": null,
   "box": "string",
-  "status": "todo",
+  "status": "data",
   "notes": "String 5350:9"
  },
  {
@@ -4936,7 +4956,7 @@
   "en": "",
   "max": null,
   "box": "string",
-  "status": "todo",
+  "status": "data",
   "notes": "String 5364:0 push asKanjiString:"
  },
  {
@@ -4956,7 +4976,7 @@
   "en": "",
   "max": null,
   "box": "string",
-  "status": "todo",
+  "status": "data",
   "notes": "String 5413:0 push 無言:"
  },
  {
@@ -5046,7 +5066,7 @@
   "en": "",
   "max": null,
   "box": "string",
-  "status": "todo",
+  "status": "data",
   "notes": "String 5515:0"
  },
  {
@@ -5056,7 +5076,7 @@
   "en": "",
   "max": null,
   "box": "string",
-  "status": "todo",
+  "status": "data",
   "notes": "String 5515:1"
  },
  {
@@ -5066,7 +5086,7 @@
   "en": "",
   "max": null,
   "box": "string",
-  "status": "todo",
+  "status": "data",
   "notes": "String 5515:2"
  },
  {
@@ -5076,7 +5096,7 @@
   "en": "",
   "max": null,
   "box": "string",
-  "status": "todo",
+  "status": "data",
   "notes": "String 5515:3"
  },
  {
@@ -5086,7 +5106,7 @@
   "en": "",
   "max": null,
   "box": "string",
-  "status": "todo",
+  "status": "data",
   "notes": "String 5515:4"
  },
  {
@@ -5096,7 +5116,7 @@
   "en": "",
   "max": null,
   "box": "string",
-  "status": "todo",
+  "status": "data",
   "notes": "String 5515:5"
  },
  {
@@ -5106,7 +5126,7 @@
   "en": "",
   "max": null,
   "box": "string",
-  "status": "todo",
+  "status": "data",
   "notes": "String 5515:6"
  },
  {
@@ -5116,7 +5136,7 @@
   "en": "",
   "max": null,
   "box": "string",
-  "status": "todo",
+  "status": "data",
   "notes": "String 5515:7"
  },
  {
@@ -5126,7 +5146,7 @@
   "en": "",
   "max": null,
   "box": "string",
-  "status": "todo",
+  "status": "data",
   "notes": "String 5515:8"
  },
  {
@@ -5136,7 +5156,7 @@
   "en": "",
   "max": null,
   "box": "string",
-  "status": "todo",
+  "status": "data",
   "notes": "String 5515:9"
  },
  {
@@ -5146,7 +5166,7 @@
   "en": "",
   "max": null,
   "box": "string",
-  "status": "todo",
+  "status": "data",
   "notes": "String 5515:10"
  },
  {
@@ -5156,7 +5176,7 @@
   "en": "",
   "max": null,
   "box": "string",
-  "status": "todo",
+  "status": "data",
   "notes": "String 5515:11"
  },
  {
@@ -5476,7 +5496,7 @@
   "en": "",
   "max": null,
   "box": "string",
-  "status": "todo",
+  "status": "data",
   "notes": "String 6366:0 push 学力UP:with:"
  },
  {
@@ -6006,7 +6026,7 @@
   "en": "",
   "max": null,
   "box": "string",
-  "status": "todo",
+  "status": "data",
   "notes": "String 8083:0"
  },
  {
@@ -6016,7 +6036,7 @@
   "en": "",
   "max": null,
   "box": "string",
-  "status": "todo",
+  "status": "data",
   "notes": "String 8083:1"
  },
  {
@@ -6026,7 +6046,7 @@
   "en": "",
   "max": null,
   "box": "string",
-  "status": "todo",
+  "status": "data",
   "notes": "String 8083:2"
  },
  {
@@ -6036,7 +6056,7 @@
   "en": "",
   "max": null,
   "box": "string",
-  "status": "todo",
+  "status": "data",
   "notes": "String 8083:3"
  },
  {
@@ -6046,7 +6066,7 @@
   "en": "",
   "max": null,
   "box": "string",
-  "status": "todo",
+  "status": "data",
   "notes": "String 8083:4"
  },
  {
@@ -6056,7 +6076,7 @@
   "en": "",
   "max": null,
   "box": "string",
-  "status": "todo",
+  "status": "data",
   "notes": "String 8083:5"
  },
  {
@@ -6166,7 +6186,7 @@
   "en": "",
   "max": null,
   "box": "string",
-  "status": "todo",
+  "status": "data",
   "notes": "String 8218:0 push 欲しい物の値段"
  },
  {

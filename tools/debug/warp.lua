@@ -625,6 +625,144 @@ local SCENES = {
   },
 }
 
+-- Width probes. Skip intervening questions, never the window under test.
+local function method_code(index)
+  local p = obj_ptr(index)
+  return p + 4 + 4 * peek(p + 2)
+end
+for name, stop in pairs({blood=0, birthday=1, college=2, club=3}) do
+  SCENES[name] = {
+    setup = function()
+      for j, id in ipairs({7606,7607,7608,7628}) do
+        if j <= stop + 1 then poke(method_code(id), 0x78) end -- return self
+      end
+      slot_set(OBJ.Player, 13, oop_of(7600))
+      slot_set(OBJ.Player, 14, oop_of(7601))
+    end,
+    emit = SCENES.name_entry.emit,
+  }
+end
+SCENES.bio = {
+  setup = function()
+    SCENES.status_info.setup()
+    -- Skip the mask test for locked lines of the card.
+    local p = method_code(7490)
+    assert(peek(p + 105) == 0x13)
+    poke(p + 105, 0xa4)
+    poke(p + 106, 44) -- from 107 to 151
+    local known = obj_ptr(idx_of(slot_get(OBJ.Haruka,15)))
+    for j=0,15 do poke(known + j, 0x80) end
+    slot_set(OBJ.Haruka, 7, smallint(0x7fffff))
+  end,
+  emit = SCENES.status_info.emit,
+}
+SCENES.score = {
+  setup = function()
+    setup_omake_unlocked()
+    local p = method_code(7702)
+    assert(peek(p + 222) == 0x84)
+    poke(p + 222, 0x87) -- skip the introductory conversation
+    poke(p + 223, 0xa4)
+    poke(p + 224, 1)
+  end,
+  emit = SCENES.omake_score.emit,
+}
+SCENES.results = {
+  setup = function()
+    SCENES.epilogue_results.setup()
+    -- makeStudentsResult -> Array with: (self -> (self text at ID 1160))
+    local p = method_code(7720)
+    for i,v in ipairs({0x40,0x70,0x70,0x81,0x84,0x88,0xca,0xe7,0xea,0x7c}) do poke(p+i-1,v) end
+  end,
+  emit = SCENES.epilogue_results.emit,
+}
+SCENES.quiz = {
+  emit = function(e)
+    e.call_var(ASSOC.Player, SYM.BG, { STR.MY_02_XB })
+    e.push_var(ASSOC.Player)
+    e.push_var(ASSOC.Player)
+    e.push_int(1583) -- PL_16_0001
+    e.b(0xca)
+    e.send(oop_of(4147),1) -- quizAns:
+    e.b(0x87)
+  end,
+}
+SCENES.film = {
+  emit = function(e)
+    e.call_var(ASSOC.Player, SYM.BG, { STR.MY_02_XB })
+    -- Array with: the title portion of PL_19_0102, after metadata.
+    e.push_var(2550)
+    e.push_var(587)
+    e.push_var(ASSOC.Player)
+    e.push_int(2814)
+    e.b(0xca,0x81,0x80,6,0x81,0x80,31)
+    e.send(oop_of(1227),2)
+    e.send(oop_of(1017),1)
+    e.push_lit(oop_of(8049))
+    e.send(oop_of(3092),2)
+    e.b(0x87)
+  end,
+}
+-- Use the actual list selectors, with a representative table and title.
+for name, spec in pairs({topics={9558,7798,3}, school={6000,7760},
+                        songs={5657,8049}, subjects={6067,7805}, dates={5651,7805},
+                        items={7109,7805}, names={5457,7805}}) do
+  SCENES[name] = {
+    setup = function()
+      if name == 'names' then
+        for j,id in ipairs({2584,2587,2590,2594}) do slot_set(5457,j-1,oop_of(id)) end
+      elseif name == 'topics' then
+        -- Isolate four eligible zMap entries in a four-element array.
+        for j=0,3 do slot_set(7813,j,slot_get(9558,j+1)) end
+      end
+    end,
+    emit = function(e)
+      e.call_var(ASSOC.Player, SYM.BG, { STR.MY_02_XB })
+      if spec[3] then
+        e.call_var(2550, oop_of(4017), {oop_of(7813),oop_of(spec[2]),TRUE_OOP,{int=spec[3]}})
+      else
+        e.call_var(2550, oop_of(3092), {oop_of(spec[1]),oop_of(spec[2])})
+      end
+    end,
+  }
+end
+-- Pass representative runtime fragments through the game's message renderer.
+for name, indices in pairs({cards={5183,7662,7663},
+                            campus={2643,2646,2650}}) do
+  SCENES[name] = {
+    setup = function()
+      for j,id in ipairs(indices) do slot_set(7813,j-1,oop_of(id)) end
+      if #indices == 3 then slot_set(7813,3,oop_of(2507)) end
+    end,
+    emit = function(e)
+      e.call_var(ASSOC.Player, SYM.BG, { STR.MY_02_XB })
+      e.call_var(2550, oop_of(4017), {oop_of(7813),oop_of(7805),TRUE_OOP,{int=3}})
+    end,
+  }
+end
+SCENES.substitution = {
+  emit = function(e)
+    e.call_var(ASSOC.Player, SYM.BG, { STR.MY_02_XB })
+    e.call_var(ASSOC.PsxSystem, oop_of(3552), {{int=3}})
+    e.call_var(ASSOC.Player, SYM.SHOWMSG)
+    e.call_var(ASSOC.Player, SYM.clearAll)
+    for _, id in ipairs({5843,3182,2573,8149}) do
+      e.call_var(2550, oop_of(3009), {oop_of(id)})
+    end
+    e.call_var(2550, oop_of(3107))
+  end,
+}
+SCENES.missing = {
+  emit = function(e)
+    e.call_var(ASSOC.Player, SYM.BG, { STR.MY_02_XB })
+    e.call_var(ASSOC.PsxSystem, oop_of(3552), {{int=3}})
+    e.call_var(ASSOC.Player, SYM.SHOWMSG)
+    -- CheckBG:hideFg: with a sequence name (no such background).
+    e.call_var(ASSOC.Player, oop_of(3590), {oop_of(7630),FALSE_OOP})
+  end,
+}
+
+
 -- Add all 11 monthly movie theater marquees (ALT4.SP .. ALT14.SP)
 for m = 4, 14 do
   local name = string.format("movie_%02d", m)

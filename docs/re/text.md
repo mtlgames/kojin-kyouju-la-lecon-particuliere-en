@@ -7,7 +7,7 @@
 | **Scenario & UI** | 44 active `.T_` files in `KOJIN11.DAT` | 13,862 blocks, 1,091,897 bytes after PLZ. Six pupil routes, two girlfriend routes and Player. Includes 30 names in `PL_13`. |
 | **Unused scripts** | `BM_11`, `SE_11`, `XA_11..21` | 12,208 blocks, absent from all nine class tables. Four commands in `SE_11` have selectors 303..306. Another 19 files are empty. |
 | **Smalltalk Strings** | `KOJIN10.IM`, class 10, raw bytes | 746 objects, 277 with non-ASCII text. 136 display candidates after removing instance variables, parser strings and numeric comparison data. The extra class 10 entry counted during recon is a compiled method. |
-| **Smalltalk Symbols** | `KOJIN10.IM`, class 380, raw bytes | 3,304 objects, 1,771 with non-ASCII text. 467 outside method selectors and class names. The 482 display candidates include shared selectors. See the reference audit below. |
+| **Smalltalk Symbols** | `KOJIN10.IM`, class 380, raw bytes | 3,304 objects, 1,771 with non-ASCII text. 467 outside method selectors and class names. 484 extracted symbols including shared selectors after the zType audit. |
 | **Disc errors** | `SLPS_013.54`, file `0x45ECC..0x45F4F`, RAM `0x801F16CC..0x801F174F` | Five NUL-terminated CP932 strings on word boundaries. Final text ends at file byte `0x45F4B` inclusive, followed by four zero bytes. |
 
 ## `.T_` Binary Format (**verified** from `0x801BA888`, `0x801BA674`, and 26,066/26,070 blocks decoded)
@@ -83,6 +83,8 @@ Each class's slot 13 lists associations of exclusive upper limit to filename. `S
 
 `python -X utf8 tools/extract.py --audit` prints all 4,050 strings and symbols, classification and incoming object:slot references, omitting the ubiquitous intern arrays 2500 and 9749. A method reference records whether the bytecode pushes that literal as a value. IM.json abbreviates long reference lists. See `tools/st_refs.py` for table membership and specific literal slots checked.
 
-Use marker tests to distinguish labels from state. For example, 5206 (家庭教師代) is pushed in showInfo and sent in method 8128. Object 5152 (デート回数) is pushed in both showInfo and ScR:. Objects 2584..2607 include the eight name symbols that also expand dictionary codes. Prefer a display lookup or separate display strings for shared identities. Avoid changing interned keys or numeric comparisons. The 136 topic candidates in the six zMap arrays may only be dispatch keys. Verify their display paths before marking or translating them.
+The marker gate verifies labels on the profile and score screens. Object 5206 (家庭教師代) is pushed in showInfo and sent in method 8128. Object 5152 (デート回数) is pushed in both showInfo and ScR:. The eight name symbols also expand dictionary codes. Keep the dictionary expansions independent of display changes.
+
+Method 7799 selects conversation labels by zType and then sends the chosen selector with perform:. Read each zMap with the next object's parallel byte array. Types 200 to 207, 209 and 210 identify 138 distinct topic symbols, including 4502 and 5072 which lack question marks. The marker image leaves these symbols intact. Method 9479 looks up the display strings after unwrapping Association keys, before asString. The result still refers to the original option index. See [the marker notes](markers.md) for the other shared references and the limits of the test.
 
 An unmasked scan for CP932 kana runs and full names across archive streams, other IM bodies and the EXE found hits in scenario text, BG/SP graphics data and the known EXE messages. All seven EXE kana runs fell inside the error region. Static coverage cannot prove which labels are actually drawn, detect every code-built string, or read lettering in pixels. The marker tour and graphics survey cover those separately.

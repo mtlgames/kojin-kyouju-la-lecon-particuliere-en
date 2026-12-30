@@ -8,3 +8,6 @@ One line each: the reference file it belongs in, then the fact.
 - `pipeline.md` (Identity build) — PLZ's buffer hint can exceed decoded size plus two. Take the peak of decoded bytes plus unread payload across token boundaries. Smalltalk object padding can contain nonzero bytes.
 - `pipeline.md` (Extract) — A greedy table encoder can join adjacent literal characters into a dictionary word even when neither code has an alias. A zero-byte `{sep}` preserves those boundaries in 18 Kojin blocks.
 - `platform-ps1.md` — In the Play VM, check flags before class IDs. A CompiledMethod with primitive number 10 looks like a String. Selectors can also be pushed as display labels.
+- `platform-ps1.md` — A populated 0x5C font slot can still draw yen. Test the whole ASCII range against actual bitmap shapes.
+- `pipeline.md` (Width gate) — A choice list can change from one column to two based on the number of options. Include the scroll arrow and the name-entry cursor when measuring the last column.
+- `platform-ps1.md` — Replacing a Play symbol at a fixed oop still changes its text in the packed dictionary. Preserve old expansions and sort the intern arrays by encoded bytes again.
