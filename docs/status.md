@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 2. Debug tool is next; research and recon (phase 1) is done. Last build: the unedited disc, byte-identical to the dump (2026-12-31).
+- **Phase:** 3. Identity build is next; debug tool (phase 2) is done. Last build: the unedited disc, byte-identical to the dump (2026-12-31).
 - **Done:**
   - Phase 0 (Setup): repo wired (`tools/skill.py`, hooks, `rom.sha1`), tools fetched (PCSX-Redux qa-3, armips, xdelta3, mkpsxiso 2.30), `tools/disc.py` unpacks/repacks byte-identical (`tests/test_identity.py`), emulator selfcheck passes on OpenBIOS.
   - Phase 1 (Research and recon): all subsystems reverse-engineered and documented in `docs/re/` (`disc-and-archive.md`, `smalltalk-image.md`, `text.md`, `font-and-rendering.md`, `graphics.md`):
@@ -10,10 +10,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `KOJIN10.IM` (`PstI` Smalltalk Virtual Image, 9,756 OT entries, verified CRC32 `0xB1042C81`, primitive table at `0x801F17B4`).
     - Text: 44 active `.T_` files (13,872 blocks; `unpackText` at `0x801BA888`, `encodedBy` `Obj[5373]`, 302-entry `CvSelectorsMap` `Obj[9717]`), `KOJIN10.IM` `String` (`0x000A`) & display-used `Symbol` (`0x017C`) objects, and 5 Shift-JIS disc error strings in `SLPS_013.54` (`0x801F16CC..0x801F174B`).
     - Font: `A8X16RK.FN` already has full printable ASCII `0x21..0x7E` in clean 8×16 bitmaps, rendered natively as 1-cell half-width alongside 2-cell BIOS Shift-JIS on a 64×16 grid (`#メッセージ桁数 = 54`).
-    - Graphics survey (`docs/re/graphics.md`): 33 `.SP` files in scope (`SHOP1/5/6/7/8/9`, `STAT1..6`, `ALT4..14`, `PAGE1..8`, `COMMON.SP`); main title logo (`LOGO*.BG`) kept Japanese per D5; `SHOP2..4.SP`, `SVICONS.BI`, `*_EP_*.BG`, and demo leftovers (`DEMOBG`/`DEMOBACK`/`LOGO_NOT`) triaged.
-- **Next (phase 2 — Debug tool):**
-  - Build the cold-boot warp tool (`tools/debug/scenes.tsv` + Lua/Smalltalk hook) so `scene_states.py regen` reaches title, options, extras/omake, name entry, schedule, status (`STAT1..6`), shop (`SHOP5/6`), karaoke (`SHOP7`), car rental (`SHOP8`), movie theater (`ALT4..14`), dialogue/events across routes, and endings/credits (`PAGE1..8`), plus a string viewer.
-  - Strong leads in `KOJIN10.IM`: `Assoc(#TestEnable -> true)`, `#DebugWindow`, `#InfoWindow`, `#msgTest:if:then:if:then:`, `#epilogue`, and direct `.T_` event selectors (`0x20xxx`) on character classes.
+    - Graphics survey (`docs/re/graphics.md`): 32 active `.SP` files in scope (`SHOP1/5/6/7/9`, `STAT1..6`, `ALT4..14`, `PAGE1..8`, `COMMON.SP`); `SHOP8.SP` confirmed 0 references in `KOJIN10.IM`; main title logo (`LOGO*.BG`) kept Japanese per D5; `SHOP2..4.SP`, `SVICONS.BI`, `*_EP_*.BG`, and demo leftovers (`DEMOBG`/`DEMOBACK`/`LOGO_NOT`) triaged.
+  - Phase 2 (Debug tool):
+    - Cold-boot warp tool (`tools/debug/warp.lua`, `tools/debug/scenes.tsv`): reaches all **50 scenes** (title, options with unlocked omake, screen adjust, omake + all 5 submenus, name entry, prologue, weekly schedule, all 6 pupil status screens `STAT1..6` + personal info card `showInfo`, all 3 shops `SHOP5/6`, karaoke `SHOP7`, car rental, subject select, choice menu, save/load screens, dialogue across all 6 pupils + 2 GFs, all 11 monthly movie marquees `ALT4..14`, ending, epilogue results `PL_14.T_`, and credits `PAGE1..8.SP`) at full speed without `--debugger` via live Smalltalk OT-based RAM patching. Opt-in `GOD`, `NOENC`, `FAST`.
+    - Save editor (`tools/debug/save.py`, `tools/debug/save_layout.md`, `tests/test_save.py`): verified exact 2,735-byte `Tutor>>composeSave` layout + mirrored IEEE-802.3 CRC32 (`0x801F1588`) + SC header title update; real game-written base save `work/saves/base.mcd` and edited test saves `work/saves/test_rich.mcd` / `work/saves/test_late.mcd` pass cold-boot `scene_states.py regen --sav-cases` (Title → Continue → Slot 1 → Schedule).
+    - String viewer (`tools/debug/viewer.lua`): cold-boots and displays any range of `.T_` block IDs across all 9 character classes (`Haruka..Ayumi`, `Player`) through `Screen>>conversation:with:`, shooting every page on `MySTATOK` (`hitAnyKey`) and logging `TEXT <hex_id>` for `textcover.py`.
+    - `scene_states.py regen` passed **52/52** (50 scenes + 2 edited saves), 0 misses, 0 duplicate pictures; states + proof shots in `work/states/`.
+- **Next (phase 3 — Identity build):**
+  - Confirm `tests/test_identity.py` (whole-disc unpack + repack byte-identical to `rom/Kojin Kyouju - La Lecon Particuliere (Japan).bin`) plus identity roundtrip for `KOJIN10.IM` (`PstI` unpack/repack + CRC32) and `KOJIN11.DAT` (`Pcfl` + `PLZ` unpack/repack) so `build.py` and the phase-3 check prove byte-identical rebuilds across disc + archive + image.
 - **Content note:** all-ages console dating sim (1998); the player is 2 years older than the pupils he tutors, who are high-school seniors. A 2019 Game*Spark review says nothing explicit happens. If the script has a scene that sexualises a pupil, flag it here instead of writing it up.
 - **Open bugs:** none.
 - **Not checked:** keyboard input in the emulator's GUI window (setup's last manual step); real SCPH-5500 BIOS compatibility on another emulator before release; `OPENING.STR` audio track (whether it has sung Japanese lyrics requiring subtitles).

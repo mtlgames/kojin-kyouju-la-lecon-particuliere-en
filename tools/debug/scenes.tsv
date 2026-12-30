@@ -1,0 +1,77 @@
+# Kojin Kyouju: La Lecon Particuliere — Debug Tool Scene List
+# Format: scene<TAB>0xOT_ASSOC_ADDR=0xVAL[<TAB>frames]
+# Addresses in 0x80010000..0x800230DF reference permanent Smalltalk Object Table Association entries:
+#   0x8001D1A0 = Assoc(#LastBGNAME)    (FNV16 of loaded BG string)
+#   0x8001D1B0 = Assoc(#LastFG)        (FNV16 of loaded FG sprite string)
+#   0x8001D1C8 = Assoc(#LastSEQ)       (FNV16 of active BGM sequence string)
+#   0x8001D200 = Assoc(#LastTextBlock) (FNV16 of loaded .T_ filename)
+#   0x8001CAD8 = Assoc(#MySTATEnable)  (0 while pupil status screen is open)
+#   0x8001CAF0 = Assoc(#ScheduleSG)    (1 when epilogue FontWindow is active)
+#   0x8001CBC0 = Assoc(#MsgWndParamNow)(SmallInteger message window style 0..9)
+#   0x80014E68 = Assoc(#DATE)          (DATE % 65536; verifies monthly movie date)
+
+# Title, Options, Screen Adjust, and Omake (Extras)
+title	0x8001D1A0=0x0E06	1200
+option	0x8001D1A0=0x0411	1500
+screen_adjust	0x8001D200=0x8728	1500
+omake	0x8001D1A0=0x0411	1500
+omake_event	0x8001D200=0x8728	1600
+omake_sound	0x8001D1A0=0x6133	1600
+omake_score	0x8001D200=0x8728	1600
+omake_karaoke	0x8001D1A0=0x0210	1600
+omake_allgfx	0x8001D200=0x8728	1600
+
+# Character Make, Prologue, Weekly Schedule
+name_entry	0x8001D1A0=0x6133	1600
+prologue	0x8001D200=0x90CA	1600
+schedule	0x8001D1A0=0xBA8C	1600
+
+# All 6 Pupil Status Screens (STAT1.SP..STAT6.SP) + Personal Info Window (showInfo)
+status_haruka	0x801F5BE0=0x02	1600
+status_nanako	0x801F5BE0=0x02	1600
+status_yuuki	0x801F5BE0=0x02	1600
+status_sae	0x801F5BE0=0x02	1600
+status_remi	0x801F5BE0=0x02	1600
+status_chihiro	0x801F5BE0=0x02	1600
+status_info	0x8001D1A0=0x25E9	1600
+
+# Shops (SHOP5.SP & SHOP6.SP), Karaoke (SHOP7.SP), Car Rental, Subject Select, Choices
+shop_dept	0x8001D1A0=0x4F68	1600
+shop_street	0x8001D1A0=0x40FD	1600
+shop_conv	0x8001D1A0=0x7C22	1600
+karaoke	0x8001D1A0=0x0210	1600
+car_rental	0x8001D200=0x90CA	1600
+subject_select	0x8001CBC0=0x0002	1600
+dlg_choice	0x8001D1A0=0xD2AC	1600
+
+# Memory Card Save & Load Screens
+save_menu	0x8001CBC0=0x0005	2600
+load_menu	0x8001D200=0xD3D5	2600
+
+# Dialogue Scenes Across All 6 Pupil Routes & Both GF Routes
+dlg_haruka	0x8001D1A0=0x7B98	1600
+dlg_nanako	0x8001D1A0=0xAE0E	1600
+dlg_yuuki	0x8001D1A0=0x9171	1600
+dlg_sae	0x8001D200=0xC97E	1600
+dlg_remi	0x8001D1A0=0xF1E1	1600
+dlg_chihiro	0x8001D1A0=0xD679	1600
+dlg_yumiko	0x8001D1B0=0x9AC2	1600
+dlg_ayumi	0x8001D1B0=0x27AA	1600
+
+# All 11 Monthly Movie Theater Marquees (ALT4.SP..ALT14.SP)
+movie_04	0x80014E68=0x215D	1600
+movie_05	0x80014E68=0x217B	1600
+movie_06	0x80014E68=0x219A	1600
+movie_07	0x80014E68=0x21B8	1600
+movie_08	0x80014E68=0x21D7	1600
+movie_09	0x80014E68=0x21F6	1600
+movie_10	0x80014E68=0x2214	1600
+movie_11	0x80014E68=0x2233	1600
+movie_12	0x80014E68=0x2251	1600
+movie_13	0x80014E68=0x2270	1600
+movie_14	0x80014E68=0x228F	1600
+
+# Ending, Epilogue Results (PL_14.T_), and Credits Scroll (PAGE1..8.SP)
+ending_haruka	0x8001D200=0x173E	2000
+epilogue_results	0x8001CAF0=0x0001	2600
+credits	0x8001D1C8=0xC561	2400
