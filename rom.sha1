@@ -1,2 +1,3 @@
 # SHA-1 of the supported dump, in sha1sum format (`sha1sum -c rom.sha1` works too). One line per file for discs.
-<sha1>  rom/<file>
+b03ed9035280357e52cce4ba27e40573ec28ccce  rom/Kojin Kyouju - La Lecon Particuliere (Japan).cue
+070ee165143235d0101596950bd8eeb87523600c  rom/Kojin Kyouju - La Lecon Particuliere (Japan).bin

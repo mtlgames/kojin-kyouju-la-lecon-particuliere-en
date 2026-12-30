@@ -1,0 +1,4 @@
+# Cold boot: MYCOM and SCIO/Stingray logos, skip the opening movie, stop on the title menu
+2000 -
+6 start
+900 -
