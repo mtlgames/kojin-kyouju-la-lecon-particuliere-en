@@ -29,12 +29,17 @@ def changes(objects=None, streams=None):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--markers', action='store_true', help='build diagnostic kojin_marker.cue')
+    parser.add_argument('--japanese', action='store_true', help='identity build, kojin_identity.cue')
     args = parser.parse_args()
     check_rom.check()
     if args.markers:
         import markers
         OUT = OUT.with_name('kojin_marker.bin')
         disc.pack(markers.build(), OUT)
-    else:
+    elif args.japanese:
+        OUT = OUT.with_name('kojin_identity.bin')
         disc.pack(changes(), OUT)
+    else:
+        import english
+        disc.pack(english.changes(), OUT)
     print("built", OUT.relative_to(ROOT))

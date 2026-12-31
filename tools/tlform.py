@@ -207,8 +207,8 @@ def compile(row, en):
         raise ValueError(f"{row['id']}: {bad}")
     notes, items = row['notes'].split('|'), runs(row)
     first = {name: token(notes.index(name)) for name in ('TCWAIT', 'KCWAIT') if name in notes}
-    split = re.compile('|'.join(map(re.escape, BREAKS)))
-    parts = iter(split.split(en))
+    chunks = re.split('(' + '|'.join(map(re.escape, BREAKS)) + ')', en)
+    parts = zip(chunks[0::2], ['', *chunks[1::2]], strict=True)
     pending = [[]]  # inserted text per part, in the original order
     for item in items:
         if item[0] == 'run' and item[2] in BREAKS:
@@ -222,7 +222,9 @@ def compile(row, en):
 
     def part():
         nonlocal speaking
-        text, queue = next(parts).strip(), list(next(pending))
+        (raw, before), queue = next(parts), list(next(pending))
+        # A face change or sound inside the page: keep the space between the sentences around it.
+        text, lead = raw.strip(), ' ' if before == '[E]' and raw[:1].isspace() else ''
         # Only a speech has engine quotes. Double quotes inside narration stay plain ASCII.
         if speaking or text.startswith('"'):
             pieces = text.split('"')
@@ -235,7 +237,7 @@ def compile(row, en):
         def insert(m):
             k = next(k for k, item in enumerate(queue) if f'[{VARS[item[2]]}]' == m[0])
             return f'{{var:{queue.pop(k)[1]:02X}}}'
-        return TAG.sub(insert, text)
+        return lead + TAG.sub(insert, text)
 
     out, opened = '', False
     for item in items:

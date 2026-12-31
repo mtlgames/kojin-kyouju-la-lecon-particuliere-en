@@ -533,7 +533,7 @@
   "id": "PL_11_0053",
   "ptr": 13364,
   "jp": "  　１月  　２月  　３月  　４月  　５月  　６月  　７月  　８月  　９月  １０月  １１月  １２月",
-  "en": "January FebruaryMarch   April   May     June    July    August  Sept.   October NovemberDecember",
+  "en": "January Feb.    March   April   May     June    July    August  Sept.   October Nov.    December",
   "max": null,
   "box": "calendar",
   "status": "todo",

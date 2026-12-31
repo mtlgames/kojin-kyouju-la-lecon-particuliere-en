@@ -273,7 +273,7 @@
   "id": "PL_12_0027",
   "ptr": 2877,
   "jp": "スロット１とスロット２のどちらのメモリーカードにも空き/領域がありませんのでセーブできません。/別のメモリーカードを差してやり直してください。",
-  "en": "You cannot save because neither memory card/in slot 1 or slot 2 has any free space./Please insert another memory card and try again.",
+  "en": "You cannot save because the memory cards/in slots 1 and 2 are both full./Please insert another memory card and try again.",
   "max": null,
   "box": "prompt",
   "status": "todo",

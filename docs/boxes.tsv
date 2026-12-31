@@ -7,7 +7,7 @@ item	none	26	work/qa/marker/items/final.png	Names as text in a two-column list. 
 song	none	26	work/qa/marker/songs/final.png	Two-column list. SHOP7 has separate artwork.
 name	none	8	work/qa/marker/names/final.png	Short names also fit 14-cell speaker strip.
 zodiac	none	12	work/qa/marker/substitution/final.png	Reserved expansion within the dialogue line.
-birth-label	none	6	work/qa/marker/birthday/final.png	Calendar labels start at x20.
+birth-label	none	8	work/qa/marker/birthday/final.png	Label from column 5, value from column 20: 'Birthday' fits.
 blood	none	6	work/qa/marker/blood/final.png	probe
 college	none	18	work/qa/marker/campus/final.png	Campus field also used in player responses.
 school	none	26	work/qa/marker/school/final.png	At x32 and x264. STAT artwork is independent.

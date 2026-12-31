@@ -27,12 +27,12 @@ prologue	0x8001D200=0x90CA	1600
 schedule	0x8001D1A0=0xBA8C	1600
 
 # All 6 Pupil Status Screens (STAT1.SP..STAT6.SP) + Personal Info Window (showInfo)
-status_haruka	0x801F5BE0=0x02	1600
-status_nanako	0x801F5BE0=0x02	1600
-status_yuuki	0x801F5BE0=0x02	1600
-status_sae	0x801F5BE0=0x02	1600
-status_remi	0x801F5BE0=0x02	1600
-status_chihiro	0x801F5BE0=0x02	1600
+status_haruka	0x8001D1A0=0x2B99	1600
+status_nanako	0x8001D1A0=0x2B99	1600
+status_yuuki	0x8001D1A0=0x2B99	1600
+status_sae	0x8001D1A0=0x2B99	1600
+status_remi	0x8001D1A0=0x2B99	1600
+status_chihiro	0x8001D1A0=0x2B99	1600
 status_info	0x8001D1A0=0x25E9	1600
 
 # Shops (SHOP5.SP & SHOP6.SP), Karaoke (SHOP7.SP), Car Rental, Subject Select, Choices

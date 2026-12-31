@@ -4,7 +4,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 
 ## Commands (run from repo root)
 - Build:    `python -X utf8 build.py`        -> build/kojin_en.bin + .cue (checks the dump against `rom.sha1` first)
-- Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this). Whole-disc tests: `python -X utf8 -m pytest -m slow tests`
+- Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this). Whole-disc tests: `python -X utf8 -m pytest -m slow tests`; build against dump: `python -X utf8 tools/phase7_check.py`
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/kojin_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Warp:     `python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom build/kojin_en.cue --warp tools/debug/warp.lua --out work/states --jobs 4 --resume --sav-cases "work/saves/test_*.mcd" --sav-route "2000 -;6 start;900 -;6 circle;2200 -;6 circle;700 -" --sav-flag 0x8001D1A0=0xBA8C` (never ask the user to play to a scene)
 - Viewer:   `emu.py build/kojin_en.cue --out work/qa/view --script tools/debug/viewer.lua --var "VIEW_CLS='Haruka'" --var "VIEW_FROM=9" --var "VIEW_TO=11" --mash 30 --mash-key circle --frames 4000`

@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Build in progress: insert the English script and graphics. Phase 6 passed on 2026-12-31.
+- **Phase:** 8. QA in the emulator. Phase 7 passed on 2026-12-31.
 - **Done:**
   - Phase 0 (Setup): repo wired (`tools/skill.py`, hooks, `rom.sha1`), tools fetched (PCSX-Redux qa-3, armips, xdelta3, mkpsxiso 2.30), `tools/disc.py` unpacks/repacks byte-identical (`tests/test_identity.py`), emulator selfcheck passes on OpenBIOS.
   - Phase 1 (Research and recon): all subsystems reverse-engineered and documented in `docs/re/` (`disc-and-archive.md`, `smalltalk-image.md`, `text.md`, `font-and-rendering.md`, `graphics.md`):
@@ -23,10 +23,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 6 (Translate) passed `python -X utf8 tools/translate_check.py` (about 10 seconds): all 16,924 text rows are English (11,446 script rows that pass the lint, 5,440 name plates, 38 fixed-grid rows), each of the 46 script files had a codex accuracy review, each of the 42 story chapters has a current verdict, and the 31 sprite sheets the game uses redraw in English from the original disc (`tools/gfx.py`, words in `gfx/*.tsv`). Nothing is in a build yet: no English build has been made or booted.
     - Tools: `tools/batches.py` (batches, `check`, `fix FILE`), `tools/tlform.py` (translator view to engine tokens), `tools/tlrows.py` (row classes and widths), `tools/grids.py` (fixed grids), `tools/review.py` (codex: `pairs` for accuracy, `story` for the story pass).
     - A change to `script/` voids the verdict of its chapter. Run `python -X utf8 tools/review.py story` afterwards: it reviews only the chapters that changed.
-- **Next (phase 7, insert, fit, check):**
-  - Start with `docs/phase7-notes.md`: the engine work (name plate and curly quotes, word wrap, extra pages, topic menu table, date joins), then its list of things to look at on screen.
-  - Make `build.py` compile the script and call `gfx.changes(archive)`. It is still the identity build, and phase 3's check has to keep passing.
-  - Go through the open lines of `docs/polish.md` (optional wording fixes from the reviews). Each needs a fix or a ruling before phase 8. Apply them in one go, then run the story pass on the changed chapters.
+  - Phase 7 (Insert, fit, check) passed `python -X utf8 tools/phase7_check.py`. `build.py` makes the English disc (`--japanese` gives the identity build); the engine patches are in `tools/engine.py`, described in `docs/re/english-build.md`. `docs/polish.md` is fully ticked. All 52 scenes and saves regenerate from a cold boot of the English build.
+    - Fixed on the way: a black boot that depended on memory layout (the archive directory read, `docs/re/english-build.md`). 30 layouts booted after the fix.
+- **Next (phase 8, QA in the emulator):**
+  - Tours and visual-QA verdicts per the skill; `tools/debug/viewer.lua` shows any block in the game's box.
+  - Go through "To look at on screen" in `docs/phase7-notes.md`, plus: the memory card title in the console's card screen, the memory card message halves (PL_12_0043-0046, 0082-0085), and the "Y" after prices (IM_5060), which should read "yen" if it fits.
 - **Content note:** all-ages console dating sim (1998); the player is 2 years older than the pupils he tutors, who are high-school seniors. A 2019 Game*Spark review says nothing explicit happens. If the script has a scene that sexualises a pupil, flag it here instead of writing it up. Flagged: 139 rows, ids in `docs/content-flags.md`. They read as harmless lines instead (D10); don't restore them.
 - **Open bugs:** none.
 - **Not checked:** keyboard input in the emulator's GUI window (setup's last manual step); real SCPH-5500 BIOS compatibility on another emulator before release.

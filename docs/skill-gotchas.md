@@ -20,4 +20,6 @@ One line each: the reference file it belongs in, then the fact.
 - `translation.md` §Story pass: codex sometimes writes `## Issues` where the parser wants `### Issues`. Normalise the headings before reading the verdict.
 - `translation.md` §Story pass: apply only Critical and Important fixes after the first round. Each Minor fix changes the chapter, voids its verdict and brings new Minors in the next round.
 - `graphics.md` §Parallel redraws: item names drawn in a sprite sheet and typed in the script drift apart when a review changes the script. Test that both spell them the same (`test_drawn_names_match_the_script`).
+- `platform-ps1.md`: in the Play VM a new pointer object needs flags 0x48 like the game's arrays; 0x40 booted black.
+- `pipeline.md` (§Checks): one booting build proves one memory layout. This game locked in its CD queue at 3 heap addresses of 30: pad the image in 4-byte steps and smoke each before trusting a boot.
 - `batches.py fix` applies nothing when one row of the file fails. Read its last line, or good fixes are lost without a sound.

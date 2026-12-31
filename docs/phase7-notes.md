@@ -1,6 +1,7 @@
 # Notes for phase 7 (insert, fit, check)
 
-Written while translating. Everything here still has to be built or looked at in the emulator.
+Written while translating. The engine work is built (`docs/re/english-build.md`). The list of things to look at on
+screen is phase 8's.
 
 ## Engine work
 

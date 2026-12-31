@@ -208,8 +208,9 @@ def topic_labels(image, labels):
         objects.append(psti.Object(cls, flags, data, bytes(-len(data) % 4)))
         return len(objects) - 1
 
-    keys = append(11, 64, pointers(labels))
-    values = append(11, 64, pointers(append(10, 0, s) for s in labels.values()))
+    # 0x40 marks a pointer object; the game's own arrays also carry 0x08.
+    keys = append(11, 0x48, pointers(labels))
+    values = append(11, 0x48, pointers(append(10, 0, s) for s in labels.values()))
     method = bytearray(objects[9479].data)
     if method[2] != 7 or method[62:64] != b'\x12\xd4' or method[-5:] != b'\xa3\xd6\x11\xd5\x7c':
         raise ValueError('unexpected gatherSelectItems: method')
