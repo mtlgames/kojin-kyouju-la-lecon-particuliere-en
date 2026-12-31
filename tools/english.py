@@ -1,5 +1,6 @@
 """Compile script/ and gfx/ into the three files of the English disc. build.py calls changes()."""
 import json
+import unicodedata
 
 import disc
 import engine
@@ -21,6 +22,10 @@ JOINED = {'IM_3923': ':00',
           'IM_3913': '／', 'IM_7662': 'Ｋｏｊｉｎ　Ｋｙｏｕｊｕ　', 'IM_7663': 'Ｓｙｓｔｅｍ　Ｆｉｌｅ'}
 # Punctuation the engine joins into dialogue, kept as data rows: the '(' before a price, the dot of a silent pause.
 PUNCTUATION = {8216: b'(', 5412: b'.'}
+# String>>asInteger turns a weekday symbol into 0..6 by comparing its name with these: {comparison string: symbol}.
+WEEKDAYS = {5332: 3182, 5334: 3185, 5335: 3188, 5337: 2839, 5338: 3192, 5340: 3195, 5341: 3198}
+# Full-width digits the engine joins into messages: the lesson hours of blockNoName: and the count of 留守電件数.
+DIGITS = (*range(5516, 5526), 5528, 5529, *range(8084, 8090))
 
 
 def load():
@@ -69,6 +74,9 @@ def image(src, rows):
         if r['id'] in EMPTY:
             replacements[r['ptr']] = b''
     replacements |= PUNCTUATION
+    replacements |= {string: replacements[symbol] for string, symbol in WEEKDAYS.items()}
+    for i in DIGITS:
+        replacements[i] = unicodedata.normalize('NFKC', src.image.objects[i].data.decode('cp932')).encode('ascii')
     patched = engine.methods(src.image.objects)
     if overlap := patched.keys() & replacements.keys():
         raise ValueError(f'two patches for objects {sorted(overlap)}')

@@ -14,6 +14,7 @@ import english  # noqa: E402
 import extract  # noqa: E402
 import pages  # noqa: E402
 import psti  # noqa: E402
+import st_refs  # noqa: E402
 import stpatch  # noqa: E402
 import tlform  # noqa: E402
 import tlrows  # noqa: E402
@@ -72,7 +73,7 @@ def test_program_patch_changes_only_its_instructions():
         engine.program(bytes(out))
 
 
-def run(method, objects, temps, sends, ivs=(), start=0, stop=None):
+def run(method, objects, temps, sends, ivs=(), start=0, stop=None, this='self'):
     """Interpret the bytecode two patched methods use. Strings are bytes; `sends` answers the other selectors."""
     header, literals, code = stpatch.split(method)
     listed = {pc: (raw, kind, target) for pc, raw, kind, target in stpatch.instructions(code)}
@@ -111,7 +112,7 @@ def run(method, objects, temps, sends, ivs=(), start=0, stop=None):
         elif 0x68 <= op < 0x70:
             temps[op - 0x68] = stack.pop()
         elif op in (0x70, 0x73, 0x75, 0x76, 0x77):
-            stack.append({0x70: 'self', 0x73: None, 0x75: 0, 0x76: 1, 0x77: 2}[op])
+            stack.append({0x70: this, 0x73: None, 0x75: 0, 0x76: 1, 0x77: 2}[op])
         elif op == 0x7c:
             return stack.pop()
         elif op == 0x81 and raw[1] >> 6 == 2:
@@ -123,6 +124,8 @@ def run(method, objects, temps, sends, ivs=(), start=0, stop=None):
             stack.append(send(literal(raw[1] & 31), stack.pop(), args))
         elif op == 0x87:
             stack.pop()
+        elif op == 0x88:
+            stack.append(stack[-1])
         elif op == 0xc0:
             index = stack.pop()
             stack.append(stack.pop()[index - 1])
@@ -189,6 +192,38 @@ def test_a_name_part_stops_at_nine_bytes():
     assert add(b'A Abcdefgh', b'i') == b'A Abcdefghi'
     assert add(b'A Abcdefghi', b'j') == b'A Abcdefghi'
     assert add(b'A Abcdefgh', kanji) == b'A Abcdefgh'
+
+
+@needs_dump
+def test_translated_weekdays_still_convert_to_their_number():
+    src = extract.Source()
+    im = psti.unpack(english.image(src, english.load()['IM']))
+    # String>>asInteger, object 5343; the weekday symbols from Sunday on.
+    names = [bytes(im.objects[i].data) for i in english.WEEKDAYS.values()]
+    assert names[0] == b'Sunday' and names[6] == b'Saturday'
+    assert [run(im.objects[5343].data, im.objects, [None] * 8, {}, this=name) for name in names] == list(range(7))
+
+
+@needs_dump
+def test_text_the_engine_inserts_is_english():
+    """Every string or symbol a tlform.VARS method can return, its literal tables included."""
+    src = extract.Source()
+    refs = st_refs.References(src.image.objects)
+    built = psti.unpack(english.image(src, english.load()['IM'])).objects
+    japanese = []
+    for method, selector in refs.methods.items():
+        if refs.text(selector) not in {*tlform.VARS, 'blockNoName:'}:  # the hour the lesson times are built from
+            continue
+        literals = st_refs.slots(built[method])
+        for n in st_refs.pushed_literals(built[method]):
+            if n >= len(literals) or literals[n] is None:
+                continue
+            table = built[literals[n]].cls == 11
+            for i in st_refs.slots(built[literals[n]]) if table else [literals[n]]:
+                o = built[i] if i is not None else None
+                if o and o.cls in (st_refs.STRING, st_refs.SYMBOL) and not o.flags and not o.data.isascii():
+                    japanese.append((refs.text(selector), i, o.data.decode('cp932', 'replace')))
+    assert not japanese
 
 
 def test_insert_widths_cover_the_longest_string():

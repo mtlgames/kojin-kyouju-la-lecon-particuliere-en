@@ -22,6 +22,14 @@ Send bytecodes: `0xD0..0xFF` hold the literal index in 4 bits, so only literals 
 (`engine.send0`/`send1` do). `tests/test_engine.py` runs the patched card-title and name-entry methods in a small
 interpreter.
 
+## Text that rows do not cover
+
+Objects `st_refs.py` keeps out of `script/` or marks as data, but the English build still has to change:
+
+- `String>>asInteger` (5343) compares a weekday symbol's name with seven Japanese strings. They get the translated names (`english.WEEKDAYS`), or every date lands on Sunday.
+- `#映画館` (3141) is both a `perform:` selector and the movie date's meeting place. `engine.meet_place` gives 5682 its own String and leaves the symbol alone.
+- The full-width digit tables of `blockNoName:` and `留守電件数` become ASCII (`english.DIGITS`).
+
 ## New objects
 
 A new pointer object (an array) needs flags `0x48`, the value of the game's own arrays, not `0x40`. With `0x40` the

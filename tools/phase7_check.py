@@ -75,7 +75,8 @@ def check_image(new, src):
     suffix = base[6365].data  # selectors built at run time from a subject and this suffix (markers.im_changes)
     symbols = {base[i].data: i for i in st_refs.slots(base[9749])}
     subjects = {symbols[base[i].data + suffix] for i in st_refs.slots(base[6067]) if i in text}
-    allowed = text | subjects | TABLES | set(english.PUNCTUATION) | set(engine.methods(list(base)))
+    allowed = text | subjects | TABLES | set(english.PUNCTUATION) | set(english.WEEKDAYS) | set(english.DIGITS) \
+        | set(engine.methods(list(base)))
     changed = {i for i, o in enumerate(base) if built[i] != o}
     if changed - allowed:
         fail(f'image objects changed: {sorted(changed - allowed)[:8]}')

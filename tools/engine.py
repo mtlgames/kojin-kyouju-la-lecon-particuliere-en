@@ -10,6 +10,7 @@ SPACE, ASCII_VALUE, CONCAT = 2515, 811, 1056
 ADD, FLUSH, ADD_NAME, PICK_CELL, SCHEDULE_MESSAGE, FRIENDS_RESULT = 5550, 5549, 7595, 7605, 7077, 7725
 INFO_CARD, DRAW_NAME = 7490, 7594
 LECTURE_TIP, PUPIL_COUNT = 7953, 7715
+MEET_PLACE, MOVIE_THEATER = 5682, 3141
 ASK_STRING = 1224  # #asString
 BIRTHDAY, REGISTRATION, RESULT_NAME, GF_NAME, CARD_TITLE = 7608, 7631, 7727, 5630, 7664
 STRING, FIND_STRING, COPY = 10, 1129, 1227
@@ -190,6 +191,14 @@ def add_string(objects, text):
     return oop(len(objects) - 1)
 
 
+def meet_place(original, objects):
+    """デート待ち合わせ場所: a movie date meets at #映画館. That symbol stays (適当にぶらつく performs it as a selector),
+    so the text a line shows is its own String."""
+    header, literals, code = stpatch.split(original)
+    literals[literals.index(oop(MOVIE_THEATER))] = add_string(objects, 'the movie theater')
+    return stpatch.join(header, literals, code)
+
+
 def month_and_day(original, objects):
     """getBirthdayBy:voices:on: the English month slots and columns.
 
@@ -301,6 +310,7 @@ def methods(objects):
         CARD_TITLE: card_title(objects[CARD_TITLE].data, objects),
         LECTURE_TIP: lecture_tip(objects[LECTURE_TIP].data, objects),
         PUPIL_COUNT: ascii_numbers(objects[PUPIL_COUNT].data),
+        MEET_PLACE: meet_place(objects[MEET_PLACE].data, objects),
         # 「 and 」 open and close the name plate; the English stores the half-width brackets.
         SPEECH_OPEN: b'\xa2',
         SPEECH_CLOSE: b'\xa3',
