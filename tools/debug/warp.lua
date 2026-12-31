@@ -364,7 +364,13 @@ end
 local PUPILS = { OBJ.Haruka, OBJ.Nanako, OBJ.Yuuki, OBJ.Sae, OBJ.Remi, OBJ.Chihiro }
 local GIRLS  = { OBJ.Haruka, OBJ.Nanako, OBJ.Yuuki, OBJ.Sae, OBJ.Remi, OBJ.Chihiro, OBJ.Yumiko, OBJ.Ayumi }
 
+local function setup_player_name()
+  slot_set(OBJ.Player, 13, oop_of(7600)) -- default family name (Manabe)
+  slot_set(OBJ.Player, 14, oop_of(7601)) -- default given name (Manabu)
+end
+
 local function setup_rich_player()
+  setup_player_name()
   slot_set(OBJ.Player, 9,  smallint(80))     -- 魅力
   slot_set(OBJ.Player, 11, smallint(10))     -- 疲労度
   slot_set(OBJ.Player, 17, smallint(80))     -- 国語
@@ -567,19 +573,20 @@ local SCENES = {
   },
 
   -- Representative dialogue across all 6 pupil routes + 2 GF routes
-  dlg_haruka  = { emit = function(e) e.call_var(ASSOC.Haruka,  SYM.firstTutor) end },
-  dlg_nanako  = { emit = function(e) e.call_var(ASSOC.Nanako,  SYM.firstTutor) end },
-  dlg_yuuki   = { emit = function(e) e.call_var(ASSOC.Yuuki,   SYM.firstTutor) end },
+  dlg_haruka  = { setup = setup_player_name, emit = function(e) e.call_var(ASSOC.Haruka,  SYM.firstTutor) end },
+  dlg_nanako  = { setup = setup_player_name, emit = function(e) e.call_var(ASSOC.Nanako,  SYM.firstTutor) end },
+  dlg_yuuki   = { setup = setup_player_name, emit = function(e) e.call_var(ASSOC.Yuuki,   SYM.firstTutor) end },
   dlg_sae     = {
+    setup = setup_player_name,
     emit = function(e)
       e.call_var(ASSOC.Player, SYM.BG, { STR.MY_02_XB })
       e.call_var(ASSOC.Sae, SYM.firstTutor)
     end,
   },
-  dlg_remi    = { emit = function(e) e.call_var(ASSOC.Remi,    SYM.remiMeet)   end },
-  dlg_chihiro = { emit = function(e) e.call_var(ASSOC.Chihiro, SYM.chihiroDog) end },
-  dlg_yumiko  = { emit = function(e) e.call_var(ASSOC.Yumiko,  SYM.gfBday)     end },
-  dlg_ayumi   = { emit = function(e) e.call_var(ASSOC.Ayumi,   SYM.gfBday)     end },
+  dlg_remi    = { setup = setup_player_name, emit = function(e) e.call_var(ASSOC.Remi,    SYM.remiMeet)   end },
+  dlg_chihiro = { setup = setup_player_name, emit = function(e) e.call_var(ASSOC.Chihiro, SYM.chihiroDog) end },
+  dlg_yumiko  = { setup = setup_player_name, emit = function(e) e.call_var(ASSOC.Yumiko,  SYM.gfBday)     end },
+  dlg_ayumi   = { setup = setup_player_name, emit = function(e) e.call_var(ASSOC.Ayumi,   SYM.gfBday)     end },
   dlg_choice  = {
     setup = function()
       setup_rich_player()

@@ -241,8 +241,12 @@ def write_save(mcd: bytes, blk_idx: int, payload: bytes, slot: int = 1,
     # Update SC title header if date or name changed
     if date_val is not None or family is not None or given is not None:
         y, m, d = date_to_ymd(date_val) if date_val is not None else (1997, 4, 6)
-        nm = (family or "") + (given or "")
-        title = f"個人教授\u3000{_to_fw_num(slot)}：{_to_fw_num(m)}月{_to_fw_num(d)}日\u3000{nm}"
+        if (given or "").isascii() and (family or "").isascii():
+            fw = lambda s: "".join({" ": "\u3000", "'": "’", '"': "”", "\\": "＼", "-": "－", "~": "～"}.get(c, chr(ord(c) + 0xFEE0)) for c in s)
+            title = f"Ｋｏｊｉｎ\u3000Ｋｙｏｕｊｕ\u3000{_to_fw_num(slot)}：{_to_fw_num(m)}／{_to_fw_num(d)}\u3000{fw((given or '')[:9])}"
+        else:
+            nm = (family or "") + (given or "")
+            title = f"個人教授\u3000{_to_fw_num(slot)}：{_to_fw_num(m)}月{_to_fw_num(d)}日\u3000{nm}"
         tb = title.encode("cp932", "replace")[:64]
         while len(tb) < 64:
             if len(tb) + 2 <= 64:

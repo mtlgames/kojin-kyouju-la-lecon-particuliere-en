@@ -7,12 +7,12 @@ import stpatch
 from stpatch import IF_FALSE, IF_TRUE, JUMP, oop
 
 SPACE, ASCII_VALUE, CONCAT = 2515, 811, 1056
-ADD, FLUSH, ADD_NAME, PICK_CELL, SCHEDULE_MESSAGE, FRIENDS_RESULT = 5550, 5549, 7595, 7605, 7077, 7725
-INFO_CARD, DRAW_NAME = 7490, 7594
+ADD, FLUSH, ADD_CHECK, ADD_NAME, PICK_CELL, SCHEDULE_MESSAGE, FRIENDS_RESULT = 5550, 5549, 5563, 7595, 7605, 7077, 7725
+INFO_CARD, DRAW_NAME, NAME_SCREEN = 7490, 7594, 7606
 LECTURE_TIP, PUPIL_COUNT = 7953, 7715
 MEET_PLACE, MOVIE_THEATER = 5682, 3141
 ASK_STRING = 1224  # #asString
-BIRTHDAY, REGISTRATION, RESULT_NAME, GF_NAME, CARD_TITLE = 7608, 7631, 7727, 5630, 7664
+BIRTHDAY, REGISTRATION, RESULT_NAME, GF_NAME, CARD_TITLE, TRACK_HEADER, MCRD_LABEL = 7608, 7631, 7727, 5630, 7664, 7628, 7660
 STRING, FIND_STRING, COPY = 10, 1129, 1227
 SPEECH_OPEN, SPEECH_CLOSE = 5559, 5560
 NAME_LETTERS = 9  # per name part; tlrows.INSERTS counts on it
@@ -23,7 +23,7 @@ def push_temp(n):
 
 
 def push_lit(n):
-    return bytes([0x20 + n])
+    return bytes([0x20 + n]) if n < 32 else bytes([0x80, 0x80 | n])
 
 
 def push_var(n):
@@ -176,11 +176,17 @@ def info_card(original):
     return stpatch.splice(original, 121, 122, bytes([0x81, 0x80, 10]))
 
 
+def add_check(original):
+    """addCheck: flush the closing word BEFORE resetting Lmarg/LMnest, so a wrapped last word keeps its quote indent."""
+    stpatch.expect(original, 44, '7682c67582c07088d787d987')
+    reordered = bytes.fromhex('70d7877682c67582c070d987')  # self flush. Lmarg := 1. LMnest := 0. self resetName.
+    return stpatch.splice(original, 44, 56, reordered)
+
+
 def given_name_column(original):
-    """updateCharacterName: draws the given name one cell further right, past the 5-letter label."""
+    """getCharacterNameBy:voices: shift 'First' label left one cell (0x28 -> 0x26) so it clears the underline like 'Last'."""
     header, literals, code = stpatch.split(original)
-    for old, new in ((0x00320002, 0x00340002), (0x01900002, 0x01a00002)):
-        literals[literals.index(old)] = new
+    literals[literals.index(0x00280002)] = 0x00260002
     return stpatch.join(header, literals, code)
 
 
@@ -293,16 +299,31 @@ def card_title(original, objects):
     return stpatch.splice(stpatch.join(header, literals, code), 99, 103, loop)
 
 
+def track_header(original):
+    """getUnivNameBy:voices:on: shift 'Track' and 'Arts'/'Sciences' left one cell so 'Sciences' clears 'No. 1'."""
+    header, literals, code = stpatch.split(original)
+    for old, new in ((0x00040002, 0x00020002), (0x00100002, 0x000E0002)):
+        literals[literals.index(old)] = new
+    return stpatch.join(header, literals, code)
+
+
+def mcrd_label(original):
+    """makeMcrdFile:header: skip the 26-byte full-width 'Kojin Kyouju ' prefix (was 10-byte JP) and keep all 64 title bytes."""
+    stpatch.expect(original, 11, '81800f818040')
+    return stpatch.splice(original, 11, 17, bytes([0x81, 0x80, 31, 0x81, 0x80, 68]))
+
+
 def methods(objects):
     changed = {
         ADD: add_method(objects[ADD].data),
         FLUSH: flush_method(objects[FLUSH].data),
+        ADD_CHECK: add_check(objects[ADD_CHECK].data),
         ADD_NAME: name_length(objects[ADD_NAME].data),
         PICK_CELL: keyboard_cell(objects[PICK_CELL].data),
         SCHEDULE_MESSAGE: schedule_message(objects[SCHEDULE_MESSAGE].data),
         FRIENDS_RESULT: friends_result(objects[FRIENDS_RESULT].data),
         INFO_CARD: info_card(objects[INFO_CARD].data),
-        DRAW_NAME: given_name_column(objects[DRAW_NAME].data),
+        NAME_SCREEN: given_name_column(objects[NAME_SCREEN].data),
         BIRTHDAY: month_and_day(objects[BIRTHDAY].data, objects),
         REGISTRATION: registration_name(objects[REGISTRATION].data, objects),
         RESULT_NAME: result_name(objects[RESULT_NAME].data),
@@ -311,6 +332,8 @@ def methods(objects):
         LECTURE_TIP: lecture_tip(objects[LECTURE_TIP].data, objects),
         PUPIL_COUNT: ascii_numbers(objects[PUPIL_COUNT].data),
         MEET_PLACE: meet_place(objects[MEET_PLACE].data, objects),
+        TRACK_HEADER: track_header(objects[TRACK_HEADER].data),
+        MCRD_LABEL: mcrd_label(objects[MCRD_LABEL].data),
         # 「 and 」 open and close the name plate; the English stores the half-width brackets.
         SPEECH_OPEN: b'\xa2',
         SPEECH_CLOSE: b'\xa3',

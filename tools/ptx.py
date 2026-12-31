@@ -163,12 +163,12 @@ class Pack:
                              for cy in range(q.v // 8, (q.v + q.h - 1) // 8 + 1)}
         return used
 
-    def replace(self, images):
+    def replace(self, images, gap=1):
         """{sprite number: RGBA image of the sprite's box}. Colours snap to those the original sprite draws with.
 
-        Each picture is cut into words (ink separated by blank columns), equal pieces share texture, and all of it
-        goes into cells no untouched sprite uses. A picture may be split per CLUT only if the original used one CLUT:
-        for others the CLUT with the closest colours is chosen for the whole picture.
+        Each picture is cut into words (ink separated by at least `gap` blank columns), equal pieces share texture,
+        and all of it goes into cells no untouched sprite uses. A picture may be split per CLUT only if the original
+        used one CLUT: for others the CLUT with the closest colours is chosen for the whole picture.
         """
         kept = [s for n, s in enumerate(self.sprites) if n not in images]
         busy = self.cells(kept)
@@ -180,7 +180,7 @@ class Pack:
                 raise ValueError(f'sprite {n}: picture {image.size}, box {sprite.box[2:]}')
             clut, colors, semi, blend = self.style(sprite)
             index = snap(image, colors)
-            for x, y, w, h, data in pieces(index, image.width, image.height):
+            for x, y, w, h, data in pieces(index, image.width, image.height, gap):
                 jobs.append((n, clut, semi, blend, x, y, w, h, data))
         for key in sorted({j[6:] for j in jobs}, key=lambda k: (-k[1], -k[0])):
             w, h, data = key
@@ -250,10 +250,11 @@ class Pack:
             data = b''.join(self.vram[(cy * 8 + r) * VRAM_W + cx * 8:][:8] for r in range(8))
             known.setdefault(data, (cx * 8, cy * 8))
         space = Space(self.rects[1:], busy)
+        snapped, freq, styles = {}, {}, {}
         for n, grid in grids.items():
-            style = self.style(self.sprites[n])
+            styles[n] = self.style(self.sprites[n])
             colors = {}
-            for q in grid.values():
+            for pos, q in grid.items():
                 if q.page >= 0:
                     continue
                 if q.clut not in colors:
@@ -263,17 +264,202 @@ class Pack:
                 tile = Image.new('RGBA', (8, 8))
                 tile.paste(q.u, (0, 0))
                 data, _ = snap(tile, colors[q.clut])
+                snapped[n, pos] = data
                 if data not in known:
-                    tx, ty = space.take_cell()
-                    for r in range(8):
-                        at = (ty + r) * VRAM_W + tx
-                        self.vram[at:at + 8] = data[r * 8:r * 8 + 8]
-                    known[data] = tx, ty
-                tx, ty = known[data]
-                q.page, q.u, q.v = 4 * (tx // 256 - 1) + style[3], tx % 256, ty
+                    freq[data] = freq.get(data, 0) + 1
+        # Deduplicate repeated background/bevel tiles first so joined() collapses runs into repeat quads.
+        for data, count in sorted(freq.items(), key=lambda kv: -kv[1]):
+            if count >= 3 and len(set(data)) <= 3:
+                tx, ty = space.take(8, 8)
+                for r in range(8):
+                    at = (ty + r) * VRAM_W + tx
+                    self.vram[at:at + 8] = data[r * 8:r * 8 + 8]
+                known[data] = tx, ty
+        for n, grid in grids.items():
+            blend = styles[n][3]
+            pending = {}
+            for pos, q in grid.items():
+                if q.page >= 0:
+                    continue
+                data = snapped[n, pos]
+                if data in known:
+                    tx, ty = known[data]
+                    q.page, q.u, q.v = 4 * (tx // 256 - 1) + blend, tx % 256, ty
+                else:
+                    pending[pos] = q
+            # Pack contiguous changed cells into rectangles so joined() emits fewer quads (4 KB slot budget).
+            used = set()
+            for x, y in sorted(pending, key=lambda p: (p[1], p[0])):
+                if (x, y) in used:
+                    continue
+                q0 = pending[x, y]
+                w = 8
+                while w < 128 and (x + w, y) in pending and (x + w, y) not in used:
+                    qn = pending[x + w, y]
+                    if qn.clut != q0.clut or qn.semi != q0.semi or qn.w != 8 or qn.h != 8:
+                        break
+                    w += 8
+                h = 8
+                while h < 32 and all(
+                    (x + dx, y + h) in pending and (x + dx, y + h) not in used
+                    and pending[x + dx, y + h].clut == q0.clut and pending[x + dx, y + h].semi == q0.semi
+                    and pending[x + dx, y + h].w == 8 and pending[x + dx, y + h].h == 8
+                    for dx in range(0, w, 8)
+                ):
+                    h += 8
+                try:
+                    tx, ty = space.take(w, h)
+                    for dy in range(0, h, 8):
+                        for dx in range(0, w, 8):
+                            pos = (x + dx, y + dy)
+                            used.add(pos)
+                            data = snapped[n, pos]
+                            for r in range(8):
+                                at = (ty + dy + r) * VRAM_W + tx + dx
+                                self.vram[at:at + 8] = data[r * 8:r * 8 + 8]
+                            known.setdefault(data, (tx + dx, ty + dy))
+                            q = pending[pos]
+                            q.page, q.u, q.v = 4 * ((tx + dx) // 256 - 1) + blend, (tx + dx) % 256, ty + dy
+                except ValueError:
+                    used.add((x, y))
+                    data = snapped[n, (x, y)]
+                    if data not in known:
+                        tx, ty = space.take(8, 8)
+                        for r in range(8):
+                            at = (ty + r) * VRAM_W + tx
+                            self.vram[at:at + 8] = data[r * 8:r * 8 + 8]
+                        known[data] = tx, ty
+                    tx, ty = known[data]
+                    q0.page, q0.u, q0.v = 4 * (tx // 256 - 1) + blend, tx % 256, ty
             sprite = self.sprites[n]
             sprite.groups = joined(grid)
             sprite.quads = [q for _, _, quads in sprite.groups for q in quads]
+        return space.free()
+
+    def patch_bars(self, images, x0, x1, y0, y1):
+        """Patch horizontal bar sprites (e.g. SHOP5/SHOP6): keeps/diffs edges outside [x0..x1], and packs [x0..x1]
+        into repeated top/bottom bevel strips plus one text strip + repeated trailing background in [y0..y1]."""
+        kept_grids, edge_pending, styles = {}, {}, {}
+        for n, image in images.items():
+            sprite, before = self.sprites[n], self.render(n)
+            if image.size != before.size:
+                raise ValueError(f'sprite {n}: picture {image.size}, box {before.size}')
+            bx, by = sprite.box[:2]
+            styles[n] = self.style(sprite)
+            grid = {}
+            for q in sprite.quads:
+                for k in range(q.repeat + 1):
+                    for dy in range(0, q.h, 8):
+                        for dx in range(0, q.w, 8):
+                            x, y = q.x - k * q.w + dx, q.y + dy
+                            w, h = min(8, q.w - dx), min(8, q.h - dy)
+                            grid[x, y] = Quad(q.page, q.clut, x, y, q.semi, q.u + dx, q.v + dy, w, h, 0, q.fill)
+            kept = {}
+            for (x, y), q in grid.items():
+                lx = x - bx
+                if x0 <= lx < x1:
+                    continue
+                area = (lx, y - by, lx + q.w, y - by + q.h)
+                new = image.crop(area)
+                if new.tobytes() != before.crop(area).tobytes():
+                    q.fill = None
+                    q.page = -1
+                    q.u = new
+                    edge_pending[n, (x, y)] = q
+                kept[x, y] = q
+            kept_grids[n] = kept
+        probe = [s for n, s in enumerate(self.sprites) if n not in images]
+        for grid in kept_grids.values():
+            left = Sprite.__new__(Sprite)
+            left.quads = [q for q in grid.values() if q.page >= 0]
+            probe.append(left)
+        busy = self.cells(probe)
+        known = {}
+        for cx, cy in sorted(busy):
+            data = b''.join(self.vram[(cy * 8 + r) * VRAM_W + cx * 8:][:8] for r in range(8))
+            known.setdefault(data, (cx * 8, cy * 8))
+        space = Space(self.rects[1:], busy)
+        pal_cache = {}
+
+        def pal_map(clut):
+            if clut not in pal_cache:
+                pal = self.palette(clut)
+                m = {c: pal.index(c) for c in reversed(pal)}
+                m.setdefault((0, 0, 0, 0), 0)
+                pal_cache[clut] = m
+            return pal_cache[clut]
+
+        for (n, _), q in edge_pending.items():
+            tile = Image.new('RGBA', (8, 8))
+            tile.paste(q.u, (0, 0))
+            data, _ = snap(tile, pal_map(q.clut))
+            if data not in known:
+                tx, ty = space.take(8, 8)
+                for r in range(8):
+                    at = (ty + r) * VRAM_W + tx
+                    self.vram[at:at + 8] = data[r * 8:r * 8 + 8]
+                known[data] = tx, ty
+            tx, ty = known[data]
+            q.page, q.u, q.v = 4 * (tx // 256 - 1) + styles[n][3], tx % 256, ty
+
+        bar_h, strip_jobs, bar_meta = y1 - y0, [], {}
+        for n, image in images.items():
+            clut, _, semi, blend = styles[n]
+            cmap = pal_map(clut)
+            h_img = image.height
+            top_data, _ = snap(image.crop((x1 - 8, 0, x1, y0)), cmap)
+            bot_data, _ = snap(image.crop((x1 - 8, y1, x1, h_img)), cmap)
+            idata, _ = snap(image.crop((x0, y0, x1, y1)), cmap)
+            bw = x1 - x0
+            slate_idx = idata[(bar_h // 2) * bw + (bw - 1)]
+            slate_col = bytes([slate_idx]) * (8 * bar_h)
+            last_ink = next((x for x in range(bw - 1, -1, -1) if any(idata[r * bw + x] != slate_idx for r in range(bar_h))), -1)
+            tw = min(((last_ink + 1 + 7) // 8) * 8, bw) if last_ink >= 0 else 0
+            for sx in range(0, tw, 64):
+                sw = min(64, tw - sx)
+                tdata = b''.join(idata[r * bw + sx:r * bw + sx + sw] for r in range(bar_h))
+                strip_jobs.append((n, clut, semi, blend, x0 + sx, y0, sw, bar_h, tdata))
+            bar_meta[n] = (clut, semi, blend, top_data, bot_data, slate_col, tw, h_img - y1)
+
+        all_keys = {j[6:] for j in strip_jobs}
+        for _, _, _, top_d, bot_d, sl_d, _, bh_bot in bar_meta.values():
+            all_keys |= {(8, y0, top_d), (8, bh_bot, bot_d), (8, bar_h, sl_d)}
+        placed = {}
+        for key in sorted(all_keys, key=lambda k: (-k[1], -k[0])):
+            w, h, data = key
+            tx, ty = space.take(w, h)
+            for r in range(h):
+                at = (ty + r) * VRAM_W + tx
+                self.vram[at:at + w] = data[r * w:(r + 1) * w]
+            placed[key] = tx, ty
+
+        cols_n = (x1 - x0) // 8
+        for n in images:
+            sprite = self.sprites[n]
+            bx, by = sprite.box[:2]
+            groups = {}
+            for page, clut, qs in joined(kept_grids[n]):
+                groups.setdefault((page, clut), []).extend(qs)
+            clut, semi, blend, top_d, bot_d, sl_d, tw, bh_bot = bar_meta[n]
+            for th_, td_, y_pos in ((y0, top_d, 0), (bh_bot, bot_d, y1)):
+                tx, ty = placed[8, th_, td_]
+                page = 4 * (tx // 256 - 1) + blend
+                groups.setdefault((page, clut), []).append(
+                    Quad(page, clut, bx + x0 + (cols_n - 1) * 8, by + y_pos, semi, tx % 256, ty, 8, th_, cols_n - 1))
+            rem = (x1 - x0 - tw) // 8
+            if rem > 0:
+                tx, ty = placed[8, bar_h, sl_d]
+                page = 4 * (tx // 256 - 1) + blend
+                groups.setdefault((page, clut), []).append(
+                    Quad(page, clut, bx + x0 + tw + (rem - 1) * 8, by + y0, semi, tx % 256, ty, 8, bar_h, rem - 1))
+            for m, clut2, semi2, blend2, sx, sy, sw, sh, sdata in strip_jobs:
+                if m == n:
+                    tx, ty = placed[sw, sh, sdata]
+                    page = 4 * (tx // 256 - 1) + blend2
+                    groups.setdefault((page, clut2), []).append(
+                        Quad(page, clut2, bx + sx, by + sy, semi2, tx % 256, ty, sw, sh))
+            sprite.groups = [(page, clut, qs) for (page, clut), qs in groups.items()]
+            sprite.quads = [q for _, _, qs in sprite.groups for q in qs]
         return space.free()
 
     def style(self, sprite):
@@ -308,8 +494,8 @@ class Pack:
 
 
 def joined(grid):
-    """Groups of quads from 8x8 cells: neighbours that continue each other in the texture become one wide quad, equal
-    neighbours one repeated tile (which repeats leftwards)."""
+    """Groups of quads from 8x8 cells: neighbours that continue each other in the texture become one wide/tall quad,
+    equal horizontal neighbours become one repeated tile (which repeats leftwards)."""
     groups = {}
     for _, q in sorted(grid.items(), key=lambda item: (item[1].y, item[1].x)):
         row = groups.setdefault((q.page, q.clut), [])
@@ -322,12 +508,28 @@ def joined(grid):
                 if last.w == q.w == 8 and (last.u, last.v) == (q.u, q.v) and last.x + 8 == q.x:
                     last.x, last.repeat = q.x, last.repeat + 1
                     continue
-                if not last.repeat and last.x + last.w == q.x and last.w % 8 == 0 and last.w < 64 \
+                if not last.repeat and last.x + last.w == q.x and last.w % 8 == 0 and last.u + last.w + q.w <= 256 \
                         and (last.u + last.w, last.v) == (q.u, q.v):
                     last.w += q.w
                     continue
         row.append(q)
-    return [(page, clut, quads) for (page, clut), quads in groups.items()]
+    out = []
+    for (page, clut), quads in groups.items():
+        by_col = []
+        for q in sorted(quads, key=lambda q: (q.x, q.y)):
+            last = by_col[-1] if by_col else None
+            if last and last.x == q.x and last.w == q.w and last.semi == q.semi and last.repeat == q.repeat \
+                    and last.y + last.h == q.y:
+                if q.fill and q.fill == last.fill:
+                    last.h += q.h
+                    continue
+                if not q.fill and not last.fill and last.u == q.u and last.v + last.h == q.v \
+                        and last.v // 256 == (last.v + last.h + q.h - 1) // 256:
+                    last.h += q.h
+                    continue
+            by_col.append(q)
+        out.append((page, clut, by_col))
+    return out
 
 
 def snap(image, colors):
@@ -348,8 +550,8 @@ def snap(image, colors):
     return bytes(index(tuple(data[k:k + 4])) for k in range(0, len(data), 4)), clear
 
 
-def pieces(index, width, height):
-    """(x, y, w, h, bytes) for each run of ink: rows split at blank lines, then at blank columns."""
+def pieces(index, width, height, gap=1):
+    """(x, y, w, h, bytes) for each run of ink: rows split at blank lines, then at runs of >= `gap` blank columns."""
     data, clear = index
 
     def bands(blank, size):
@@ -362,10 +564,22 @@ def pieces(index, width, height):
             elif start is None:
                 start = n
 
+    def x_bands(blank, size):
+        cols = [x for x in range(size) if not blank(x)]
+        if not cols:
+            return
+        start = prev = cols[0]
+        for x in cols[1:]:
+            if x - prev > gap:
+                yield start, prev + 1
+                start = x
+            prev = x
+        yield start, prev + 1
+
     for top, bottom in bands(lambda y: not any(data[y * width + x] != clear for x in range(width)), height):
         for y0 in range(top, bottom, 32):
             y1 = min(bottom, y0 + 32)
-            for left, right in bands(lambda x: all(data[y * width + x] == clear for y in range(y0, y1)), width):
+            for left, right in x_bands(lambda x: all(data[y * width + x] == clear for y in range(y0, y1)), width):
                 for x0 in range(left, right, 64):
                     x1 = min(right, x0 + 64)
                     yield x0, y0, x1 - x0, y1 - y0, b''.join(

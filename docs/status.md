@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator. Phase 7 passed on 2026-12-31.
+- **Phase:** 9. Release. Phase 8 passed on 2026-12-31.
 - **Done:**
   - Phase 0 (Setup): repo wired (`tools/skill.py`, hooks, `rom.sha1`), tools fetched (PCSX-Redux qa-3, armips, xdelta3, mkpsxiso 2.30), `tools/disc.py` unpacks/repacks byte-identical (`tests/test_identity.py`), emulator selfcheck passes on OpenBIOS.
   - Phase 1 (Research and recon): all subsystems reverse-engineered and documented in `docs/re/` (`disc-and-archive.md`, `smalltalk-image.md`, `text.md`, `font-and-rendering.md`, `graphics.md`):
@@ -27,10 +27,19 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - The phase 7 review failed; its Critical and Important findings are fixed and the gate passes again (memory card title, weekday names, stray spaces, Japanese punctuation, "on tomorrow", pagination, subject buttons; the gate now also lints, checks box widths as drawn, image objects and leftover Japanese). Also found and fixed: the name on a normal save's card title was garbled by a bad send bytecode, schedule messages showed a literal `[NL]`/`[CLEAR]`, and the memory card messages joined as "slot 1is". Not done: Minor finding 11 (uneven ink in karaoke titles; check it in QA). The second story round's Minors are ticked as not applied in `docs/polish.md`.
     - The second phase 7 review failed too; its three Critical and Important findings are fixed: every date landed on Sunday (`asInteger` still compared Japanese weekday names), the movie date's meeting place printed `映画館`, and lesson hours and the message count used full-width digits.
     - Fixed on the way: a black boot that depended on memory layout (the archive directory read, `docs/re/english-build.md`). 30 layouts booted after the fix.
-- **Next (phase 8, QA in the emulator):**
-  - Tours and visual-QA verdicts per the skill; `tools/debug/viewer.lua` shows any block in the game's box.
-  - Go through "To look at on screen" in `docs/phase7-notes.md`, plus: the memory card title in the console's card screen, the memory card message halves (PL_12_0043-0046, 0082-0085), and the "Y" after prices (IM_5060), which should read "yen" if it fits.
-  - Book a date on a weekday other than Sunday and confirm it lands on that day in the schedule; check a movie date's "meet at" line and the lesson hours.
+  - Phase 8 (QA in the emulator) passed `python -X utf8 tools/phase8_check.py` (and `tools/phase7_check.py` still passes):
+    - `build/kojin_en.bin` SHA-1 `6b648dceaebc6b01833b260f38120544dd29d49e`, built `2026-12-31 18:46:08` local; cold-boot smoke passes (`work/qa/smoke/final.png`).
+    - Tours and read-only 2-pass visual QA (`vqa.py claude:claude-sonnet-5-6 --passes 2`, paired with `work/qa/tour_jp/`): **99/99 contact sheets passed `ok`** (`qa_gate.py check`: 0 issues, 0 stale, 0 unticked polish lines), covering all 31 in-scope `.SP` packs, all menus/submenus/detail views, all 10 dialogue routes (text-box crops at `--zoom 2`), all 5 native CD errors, and 5 stress-save sheets (`stress_max.mcd`, `stress_min.mcd`, `stress_late.mcd`).
+    - Centred-box alignment (`tools/inkbox_check.py`): 5/5 ok (`karaoke_songs`, `movie_marquee`, `disc_error`, `status_plate`, `title_button`).
+    - Emulator text coverage (`tools/coverage.py` + `tools/debug/cover.lua` + `tools/debug/disc_message.lua`): **11,484/11,484 strings shown, 0 waived, 0 failing** (`textcover.py` exits 0).
+    - Engine, graphics, and text bugs found and fixed during Phase 8 QA:
+      - `SHOP5.SP` and `SHOP6.SP` item bars were invisible in-game because `PsxSpriteData>>import:` (`0x801B8BB8`) allocates 10 fixed 4 KB sprite-data slots and silently drops any pack overflowing its slot budget (`6+7>10`, `8+6>10`); upgraded `tools/ptx.py` (`patch_bars`, compact rectangular `patch`, vertical+256px `joined`) and `tools/gfx.py` (Arimo `sans` 12px for `SHOP5/6`, word-level quads for `PAGE1..8`) and added `test_redrawn_sprite_packs_fit_original_slot_budgets` covering all 31 `.SP` packs.
+      - Fixed `tools/engine.py` extended literal push `push_lit(n >= 32)` (`Name ManabuManabe` -> `Name Manabu Manabe`), `track_header` spacing (`Track Sciences No. 1`), `mcrd_label` English prefix slice (`copyFrom: 31 to: 68`), `addCheck:` flush before resetting hanging-indent margin, and `given_name_column` (`First` label gap).
+      - Fixed `SHOP7.SP` PS1 `STP=1` `0x8000` black -> `(8,8,8)` and width `174px` (karaoke titles fit inside highlight bar), `SHOP1.SP` left-aligned Options labels, `STAT1..6.SP` `size=13` narrow plates, `COMMON.SP` `"Social Studies"` button, `ALT10.SP` `Life on the Savanna` contrast, `PTSerif-Bold` lowercase `'r'` +1px baseline alignment in `PAGE1..8`, and `PAGE4` `Ryoteimei Shokatsu` `y=1016 -> 1012` descender clip.
+      - Audited Phase 7 notes: replaced `"Y"` (`IM_5060`) with `" yen"` and `"Social"` (`IM_3313`) with `"Social Studies"`, fixed 22 `"on [DATE_DAY]"` rows + 6 story-pass lines (all 42 story chapters re-verified `ok`), and verified `asInteger`, `blockNoName:`, `mcrdHeader:with:`, and card-message halves in PCSX-Redux.
+      - Added `tools/export_qa.py`, `tools/coverage.py`, `tools/debug/cover.lua`, `tools/tour.py`, `tools/inkbox_check.py`, `tools/phase8_check.py`, and `docs/visual-qa-brief.md`.
+- **Next (phase 9, Release):**
+  - Add `tools/release.py` (from `$SKILL/scripts/assets/release.py`), capture and commit the 4 project-page screenshots in `docs/screenshots/`, complete README hashes/notes, run agent playtests across chapters (`docs/bugs.md`), verify `qa_gate.py scope` is empty, and run `tools/release.py --version X.Y` (never publish without the user).
 - **Content note:** all-ages console dating sim (1998); the player is 2 years older than the pupils he tutors, who are high-school seniors. A 2019 Game*Spark review says nothing explicit happens. If the script has a scene that sexualises a pupil, flag it here instead of writing it up. Flagged: 139 rows, ids in `docs/content-flags.md`. They read as harmless lines instead (D10); don't restore them.
 - **Open bugs:** none.
 - **Not checked:** keyboard input in the emulator's GUI window (setup's last manual step); real SCPH-5500 BIOS compatibility on another emulator before release.
@@ -38,4 +47,3 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Staff, school and character names without an official spelling are best-guess Hepburn readings.
   - The sung opening theme is not subtitled (D12).
   - Quiz questions built on Japanese wordplay are adapted, and wrong ones corrected (D13).
-  - The 8-cell subject label for social studies reads "Social".

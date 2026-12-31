@@ -2733,7 +2733,7 @@
   "id": "OS_15_0172",
   "ptr": 19297,
   "jp": "「よかったら{var:00}に{var:01}にでも行かない？{cmd2}　気晴らしついでにさ」{cmd3}{cmd4}{cmd5}{cmd6}",
-  "en": "\"How about we go to [DATE_SPOT] on [DATE_DAY]? You know, for a change of pace.\"",
+  "en": "\"How about we go to [DATE_SPOT] [DATE_DAY]? You know, for a change of pace.\"",
   "max": null,
   "box": "dialogue",
   "status": "todo",

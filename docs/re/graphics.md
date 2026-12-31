@@ -68,11 +68,11 @@ Concatenated 4-byte-aligned `PLZ\x1a` streams (`#separateAdditional` at `0x801B5
 | Asset | Words | How | State |
 |---|---|---|---|
 | `SHOP1.SP`, `SHOP9.SP` | `gfx/menus.tsv` | Fredoka with outline; PT Serif slanted | English. EXIT, ???, ON, OFF and the logos untouched |
-| `SHOP5.SP`, `SHOP6.SP` | `gfx/items.tsv` (same names as the IM shop rows) | the game's own 8×16 letters on an 8-pixel grid | English, 89 bars |
+| `SHOP5.SP`, `SHOP6.SP` | `gfx/items.tsv` (same names as the IM shop rows) | Arimo 12px packed with `ptx.Pack.patch_bars` (keeps each pack inside its 2×4 KB slot budget) | English, 89 bars |
 | `SHOP7.SP` | `gfx/songs.tsv` (same names as PL_12) | Arimo | English, 6 pages |
 | `STAT1.SP` to `STAT6.SP` | `gfx/plates.tsv`, `gfx/labels.tsv` | Arimo, PT Sans Narrow | English: name plate, two university plates, subject and score labels |
 | `ALT4.SP` to `ALT14.SP` | `gfx/films.tsv` (sprite number = film number, same titles as PL_19) | one font and colour per title | English, 38 titles |
-| `PAGE1.SP` to `PAGE8.SP` | `gfx/credits.tsv` | PT Serif, letter by letter so that equal letters share texture | English. Staff names are best-guess Hepburn readings |
+| `PAGE1.SP` to `PAGE8.SP` | `gfx/credits.tsv` | PT Serif (with `'r'` +1px baseline fix), packed word by word to stay within 1×4 KB slot per page | English. Staff names are best-guess Hepburn readings |
 | `COMMON.SP` | `gfx/labels.tsv` | PT Sans Narrow, Anton | English: 2 (12月25日 becomes 12/25), 102 to 104, 106, 139, 162 to 166, 168, 175 to 177 |
 | `LOGO*.BG` | | | kept Japanese (D5) |
 | `OPENING.STR` | | | no Japanese lettering. The credits name a sung opening theme; see D12 |

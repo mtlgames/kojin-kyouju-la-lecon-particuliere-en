@@ -275,3 +275,57 @@ def test_long_stretch_gets_an_extra_wait():
 
 def test_short_stretch_is_left_alone():
     assert pages.paginate({'notes': ''}, 'A short line.', 1) == ('A short line.', 0)
+
+
+@needs_dump
+def test_registration_name_uses_extended_literal_space():
+    src = extract.Source()
+    objs = list(src.image.objects)
+    method = engine.registration_name(objs[engine.REGISTRATION].data, objs)
+    _, lits, code = stpatch.split(method)
+    space_idx = lits.index(stpatch.oop(engine.SPACE))
+    assert space_idx >= 32
+    assert bytes([0x0e, 0x80, 0x80 | space_idx]) in code
+
+
+@needs_dump
+def test_mcrd_label_skips_english_prefix():
+    src = extract.Source()
+    method = engine.mcrd_label(src.image.objects[engine.MCRD_LABEL].data)
+    _, _, code = stpatch.split(method)
+    assert code[11:17] == bytes([0x81, 0x80, 31, 0x81, 0x80, 68])
+
+
+@needs_dump
+def test_add_check_flushes_before_resetting_margin():
+    src = extract.Source()
+    method = engine.add_check(src.image.objects[engine.ADD_CHECK].data)
+    _, _, code = stpatch.split(method)
+    assert code[44:56] == bytes.fromhex('70d7877682c67582c070d987')
+
+
+@needs_dump
+def test_redrawn_sprite_packs_fit_original_slot_budgets():
+    """PsxSpriteData>>import: (0x801B8BB8) allocates 10 fixed 4 KB slots; overflowing slots silently drops a pack."""
+    import math
+    import gfx
+    import pcfl
+    import ptx
+
+    arc = pcfl.unpack(disc.read('KOJIN11.DAT'))
+    over = []
+    for name in sorted(gfx.SHEETS):
+        orig = ptx.load(name, arc)
+        mod = gfx.redraw(name, arc)
+        ns = len(orig.sprites)
+        ob = sum(len(s.pack()) for s in orig.sprites)
+        mb = sum(len(s.pack()) for s in mod.sprites)
+        oslots = max(math.ceil(ns / 32), math.ceil(ob / 4096))
+        mslots = max(math.ceil(ns / 32), math.ceil(mb / 4096))
+        if mslots > oslots:
+            over.append((name, ob, mb, oslots, mslots))
+    assert not over, over
+
+
+
+

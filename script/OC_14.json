@@ -3123,7 +3123,7 @@
   "id": "OC_14_0194",
   "ptr": 21883,
   "jp": "「よかったら{var:00}に{var:01}にでも行かない？{cmd2}{cmd3}気晴らしついでにさ」{cmd4}{cmd5}{cmd6}{cmd7}",
-  "en": "\"If you're free on [DATE_DAY], why don't we go to [DATE_SPOT] or somewhere? It'd be a nice change of pace, too.\"",
+  "en": "\"If you're free [DATE_DAY], why don't we go to [DATE_SPOT] or somewhere? It'd be a nice change of pace, too.\"",
   "max": null,
   "box": "dialogue",
   "status": "todo",

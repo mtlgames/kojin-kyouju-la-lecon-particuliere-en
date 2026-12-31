@@ -128,7 +128,10 @@ def options(pack):
                 old = pack.render(base + n).getbbox()
                 text = trimmed(lettering(words[name], 'fredoka', 19, fill, outline, width=w - 6))
                 top = round((old[1] + old[3] - text.height) / 2)
-                images[base + n] = centred(Image.new('RGBA', (w, h)), text, w / 2, max(0, min(h - text.height, top)))
+                y = max(0, min(h - text.height, top))
+                canvas = Image.new('RGBA', (w, h))
+                # Options labels (0..8) are left-aligned at x=3 like the original; Omake labels (11..15) are centred.
+                images[base + n] = place(canvas, text, 3, y) if n < 9 else centred(canvas, text, w / 2, y)
     pack.replace(images)
 
 
@@ -147,19 +150,19 @@ def title(pack):
 
 
 def items(pack, name):
-    """SHOP5 and SHOP6: gift bars. Icon left, price right, 25 cells between."""
+    """SHOP5 and SHOP6: gift bars. Icon left, price right, compact bar strips so each pack stays <= 2 slots."""
     images = {}
     for r in table('items'):
         if r['file'] == name:
-            image = pack.render(int(r['sprite']))
-            right = 244 if int(r['sprite']) != 23 or name == 'SHOP5' else 232
-            ImageDraw.Draw(image).rectangle((36, 3, right, 20), fill=(65, 82, 82, 255))
-            left = 40 if len(r['en']) <= 25 else 37
-            if left + len(r['en']) * 8 > right + 1:
-                raise ValueError(f"{r['en']!r}: {len(r['en'])} cells")
-            grid_text(image, r['en'], left, 4)
-            images[int(r['sprite'])] = image
-    pack.patch(images)
+            n = int(r['sprite'])
+            image = pack.render(n)
+            right = 244 if n != 23 or name == 'SHOP5' else 232
+            ImageDraw.Draw(image).rectangle((36, 2, right, 21), fill=(65, 82, 82, 255))
+            text = lettering(r['en'], 'sans', 12, WHITE, shadow=((32, 41, 41, 255), 1, 1), width=190)
+            # Fixed baseline across all bars: sans 12 ink spans y=8..21, so y=-3 puts all ink+shadow in y=5..18.
+            image = place(image, text, 40, -3)
+            images[n] = image
+    pack.patch_bars(images, 40, 232, 5, 19)
 
 
 def songs(pack):
@@ -176,7 +179,7 @@ def songs(pack):
         genre = lettering(r['genre'], 'sans', 14, (8, 8, 8, 255), slant=2)
         image = place(image, genre, 32, 28)
         for k in (1, 2, 3):
-            text = lettering(r[f'song{k}'], 'sans', 14, (0, 0, 0, 255), width=214)
+            text = lettering(r[f'song{k}'], 'sans', 14, (8, 8, 8, 255), width=174)
             image = centred(image, text, 120, 35 + 17 * k)
         images[int(r['sprite'])] = image
     pack.patch(images)
@@ -192,7 +195,7 @@ def status(pack, number):
             paper, fill, shade = ((189, 172, 172, 255), (0, 0, 8, 255), (255, 255, 255, 255)) if n == 23 else \
                 ((148, 131, 131, 255), WHITE, (32, 32, 32, 255))
             ImageDraw.Draw(image).rectangle((6, 2, image.width - 7, 19), fill=paper)
-            face, size = ('sans', 15) if n == 23 else ('narrow', 14)
+            face, size = ('sans', 15) if n == 23 else ('narrow', 13)
             text = trimmed(lettering(r['en'], face, size, fill, shadow=(shade, 1, 1), width=image.width - 14))
             images[n] = centred(image, text, image.width / 2, 11 - text.height // 2)
     images[58] = status_labels(pack.render(58))
@@ -257,19 +260,19 @@ def credits(pack, page):
 
 
 def letters(text, face, size):
-    """A line whose letters sit on whole pixels with a clear column between them, so equal letters are equal pixels
-    and share one piece of texture."""
+    """A line whose letters sit on whole pixels; each glyph's 1px right shadow touches the next letter so whole words
+    pack as single quads (staying inside each credits page's 4 KB sprite-data slot)."""
     glyphs, x = [], 0
     for char in text:
         if char == ' ':
-            x += size // 3 + 1
+            x += size // 3 + 2
             continue
         glyph = glyph_of(char, face, size)
         glyphs.append((x, glyph))
-        x += glyph.width + 1
+        x += glyph.width
     out = Image.new('RGBA', (max(1, x), glyphs[0][1].height))
-    for x, glyph in glyphs:
-        out.paste(glyph, (x, 0))
+    for gx, glyph in glyphs:
+        out = place(out, glyph, gx, 0)
     return out
 
 
@@ -279,8 +282,10 @@ def glyph_of(char, face, size):
     draw = ImageDraw.Draw(image)
     draw.fontmode = '1'
     f = font(face, size)
-    draw.text((size + 1, 3), char, (16, 16, 16, 255), f)
-    draw.text((size, 2), char, WHITE, f)
+    # PTSerif-Bold 1-bit hinting lifts lowercase 'r' 1px above the x-height baseline at 14px and 17px.
+    dy = 1 if face == 'serif' and char == 'r' else 0
+    draw.text((size + 1, 3 + dy), char, (16, 16, 16, 255), f)
+    draw.text((size, 2 + dy), char, WHITE, f)
     left, _, right, _ = image.getbbox()
     return image.crop((left, 0, right, image.height))
 
@@ -310,7 +315,8 @@ def common(pack):
         image = pack.render(n)
         ImageDraw.Draw(image).rectangle((8, 3, 79, 19), fill=(65, 82, 82, 255))
         # The game draws a mood face over the left 28 pixels.
-        text = trimmed(lettering(words[name], 'narrow', 14, WHITE, shadow=((32, 41, 41, 255), 1, 1), width=54))
+        sz = 12 if len(words[name]) > 10 else 14
+        text = trimmed(lettering(words[name], 'narrow', sz, WHITE, shadow=((32, 41, 41, 255), 1, 1), width=54))
         images[n] = centred(image, text, 56, 11 - text.height // 2)
     for n, name in ((175, '義理チョコ'), (176, 'チョコ'), (177, 'プレゼント')):
         image = pack.render(n)
