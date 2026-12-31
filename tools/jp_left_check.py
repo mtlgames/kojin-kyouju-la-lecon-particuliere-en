@@ -26,16 +26,16 @@ def check_debug_off(built, original, src, folder):
         phase7_check.fail(f'unexpected disc files changed: {sorted(changed)}')
     phase7_check.check_exe(original['SLPS_013.54'], built['SLPS_013.54'], src, folder)
     im = psti.unpack(built['KOJIN10.IM'])
-    # Assoc(#TestEnable) at object 6439 must stay false (0x10018 = obj 3) in a release build.
-    test_enable = st_refs.slots(im.objects[6439])[1]
-    if test_enable != 3:
-        phase7_check.fail(f'TestEnable is unlocked in KOJIN10.IM (slot={test_enable}, expected 3/false)')
+    # Debug/warp globals in KOJIN10.IM (TestEnable=6439, Handshake=9015, initKojin trampoline=9434) must match original.
+    for idx in (6439, 9015, 9434):
+        if im.objects[idx] != src.image.objects[idx]:
+            phase7_check.fail(f'debug object {idx} modified in KOJIN10.IM')
     # Marker prefix [IM_ or [PL_ must never appear in a release build.
     for i, o in enumerate(im.objects):
         if o.cls in (st_refs.STRING, st_refs.SYMBOL) and not o.flags:
             if o.data.startswith((b'[IM_', b'[PL_', b'[OH_')):
                 phase7_check.fail(f'marker text found in KOJIN10.IM object {i}: {o.data[:32]!r}')
-    print('debug_off: ok (no debug hooks, no marker strings, TestEnable=false)')
+    print('debug_off: ok (no debug hooks, no marker strings, warp/test globals match original)')
 
 
 def main():
