@@ -667,10 +667,11 @@ SCENES.score = {
   setup = function()
     setup_omake_unlocked()
     local p = method_code(7702)
-    assert(peek(p + 222) == 0x84)
-    poke(p + 222, 0x87) -- skip the introductory conversation
-    poke(p + 223, 0xa4)
-    poke(p + 224, 1)
+    local off = peek(p + 227) == 0x84 and 227 or 222
+    assert(peek(p + off) == 0x84)
+    poke(p + off, 0x87) -- skip the introductory conversation
+    poke(p + off + 1, 0xa4)
+    poke(p + off + 2, 1)
   end,
   emit = SCENES.omake_score.emit,
 }

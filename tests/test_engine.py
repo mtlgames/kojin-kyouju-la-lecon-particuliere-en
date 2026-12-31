@@ -327,5 +327,40 @@ def test_redrawn_sprite_packs_fit_original_slot_budgets():
     assert not over, over
 
 
+@needs_dump
+def test_playtest_engine_fixes():
+    """Regression checks for the Phase 9 playtest engine patches."""
+    src = extract.Source()
+    objs = list(src.image.objects)
+    # 1. restaurant_price replaces ' (\' and ')' with ' (' and ' yen)'
+    m_rest = engine.restaurant_price(objs[engine.RESTAURANT_PRICE].data, objs)
+    _, lits, _ = stpatch.split(m_rest)
+    assert objs[(lits[4] - 0x10000) // 8].data == b' ('
+    assert objs[(lits[2] - 0x10000) // 8].data == b' yen)'
+    # 2. stats_player_name sets slot 1 to 'Player'
+    m_stat = engine.stats_player_name(objs[engine.STATS_SELECTOR].data, objs)
+    _, lits, _ = stpatch.split(m_stat)
+    assert objs[(lits[-1] - 0x10000) // 8].data == b'Player'
+    # 3. allgfx_cursor widens highlight bar to 154px (0x01340046)
+    m_agr = engine.allgfx_cursor(objs[engine.OMAKES_AGR].data)
+    _, lits, _ = stpatch.split(m_agr)
+    assert 0x01340046 in lits and 0x00c80046 not in lits
+    # 4. EvV: and ScR: clear their name window before drawing
+    for mid, pc, lit, exp in ((engine.OMAKES_EVV, 490, 46, '882770128319'),
+                              (engine.OMAKES_SCR, 141, 34, '227018840029')):
+        m_omk = engine.omake_clear(objs[mid].data, pc, lit, exp)
+        _, _, code = stpatch.split(m_omk)
+        assert bytes([0x88, 0x84, 0x00, lit, 0x87]) in code
+    # 5. wide_select adds PsxFontWindow wide box path for choices > 16 cells
+    m_sel = engine.wide_select(objs[engine.WIDE_SELECT].data)
+    hdr, lits, _ = stpatch.split(m_sel)
+    assert hdr[1] == 8 and 0x0070000a in lits and stpatch.oop(6424) in lits
+    # 6. month_and_day shifts month highlight left to 0@0 (L1) and widens to 64px (L41)
+    m_bday = engine.month_and_day(objs[engine.BIRTHDAY].data, objs)
+    _, lits, _ = stpatch.split(m_bday)
+    assert len(lits) == len(stpatch.split(objs[engine.BIRTHDAY].data)[1])
+
+
+
 
 

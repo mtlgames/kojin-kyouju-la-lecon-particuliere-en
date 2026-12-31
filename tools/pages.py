@@ -15,7 +15,8 @@ WIDTH, ROWS = 54, 3
 LONG = tlrows.INSERTS
 MARGIN_ENDS = {'clearAll', 'reset', 'WAITXA'}
 TOKEN = re.compile(r'\{(?:cmd(\d+)|(call|var):([0-9A-F]{2}))\}|.', re.S)
-WAITS = tlform.PAGE
+# WAITXA waits for voice playback and calls Screen>>reset (flushing LC and resetting Lmarg) without clearing the box.
+WAITS = tlform.PAGE - {'WAITXA'}
 
 
 def atoms(row, text):
@@ -32,6 +33,8 @@ def atoms(row, text):
             yield from ((m.start(), 'char', 'x') for _ in range(LONG.get(tlform.VARS.get(name), 9)))
         elif name == 'newLine':
             yield m.start(), 'newline', ''
+        elif name == 'WAITXA':
+            yield m.start(), 'reset', ''
         elif name in WAITS:
             yield m.start(), 'wait', name in MARGIN_ENDS
 
@@ -68,6 +71,10 @@ def layout(stretch, margin=1):
             flush()
             if loc > 1:
                 newline()
+            continue
+        if kind == 'reset':
+            flush()
+            margin = 1
             continue
         if word and (value == ' ' or word[0][1] == ' '):
             flush()
@@ -122,12 +129,26 @@ def paginate(row, text, commands):
                 rest = rest[1:]
             if not rest or len(rest) == len(part):
                 break
-            cuts.append(rest[0][0])
+            # If the break falls on an existing newLine, replace it with hitAnyKey (which already emits a newline)
+            # instead of emitting both and leaving a blank row.
+            cut_start = rest[0][0]
+            if rest[0][1] == 'newline':
+                m_nl = TOKEN.match(text, cut_start)
+                cut_end = m_nl.end()
+                rest = rest[1:]
+                while rest and rest[0][2] == ' ':
+                    rest = rest[1:]
+                if not rest:
+                    break
+                cut_end = rest[0][0]
+            else:
+                cut_end = cut_start
+            cuts.append((cut_start, cut_end))
             margin = layout(part[:at], margin)[1]
             part = rest
         margin = 1 if ends else layout(part, margin)[1]
     out, last = '', 0
-    for n, cut in enumerate(cuts):
-        out += text[last:cut].rstrip(' ') + tlform.token(commands + n)
-        last = cut
+    for n, (cut_start, cut_end) in enumerate(cuts):
+        out += text[last:cut_start].rstrip(' ') + tlform.token(commands + n)
+        last = cut_end
     return out + text[last:], len(cuts)

@@ -11,6 +11,7 @@ ADD, FLUSH, ADD_CHECK, ADD_NAME, PICK_CELL, SCHEDULE_MESSAGE, FRIENDS_RESULT = 5
 INFO_CARD, DRAW_NAME, NAME_SCREEN = 7490, 7594, 7606
 LECTURE_TIP, PUPIL_COUNT = 7953, 7715
 MEET_PLACE, MOVIE_THEATER = 5682, 3141
+WIDE_SELECT, RESTAURANT_PRICE, STATS_SELECTOR, OMAKES_EVV, OMAKES_SCR, OMAKES_AGR = 9478, 8251, 7099, 7694, 7702, 7706
 ASK_STRING = 1224  # #asString
 BIRTHDAY, REGISTRATION, RESULT_NAME, GF_NAME, CARD_TITLE, TRACK_HEADER, MCRD_LABEL = 7608, 7631, 7727, 5630, 7664, 7628, 7660
 STRING, FIND_STRING, COPY = 10, 1129, 1227
@@ -23,6 +24,7 @@ def push_temp(n):
 
 
 def push_lit(n):
+    assert n < 64, f'literal index {n} exceeds 6-bit push_lit limit'
     return bytes([0x20 + n]) if n < 32 else bytes([0x80, 0x80 | n])
 
 
@@ -209,12 +211,17 @@ def month_and_day(original, objects):
     """getBirthdayBy:voices:on: the English month slots and columns.
 
     The chosen month is drawn from the start of its 8-byte slot (the Japanese slot began with two blanks), the day and
-    its suffix move right of it, the day has no suffix and the button under the days reads 'Day'.
+    its suffix move right of it, the day has no suffix, the button under the days reads 'Day', and the month-row
+    selection bar starts at x+0 (not +16px) with width 62px (was 48px) to cover 'January'/'October'/'December'.
     """
     stpatch.expect(original, 545, '22b82 0b0'.replace(' ', ''))
     stpatch.expect(original, 559, '818005')
     stpatch.expect(original, 595, '1280a62d22')
-    method = stpatch.splice(original, 595, 603, NIL)
+    stpatch.expect(original, 653, '2ab03f1b80a92f')
+    # pc 653: L10 (+16@0) -> L1 (0@0); pc 659: L15 (48px) -> L41 (64px, already at literal 41 = 0x80 0xa9)
+    method = stpatch.splice(original, 659, 660, b'\x80\xa9')
+    method = stpatch.splice(method, 653, 654, b'\x21')
+    method = stpatch.splice(method, 595, 603, NIL)
     method = stpatch.splice(method, 559, 562, bytes([0x81, 0x80, 7]))
     method = stpatch.splice(method, 547, 548, ONE)
     header, literals, code = stpatch.split(method)
@@ -313,6 +320,84 @@ def mcrd_label(original):
     return stpatch.splice(original, 11, 17, bytes([0x81, 0x80, 31, 0x81, 0x80, 68]))
 
 
+def wide_select(original):
+    """selectWith:with: widen floating 2-choice box to 56 cells (using sprite 132) whenever either choice exceeds 16 cells.
+
+    MessageWindow2 is 16 cells wide; longer English choices produced a negative centered x and drew blank. Choices <= 16
+    cells keep the original narrow MessageBase2/MessageWindow2 so schedule-strip invitations are untouched.
+    """
+    stpatch.expect(original, 8, '456d448146')
+    stpatch.expect(original, 144, '16db8715db87')
+    header, literals, code = stpatch.split(original)
+    header[0] += 1  # temp 7: boolean isWide
+    header[1] += 1
+    font_win = len(literals)
+    new_at = font_win + 1
+    vram_pos = font_win + 2
+    wide_ext = font_win + 3
+    literals += [oop(6424), oop(3813), 0x0000001a, 0x0070000a]  # PsxFontWindow, #newAt:extent:, 0@6, 56@2
+    setup = stpatch.assemble([
+        b'\x10' + SIZE + bytes([0x81, 0x80, 16]) + GT, (IF_TRUE, 'wide'),
+        b'\x11' + SIZE + bytes([0x81, 0x80, 16]) + GT, (IF_FALSE, 'narrow'),
+        ('label', 'wide'),
+        b'\x71\x6f',  # temp7 := true
+        b'\x43\x81\x80\x84\x83\x34\x6d',  # temp5 := PsxSprite newWith: 132
+        b'\x15\x45\xda\x75\x81\x80\x40\xbb\xb1\xec\x87',  # temp5 origin: (MessageBase2 origin - (0@64))
+        b'\x15\x45\xdf\x83\x39\x87',  # temp5 priority: MessageBase2 priority
+        bytes([0x40 + font_win]) + push_lit(vram_pos) + push_lit(wide_ext) + bytes([0x83, 2 << 5 | new_at]) + b'\x6e',
+        b'\x16\x44\xda\x81\x81\x50\x75\xbb\xb1\xec\x87',  # temp6 origin: (MessageWindow2 origin - (336@0))
+        b'\x16\x15\xdf\x77\xb0\x83\x39\x87',  # temp6 priority: temp5 priority + 2
+        (JUMP, 'done'),
+        ('label', 'narrow'),
+        b'\x72\x6f\x45\x6d\x44\x6e',  # temp7 := false; temp5 := MessageBase2; temp6 := MessageWindow2
+        ('label', 'done'),
+        b'\x16',  # leave temp6 on stack for #region
+    ])
+    teardown = stpatch.assemble([
+        b'\x17', (IF_FALSE, 'hide'),
+        b'\x16\x83\x1a\x87\x15\x83\x1a\x87', (JUMP, 'ret'),  # temp6 freeSprite; temp5 freeSprite
+        ('label', 'hide'),
+        b'\x16\xdb\x87\x15\xdb\x87',  # temp6 hide; temp5 hide
+        ('label', 'ret'),
+    ])
+    method = stpatch.join(header, literals, code)
+    method = stpatch.splice(method, 144, 150, teardown)
+    return stpatch.splice(method, 8, 13, setup)
+
+
+def restaurant_price(original, objects):
+    """食事先選択: replace Japanese ' (\' + ')' (backslash 0x5C in ASCII font) with ' (' + ' yen)'."""
+    stpatch.expect(original, 32, '24e7')
+    stpatch.expect(original, 41, '22e7')
+    header, literals, code = stpatch.split(original)
+    literals[4] = add_string(objects, ' (')
+    literals[2] = add_string(objects, ' yen)')
+    return stpatch.join(header, literals, code)
+
+
+def stats_player_name(original, objects):
+    """checkStatus:and: display 'Player' instead of #プレイヤー (2581 stays a Symbol) at slot 1 of the stats selector."""
+    stpatch.expect(original, 55, 'a3ed8975c8')
+    header, literals, code = stpatch.split(original)
+    label = len(literals)
+    literals.append(add_string(objects, 'Player'))
+    method = stpatch.join(header, literals, code)
+    return stpatch.splice(method, 57, 57, b'\x16\x76' + push_lit(label) + b'\xc1\x87')
+
+
+def omake_clear(original, pc, clear_lit, expect_hex):
+    """EvV: / ScR: clear the name FontWindow before drawing so 16-char names leave no trailing letters behind."""
+    stpatch.expect(original, pc, expect_hex)
+    return stpatch.splice(original, pc, pc, bytes([0x88, 0x84, 0x00, clear_lit, 0x87]))
+
+
+def allgfx_cursor(original):
+    """Agr: widen selection highlight bar from 100px to 154px (17 chars at 9px fontSpace) to cover 16-char English names."""
+    header, literals, code = stpatch.split(original)
+    literals[literals.index(0x00c80046)] = 0x01340046
+    return stpatch.join(header, literals, code)
+
+
 def methods(objects):
     changed = {
         ADD: add_method(objects[ADD].data),
@@ -334,6 +419,12 @@ def methods(objects):
         MEET_PLACE: meet_place(objects[MEET_PLACE].data, objects),
         TRACK_HEADER: track_header(objects[TRACK_HEADER].data),
         MCRD_LABEL: mcrd_label(objects[MCRD_LABEL].data),
+        WIDE_SELECT: wide_select(objects[WIDE_SELECT].data),
+        RESTAURANT_PRICE: restaurant_price(objects[RESTAURANT_PRICE].data, objects),
+        STATS_SELECTOR: stats_player_name(objects[STATS_SELECTOR].data, objects),
+        OMAKES_EVV: omake_clear(objects[OMAKES_EVV].data, 490, 46, '882770128319'),
+        OMAKES_SCR: omake_clear(objects[OMAKES_SCR].data, 141, 34, '227018840029'),
+        OMAKES_AGR: allgfx_cursor(objects[OMAKES_AGR].data),
         # 「 and 」 open and close the name plate; the English stores the half-width brackets.
         SPEECH_OPEN: b'\xa2',
         SPEECH_CLOSE: b'\xa3',

@@ -139,7 +139,7 @@ def make_specs(is_jp=False):
     specs['menu/omake_allgfx'] = dict(
         scene='omake_allgfx',
         route='1500 -;6 circle;250 -;6 circle;250 -',
-        frames=2200, shot_every=250, from_f=1450, changed=0.01, cols=2, max_tiles=4,
+        frames=2200, shot_every=250, from_f=1450, changed=0.01, cols=1, max_tiles=2, zoom=2,
     )
     specs['menu/name_entry'] = dict(
         scene='name_entry',
@@ -150,7 +150,7 @@ def make_specs(is_jp=False):
     specs['menu/birthday'] = dict(
         scene='birthday',
         route='1500 -;6 circle;120 -', frames=1800, shot_every=150,
-        from_f=1450, changed=0.01, cols=2, max_tiles=4,
+        from_f=1450, changed=0.01, cols=1, max_tiles=2, zoom=2,
     )
     specs['menu/college'] = dict(
         scene='college',
