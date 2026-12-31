@@ -182,7 +182,7 @@ class Pack:
             index = snap(image, colors)
             for x, y, w, h, data in pieces(index, image.width, image.height, gap):
                 jobs.append((n, clut, semi, blend, x, y, w, h, data))
-        for key in sorted({j[6:] for j in jobs}, key=lambda k: (-k[1], -k[0])):
+        for key in sorted({j[6:] for j in jobs}, key=lambda k: (-k[1], -k[0], k[2])):
             w, h, data = key
             tx, ty = space.take(w, h)
             for row in range(h):
@@ -232,7 +232,7 @@ class Pack:
             if spill:  # new cells beside the original ones, on their grid
                 clut, _, semi, _ = self.style(sprite)
                 ox, oy = min(x for x, _ in grid) - bx, min(y for _, y in grid) - by
-                for cx, cy in {((x - ox) // 8 * 8 + ox, (y - oy) // 8 * 8 + oy) for x, y in spill}:
+                for cx, cy in sorted({((x - ox) // 8 * 8 + ox, (y - oy) // 8 * 8 + oy) for x, y in spill}):
                     part = image.crop((cx, cy, cx + 8, cy + 8))
                     if any((cx + dx, cy + dy) in covered for dx in range(8) for dy in range(8)):
                         raise ValueError(f'sprite {n}: new cell at {cx},{cy} overlaps an original quad')
@@ -268,7 +268,7 @@ class Pack:
                 if data not in known:
                     freq[data] = freq.get(data, 0) + 1
         # Deduplicate repeated background/bevel tiles first so joined() collapses runs into repeat quads.
-        for data, count in sorted(freq.items(), key=lambda kv: -kv[1]):
+        for data, count in sorted(freq.items(), key=lambda kv: (-kv[1], kv[0])):
             if count >= 3 and len(set(data)) <= 3:
                 tx, ty = space.take(8, 8)
                 for r in range(8):
@@ -425,7 +425,7 @@ class Pack:
         for _, _, _, top_d, bot_d, sl_d, _, bh_bot in bar_meta.values():
             all_keys |= {(8, y0, top_d), (8, bh_bot, bot_d), (8, bar_h, sl_d)}
         placed = {}
-        for key in sorted(all_keys, key=lambda k: (-k[1], -k[0])):
+        for key in sorted(all_keys, key=lambda k: (-k[1], -k[0], k[2])):
             w, h, data = key
             tx, ty = space.take(w, h)
             for r in range(h):

@@ -71,3 +71,19 @@ def test_drawn_names_match_the_script():
 def test_every_sheet_redraws(archive):
     for name in gfx.SHEETS:
         assert gfx.redraw(name, archive).changes(), name
+
+
+def test_redraw_is_deterministic_across_hash_seeds():
+    import os
+    import subprocess
+    code = (
+        "import hashlib, sys; sys.path.insert(0, 'tools'); "
+        "import disc, gfx, pcfl; arc = pcfl.unpack(disc.read('KOJIN11.DAT')); "
+        "out = [(n, sorted((k, hashlib.sha1(v).hexdigest()) for k, v in gfx.redraw(n, arc).changes().items())) "
+        "for n in ('SHOP1', 'SHOP5', 'SHOP6', 'PAGE1')]; print(out)"
+    )
+    a = subprocess.check_output([sys.executable, '-X', 'utf8', '-c', code], cwd=ROOT,
+                                env={**os.environ, 'PYTHONHASHSEED': '1'})
+    b = subprocess.check_output([sys.executable, '-X', 'utf8', '-c', code], cwd=ROOT,
+                                env={**os.environ, 'PYTHONHASHSEED': '2'})
+    assert a == b
