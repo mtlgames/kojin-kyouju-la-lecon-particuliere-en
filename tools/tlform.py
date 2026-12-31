@@ -219,12 +219,17 @@ def compile(row, en):
         pending = [sum(pending, [])] * len(pending)
     pending = iter(pending)
     speaking = False
+    # Per break, whether its run starts a new line.
+    lines = iter([False, *(any(notes[n] == 'newLine' for n in item[1]) for item in items
+                           if item[0] == 'run' and item[2] in BREAKS)])
 
     def part():
         nonlocal speaking
         (raw, before), queue = next(parts), list(next(pending))
-        # A face change or sound inside the page: keep the space between the sentences around it.
-        text, lead = raw.strip(), ' ' if before == '[E]' and raw[:1].isspace() else ''
+        # A face change or sound inside the page: keep the space between the sentences around it, unless the run
+        # starts a new line.
+        newline = next(lines)
+        text, lead = raw.strip(), ' ' if before == '[E]' and raw[:1].isspace() and not newline else ''
         # Only a speech has engine quotes. Double quotes inside narration stay plain ASCII.
         if speaking or text.startswith('"'):
             pieces = text.split('"')

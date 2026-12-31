@@ -19,6 +19,8 @@ JOINED = {'IM_3923': ':00',
           'IM_4028': 'Done ',  # 'Done' is drawn over 'First', one cell longer
           # The memory card title: the console shows only Shift-JIS there.
           'IM_3913': '／', 'IM_7662': 'Ｋｏｊｉｎ　Ｋｙｏｕｊｕ　', 'IM_7663': 'Ｓｙｓｔｅｍ　Ｆｉｌｅ'}
+# Punctuation the engine joins into dialogue, kept as data rows: the '(' before a price, the dot of a silent pause.
+PUNCTUATION = {8216: b'(', 5412: b'.'}
 
 
 def load():
@@ -28,7 +30,8 @@ def load():
 def bank(name, original, rows, packed):
     """The bank with English text. Dialogue goes through tlform, then long stretches get extra button waits."""
     tlform.attach_plates(rows)
-    texts = {r['id']: r.get('prefix', '') + (r['en'] or r['jp']) for r in rows}
+    texts = {r['id']: r.get('prefix', '') + (r['en'] if r['box'] == 'dialogue' else tlform.compile(r, r['en'])
+                                           or r['jp']) for r in rows}
     out, added = [], []
     by_id = {r['id']: r for r in rows}
     for number, (_, block) in enumerate(scenario.split_bank(original)):
@@ -60,10 +63,12 @@ def image(src, rows):
     for r in rows:
         if r['id'] in JOINED:
             r['en'] = JOINED[r['id']]
+        r['en'] = tlform.compile({'box': r['box']}, r['en'])  # [NL] and [CLEAR] to the engine's codes
     replacements = markers.im_changes(src, rows)
     for r in rows:
         if r['id'] in EMPTY:
             replacements[r['ptr']] = b''
+    replacements |= PUNCTUATION
     patched = engine.methods(src.image.objects)
     if overlap := patched.keys() & replacements.keys():
         raise ValueError(f'two patches for objects {sorted(overlap)}')

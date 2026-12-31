@@ -219,7 +219,7 @@ Chosen in the system text (wave 0); use the same words when dialogue names these
 - Date places read after "to" or "at" with their article: the movies, the local park, the seaside park, the nature park,
   the shops, the zoo, the science museum, the amusement park, karaoke, the art museum, the museum, the aquarium, the ski
   slopes, the skating rink, the pool, the beach, my campus festival. So write "go to [DATE_SPOT]", "at [MEET_PLACE]".
-- [MEET_TIME] reads "6 o'clock", [LESSON_TIME] reads "18:00", [FREE_DAYS] reads "Sunday, Tuesday".
+- [MEET_TIME] reads "6 o'clock", [LESSON_TIME] reads "18:00", [FREE_DAYS] reads "tomorrow from 18:00 on" (no "on" before it).
 - Restaurants: Ramen Shop, Set-Meal Diner, Fast Food, Western Restaurant, Pasta House, All-You-Can-Eat, Family Restaurant,
   Chinese Food, Yakiniku Grill, Conveyor-Belt Sushi, Sushi Restaurant, French Cuisine, Kaiseki Cuisine.
 - Cars: Letstar, Gloric, BWM 512, CBZ400 (a motorbike), Dajero, Heinlein GTR, Carmy, リベンジャー Revenger, スカイライトＧＴＲ Skylight GTR, スカーレット Scarlet, セドロック Cedrock, ＢＷＭ５３５ BWM 535, カムイ Kamui, ＶＲＴアイスストーム VRT Ice Storm (Kosaka's motorbike).

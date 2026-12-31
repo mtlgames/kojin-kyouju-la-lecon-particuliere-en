@@ -9,6 +9,8 @@ from stpatch import IF_FALSE, IF_TRUE, JUMP, oop
 SPACE, ASCII_VALUE, CONCAT = 2515, 811, 1056
 ADD, FLUSH, ADD_NAME, PICK_CELL, SCHEDULE_MESSAGE, FRIENDS_RESULT = 5550, 5549, 7595, 7605, 7077, 7725
 INFO_CARD, DRAW_NAME = 7490, 7594
+LECTURE_TIP, PUPIL_COUNT = 7953, 7715
+ASK_STRING = 1224  # #asString
 BIRTHDAY, REGISTRATION, RESULT_NAME, GF_NAME, CARD_TITLE = 7608, 7631, 7727, 5630, 7664
 STRING, FIND_STRING, COPY = 10, 1129, 1227
 SPEECH_OPEN, SPEECH_CLOSE = 5559, 5560
@@ -32,11 +34,12 @@ def store_var(n):
 
 
 def send0(n):
-    return bytes([0xd0 + n])
+    """The one-byte form reaches literals 0-15 only: 0xd0 + 17 would be a send of one argument."""
+    return bytes([0xd0 + n]) if n < 16 else bytes([0x83, n])
 
 
 def send1(n):
-    return bytes([0xe0 + n])
+    return bytes([0xe0 + n]) if n < 16 else bytes([0x83, 1 << 5 | n])
 
 
 SELF, POP, NIL, ONE, RET_SELF = b'\x70', b'\x87', b'\x73', b'\x76', b'\x78'
@@ -75,8 +78,9 @@ def flush_method(original):
     code = stpatch.assemble([
         push_var(lc), NIL, IDENTICAL, (IF_TRUE, 'end'),
         push_var(lc), push_lit(space), EQ, (IF_FALSE, 'word'),
+        push_var(loc), ONE, LE, (IF_TRUE, 'drop'),  # no space at the start of a row
         push_var(loc), push_var(width), GT, (IF_FALSE, 'draw'),
-        NIL, store_var(lc), RET_SELF,  # a space past the last column is dropped
+        ('label', 'drop'), NIL, store_var(lc), RET_SELF,  # nor past the last column
         ('label', 'word'),
         push_var(loc), push_var(lc), SIZE, ADD_OP, push_var(width), ONE, ADD_OP, GT, (IF_FALSE, 'draw'),
         push_var(loc), push_var(margin), GT, (IF_FALSE, 'draw'),
@@ -101,11 +105,27 @@ def literals_of_margin():
 
 
 def name_length(original):
-    """addCharacterName:with: stops each name at NAME_LETTERS one-byte letters instead of 12 bytes."""
-    for at in (15, 37):
-        stpatch.expect(original, at, '81800c')
-        original = stpatch.splice(original, at, at + 3, bytes([0x81, 0x80, NAME_LETTERS]))
-    return original
+    """addCharacterName:with: stops each name part at NAME_LETTERS bytes (was 12), a two-byte Kanji included."""
+    stpatch.expect(original, 14, 'c281800cb2')
+    stpatch.expect(original, 34, 'c213b181800cb2')
+    limit = bytes([0x81, 0x80, NAME_LETTERS]) + LE
+    size_of_new = b'\x11' + SIZE + ADD_OP  # + temp1 size
+    original = stpatch.splice(original, 34, 41, SIZE + b'\x13\xb1' + size_of_new + limit)
+    return stpatch.splice(original, 14, 19, SIZE + size_of_new + limit)
+
+
+def ascii_numbers(original):
+    """A number shown inside English dialogue: asString, where the original made full-width digits."""
+    header, literals, code = stpatch.split(original)
+    literals[literals.index(oop(2751))] = oop(ASK_STRING)  # #asKanjiString
+    return stpatch.join(header, literals, code)
+
+
+def lecture_tip(original, objects):
+    """講義情報: 'Monday, period 1', not a Japanese comma and full-width digits."""
+    header, literals, code = stpatch.split(ascii_numbers(original))
+    literals[literals.index(oop(2867))] = add_string(objects, ', period ')
+    return stpatch.join(header, literals, code)
 
 
 def keyboard_cell(original):
@@ -231,8 +251,11 @@ FULL_WIDTH = ''.join({' ': '　', "'": '’', '"': '”', '\\': '＼', '-': '－
 def card_title(original, objects):
     """mcrdHeader:with: the console shows only Shift-JIS in the 64-byte card title, so the name is made full width.
 
-    Only the given name is written: the prefix, slot and date leave 22 bytes, too few for both names.
+    Only the given name is written: the prefix, slot and date leave 20 bytes, too few for both names.
+    The loop replaces the two name concatenations (pc 99-102), so the System File branch, which jumps to pc 103,
+    skips it and keeps its own title.
     """
+    stpatch.expect(original, 76, 'a419')  # System File jumps to pc 103
     stpatch.expect(original, 99, '0de80ee8e86b13c2')
     header, literals, code = stpatch.split(original)
     concat, copy = literals.index(oop(CONCAT)), literals.index(oop(COPY))
@@ -258,9 +281,7 @@ def card_title(original, objects):
         ('label', 'next'), push_temp(index) + ONE + ADD_OP + bytes([0x68 + index]), (JUMP, 'loop'),
         ('label', 'end'), push_temp(title),
     ])
-    method = stpatch.join(header, literals, code)
-    method = stpatch.splice(method, 104, 104, loop)
-    return stpatch.splice(method, 99, 103, b'')
+    return stpatch.splice(stpatch.join(header, literals, code), 99, 103, loop)
 
 
 def methods(objects):
@@ -278,6 +299,8 @@ def methods(objects):
         RESULT_NAME: result_name(objects[RESULT_NAME].data),
         GF_NAME: girlfriend_name(objects[GF_NAME].data),
         CARD_TITLE: card_title(objects[CARD_TITLE].data, objects),
+        LECTURE_TIP: lecture_tip(objects[LECTURE_TIP].data, objects),
+        PUPIL_COUNT: ascii_numbers(objects[PUPIL_COUNT].data),
         # 「 and 」 open and close the name plate; the English stores the half-width brackets.
         SPEECH_OPEN: b'\xa2',
         SPEECH_CLOSE: b'\xa3',

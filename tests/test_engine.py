@@ -7,6 +7,7 @@ import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
+import boxes_en  # noqa: E402
 import disc  # noqa: E402
 import engine  # noqa: E402
 import english  # noqa: E402
@@ -15,6 +16,7 @@ import pages  # noqa: E402
 import psti  # noqa: E402
 import stpatch  # noqa: E402
 import tlform  # noqa: E402
+import tlrows  # noqa: E402
 
 needs_dump = pytest.mark.skipif(not disc.CUE.is_file(), reason='needs the dump in rom/')
 
@@ -70,13 +72,170 @@ def test_program_patch_changes_only_its_instructions():
         engine.program(bytes(out))
 
 
+def run(method, objects, temps, sends, ivs=(), start=0, stop=None):
+    """Interpret the bytecode two patched methods use. Strings are bytes; `sends` answers the other selectors."""
+    header, literals, code = stpatch.split(method)
+    listed = {pc: (raw, kind, target) for pc, raw, kind, target in stpatch.instructions(code)}
+
+    def literal(n):
+        return bytes(objects[(literals[n] - 0x10000) // 8].data)
+
+    def send(selector, receiver, args):
+        selector = selector.decode()
+        if selector == ',':
+            return receiver + args[0]
+        if selector == 'copyFrom:to:':
+            return receiver[args[0] - 1:args[1]]
+        if selector == 'asciiValue':
+            return receiver
+        return sends[selector](receiver, *args)
+
+    arith = {0xb0: lambda a, b: a + b, 0xb1: lambda a, b: a - b, 0xb2: lambda a, b: a < b,
+             0xb3: lambda a, b: a > b, 0xb4: lambda a, b: a <= b, 0xb6: lambda a, b: a == b,
+             0xb8: lambda a, b: a * b, 0xc6: lambda a, b: a is b}
+    stack, pc = [], start
+    for _ in range(20000):
+        if stop and code[pc:pc + len(stop)] == stop:
+            return temps
+        raw, kind, target = listed[pc]
+        op, pc = raw[0], pc + len(raw)
+        if kind:
+            if kind == stpatch.JUMP or stack.pop() == (kind == stpatch.IF_TRUE):
+                pc = target
+        elif op < 0x10:
+            stack.append(ivs[op])
+        elif op < 0x20:
+            stack.append(temps[op - 0x10])
+        elif op < 0x40:
+            stack.append(literal(op - 0x20))
+        elif 0x68 <= op < 0x70:
+            temps[op - 0x68] = stack.pop()
+        elif op in (0x70, 0x73, 0x75, 0x76, 0x77):
+            stack.append({0x70: 'self', 0x73: None, 0x75: 0, 0x76: 1, 0x77: 2}[op])
+        elif op == 0x7c:
+            return stack.pop()
+        elif op == 0x81 and raw[1] >> 6 == 2:
+            stack.append(int.from_bytes(raw[1:], 'big') & 0x3fff)
+        elif op == 0x81 and raw[1] >> 6 == 1:
+            temps[raw[1] & 63] = stack[-1]
+        elif op == 0x83:
+            args = [stack.pop() for _ in range(raw[1] >> 5)][::-1]
+            stack.append(send(literal(raw[1] & 31), stack.pop(), args))
+        elif op == 0x87:
+            stack.pop()
+        elif op == 0xc0:
+            index = stack.pop()
+            stack.append(stack.pop()[index - 1])
+        elif op == 0xc2:
+            stack.append(len(stack.pop()))
+        elif op in arith:
+            b = stack.pop()
+            stack.append(arith[op](stack.pop(), b))
+        elif op >= 0xd0:
+            args = [stack.pop() for _ in range((op - 0xd0) >> 4)][::-1]
+            stack.append(send(literal(op & 15), stack.pop(), args))
+        else:
+            raise AssertionError(f'opcode {op:#x}')
+    raise AssertionError('no end')
+
+
+def full_width(number, _=None):
+    return str(number).translate(str.maketrans('0123456789', '０１２３４５６７８９')).encode('cp932')
+
+
+@needs_dump
+@pytest.mark.parametrize('name', ['', 'Christina', 'Ab', '亜'])
+def test_memory_card_title_is_64_bytes(name):
+    src = extract.Source()
+    im = psti.unpack(english.image(src, english.load()['IM']))
+    sends = {'asKanjiString:': full_width, 'month': lambda _: 12, 'day': lambda _: 31}
+    for slot, system in ((0, True), (3, False)):
+        temps = [None] * 8
+        temps[4] = slot
+        # From the prefix (pc 70) to the header's assembly, `header , title asByteArray`.
+        start = 70
+        out = run(im.objects[engine.CARD_TITLE].data, im.objects, temps, sends,
+                  ivs={13: b'Family', 14: name.encode('cp932')}, start=start, stop=b'\x12\x13\xde')
+        title = out[3]
+        assert len(title) == 64, (slot, name)
+        text = title.decode('cp932').rstrip('　')
+        if system:
+            assert text == 'Ｋｏｊｉｎ　Ｋｙｏｕｊｕ　Ｓｙｓｔｅｍ　Ｆｉｌｅ'
+        else:
+            wide = name.translate(str.maketrans({c: chr(ord(c) + 0xfee0) for c in map(chr, range(33, 127))}))
+            assert text == ('Ｋｏｊｉｎ　Ｋｙｏｕｊｕ　３：１２／３１　' + wide).rstrip('　')
+
+
+@needs_dump
+def test_a_name_part_stops_at_nine_bytes():
+    objects = psti.unpack(disc.read('KOJIN10.IM')).objects
+    method = engine.name_length(objects[engine.ADD_NAME].data)
+
+    def add(name, typed):
+        kept = [name]
+        sends = {'dictAt:': lambda *_: name, 'findString:': lambda s, c: s.find(c) + 1,
+                 'with:with:': lambda s, a, b: s + a + b, 'updateCharacterName:': lambda *_: None,
+                 'dictAt:put:': lambda _, key, value: kept.__setitem__(0, value)}
+        temps = [None] * 8
+        temps[0], temps[1] = 'key', typed
+        run(method, objects, temps, sends)
+        return kept[0]
+
+    kanji = '亜'.encode('cp932')
+    assert add(b'Abcdefgh', b'i') == b'Abcdefghi'
+    assert add(b'Abcdefghi', b'j') == b'Abcdefghi j'  # a full first part: the letter starts the second
+    assert add(b'Abcdefgh', kanji) == b'Abcdefgh ' + kanji
+    assert add(b'Abcdefg', kanji) == b'Abcdefg' + kanji
+    assert add(b'A Abcdefgh', b'i') == b'A Abcdefghi'
+    assert add(b'A Abcdefghi', b'j') == b'A Abcdefghi'
+    assert add(b'A Abcdefgh', kanji) == b'A Abcdefgh'
+
+
+def test_insert_widths_cover_the_longest_string():
+    rows = {r['ptr']: r['en'] for r in english.load()['IM']}
+    longest = {'STAR_SIGN': (2822,), 'UNIVERSITY': (2643,), 'GF_FULL': (5980,), 'GF': (5976,), 'CLUB': (2681,),
+               'CLUB_NAME': (2681,), 'CHOSEN_ITEM': (4614, 4117), 'MEET_PLACE': (5052,), 'DATE_SPOT': (5052,)}
+    for tag, ids in longest.items():
+        assert tlrows.INSERTS[tag] >= max(len(rows[i]) for i in ids), tag
+    assert tlrows.INSERTS['FREE_DAYS'] >= len(rows[8158] + '18:00' + rows[8159])
+
+
+@needs_dump
+def test_every_stretch_of_every_bank_fits_the_box():
+    active = {name[:-3] for name in extract.Source().active}
+    counts = boxes_en.command_counts()
+    bad = []
+    for name, rows in english.load().items():
+        if name not in active:
+            continue
+        tlform.attach_plates(rows)
+        for r in rows:
+            if r['box'] == 'dialogue' and r['en'] and tlrows.group(r) != 'event':
+                text, _ = pages.paginate(r, tlform.compile(r, r['en']), counts[r['id']])
+                bad += [r['id'] for box in pages.boxes(r, text) if len(box) > pages.ROWS]
+    assert not bad, bad[:10]
+
+
+def test_no_row_starts_with_a_space():
+    row = {'notes': 'newLine'}
+    rows, _ = pages.layout(list(pages.atoms(row, 'One.{cmd0} Two.')))
+    assert [line for _, line in rows] == ['One.', 'Two.']
+
+
+def test_the_speech_indent_outlives_a_wait():
+    row = {'notes': 'hitAnyKey'}
+    text = tlform.OPEN + 'Hello.{cmd0}' + 'word ' * 30 + tlform.CLOSE
+    first, second = pages.boxes(row, text)
+    assert second[0].startswith(' word') and max(map(len, second)) <= pages.WIDTH
+
+
 def test_long_stretch_gets_an_extra_wait():
     row = {'notes': 'hitAnyKey'}
     sentence = 'This sentence fills a good part of one row of the box. '
     text, added = pages.paginate(row, sentence * 5, 1)
     assert added >= 1
-    for part in pages.stretches(row, text.replace(tlform.token(1), tlform.token(0))):
-        assert len(pages.layout(part)) <= pages.ROWS
+    for box in pages.boxes(row, text):
+        assert len(box) <= pages.ROWS
 
 
 def test_short_stretch_is_left_alone():

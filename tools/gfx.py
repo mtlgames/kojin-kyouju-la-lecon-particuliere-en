@@ -309,8 +309,9 @@ def common(pack):
     for n, name in enumerate(('国語', '数学', '英語', '理科', '社会'), 162):
         image = pack.render(n)
         ImageDraw.Draw(image).rectangle((8, 3, 79, 19), fill=(65, 82, 82, 255))
-        text = trimmed(lettering(words[name], 'narrow', 14, WHITE, shadow=((32, 41, 41, 255), 1, 1), width=74))
-        images[n] = centred(image, text, 44, 11 - text.height // 2)
+        # The game draws a mood face over the left 28 pixels.
+        text = trimmed(lettering(words[name], 'narrow', 14, WHITE, shadow=((32, 41, 41, 255), 1, 1), width=54))
+        images[n] = centred(image, text, 56, 11 - text.height // 2)
     for n, name in ((175, '義理チョコ'), (176, 'チョコ'), (177, 'プレゼント')):
         image = pack.render(n)
         ImageDraw.Draw(image).rectangle((3, 42, 76, 59), fill=(65, 82, 82, 255))

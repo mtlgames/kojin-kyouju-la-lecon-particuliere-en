@@ -2,6 +2,8 @@
 
 A stretch runs from one button wait to the next; the box shows 3 rows of 54 cells and scrolls, so a longer stretch would
 push lines off before the player can read them. paginate() puts an extra hitAnyKey after a sentence.
+
+The indent of a speech (Lmarg) outlives a hitAnyKey: only its closing quote, clearAll, reset and WAITXA end it.
 """
 import re
 
@@ -9,16 +11,16 @@ import tlform
 import tlrows
 
 WIDTH, ROWS = 54, 3
-# Longest text the game inserts, in cells, where it is not a name (9).
-LONG = {'PRICE': 14, 'DATE_COST': 12, 'TALK_COST': 12, 'MAHJONG_COST': 12, 'MIXER_COST': 12, 'MEET_PLACE': 24,
-        'DATE_SPOT': 24, 'INVITE_SPOT': 24, 'FREE_DAYS': 36, 'MEET_TIME': 10, 'CHOSEN_ITEM': 24,
-        'CANCELLED_THING': 20, 'UNIVERSITY': 28, 'CHOSEN_VALUE_TEXT': 20, 'CLUB_NAME': 20}
+# Longest text the game inserts, in cells; a name part takes 9.
+LONG = tlrows.INSERTS
+MARGIN_ENDS = {'clearAll', 'reset', 'WAITXA'}
 TOKEN = re.compile(r'\{(?:cmd(\d+)|(call|var):([0-9A-F]{2}))\}|.', re.S)
 WAITS = tlform.PAGE
 
 
 def atoms(row, text):
-    """(start offset in text, kind, value): kind is 'char' (value = cells), 'newline' or 'wait'."""
+    """(start offset in text, kind, value): kind is 'char' (value = cells), 'newline' or 'wait' (value: it also ends
+    the speech indent)."""
     notes = row['notes'].split('|')
     for m in TOKEN.finditer(text):
         if m[1] is None and m[2] is None:
@@ -31,12 +33,12 @@ def atoms(row, text):
         elif name == 'newLine':
             yield m.start(), 'newline', ''
         elif name in WAITS:
-            yield m.start(), 'wait', ''
+            yield m.start(), 'wait', name in MARGIN_ENDS
 
 
-def layout(stretch):
-    """Rows the window uses for the atoms of one stretch: [(offset of the first atom in the row)]."""
-    loc, margin, word, starts = 1, 1, [], []
+def layout(stretch, margin=1):
+    """(rows, Lmarg after the atoms) for one stretch. A row is (offset of its first atom, its text as drawn)."""
+    loc, word, rows = 1, [], []
 
     def newline():
         nonlocal loc
@@ -47,7 +49,7 @@ def layout(stretch):
         if not word:
             return
         chars = [c for _, c in word]
-        if chars == [' '] and loc > WIDTH:
+        if chars == [' '] and (loc <= 1 or loc > WIDTH):
             word = []
             return
         if chars != [' '] and loc + len(chars) > WIDTH + 1 and loc > margin:
@@ -56,8 +58,9 @@ def layout(stretch):
             newline()
         if loc <= 1:
             loc = margin
-            starts.append(word[0][0])
+            rows.append((word[0][0], ' ' * (margin - 1)))
         loc += len(chars)
+        rows[-1] = rows[-1][0], rows[-1][1] + ''.join(chars)
         word = []
 
     for offset, kind, value in stretch:
@@ -76,31 +79,42 @@ def layout(stretch):
             flush()
             margin = 1
     flush()
-    return starts
+    return rows, margin
 
 
 def stretches(row, text):
+    """(atoms, whether the wait that ends them also ends the speech indent)."""
     part = []
     for atom in atoms(row, text):
         if atom[1] == 'wait':
-            yield part
+            yield part, atom[2]
             part = []
         else:
             part.append(atom)
-    yield part
+    yield part, False
+
+
+def boxes(row, text):
+    """The rows of every stretch of a block, with the indent carried from one to the next."""
+    margin = 1
+    for part, ends in stretches(row, text):
+        rows, margin = layout(part, margin)
+        yield [line for _, line in rows]
+        if ends:
+            margin = 1
 
 
 def paginate(row, text, commands):
     """(text with extra waits, how many). `commands` is the block's command count: the new ones are appended."""
-    cuts = []
-    for part in stretches(row, text):
-        while len(starts := layout(part)) > ROWS:
-            limit = starts[ROWS]  # first offset that no longer fits
-            ends = [n + 1 for n, (offset, kind, value) in enumerate(part[:-1])
-                    if offset < limit and kind == 'char' and value in '.!?' + tlform.CLOSE
-                    and part[n + 1][2] in (' ', '')]
-            if ends:
-                at = ends[-1]
+    cuts, margin = [], 1
+    for part, ends in stretches(row, text):
+        while len(rows := layout(part, margin)[0]) > ROWS:
+            limit = rows[ROWS][0]  # first offset that no longer fits
+            stops = [n + 1 for n, (offset, kind, value) in enumerate(part[:-1])
+                     if offset < limit and kind == 'char' and value in '.!?' + tlform.CLOSE
+                     and part[n + 1][2] in (' ', '')]
+            if stops:
+                at = stops[-1]
             else:  # no sentence ends in the first three rows: break before the fourth
                 at = next(n for n, a in enumerate(part) if a[0] >= limit)
             rest = part[at:]
@@ -109,12 +123,11 @@ def paginate(row, text, commands):
             if not rest or len(rest) == len(part):
                 break
             cuts.append(rest[0][0])
+            margin = layout(part[:at], margin)[1]
             part = rest
+        margin = 1 if ends else layout(part, margin)[1]
     out, last = '', 0
     for n, cut in enumerate(cuts):
         out += text[last:cut].rstrip(' ') + tlform.token(commands + n)
         last = cut
     return out + text[last:], len(cuts)
-
-
-assert tlrows.INSERTS['PRICE'] == LONG['PRICE']

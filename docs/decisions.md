@@ -15,7 +15,7 @@ D1-D8 come from the owner's standing answers in the harness prompt (one set for 
 | D5 | 2026-12-31 | Graphics text left in Japanese | none (default), list | Translate all of it (titles, menus, banners, cards); leave the original logo only if it has no official English version |
 | D6 | 2026-12-31 | Specs and plans | need approval, pre-approved | Pre-approved: keep going through every checkpoint |
 | D7 | 2026-12-31 | Saves the user already has | provide, none | None: build the debug tool |
-| D8 | 2026-12-31 | Review agent | claude, codex, opencode, antigravity | codex (the harness's setting), through the skill's `review_agent.py` |
+| D8 | 2026-12-31 | Review agent | claude, codex, opencode, antigravity | The harness's setting, through the skill's `review_agent.py`: codex up to phase 7, antigravity:gemini-4-neon-high since |
 | D9 | 2026-12-31 | Forms of address (agent default, pre-approved) | one form for all, per character | 先生 Sensei; Sae's センセ Teach; Haruka's おにいちゃん Onii-chan |
 | D10 | 2026-12-31 | Lines that sexualise a pupil (agent default) | translate, soften, replace | Replaced by a harmless line that keeps the scene working. The pupils are high-school students. The ids are in `docs/content-flags.md`, three sizes read "It's a secret" |
 | D11 | 2026-12-31 | Speech quotes in the engine (agent default, for phase 7) | corner brackets, ASCII quotes, curly quotes | 「 and 」 drive the name plate, so English speech is stored with the half-width brackets 0xA2/0xA3, drawn as curly quotes, and `addCheck:` is patched to look for them |
@@ -24,6 +24,6 @@ D1-D8 come from the owner's standing answers in the harness prompt (one set for 
 | D14 | 2026-12-31 | Player answers longer than a row (agent default) | abbreviate, 2 rows, reword | Reworded to one row of 54 cells, 40 before a price, with no abbreviations. Labels of 8 cells keep a short form: "Social" and "No. 1" (`docs/review-rulings.tsv`) |
 | D15 | 2026-12-31 | Player name length (agent default) | keep 12 bytes, widen | Each name part takes up to 9 letters: the longest that fits the name plate and the inserts in every line |
 | D16 | 2026-12-31 | Name-entry pages (agent default) | drop the kanji page, keep it | Kept, beside capitals, small letters and figures with punctuation. Tabs read ABC, abc, 123 and Kanji |
-| D17 | 2026-12-31 | Name on the memory card title (agent default) | both names, given only | Given name only, in full width: the console shows only Shift-JIS there and 22 bytes are left |
+| D17 | 2026-12-31 | Name on the memory card title (agent default) | both names, given only | Given name only, in full width: the console shows only Shift-JIS there and 20 bytes are left |
 | D18 | 2026-12-31 | Screen-adjust messages longer than their box (agent default) | widen, shorten | Shortened, keeping every instruction |
 | D19 | 2026-12-31 | Month names in the birthday picker (agent default, last-resort abbreviation) | rebuild the picker's grid, abbreviate the longest | The 8-cell slots of a 48-cell panel leave no gap after "February" and "November", so those read "Feb." and "Nov." beside "Sept." |

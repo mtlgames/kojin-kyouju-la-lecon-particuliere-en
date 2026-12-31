@@ -17,8 +17,14 @@ FRAGMENTS = {f'PL_12_{n:04}' for n in (*range(1, 15), *range(43, 47), 64, 65)}  
 TWO_COLUMNS = {*(f'PL_15_{n:04}' for n in range(237, 243)), *(f'PL_19_{n:04}' for n in range(318, 323))}
 # The player thinking aloud in the message window, which wraps: birthdays, a missed date, a look at her studying.
 NARRATION = re.compile('そうい.*(誕生日|すっぽかした)|勉強を見に行くんだったな|^(OC_14_0160|OR_12_0395|OS_14_009[01]|OY_14_0061)')
-# Longest text the game puts in, in cells: the price is "(12000 yen)...", the other costs "(6000 yen)", names 9.
-INSERTS = {'PRICE': 14, 'DATE_COST': 12, 'TALK_COST': 12, 'MAHJONG_COST': 12, 'MIXER_COST': 12}
+# Longest text the game puts in, in cells; any other insert takes 9, a name part (engine.NAME_LETTERS). The price is
+# "(12000 yen)...", the other costs "(6000 yen)". The rest is the longest string of IM.json the tag can name
+# (tests/test_engine.py): a girlfriend is "Yoshimura-san", a nickname a name and "-kun".
+INSERTS = {'PRICE': 14, 'DATE_COST': 12, 'TALK_COST': 12, 'MAHJONG_COST': 12, 'MIXER_COST': 12,
+           'CHOSEN_ITEM': 26, 'FREE_DAYS': 22, 'CLUB': 20, 'CLUB_NAME': 20, 'CHOSEN_VALUE_TEXT': 20,
+           'MEET_PLACE': 19, 'DATE_SPOT': 19, 'INVITE_SPOT': 19, 'UNIVERSITY': 18, 'GF_FULL': 16,
+           'GF': 13, 'AYUMI': 13, 'YUMIKO': 13, 'CAR_DATE': 13,
+           'ME_BY_GF': 13, 'ME_BY_AYUMI': 13, 'ME_BY_YUMIKO': 13, 'STAR_SIGN': 11, 'MEET_TIME': 10}
 _songs = None
 
 

@@ -87,11 +87,12 @@ def im_group(src, r):
         return 'schedule'
     if 7791 <= i <= 7796 or 6191 <= i <= 6239:
         return 'column'
-    if i in (3913, 3923, 4121, 5056, 5060, 5500, 5501, 5502, 5505, 5506, 5507, 5510, 5511):
+    if i in (3913, 3923, 4121, 5056, 5060):
         return 'unit'
     if 5843 <= i <= 5994 and i != 5952:
         return 'person'
-    if i in (2839, 3182, 3185, 3188, 3192, 3195, 3198):
+    # 5500..5511: weekdayName:, which only dialogue inserts use.
+    if i in (2839, 3182, 3185, 3188, 3192, 3195, 3198, 5500, 5501, 5502, 5505, 5506, 5507, 5510, 5511):
         return 'weekday'
     if i in (3903, 3931, 3950, 3962):
         return 'choice'

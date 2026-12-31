@@ -18,6 +18,10 @@ change to any other file.
 Disassemble any method with `python -X utf8 tools/stdis.py <object>`; patch it with `tools/stpatch.py`. Each patch
 asserts the bytes it replaces. The list is `engine.methods()`.
 
+Send bytecodes: `0xD0..0xFF` hold the literal index in 4 bits, so only literals 0-15. Past that use `0x83 nn`
+(`engine.send0`/`send1` do). `tests/test_engine.py` runs the patched card-title and name-entry methods in a small
+interpreter.
+
 ## New objects
 
 A new pointer object (an array) needs flags `0x48`, the value of the game's own arrays, not `0x40`. With `0x40` the

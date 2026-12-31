@@ -23,3 +23,5 @@ One line each: the reference file it belongs in, then the fact.
 - `platform-ps1.md`: in the Play VM a new pointer object needs flags 0x48 like the game's arrays; 0x40 booted black.
 - `pipeline.md` (§Checks): one booting build proves one memory layout. This game locked in its CD queue at 3 heap addresses of 30: pad the image in 4-byte steps and smoke each before trusting a boot.
 - `batches.py fix` applies nothing when one row of the file fails. Read its last line, or good fixes are lost without a sound.
+- `platform-ps1.md`: this Play VM's one-byte sends (0xD0-0xFF) reach literals 0-15 only; a patch that adds literals must use 0x83. Only running the method (a small interpreter in the tests) caught it.
+- `pipeline.md` (§Checks): export the English as each box draws it and run `boxes.py` on it. Here it found `[NL]`/`[CLEAR]` built literally into the schedule messages, which every other check passed.

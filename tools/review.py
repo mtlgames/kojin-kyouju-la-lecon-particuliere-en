@@ -19,7 +19,7 @@ import batches
 from skill import SCRIPTS
 
 ROOT = Path(__file__).resolve().parents[1]
-AGENT = 'codex'
+AGENT = 'antigravity:gemini-4-neon-high'
 STORY = ROOT / 'work/qa/story'
 PY = [sys.executable, '-X', 'utf8']
 
