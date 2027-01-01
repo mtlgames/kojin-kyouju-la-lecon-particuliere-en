@@ -50,11 +50,8 @@ Run `python -X utf8 tools/batches.py check <batch>` from the repo root and fix e
 - 「授業を始める」 and its many variants close most chats: vary them the way the Japanese does.
 
 ## Content
-The pupils (Haruka, Chihiro, Nanako, Yuki, Remi, Sae) are high-school students. Some rows make a pupil's body, her
-measurements, underwear or undressing a matter of sexual interest, by the player, a friend or herself. Don't translate
-those. Write a harmless line that fits the same slot, keeps the codes and lets the replies around it make sense (her
-clothes, her mood, her studying, a silly joke; for measurements "It's a secret"), and report `FLAG: id`. Ordinary things
-stay as they are: a crush, a date, a compliment on an outfit, a swimming lesson, a bruise from training.
+Translate all rows faithfully to the original Japanese source, keeping the tone, humor, and meaning intact without
+toning down or substituting different words (D20).
 
 ## Consistency
 Never edit `glossary.md`. For a recurring name or term not in it, pick a form, use it consistently, and report it.

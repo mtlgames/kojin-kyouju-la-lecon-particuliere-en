@@ -9,9 +9,9 @@ change to any other file.
 
 | File | Change |
 |---|---|
-| `KOJIN10.IM` | translated strings and symbols (`tools/markers.py` `im_changes`), method patches (`tools/engine.py`) |
-| `KOJIN11.DAT` | 44 script banks, the redrawn sprite sheets, the font's two quote glyphs |
-| `SLPS_013.54` | five disc error messages, three instructions in the archive open (below) |
+| `KOJIN10.IM` | translated strings and symbols (`tools/markers.py` `im_changes`), method patches (`tools/engine.py`), VWF font table (`ByteArray`) and `VwfCol` (`Association`) |
+| `KOJIN11.DAT` | 44 script banks, the redrawn sprite sheets, hand-crafted 8×16 `A8X16RK.FN` glyphs (`tools/font_vwf.py`) |
+| `SLPS_013.54` | five disc error messages, three instructions in the archive open (below), and the MIPS R3000A proportional VWF renderer hook (`tools/vwf_mips.py`) |
 
 ## Methods
 
@@ -34,6 +34,26 @@ Objects `st_refs.py` keeps out of `script/` or marks as data, but the English bu
 
 A new pointer object (an array) needs flags `0x48`, the value of the game's own arrays, not `0x40`. With `0x40` the
 topic-menu table booted black.
+
+## Proportional wide VWF dialog font
+
+`tools/font_vwf.py` packs an original hand-crafted 16-row pixel-perfect wide VWF font (9px cap, 7px x-height, uniform
+2px vertical stems, unbroken horizontal strokes) into a 5,504-byte table (256 pixel widths + 164 × 32-byte 16×16 1bpp
+bitmaps covering `0x00..0xA3`, including mirror-symmetric curly quotes at `0xA2`/`0xA3`), stored as a pinned `ByteArray`
+literal in `Screen>>flush` (`5549`).
+
+`tools/vwf_mips.py` hooks `drawFontWindow` (`0x801AED88`) at `0x801AEECC` for `MessageWindow` and `wide_select` rows
+(`vram_x == 0`, `cols == 56`, `fontSpace.x == 8`, `6 <= vram_y <= 11`), placing its code in the two unused half-height
+Kanji slots (`0x801AE948..0x801AEBC0` and `0x801AEC44..0x801AED10`, redirecting jump table entries 9 and 10 at
+`0x801AC06C` to `0x801AED10`). Rows containing 2-byte Shift-JIS (`flags & 0x0F >= 2`, e.g., memory card titles and
+Kanji player names) fall back seamlessly to the native renderer with dirty bits intact. Each dirty ASCII row is
+rasterized proportionally into a 448×16 4bpp strip with col-0 indent alignment (`widths[0xA2] = 8px`) and 2-space
+column snapping (`px = max(px, c * 8)` for two-column menus), uploaded via `LoadImage`, and drawn as 3 `SPRT`s across
+tpages 1 and 0. Fixed-grid windows (name plates, name entry, birthday, bio cards, epilogue results, disc errors) keep
+the native fixed-cell path using the matching hand-crafted 8×16 `A8X16RK.FN`.
+
+`Screen>>flush` (`5549`) and `Screen>>leftMargin` (`5547`) wrap dialogue by both VWF pixel width (`<= 432px`) and cell
+count (`<= 54` via the added `VwfCol` `Association`), matching `tools/pages.py`.
 
 ## Boot lock in the archive open
 

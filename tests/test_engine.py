@@ -12,12 +12,14 @@ import disc  # noqa: E402
 import engine  # noqa: E402
 import english  # noqa: E402
 import extract  # noqa: E402
+import font_vwf  # noqa: E402
 import pages  # noqa: E402
 import psti  # noqa: E402
 import st_refs  # noqa: E402
 import stpatch  # noqa: E402
 import tlform  # noqa: E402
 import tlrows  # noqa: E402
+import vwf_mips  # noqa: E402
 
 needs_dump = pytest.mark.skipif(not disc.CUE.is_file(), reason='needs the dump in rom/')
 
@@ -65,12 +67,13 @@ def test_english_image_has_only_real_pointers():
 @needs_dump
 def test_program_patch_changes_only_its_instructions():
     exe = disc.read('SLPS_013.54')
-    out = engine.program(exe)
+    out = engine.program(exe, 9800)
     assert len(out) == len(exe)
-    changed = {i & ~3 for i, (a, b) in enumerate(zip(exe, out)) if a != b}
-    assert changed == set(engine.DIRECTORY)
+    allowed = [(at, at + 3) for at in engine.DIRECTORY] + vwf_mips.allowed_ranges()
+    outside = [i for i, (a, b) in enumerate(zip(exe, out)) if a != b and not any(lo <= i <= hi for lo, hi in allowed)]
+    assert not outside, outside[:10]
     with pytest.raises(ValueError):
-        engine.program(bytes(out))
+        engine.program(bytes(out), 9800)
 
 
 def run(method, objects, temps, sends, ivs=(), start=0, stop=None, this='self'):
@@ -92,8 +95,8 @@ def run(method, objects, temps, sends, ivs=(), start=0, stop=None, this='self'):
         return sends[selector](receiver, *args)
 
     arith = {0xb0: lambda a, b: a + b, 0xb1: lambda a, b: a - b, 0xb2: lambda a, b: a < b,
-             0xb3: lambda a, b: a > b, 0xb4: lambda a, b: a <= b, 0xb6: lambda a, b: a == b,
-             0xb8: lambda a, b: a * b, 0xc6: lambda a, b: a is b}
+             0xb3: lambda a, b: a > b, 0xb4: lambda a, b: a <= b, 0xb5: lambda a, b: a >= b,
+             0xb6: lambda a, b: a == b, 0xb8: lambda a, b: a * b, 0xc6: lambda a, b: a is b}
     stack, pc = [], start
     for _ in range(20000):
         if stop and code[pc:pc + len(stop)] == stop:
@@ -109,16 +112,22 @@ def run(method, objects, temps, sends, ivs=(), start=0, stop=None, this='self'):
             stack.append(temps[op - 0x10])
         elif op < 0x40:
             stack.append(literal(op - 0x20))
+        elif op < 0x60:
+            stack.append(sends['__var_get__'](literals[op - 0x40]))
         elif 0x68 <= op < 0x70:
             temps[op - 0x68] = stack.pop()
         elif op in (0x70, 0x73, 0x75, 0x76, 0x77):
             stack.append({0x70: this, 0x73: None, 0x75: 0, 0x76: 1, 0x77: 2}[op])
+        elif op == 0x78:
+            return this
         elif op == 0x7c:
             return stack.pop()
         elif op == 0x81 and raw[1] >> 6 == 2:
             stack.append(int.from_bytes(raw[1:], 'big') & 0x3fff)
         elif op == 0x81 and raw[1] >> 6 == 1:
             temps[raw[1] & 63] = stack[-1]
+        elif op == 0x82 and raw[1] >> 6 == 3:
+            sends['__var_set__'](literals[raw[1] & 63], stack.pop())
         elif op == 0x83:
             args = [stack.pop() for _ in range(raw[1] >> 5)][::-1]
             stack.append(send(literal(raw[1] & 31), stack.pop(), args))
@@ -261,7 +270,66 @@ def test_the_speech_indent_outlives_a_wait():
     row = {'notes': 'hitAnyKey'}
     text = tlform.OPEN + 'Hello.{cmd0}' + 'word ' * 30 + tlform.CLOSE
     first, second = pages.boxes(row, text)
-    assert second[0].startswith(' word') and max(map(len, second)) <= pages.WIDTH
+    assert second[0].startswith(' word') and max(map(font_vwf.row_width, second)) <= pages.WIDTH
+
+
+def test_vwf_mips_assembles_without_hazards():
+    block_a, block_b = vwf_mips.build_blocks(9800)
+    assert len(block_a) <= vwf_mips.BLOCK_A_MAX - vwf_mips.BLOCK_A_ADDR
+    assert len(block_b) <= vwf_mips.BLOCK_B_MAX - vwf_mips.BLOCK_B_ADDR
+    assert len(font_vwf.vwf_table()) == font_vwf.VWF_TABLE_SIZE
+
+
+@needs_dump
+def test_vwf_flush_and_left_margin_bytecode_matches_pages():
+    src = extract.Source()
+    objs = list(src.image.objects)
+    patched = engine.methods(objs)
+    _, fl_lits, _ = stpatch.split(patched[engine.FLUSH])
+    vwf_col_oop = fl_lits[-1]
+    state = {
+        stpatch.oop(2549): None,   # LC
+        stpatch.oop(2546): 1,      # Loc
+        stpatch.oop(5542): 54,     # Width
+        stpatch.oop(2547): 1,      # Lmarg
+        vwf_col_oop: 0,            # VwfCol
+    }
+    rows = []
+
+    def newline(_):
+        state[stpatch.oop(2546)] = 1
+
+    def prin1(s):
+        rows.append(s.decode('latin1'))
+
+    def flush_string(_, s):
+        if not rows or state[stpatch.oop(2546)] <= 1:
+            rows.append('')
+        rows[-1] += s.decode('latin1')
+
+    def left_margin(_):
+        run(patched[engine.LEFT_MARGIN], objs, [None] * 4, sends)
+
+    sends = {
+        '__var_get__': lambda oop: state[oop],
+        '__var_set__': lambda oop, val: state.__setitem__(oop, val),
+        'newline': newline,
+        'leftMargin': left_margin,
+        'prin1': prin1,
+        'flushString:': flush_string,
+    }
+    # Simulate opening quote + long speech wrapping across rows
+    state[stpatch.oop(2549)] = b'\xa2'
+    run(patched[engine.FLUSH], objs, [None] * 4, sends)
+    state[stpatch.oop(2547)] = state[stpatch.oop(2546)]  # Lmarg := Loc (= 9)
+    for token in ('Hello', ' ', 'world,', ' ', 'this', ' ', 'is', ' ', 'a', ' ', 'proportional', ' ',
+                  'wide', ' ', 'Arimo', ' ', 'dialog', ' ', 'font', ' ', 'wrapping', ' ', 'cleanly.'):
+        state[stpatch.oop(2549)] = token.encode('latin1')
+        run(patched[engine.FLUSH], objs, [None] * 4, sends)
+    assert len(rows) == 2
+    assert rows[0].startswith('\xa2Hello')
+    assert rows[1].startswith(' ')
+    assert all(len(r) <= 54 and font_vwf.row_width(r.replace('\xa2', '\uff62')) <= 432 for r in rows)
 
 
 def test_long_stretch_gets_an_extra_wait():

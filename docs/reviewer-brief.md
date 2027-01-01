@@ -20,8 +20,7 @@ often alternatives.
 - Voice, against each speaker's style-reference row: quirks and register must come through, not be normalised.
 - Quiz rows (`question!answer!answer!answer`): the right answer must stay in the same position, be right for the
   English question, and the other two must be wrong. Adapted Japanese-language questions are intended.
-- Rows listed in docs/content-flags.md, and any row where the Japanese remarks on a pupil's body and the English says
-  something harmless instead: that is a ruling of this project, not an error. Don't report them and don't suggest wording.
+- Faithfulness (D20): flag any line that tones down, censors, or substitutes different meaning from the Japanese.
 
 ## Report
 ### Issues

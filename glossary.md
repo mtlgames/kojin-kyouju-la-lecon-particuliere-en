@@ -8,8 +8,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 - Romanisation source: Hepburn without macrons (no official English names or earlier patch found).
 - Credits: English.
 - Abbreviations: full names and terms everywhere, prefer engine changes over shortening.
-- Content: the pupils are high-school students. Lines that sexualise them are not translated: a neutral line takes
-  their place (docs/translator-brief.md, Content) and the id goes on the list in docs/content-flags.md.
+- Content: translate faithfully to the original Japanese source; do not tone down or substitute unrelated lines (D20).
 
 ## Style rules
 - Punctuation map: 「」 -> "...", 『』 -> '...', ・・・ -> ..., ！？ -> !?, ー/～ at a word's end -> a stretched word (Okaaay)
@@ -214,7 +213,7 @@ Full names in dialogue; menus may shorten to "Tojo, Science" where 24 cells don'
 ## Decisions from earlier batches
 Chosen in the system text (wave 0); use the same words when dialogue names these things.
 - Subjects: Japanese, math, English, science, social studies. Faculties: Literature, Science, Law, Economics, Education,
-  Athletics, Foreign Languages, Fine Arts, Home Economics. 文系/理系: the arts / the sciences.
+  Athletics, Foreign Languages, Fine Arts, Life Science (生活科学部; high-school 家庭科 is home economics). 文系/理系: the arts / the sciences.
 - 沢の水大学 Sawanomizu University (also 沢の水女子大, Sawanomizu Women's University). 文化祭 culture festival, 体育祭 sports festival.
 - Date places read after "to" or "at" with their article: the movies, the local park, the seaside park, the nature park,
   the shops, the zoo, the science museum, the amusement park, karaoke, the art museum, the museum, the aquarium, the ski
@@ -224,6 +223,6 @@ Chosen in the system text (wave 0); use the same words when dialogue names these
   Chinese Food, Yakiniku Grill, Conveyor-Belt Sushi, Sushi Restaurant, French Cuisine, Kaiseki Cuisine.
 - Cars: Letstar, Gloric, BWM 512, CBZ400 (a motorbike), Dajero, Heinlein GTR, Carmy, リベンジャー Revenger, スカイライトＧＴＲ Skylight GTR, スカーレット Scarlet, セドロック Cedrock, ＢＷＭ５３５ BWM 535, カムイ Kamui, ＶＲＴアイスストーム VRT Ice Storm (Kosaka's motorbike).
 - Profile card (O?_11_0000 to 0006): label, then the value from column 11: `Birthday  12/15`, `Blood     Type AB`,
-  `Height    162 cm`, `Sizes     It's a secret`, `School    Private Mainichi High`, `Club      Track`, `Hobby     Karaoke`.
+  `Height    162 cm`, `Sizes     80/59/82`, `School    Private Mainichi High`, `Club      Track`, `Hobby     Karaoke`.
 - Answers the player picks from a list (their questions in IM.json) come back as quoted rows in the pupils' banks: use the
   same words where the Japanese is the same.

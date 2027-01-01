@@ -9,12 +9,13 @@ import subprocess
 import sys
 from pathlib import Path
 
+import disc
 import english
 import extract
+import font_vwf
 import pages
-import plz
 import pcfl
-import disc
+import plz
 import scenario
 import tlform
 import tlrows
@@ -23,6 +24,12 @@ from skill import SKILL
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'work' / 'qa' / 'boxes_en.tsv'
 SLOTS = {'results': 56, 'month': 8, 'day': 6}
+# VWF pixel budgets for MessageWindow / wide_select groups (448px full row; 232px column 2 start).
+VWF_PX = {
+    'dialogue': 432, 'choice': 448, 'wide': 416, 'quiz-q': 448, 'quiz-a': 448,
+    'schedule': 432, 'card': 448, 'question': 432,
+    'item': 224, 'song': 224, 'school': 228, 'subject': 224, 'column': 224,
+}
 
 
 def drawn(text):
@@ -75,8 +82,24 @@ def main():
     made = list(rows())
     OUT.write_text(''.join(f'{key}\t{group}\t\t{en}\n' for key, group, en in made), 'utf8', newline='\n')
     print(f'{len(made)} rows to check')
-    return subprocess.run([sys.executable, '-X', 'utf8', f'{SKILL}/scripts/boxes.py', str(OUT), 'docs/boxes.tsv'],
-                          cwd=ROOT).returncode
+    rc = subprocess.run([sys.executable, '-X', 'utf8', f'{SKILL}/scripts/boxes.py', str(OUT), 'docs/boxes.tsv'],
+                        cwd=ROOT).returncode
+    over_px = []
+    for key, group, en in made:
+        limit = VWF_PX.get(group)
+        if limit is None:
+            continue
+        for line in en.split('\\n'):
+            px = font_vwf.row_width(line) if group == 'dialogue' else font_vwf.width_of(line)
+            if px > limit:
+                over_px.append((key, group, px, limit, line))
+    if over_px:
+        print(f'FAIL {len(over_px)} VWF pixel overflows:')
+        for key, group, px, limit, line in over_px[:20]:
+            print(f'  {key} ({group}): {px}px > {limit}px  {line!r}')
+        return 1
+    print(f'VWF pixel width: {len(made)} rows checked, 0 overflows')
+    return rc
 
 
 if __name__ == '__main__':

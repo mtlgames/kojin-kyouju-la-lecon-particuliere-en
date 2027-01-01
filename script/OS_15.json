@@ -703,7 +703,7 @@
   "id": "OS_15_0045",
   "ptr": 3282,
   "jp": "{cmd0}{cmd1}{cmd2}「ん？{cmd3}　誰だろう・・・」{cmd4}{cmd5}{cmd6}{cmd7}「あれ？{cmd3}　どうしたんだ沙絵？」{cmd8}{cmd9}{cmd10}{cmd11}「センセ、{cmd12}病気なんだって？{cmd3}　聞いてびっくりしちゃった」{cmd13}「俺が病気だって誰から聞いたの？」{cmd13}{cmd14}{cmd10}{cmd15}「ヒゲ生えた、{cmd12}センセの先輩。{cmd3}オヤジくさいね、{cmd12}あの人」{cmd16}（ヒゲの先輩？{cmd3}・・・松田さんか）{cmd16}{cmd17}{cmd10}{cmd18}「それで大丈夫なの？{cmd3}{cmd19}何かしてほしいことがあったら、{cmd12}沙絵に言ってね」{cmd20}「たいしたことないよ。{cmd3}今日一日、{cmd12}ゆっくり休めば大丈夫」{cmd20}{cmd21}{cmd10}{cmd22}「添い寝してあげようか、{cmd12}センセ」{cmd23}「いや・・・いいよ」{cmd23}{cmd24}{cmd10}{cmd25}「ちぇっ、{cmd12}つまんないの・・・」{cmd26}",
-  "en": "\"Hm? Who could that be...?\"[P]\"Huh? What are you doing here, Sae?\"[P]\"Teach, I hear you're sick? I was so surprised when I heard!\"[P]\"Who told you I was sick?\"[P]\"Your senior, the one with the beard. He's like some old man, that guy.\"[P](A senior with a beard? ...Oh, Matsuda-san.)[P]\"So, are you okay? If there's anything you want me to do, just tell Sae, all right?\"[P]\"It's nothing serious. If I take it easy today, I'll be fine.\"[P]\"Want me to read you a bedtime story, Teach?\"[P]\"No... that's okay.\"[P]\"Aww, you're no fun...\"",
+  "en": "\"Hm? Who could that be...?\"[P]\"Huh? What are you doing here, Sae?\"[P]\"Teach, I hear you're sick? I was so surprised when I heard!\"[P]\"Who told you I was sick?\"[P]\"Your senior, the one with the beard. He's like some old man, that guy.\"[P](A senior with a beard? ...Oh, Matsuda-san.)[P]\"So, are you okay? If there's anything you want me to do, just tell Sae, all right?\"[P]\"It's nothing serious. If I take it easy today, I'll be fine.\"[P]\"Want me to sleep next to you, Teach?\"[P]\"No... that's okay.\"[P]\"Aww, you're no fun...\"",
   "max": null,
   "box": "dialogue",
   "status": "todo",

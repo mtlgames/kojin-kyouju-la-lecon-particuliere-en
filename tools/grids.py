@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parents[1]
 # The picker's slots touch: a name of 8 letters would run into the next one (D19).
 MONTHS = ['January', 'Feb.', 'March', 'April', 'May', 'June', 'July', 'August', 'Sept.', 'October', 'Nov.', 'December']
 CHOICES = {'第一志望校': 'First Choice', '第二志望校': 'Second Choice', '第三志望校': 'Third Choice', '第四志望校': 'Fourth Choice'}
-FACULTIES = {'生活科学部': 'Home Economics', '文学部': 'Literature', '理学部': 'Science', '体育学部': 'Athletics',
+FACULTIES = {'生活科学部': 'Life Science', '文学部': 'Literature', '理学部': 'Science', '体育学部': 'Athletics',
              '外国語学部': 'Foreign Languages', '経済学部': 'Economics', '教育学部': 'Education', '芸術学部': 'Fine Arts',
              '法学部': 'Law'}
 

@@ -18,8 +18,7 @@ button wait, `[E]` a face change, `[SURNAME]`, `[GF]`... inserted text.
   forms of address. Name the line where a voice drifts or goes neutral.
 - Emotion: shyness, anger, disappointment and comedy beats are as strong as the Japanese; a running gag keeps its punchline.
 - Accuracy only where a line breaks one of the above; single-line accuracy was reviewed already.
-- Rows where the Japanese remarks on a pupil's body and the English says something harmless instead (docs/content-flags.md)
-  follow a ruling of this project. Don't report them and don't suggest wording.
+- Faithfulness (D20): flag any line that tones down, censors, or substitutes different meaning from the Japanese.
 
 ## Report
 ### Issues

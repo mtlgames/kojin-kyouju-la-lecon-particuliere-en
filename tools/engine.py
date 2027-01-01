@@ -2,25 +2,38 @@
 
 methods(objects) returns {object index: new bytes} for KOJIN10.IM. Every patch checks the original bytes first.
 """
+import font_vwf
 import psti
 import stpatch
+import vwf_mips
 from stpatch import IF_FALSE, IF_TRUE, JUMP, oop
 
 SPACE, ASCII_VALUE, CONCAT = 2515, 811, 1056
-ADD, FLUSH, ADD_CHECK, ADD_NAME, PICK_CELL, SCHEDULE_MESSAGE, FRIENDS_RESULT = 5550, 5549, 5563, 7595, 7605, 7077, 7725
+ADD, FLUSH, LEFT_MARGIN, ADD_CHECK, ADD_NAME, PICK_CELL, SCHEDULE_MESSAGE, FRIENDS_RESULT = (
+    5550, 5549, 5547, 5563, 7595, 7605, 7077, 7725)
 INFO_CARD, DRAW_NAME, NAME_SCREEN = 7490, 7594, 7606
 LECTURE_TIP, PUPIL_COUNT = 7953, 7715
 MEET_PLACE, MOVIE_THEATER = 5682, 3141
 WIDE_SELECT, RESTAURANT_PRICE, STATS_SELECTOR, OMAKES_EVV, OMAKES_SCR, OMAKES_AGR = 9478, 8251, 7099, 7694, 7702, 7706
 ASK_STRING = 1224  # #asString
 BIRTHDAY, REGISTRATION, RESULT_NAME, GF_NAME, CARD_TITLE, TRACK_HEADER, MCRD_LABEL = 7608, 7631, 7727, 5630, 7664, 7628, 7660
-STRING, FIND_STRING, COPY = 10, 1129, 1227
+STRING, BYTE_ARRAY, ASSOC, FIND_STRING, COPY = 10, 387, 374, 1129, 1227
 SPEECH_OPEN, SPEECH_CLOSE = 5559, 5560
 NAME_LETTERS = 9  # per name part; tlrows.INSERTS counts on it
 
 
 def push_temp(n):
     return bytes([0x10 + n])
+
+
+def store_temp(n):
+    return bytes([0x68 + n])
+
+
+def push_int(n):
+    assert -8192 <= n <= 8191, n
+    v = n & 0x3fff
+    return bytes([0x81, 0x80 | (v >> 8), v & 0xff])
 
 
 def push_lit(n):
@@ -45,9 +58,9 @@ def send1(n):
     return bytes([0xe0 + n]) if n < 16 else bytes([0x83, 1 << 5 | n])
 
 
-SELF, POP, NIL, ONE, RET_SELF = b'\x70', b'\x87', b'\x73', b'\x76', b'\x78'
-ADD_OP, GT, LE, EQ = b'\xb0', b'\xb3', b'\xb4', b'\xb6'
-IDENTICAL, SIZE = b'\xc6', b'\xc2'
+SELF, POP, NIL, ZERO, ONE, RET_SELF = b'\x70', b'\x87', b'\x73', b'\x75', b'\x76', b'\x78'
+ADD_OP, GT, LE, GE, EQ, MUL = b'\xb0', b'\xb3', b'\xb4', b'\xb5', b'\xb6', b'\xb8'
+AT, IDENTICAL, SIZE = b'\xc0', b'\xc6', b'\xc2'
 
 
 def add_method(original):
@@ -71,32 +84,103 @@ def add_method(original):
     return stpatch.join(header, literals, code)
 
 
-def flush_method(original):
-    """flush writes the pending word, on a new line when it does not fit in the 54 cells."""
+def add_assoc(objects, key_oop=None, val_oop=1):
+    """A new Association object (cls=374, flags=0x48); returns oop. Default value is SmallInteger 0 (oop 1)."""
+    import struct
+    key = oop(2507) if key_oop is None else key_oop
+    objects.append(psti.Object(ASSOC, 0x48, struct.pack('<2I', key, val_oop), b''))
+    return oop(len(objects) - 1)
+
+
+def left_margin_method(original, vwf_col_oop):
+    """leftMargin resets VwfCol; if Lmarg > 1, emits one leading space cell (8px VWF) and sets Loc := 9, VwfCol := 1."""
+    stpatch.expect(original, 0, '4042b2ac0a')
+    header, literals, _ = stpatch.split(original)
+    loc, space, lmarg, prin1 = 0, 1, 2, 3
+    vwf_col = len(literals)
+    literals.append(vwf_col_oop)
+    code = stpatch.assemble([
+        push_var(lmarg), ONE, GT, (IF_FALSE, 'zero'),
+        push_lit(space), send0(prin1), POP,
+        push_int(1 + font_vwf.QUOTE_WIDTH), store_var(loc),
+        ONE, store_var(vwf_col), RET_SELF,
+        ('label', 'zero'),
+        ZERO, store_var(vwf_col), RET_SELF,
+    ])
+    return stpatch.join(header, literals, code)
+
+
+def add_bytearray(objects, data):
+    """A new ByteArray object; returns (index, oop)."""
+    objects.append(psti.Object(BYTE_ARRAY, 0, data, bytes(-len(data) % 4)))
+    idx = len(objects) - 1
+    return idx, oop(idx)
+
+
+def vwf_index(objects):
+    """Find the ByteArray object holding the VWF font table in a patched object list."""
+    table = font_vwf.vwf_table()
+    for idx in range(len(objects) - 1, -1, -1):
+        o = objects[idx]
+        if o.cls == BYTE_ARRAY and o.data == table:
+            return idx
+    raise ValueError('VWF font table not found in KOJIN10.IM objects')
+
+
+def flush_method(original, objects, vwf_col_oop):
+    """flush writes the pending word, wrapping by BOTH VWF pixel width (<= Width * 8 = 432) and cell count (<= Width = 54)."""
     stpatch.expect(original, 0, '4073c6a81b')
     header, literals, _ = stpatch.split(original)
+    header[0] += 4  # frame slots for 3 temps + stack
+    header[1] += 3  # temp0 = w, temp1 = i, temp2 = n
     lc, loc, width, flush_string, left_margin, newline = range(6)
-    margin, space = len(literals), len(literals) + 1
-    literals += [literals_of_margin(), oop(SPACE)]
+    margin = len(literals)
+    space = margin + 1
+    ascii_val = margin + 2
+    vwf_tbl = margin + 3
+    vwf_col = margin + 4
+    _, vwf_oop = add_bytearray(objects, font_vwf.vwf_table())
+    literals += [literals_of_margin(), oop(SPACE), oop(ASCII_VALUE), vwf_oop, vwf_col_oop]
+    w, i, n = 0, 1, 2
+    max_px = push_var(width) + push_int(8) + MUL
     code = stpatch.assemble([
         push_var(lc), NIL, IDENTICAL, (IF_TRUE, 'end'),
         push_var(lc), push_lit(space), EQ, (IF_FALSE, 'word'),
         push_var(loc), ONE, LE, (IF_TRUE, 'drop'),  # no space at the start of a row
-        push_var(loc), push_var(width), GT, (IF_FALSE, 'draw'),
-        ('label', 'drop'), NIL, store_var(lc), RET_SELF,  # nor past the last column
+        push_lit(vwf_tbl), push_int(0x20 + 1), AT, store_temp(w),
+        push_var(loc), push_temp(w), ADD_OP, max_px, ONE, ADD_OP, GT, (IF_TRUE, 'drop'),
+        push_var(vwf_col), push_var(width), GE, (IF_FALSE, 'sp_ok'),
+        ('label', 'drop'), NIL, store_var(lc), RET_SELF,  # nor past the last pixel or cell
+        ('label', 'sp_ok'),
+        ONE, store_temp(n),
+        (JUMP, 'draw'),
         ('label', 'word'),
-        push_var(loc), push_var(lc), SIZE, ADD_OP, push_var(width), ONE, ADD_OP, GT, (IF_FALSE, 'draw'),
+        ZERO, store_temp(w),
+        ONE, store_temp(i),
+        push_var(lc), SIZE, store_temp(n),
+        ('label', 'w_loop'),
+        push_temp(i), push_temp(n), LE, (IF_FALSE, 'w_done'),
+        push_temp(w),
+        push_lit(vwf_tbl), push_var(lc), push_temp(i), AT, send0(ascii_val), ONE, ADD_OP, AT,
+        ADD_OP, store_temp(w),
+        push_temp(i), ONE, ADD_OP, store_temp(i),
+        (JUMP, 'w_loop'),
+        ('label', 'w_done'),
         push_var(loc), push_var(margin), GT, (IF_FALSE, 'draw'),
+        push_var(loc), push_temp(w), ADD_OP, max_px, ONE, ADD_OP, GT, (IF_TRUE, 'wrap'),
+        push_var(vwf_col), push_temp(n), ADD_OP, push_var(width), GT, (IF_FALSE, 'draw'),
+        ('label', 'wrap'),
         SELF, send0(newline), POP,
         ('label', 'draw'),
-        push_var(loc), push_var(width), GT, (IF_FALSE, 'margin'),
+        push_var(loc), max_px, GT, (IF_FALSE, 'margin'),
         SELF, send0(newline), POP,
         ('label', 'margin'),
         push_var(loc), ONE, LE, (IF_FALSE, 'print'),
         SELF, send0(left_margin), POP,
         ('label', 'print'),
         SELF, push_var(lc), send1(flush_string), POP,
-        push_var(loc), push_var(lc), SIZE, ADD_OP, store_var(loc),
+        push_var(loc), push_temp(w), ADD_OP, store_var(loc),
+        push_var(vwf_col), push_temp(n), ADD_OP, store_var(vwf_col),
         NIL, store_var(lc),
         ('label', 'end'), RET_SELF,
     ])
@@ -399,9 +483,11 @@ def allgfx_cursor(original):
 
 
 def methods(objects):
+    vwf_col_oop = add_assoc(objects)
     changed = {
         ADD: add_method(objects[ADD].data),
-        FLUSH: flush_method(objects[FLUSH].data),
+        LEFT_MARGIN: left_margin_method(objects[LEFT_MARGIN].data, vwf_col_oop),
+        FLUSH: flush_method(objects[FLUSH].data, objects, vwf_col_oop),
         ADD_CHECK: add_check(objects[ADD_CHECK].data),
         ADD_NAME: name_length(objects[ADD_NAME].data),
         PICK_CELL: keyboard_cell(objects[PICK_CELL].data),
@@ -442,13 +528,17 @@ DIRECTORY = {
 }
 
 
-def program(exe):
-    """The code patches to SLPS_013.54."""
+def program(exe, vwf_obj_idx):
+    """The code patches to SLPS_013.54 (CD directory read fix + VWF dialog renderer)."""
     out = bytearray(exe)
     for at, (old, new) in DIRECTORY.items():
         if exe[at:at + 4] != old.to_bytes(4, 'little'):
             raise ValueError(f'unexpected instruction at {at:#x}')
         out[at:at + 4] = new.to_bytes(4, 'little')
+    for at, (old, new) in vwf_mips.patches(vwf_obj_idx).items():
+        if old is not None and exe[at:at + len(old)] != old:
+            raise ValueError(f'unexpected VWF patch site at {at:#x}')
+        out[at:at + len(new)] = new
     return out
 
 

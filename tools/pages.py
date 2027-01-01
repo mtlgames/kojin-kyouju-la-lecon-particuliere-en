@@ -1,17 +1,21 @@
-"""Simulate the patched message window (engine.add_method, flush_method) and break stretches longer than the box.
+"""Simulate the patched message window (engine.add_method, flush_method, left_margin_method) and break stretches longer
+than the box.
 
-A stretch runs from one button wait to the next; the box shows 3 rows of 54 cells and scrolls, so a longer stretch would
-push lines off before the player can read them. paginate() puts an extra hitAnyKey after a sentence.
+A stretch runs from one button wait to the next; the box shows 3 rows of 432 VWF pixels (54 * 8) and scrolls, so a
+longer stretch would push lines off before the player can read them. paginate() puts an extra hitAnyKey after a
+sentence.
 
 The indent of a speech (Lmarg) outlives a hitAnyKey: only its closing quote, clearAll, reset and WAITXA end it.
 """
 import re
 
+import font_vwf
 import tlform
 import tlrows
 
-WIDTH, ROWS = 54, 3
-# Longest text the game inserts, in cells; a name part takes 9.
+WIDTH_CELLS = 54
+WIDTH, ROWS = WIDTH_CELLS * 8, 3  # 432 VWF pixels and 54 cells per row
+# Longest text the game inserts, in characters; a name part takes 9.
 LONG = tlrows.INSERTS
 MARGIN_ENDS = {'clearAll', 'reset', 'WAITXA'}
 TOKEN = re.compile(r'\{(?:cmd(\d+)|(call|var):([0-9A-F]{2}))\}|.', re.S)
@@ -41,28 +45,35 @@ def atoms(row, text):
 
 def layout(stretch, margin=1):
     """(rows, Lmarg after the atoms) for one stretch. A row is (offset of its first atom, its text as drawn)."""
-    loc, word, rows = 1, [], []
+    loc, col, word, rows = 1, 0, [], []
 
     def newline():
         nonlocal loc
         loc = 1
 
     def flush():
-        nonlocal loc, word
+        nonlocal loc, col, word
         if not word:
             return
         chars = [c for _, c in word]
-        if chars == [' '] and (loc <= 1 or loc > WIDTH):
-            word = []
-            return
-        if chars != [' '] and loc + len(chars) > WIDTH + 1 and loc > margin:
+        w = font_vwf.width_of(''.join(chars))
+        if chars == [' ']:
+            if loc <= 1 or loc + w > WIDTH + 1 or col >= WIDTH_CELLS:
+                word = []
+                return
+        elif loc > margin and (loc + w > WIDTH + 1 or col + len(chars) > WIDTH_CELLS):
             newline()
         if loc > WIDTH:
             newline()
         if loc <= 1:
-            loc = margin
-            rows.append((word[0][0], ' ' * (margin - 1)))
-        loc += len(chars)
+            if margin > 1:
+                loc, col = 1 + font_vwf.QUOTE_WIDTH, 1
+                rows.append((word[0][0], ' '))
+            else:
+                loc, col = 1, 0
+                rows.append((word[0][0], ''))
+        loc += w
+        col += len(chars)
         rows[-1] = rows[-1][0], rows[-1][1] + ''.join(chars)
         word = []
 

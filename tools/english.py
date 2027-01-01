@@ -5,6 +5,7 @@ import unicodedata
 import disc
 import engine
 import extract
+import font_vwf
 import gfx
 import markers
 import pages
@@ -86,7 +87,7 @@ def image(src, rows):
 
 
 def font(data):
-    return engine.quote_glyphs(markers.ascii_font(data))
+    return font_vwf.bitmap_font(data)
 
 
 def changes():
@@ -103,11 +104,12 @@ def changes():
             streams[filename] = plz.repack(archive.files[filename], {0: made})
             if plz.unpack(streams[filename]) != [made]:
                 raise ValueError(filename)
-    exe = engine.program(src.exe)
+    im = image(src, data['IM'])
+    exe = engine.program(src.exe, engine.vwf_index(src.image.objects))
     for r in data['EXE']:
         start, size = r['ptr'], r['max'] + 1
         text = (r['en'] or r['jp']).encode('cp932')
         if len(text) >= size:
             raise ValueError(f"disc error string too long: {r['id']}")
         exe[start:start + size] = text.ljust(size, b'\0')
-    return {'KOJIN10.IM': image(src, data['IM']), 'KOJIN11.DAT': archive.pack(streams), 'SLPS_013.54': bytes(exe)}
+    return {'KOJIN10.IM': im, 'KOJIN11.DAT': archive.pack(streams), 'SLPS_013.54': bytes(exe)}

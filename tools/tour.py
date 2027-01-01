@@ -82,7 +82,7 @@ def make_specs(is_jp=False):
     specs['gfx/karaoke'] = dict(
         scene='karaoke',
         route='1400 -;6 right;160 -;6 right;160 -;6 right;160 -;6 right;160 -;6 right;160 -',
-        frames=2500, shot_every=160, from_f=1350, changed=0.01, cols=2, max_tiles=6,
+        frames=2500, shot_every=160, from_f=1350, changed=0.01, cols=2, max_tiles=6, zoom=2,
     )
     for pupil in ('haruka', 'nanako', 'yuuki', 'sae', 'remi', 'chihiro'):
         specs[f'gfx/status_{pupil}'] = dict(
@@ -119,22 +119,22 @@ def make_specs(is_jp=False):
     specs['menu/omake_event'] = dict(
         scene='omake_event',
         route='1500 -;6 circle;250 -;6 down;80 -;6 circle;250 -',
-        frames=2300, shot_every=250, from_f=1450, changed=0.01, cols=2, max_tiles=6,
+        frames=2300, shot_every=250, from_f=1450, changed=0.01, cols=2, max_tiles=4, zoom=2,
     )
     specs['menu/omake_sound'] = dict(
         scene='omake_sound',
         route='1500 -;6 down;60 -;6 down;60 -;6 circle;200 -',
-        frames=2050, shot_every=200, from_f=1450, changed=0.01, cols=2, max_tiles=4,
+        frames=2050, shot_every=200, from_f=1450, changed=0.01, cols=1, max_tiles=2, zoom=2,
     )
     specs['menu/omake_score'] = dict(
         scene='score',
         route='1000 -;6 circle;200 -;6 circle;250 -',
-        frames=1700, shot_every=250, from_f=1100, changed=0.01, cols=2, max_tiles=4,
+        frames=1700, shot_every=250, from_f=1100, changed=0.01, cols=1, max_tiles=2, zoom=2,
     )
     specs['menu/omake_karaoke'] = dict(
         scene='omake_karaoke',
         route='1500 -;6 right;150 -;6 right;150 -',
-        frames=2000, shot_every=150, from_f=1450, changed=0.01, cols=2, max_tiles=4,
+        frames=2000, shot_every=150, from_f=1450, changed=0.01, cols=2, max_tiles=4, zoom=2,
     )
     specs['menu/omake_allgfx'] = dict(
         scene='omake_allgfx',

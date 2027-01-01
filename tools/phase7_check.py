@@ -26,6 +26,7 @@ import plz
 import psti
 import scenario
 import st_refs
+import vwf_mips
 from skill import SKILL
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -60,6 +61,7 @@ def extracted(folder):
 def check_exe(old, new, src, folder):
     allowed = [(r['ptr'], r['ptr'] + r['max']) for r in extract.exe_rows(src.exe, src.raw)]
     allowed += [(at, at + 3) for at in engine.DIRECTORY]
+    allowed += vwf_mips.allowed_ranges()
     (folder / 'exe.orig').write_bytes(old)
     (folder / 'exe.new').write_bytes(new)
     step(f'{SKILL}/scripts/romdiff.py', folder / 'exe.orig', folder / 'exe.new',
@@ -81,7 +83,7 @@ def check_image(new, src):
     if changed - allowed:
         fail(f'image objects changed: {sorted(changed - allowed)[:8]}')
     added = range(len(base), len(built))
-    kinds = {built[i].cls for i in added} - {st_refs.STRING, st_refs.SYMBOL, 11}
+    kinds = {built[i].cls for i in added} - {st_refs.STRING, st_refs.SYMBOL, 11, engine.BYTE_ARRAY, engine.ASSOC}
     if kinds:
         fail(f'image objects added of class {kinds}')
     for i in [*changed, *added]:
