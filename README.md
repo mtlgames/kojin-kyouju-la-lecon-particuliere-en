@@ -12,7 +12,7 @@ card (`.mcd`) or savestate helps most.
 
 | Part | Status |
 |---|---|
-| Dialogue / story (all 6 pupil routes, 2 girlfriend routes, prologue, epilogues) | Translated (100% of 11,484 active strings verified in emulator) |
+| Dialogue / story (all 6 pupil routes, 2 girlfriend routes, prologue, epilogues) | Translated faithfully (100% of 11,484 active strings verified in emulator), rendered with a custom hand-crafted proportional wide VWF font for dialogue, choices, and speaker name plates |
 | Menus, weekly schedule, shops, items, memory card & disc-error messages | Translated |
 | Quizzes (admission & tutoring lessons) | Translated (Japanese wordplay quizzes adapted; factual errors corrected) |
 | Title menu, options, extras, status plates, shop/karaoke lists, movie marquees | Translated (31 sprite sheets redrawn); main calligraphy logo (`個人教授`) and photographed Japanese street/shop signs left as original |
@@ -56,8 +56,6 @@ xdelta3 -d -s "Kojin Kyouju - La Lecon Particuliere (Japan).bin" Kojin_Kyouju_EN
   8-cell columns; the admission quiz counter reads `No. 1`–`No. 11`.
 - **Matsuda ending epilogue fade:** in the Matsuda bad ending, the epilogue results cards fade over a black screen
   instead of white (inherited from the original Japanese game's `SLOWBG:` + `whiteInOut` sequence).
-- **Content note:** 139 rows that sexualised high-school pupils were replaced with harmless lines that keep their
-  scenes working (`docs/content-flags.md`).
 
 ## What's here
 

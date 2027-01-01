@@ -1,13 +1,17 @@
 """MIPS R3000A VWF renderer patch for SLPS_013.54.
 
-Hooks drawFontWindow (0x801AED88) at 0x801AEECC for MessageWindow / wide_select rows
-(vram_x == 0, cols == 56, fontSpace.x == 8, 6 <= vram_y <= 11).
+Hooks drawFontWindow (0x801AED88) at 0x801AEECC for:
+  - MessageWindow / wide_select rows (vram_x == 0, cols == 56, fontSpace.x == 8, 6 <= vram_y <= 11)
+  - TitleWindow speaker name plates  (vram_x == 48, cols == 16, fontSpace.x == 8, vram_y == 14)
 
-Code lives in the two dead half-height Kanji slots of 0x801AE580:
-  - Block A: 0x801AE948..0x801AEBC0 (632 bytes = 158 instructions): vwf_row_hook + vwf_upload_row
+Code lives in the four dead half-height slots of 0x801AE580 and drawFontWindow:
+  - Block A: 0x801AE948..0x801AEBC0 (632 bytes = 158 instructions): vwf_upload_row
   - Block B: 0x801AEC44..0x801AED10 (204 bytes = 51 instructions):  emit_sprt helper
+  - Block C: 0x801AE728..0x801AE7B8 (144 bytes = 36 instructions):  title_start_px + title_sprt
+  - Block D: 0x801AF06C..0x801AF140 (212 bytes = 53 instructions):  vwf_row_hook + title_check + scan_loop + draw_sprts
 
-Jump table entries 9 and 10 at 0x801AC06C/0x801AC070 are redirected to 0x801AED10 (skip).
+Jump table entries in 0x801AE580 (0x801AC068..0x801AC073, flags 9-11 -> 0x801AED10) and drawFontWindow
+(0x801AC098, flag 9 -> 0x801AF4C4) are redirected to skip.
 """
 import struct
 
@@ -15,8 +19,11 @@ BASE = 0x801AB800  # file offset = vaddr - BASE (t_addr = 0x801AC000 at file 0x8
 
 BLOCK_A_ADDR, BLOCK_A_MAX = 0x801AE948, 0x801AEBC0
 BLOCK_B_ADDR, BLOCK_B_MAX = 0x801AEC44, 0x801AED10
+BLOCK_C_ADDR, BLOCK_C_MAX = 0x801AE728, 0x801AE7B8
+BLOCK_D_ADDR, BLOCK_D_MAX = 0x801AF06C, 0x801AF140
 HOOK_ADDR = 0x801AEECC
-JTAB_PATCH = 0x801AC06C  # 2 words (flags 0xA, 0xB -> 0x801AED10)
+JTAB_PATCH = 0x801AC068   # 3 words (flags 9, 10, 11 -> 0x801AED10)
+JTAB2_PATCH = 0x801AC098  # 1 word  (drawFontWindow flag 9 -> 0x801AF4C4)
 
 # Registers
 ZERO = 0
@@ -263,53 +270,71 @@ def build_blocks(vwf_obj_idx):
     assert BLOCK_B_ADDR + len(block_b) <= BLOCK_B_MAX, (
         f'Block B overflow: {len(block_b)} > {BLOCK_B_MAX - BLOCK_B_ADDR}')
 
-    # ---- Block A (0x801AE948): vwf_row_hook + vwf_upload_row ----
+    # ---- Block D (0x801AF06C): vwf_row_hook + title_check + scan_loop + draw_sprts ----
+    d = Asm(BLOCK_D_ADDR)
+    d.label('vwf_row_hook')
+    # Check: vram_x == 0 (MessageWindow/wide_select) or vram_x == 48 (TitleWindow)
+    d.lw(T0, 0x88, SP)
+    d.lw(T1, 0x90, SP)
+    d.bnez(T0, 'title_check')
+    d.lw(T2, 0x80, SP)
+    d.addiu(T1, T1, -56)
+    d.bnez(T1, 'fallback')
+    d.lw(T3, 0x8C, SP)
+    d.addiu(T2, T2, -8)
+    d.bnez(T2, 'fallback')
+    d.addiu(T3, T3, -6)
+    d.sltiu(T3, T3, 6)
+    d.beqz(T3, 'fallback')
+    d.lw(T0, 0x28, SP)         # delay slot: preload row_cells (T0 unused at fallback)
+    d.move(T2, ZERO)           # fills load delay of T0
+    d.j('scan_start')
+    d.addiu(T1, T0, 224)       # 56 cells * 4 bytes
+
+    d.label('title_check')
+    d.addiu(T0, T0, -48)
+    d.bnez(T0, 'fallback')
+    d.addiu(T1, T1, -16)
+    d.bnez(T1, 'fallback')
+    d.lw(T3, 0x8C, SP)
+    d.addiu(T2, T2, -8)
+    d.bnez(T2, 'fallback')
+    d.addiu(T3, T3, -14)
+    d.bnez(T3, 'fallback')
+    d.lw(T0, 0x28, SP)
+    d.move(T2, ZERO)
+    d.addiu(T1, T0, 64)        # 16 cells * 4 bytes
+
+    # Pass 1 (read-only): if any cell has (flags & 0x0F) >= 2 (2-byte Shift-JIS), fall back cleanly.
+    d.label('scan_start')
+    d.move(T3, ZERO)
+    d.label('scan_loop')
+    d.lbu(V0, 3, T0)
+    d.addiu(T0, T0, 4)
+    d.andi(V1, V0, 0x0F)
+    d.sltiu(V1, V1, 2)
+    d.beqz(V1, 'fallback')
+    d.andi(V1, V0, 0x10)
+    d.or_(T2, T2, V1)
+    d.andi(V1, V0, 0x0F)
+    d.bne(T0, T1, 'scan_loop')
+    d.or_(T3, T3, V1)
+
+    d.beqz(T3, 'next_row')
+    d.nop()
+    d.beqz(T2, 'draw_sprts')
+    d.nop()
+    d.jal('vwf_upload_row')
+    d.addiu(SP, SP, -0x20)
+    d.j('draw_sprts')
+    d.nop()
+
+    # ---- Block A (0x801AE948): draw_sprts + next_row + fallback + vwf_upload_row ----
     a = Asm(BLOCK_A_ADDR)
-    a.label('vwf_row_hook')
-    # Check: vram_x == 0, cols == 56, fontSpace.x == 8, 6 <= vram_y <= 11
-    a.lw(T0, 0x88, SP)
-    a.lw(T1, 0x90, SP)
-    a.bnez(T0, 'fallback')
-    a.lw(T2, 0x80, SP)
-    a.addiu(T1, T1, -56)
-    a.bnez(T1, 'fallback')
-    a.lw(T3, 0x8C, SP)
-    a.addiu(T2, T2, -8)
-    a.bnez(T2, 'fallback')
-    a.addiu(T3, T3, -6)
-    a.sltiu(T3, T3, 6)
-    a.beqz(T3, 'fallback')
-    a.lw(T0, 0x28, SP)         # delay slot: preload row_cells (T0 unused at fallback)
-
-    # Pass 1 (read-only): if any cell has (flags & 0x0F) >= 2 (2-byte Shift-JIS: memory card
-    # titles, Kanji player names), fall back to native drawFontWindow with dirty bits intact.
-    a.move(T2, ZERO)
-    a.addiu(T1, T0, 224)
-    a.move(T3, ZERO)
-    a.label('scan_loop')
-    a.lbu(V0, 3, T0)
-    a.addiu(T0, T0, 4)
-    a.andi(V1, V0, 0x0F)
-    a.sltiu(V1, V1, 2)
-    a.beqz(V1, 'fallback')
-    a.andi(V1, V0, 0x10)
-    a.or_(T2, T2, V1)
-    a.andi(V1, V0, 0x0F)
-    a.bne(T0, T1, 'scan_loop')
-    a.or_(T3, T3, V1)
-
-    # Blank row -> skip VRAM upload & SPRTs
-    a.beqz(T3, 'next_row')
-    a.nop()
-    # Dirty row -> clear dirty bits, rasterize proportionally, and upload 448x16 strip to VRAM
-    a.beqz(T2, 'draw_sprts')
-    a.nop()
-    a.jal('vwf_upload_row')
-    a.addiu(SP, SP, -0x20)     # delay slot: allocate frame for vwf_upload_row
-
-    # Emit 3 SPRTs in reverse OT order: tpage 1 (192px), then tpage 0 (128px + 128px)
     a.label('draw_sprts')
+    a.lw(V0, 0x88, SP)
     a.addiu(S5, ZERO, 256)
+    a.bnez(V0, 'title_sprt')
     a.move(S6, ZERO)
     a.addiu(S7, ZERO, 192)
     a.jal('emit_sprt')
@@ -336,19 +361,31 @@ def build_blocks(vwf_obj_idx):
     a.j(0x801AEED4)
     a.addiu(S0, S1, 0x12)
 
-    # ---- vwf_upload_row: rasterize 56 cells at (0x20+0x28)($sp) into 448x16 4bpp DMA buffer ----
+    a.label('title_sprt')
+    # Single 128px SPRT on tpage 1 at u = 128 (VRAM x = 96 halfwords = 384px)
+    a.move(S5, ZERO)
+    a.addiu(S6, ZERO, 128)
+    a.addiu(S7, ZERO, 128)
+    a.jal('emit_sprt')
+    a.addiu(S0, ZERO, 1)
+    a.j('next_row')
+    a.nop()
+
+    # ---- vwf_upload_row: rasterize cols (56 or 16) cells into (cols*8)x16 4bpp DMA buffer ----
     # Caller already decremented $sp by 0x20: 0x10..0x17 = RECT, 0x18 = saved $ra.
     # Free to clobber $s0, $s2, $s3, $s5, $s6, $s7 (not live across rows in drawFontWindow).
     a.label('vwf_upload_row')
     a.sw(RA, 0x18, SP)
 
-    # Check DMA upload buffer capacity (3584 = 0xE00 bytes)
+    # Check DMA upload buffer capacity (dma_bytes = cols << 6: 0xE00 for 56, 0x400 for 16)
     a.lw(S2, 0x20 + 0xA0, SP)  # dma_buf_ptr (void**)
     a.lw(S5, 0x20 + 0x2C, SP)  # ctx
+    a.lw(T9, 0x20 + 0x90, SP)  # cols (56 or 16)
     a.lw(S3, 0, S2)            # dma_buf
     a.lw(V1, 4, S5)            # ctx->dma_end
-    a.addiu(V0, S3, 0xE00)
-    a.sltu(V0, V1, V0)         # dma_end < dma_buf + 0xE00?
+    a.sll(T4, T9, 6)           # dma_bytes = cols << 6
+    a.addu(V0, S3, T4)
+    a.sltu(V0, V1, V0)         # dma_end < dma_buf + dma_bytes?
     a.beqz(V0, 'dma_ok')
     a.move(T0, S3)             # delay slot: preload zero_loop start
     a.jal(0x801BF56C)          # DrawSync(0)
@@ -357,10 +394,13 @@ def build_blocks(vwf_obj_idx):
     a.addu(S3, S5, V0)         # dma_buf = ctx + 0x9EF0
     a.sw(S3, 0, S2)
     a.move(T0, S3)
+    a.lw(T9, 0x20 + 0x90, SP)  # reload cols (DrawSync clobbers T-regs)
+    a.nop()
+    a.sll(T4, T9, 6)
     a.label('dma_ok')
 
-    # Zero-clear 0xE00 bytes at $s3 (T0 already = S3)
-    a.addiu(T1, S3, 0xE00)
+    # Zero-clear dma_bytes at $s3 (T0 already = S3)
+    a.addu(T1, S3, T4)
     a.label('zero_loop')
     a.addiu(T0, T0, 4)
     a.bne(T0, T1, 'zero_loop')
@@ -373,8 +413,13 @@ def build_blocks(vwf_obj_idx):
     a.lui(S6, hi)
     a.lw(S6, lo, S6)           # $s6 = vwf_table base (0..255 = widths, 256.. = 164*32 bitmaps)
     a.lw(T8, 0x20 + 0x28, SP)  # row_cells
+    a.lw(V0, 0x20 + 0x88, SP)  # vram_x (0 = MessageWindow, 48 = TitleWindow)
     a.move(S0, ZERO)           # c = 0
-    a.move(S7, ZERO)           # px = 0
+    a.beqz(V0, 'px_zero')
+    a.move(S7, ZERO)           # px = 0 (default)
+    a.jal('title_start_px')    # returns centered start px in $s7 (clobbers only T0..T5, V0, V1)
+    a.nop()
+    a.label('px_zero')
     a.move(S5, ZERO)           # empty_run = 0
 
     a.label('cell_loop')
@@ -420,14 +465,19 @@ def build_blocks(vwf_obj_idx):
     a.label('ch_ok')
     a.addu(V1, S6, T0)
     a.lbu(T1, 0, V1)       # adv = widths[ch]
-    a.sll(T2, T0, 5)       # ch * 32 (also fills load delay of T1)
-    a.addu(V0, S7, T1)     # px + adv
-    a.sltiu(V1, V0, 449)   # px + adv <= 448?
+    a.lw(V0, 0x20 + 0x90, SP)  # cols (fills load delay of T1)
+    a.sll(T2, T0, 5)       # ch * 32
+    a.sll(V0, V0, 3)       # max_px = cols * 8 (448 or 128)
+    a.addu(V1, S7, T1)     # px + adv
+    a.addiu(V0, V0, 1)     # max_px + 1
+    a.sltu(V1, V1, V0)     # px + adv <= max_px?
     a.beqz(V1, 'upload_done')
     a.addu(T2, S6, T2)
 
-    # Blit 16 rows of glyph ch at x = $s7 with 4bpp color $t9
+    # Blit 16 rows of glyph ch at x = $s7 with 4bpp color $t9 (row stride = cols << 2 in $a3)
+    a.lw(A3, 0x20 + 0x90, SP)
     a.addiu(T2, T2, 256)   # glyph_ptr = vwf_table + 256 + ch * 32
+    a.sll(A3, A3, 2)       # row_stride = cols * 4 (224 or 64)
     a.move(T3, S3)         # dst_row = dma_buf
     a.addiu(T4, ZERO, 16)  # row_count = 16
 
@@ -461,52 +511,118 @@ def build_blocks(vwf_obj_idx):
     a.label('row_skip')
     a.addiu(T4, T4, -1)
     a.bnez(T4, 'row_loop')
-    a.addiu(T3, T3, 224)
+    a.addu(T3, T3, A3)
 
     a.addu(S7, S7, T1)     # px += adv
 
     a.label('cell_next')
+    a.lw(V1, 0x20 + 0x90, SP)  # cols
     a.addiu(S0, S0, 1)
-    a.sltiu(V0, S0, 56)
+    a.sltu(V0, S0, V1)
     a.bnez(V0, 'cell_loop')
     a.addiu(T8, T8, 4)
 
     # LoadImage(&rect, dma_buf)
     a.label('upload_done')
+    a.lw(T0, 0x20 + 0x88, SP)     # vram_x (0 or 48)
+    a.lw(T1, 0x20 + 0x90, SP)     # cols (56 or 16)
     a.lhu(V0, 0x20 + 0x38, SP)    # vram_px_y
-    a.sh(ZERO, 0x10, SP)          # rect.x = 0 (also fills load delay of V0)
+    a.sll(T0, T0, 1)              # rect.x = vram_x * 2 (0 or 96)
+    a.sll(T1, T1, 1)              # rect.w = cols * 2 (112 or 32)
+    a.sh(T0, 0x10, SP)            # rect.x
     a.sh(V0, 0x12, SP)            # rect.y
-    a.addiu(V0, ZERO, 112)        # 56 * 2 halfwords
-    a.sh(V0, 0x14, SP)            # rect.w
+    a.sh(T1, 0x14, SP)            # rect.w
     a.addiu(V0, ZERO, 16)
     a.sh(V0, 0x16, SP)            # rect.h
     a.addiu(A0, SP, 0x10)
     a.jal(0x801BF818)             # LoadImage(&rect, dma_buf)
     a.move(A1, S3)
+    a.lw(V1, 0x20 + 0x90, SP)     # cols
     a.lw(RA, 0x18, SP)
-    a.addiu(V0, S3, 0xE00)
-    a.sw(V0, 0, S2)               # *dma_buf_ptr += 0xE00
+    a.sll(V1, V1, 6)              # dma_bytes = cols << 6
+    a.addu(V0, S3, V1)
+    a.sw(V0, 0, S2)               # *dma_buf_ptr += dma_bytes
     a.jr(RA)
     a.addiu(SP, SP, 0x20)
 
-    block_a = a.link({'emit_sprt': BLOCK_B_ADDR})
+    # ---- Block C (0x801AE728): TitleWindow pixel-centering ----
+    c = Asm(BLOCK_C_ADDR)
+    c.label('title_start_px')
+    # Compute pixel-centered start_px in $s7 for TitleWindow (row_cells = $t8, vwf_table = $s6).
+    # Sums widths up to the last non-empty cell; maps total_w -> TitleBase box_w (56,72,88,104,120).
+    c.move(T0, T8)                # ptr
+    c.addiu(T1, T8, 64)           # end (16 cells)
+    c.lbu(T5, 0x20, S6)           # space width (preloaded once)
+    c.move(T2, ZERO)              # cur_w = 0
+    c.move(T3, ZERO)              # total_w = 0 (at last ink cell)
+    c.label('tw_loop')
+    c.lbu(V0, 3, T0)
+    c.lbu(T4, 0, T0)              # ch (fills load delay of V0; 0..255 all valid in widths[256])
+    c.andi(V0, V0, 0x0F)
+    c.beqz(V0, 'tw_sp')
+    c.addiu(T0, T0, 4)
+    c.addu(V1, S6, T4)
+    c.lbu(V0, 0, V1)
+    c.nop()
+    c.addu(T2, T2, V0)
+    c.j('tw_next')
+    c.move(T3, T2)                # total_w = cur_w (includes trailing 2px gap)
+    c.label('tw_sp')
+    c.addu(T2, T2, T5)
+    c.label('tw_next')
+    c.bne(T0, T1, 'tw_loop')
+    c.sltiu(V0, T3, 49)           # delay slot: preload <= 48 check!
+    # Map total_w ($t3) -> box_w ($t2): <=48 -> 56; >=97 -> 120; else ((t3-1)&~15)+24
+    c.bnez(V0, 'bw_done')
+    c.addiu(T2, ZERO, 56)
+    c.sltiu(V0, T3, 97)
+    c.beqz(V0, 'bw_done')
+    c.addiu(T2, ZERO, 120)
+    c.addiu(T2, T3, -1)
+    c.andi(T2, T2, 0xFFF0)
+    c.addiu(T2, T2, 24)
+    c.label('bw_done')
+    # ink_w = total_w - 2; start_px = max(0, (box_w - ink_w) >> 1)
+    c.addiu(T3, T3, -2)
+    c.subu(V0, T2, T3)
+    c.bltz(V0, 'tw_ret')
+    c.move(S7, ZERO)
+    c.srl(S7, V0, 1)
+    c.label('tw_ret')
+    c.jr(RA)
+    c.nop()
+
+    # Cross-link Blocks A, C, D
+    all_syms = {'emit_sprt': BLOCK_B_ADDR, **a.labels, **c.labels, **d.labels}
+    block_a = a.link(all_syms)
+    block_c = c.link(all_syms)
+    block_d = d.link(all_syms)
     assert BLOCK_A_ADDR + len(block_a) <= BLOCK_A_MAX, (
         f'Block A overflow: {len(block_a)} > {BLOCK_A_MAX - BLOCK_A_ADDR}')
-    return block_a, block_b
+    assert BLOCK_C_ADDR + len(block_c) <= BLOCK_C_MAX, (
+        f'Block C overflow: {len(block_c)} > {BLOCK_C_MAX - BLOCK_C_ADDR}')
+    assert BLOCK_D_ADDR + len(block_d) <= BLOCK_D_MAX, (
+        f'Block D overflow: {len(block_d)} > {BLOCK_D_MAX - BLOCK_D_ADDR}')
+    return block_a, block_b, block_c, block_d
 
 
 def patches(vwf_obj_idx):
     """Return {file_offset: (expected_bytes_or_None, replacement_bytes)} for SLPS_013.54."""
-    block_a, block_b = build_blocks(vwf_obj_idx)
-    hook = struct.pack('<2I', _j(0x02, BLOCK_A_ADDR), 0)
+    block_a, block_b, block_c, block_d = build_blocks(vwf_obj_idx)
+    hook = struct.pack('<2I', _j(0x02, BLOCK_D_ADDR), 0)
     hook_orig = struct.pack('<2I', 0x02C0A821, 0x26300012)  # move $s5,$s6; addiu $s0,$s1,0x12
-    jtab = struct.pack('<2I', 0x801AED10, 0x801AED10)
-    jtab_orig = struct.pack('<2I', 0x801AE948, 0x801AEC44)
+    jtab = struct.pack('<3I', 0x801AED10, 0x801AED10, 0x801AED10)
+    jtab_orig = struct.pack('<3I', 0x801AE728, 0x801AE948, 0x801AEC44)
+    jtab2 = struct.pack('<I', 0x801AF4C4)
+    jtab2_orig = struct.pack('<I', 0x801AF06C)
     return {
         HOOK_ADDR - BASE: (hook_orig, hook),
         JTAB_PATCH - BASE: (jtab_orig, jtab),
+        JTAB2_PATCH - BASE: (jtab2_orig, jtab2),
         BLOCK_A_ADDR - BASE: (None, block_a),
         BLOCK_B_ADDR - BASE: (None, block_b),
+        BLOCK_C_ADDR - BASE: (None, block_c),
+        BLOCK_D_ADDR - BASE: (None, block_d),
     }
 
 
@@ -514,7 +630,10 @@ def allowed_ranges():
     """Byte ranges (lo, hi inclusive) in SLPS_013.54 touched by the VWF patch, for romdiff.py."""
     return [
         (HOOK_ADDR - BASE, HOOK_ADDR - BASE + 7),
-        (JTAB_PATCH - BASE, JTAB_PATCH - BASE + 7),
+        (JTAB_PATCH - BASE, JTAB_PATCH - BASE + 11),
+        (JTAB2_PATCH - BASE, JTAB2_PATCH - BASE + 3),
         (BLOCK_A_ADDR - BASE, BLOCK_A_MAX - BASE - 1),
         (BLOCK_B_ADDR - BASE, BLOCK_B_MAX - BASE - 1),
+        (BLOCK_C_ADDR - BASE, BLOCK_C_MAX - BASE - 1),
+        (BLOCK_D_ADDR - BASE, BLOCK_D_MAX - BASE - 1),
     ]

@@ -15,6 +15,7 @@ INFO_CARD, DRAW_NAME, NAME_SCREEN = 7490, 7594, 7606
 LECTURE_TIP, PUPIL_COUNT = 7953, 7715
 MEET_PLACE, MOVIE_THEATER = 5682, 3141
 WIDE_SELECT, RESTAURANT_PRICE, STATS_SELECTOR, OMAKES_EVV, OMAKES_SCR, OMAKES_AGR = 9478, 8251, 7099, 7694, 7702, 7706
+TITLE_PARAM, SET_TITLE_WINDOW = 6510, 9464
 ASK_STRING = 1224  # #asString
 BIRTHDAY, REGISTRATION, RESULT_NAME, GF_NAME, CARD_TITLE, TRACK_HEADER, MCRD_LABEL = 7608, 7631, 7727, 5630, 7664, 7628, 7660
 STRING, BYTE_ARRAY, ASSOC, FIND_STRING, COPY = 10, 387, 374, 1129, 1227
@@ -59,8 +60,8 @@ def send1(n):
 
 
 SELF, POP, NIL, ZERO, ONE, RET_SELF = b'\x70', b'\x87', b'\x73', b'\x75', b'\x76', b'\x78'
-ADD_OP, GT, LE, GE, EQ, MUL = b'\xb0', b'\xb3', b'\xb4', b'\xb5', b'\xb6', b'\xb8'
-AT, IDENTICAL, SIZE = b'\xc0', b'\xc6', b'\xc2'
+ADD_OP, GT, LE, GE, EQ, MUL, PT = b'\xb0', b'\xb3', b'\xb4', b'\xb5', b'\xb6', b'\xb8', b'\xbb'
+AT, AT_PUT, IDENTICAL, SIZE = b'\xc0', b'\xc1', b'\xc6', b'\xc2'
 
 
 def add_method(original):
@@ -127,7 +128,7 @@ def vwf_index(objects):
     raise ValueError('VWF font table not found in KOJIN10.IM objects')
 
 
-def flush_method(original, objects, vwf_col_oop):
+def flush_method(original, vwf_oop, vwf_col_oop):
     """flush writes the pending word, wrapping by BOTH VWF pixel width (<= Width * 8 = 432) and cell count (<= Width = 54)."""
     stpatch.expect(original, 0, '4073c6a81b')
     header, literals, _ = stpatch.split(original)
@@ -139,7 +140,6 @@ def flush_method(original, objects, vwf_col_oop):
     ascii_val = margin + 2
     vwf_tbl = margin + 3
     vwf_col = margin + 4
-    _, vwf_oop = add_bytearray(objects, font_vwf.vwf_table())
     literals += [literals_of_margin(), oop(SPACE), oop(ASCII_VALUE), vwf_oop, vwf_col_oop]
     w, i, n = 0, 1, 2
     max_px = push_var(width) + push_int(8) + MUL
@@ -482,12 +482,75 @@ def allgfx_cursor(original):
     return stpatch.join(header, literals, code)
 
 
+def title_param(original):
+    """MsgWndParam[0] (TitleWindow): origin 12@140, vram 48@14, extent 16@1 (128px on tpage 1, no overlap with InfoWindow)."""
+    import struct
+    expected = struct.pack('<4I', 0x00200232, 0x0064003a, 0x001c0006, 0x000000ff)
+    if original != expected:
+        raise ValueError(f'unexpected TitleWindow param: {original.hex()}')
+    return struct.pack('<4I', 0x00180232, 0x0060003a, 0x00200006, 0x000000ff)
+
+
+def set_title_window(original, vwf_oop):
+    """setTitleWindow: size TitleBase sprite (127..131) by VWF pixel width and write name at 0@0 (MIPS centers it)."""
+    stpatch.expect(original, 0, '41d78710c2814175b3ac6a')
+    header, literals, _ = stpatch.split(original)
+    header[0] += 3  # frame headroom for 4 temps + stack
+    header[1] += 1  # temp0=name, temp1=w, temp2=i, temp3=n
+    title_base, title_win, drawn_sem, player = 0, 1, 2, 3
+    change_with, show, init_sig, clear, nostat, wait = 4, 5, 6, 7, 8, 9
+    ascii_val, vwf_tbl = len(literals), len(literals) + 1
+    literals += [oop(ASCII_VALUE), vwf_oop]
+    name, w, i, n = 0, 1, 2, 3
+    code = stpatch.assemble([
+        push_var(title_win), send0(clear), POP,
+        push_temp(name), SIZE, store_temp(n),
+        push_temp(n), ZERO, GT, (IF_FALSE, 'sync'),
+        ZERO, store_temp(w),
+        ONE, store_temp(i),
+        ('label', 'w_loop'),
+        push_temp(i), push_temp(n), LE, (IF_FALSE, 'w_done'),
+        push_temp(w),
+        push_lit(vwf_tbl), push_temp(name), push_temp(i), AT, send0(ascii_val), ONE, ADD_OP, AT,
+        ADD_OP, store_temp(w),
+        push_temp(i), ONE, ADD_OP, store_temp(i),
+        (JUMP, 'w_loop'),
+        ('label', 'w_done'),
+        push_temp(w), push_int(96), GT, (IF_FALSE, 'c130'),
+        push_var(title_base), push_int(131), send1(change_with), POP, (JUMP, 'put'),
+        ('label', 'c130'),
+        push_temp(w), push_int(80), GT, (IF_FALSE, 'c129'),
+        push_var(title_base), push_int(130), send1(change_with), POP, (JUMP, 'put'),
+        ('label', 'c129'),
+        push_temp(w), push_int(64), GT, (IF_FALSE, 'c128'),
+        push_var(title_base), push_int(129), send1(change_with), POP, (JUMP, 'put'),
+        ('label', 'c128'),
+        push_temp(w), push_int(48), GT, (IF_FALSE, 'c127'),
+        push_var(title_base), push_int(128), send1(change_with), POP, (JUMP, 'put'),
+        ('label', 'c127'),
+        push_var(title_base), push_int(127), send1(change_with), POP,
+        ('label', 'put'),
+        push_var(title_win), ZERO, ZERO, PT, push_temp(name), AT_PUT, POP,
+        push_var(player), send0(nostat), POP,
+        push_var(title_base), send0(show), POP,
+        push_var(title_win), send0(show), POP,
+        ('label', 'sync'),
+        push_var(drawn_sem), send0(init_sig), POP,
+        push_var(drawn_sem), send0(wait), POP,
+        RET_SELF,
+    ])
+    return stpatch.join(header, literals, code)
+
+
 def methods(objects):
     vwf_col_oop = add_assoc(objects)
+    _, vwf_oop = add_bytearray(objects, font_vwf.vwf_table())
     changed = {
         ADD: add_method(objects[ADD].data),
         LEFT_MARGIN: left_margin_method(objects[LEFT_MARGIN].data, vwf_col_oop),
-        FLUSH: flush_method(objects[FLUSH].data, objects, vwf_col_oop),
+        FLUSH: flush_method(objects[FLUSH].data, vwf_oop, vwf_col_oop),
+        TITLE_PARAM: title_param(objects[TITLE_PARAM].data),
+        SET_TITLE_WINDOW: set_title_window(objects[SET_TITLE_WINDOW].data, vwf_oop),
         ADD_CHECK: add_check(objects[ADD_CHECK].data),
         ADD_NAME: name_length(objects[ADD_NAME].data),
         PICK_CELL: keyboard_cell(objects[PICK_CELL].data),

@@ -35,22 +35,23 @@ Objects `st_refs.py` keeps out of `script/` or marks as data, but the English bu
 A new pointer object (an array) needs flags `0x48`, the value of the game's own arrays, not `0x40`. With `0x40` the
 topic-menu table booted black.
 
-## Proportional wide VWF dialog font
+## Proportional wide VWF dialog & name-plate font
 
 `tools/font_vwf.py` packs an original hand-crafted 16-row pixel-perfect wide VWF font (9px cap, 7px x-height, uniform
 2px vertical stems, unbroken horizontal strokes) into a 5,504-byte table (256 pixel widths + 164 × 32-byte 16×16 1bpp
 bitmaps covering `0x00..0xA3`, including mirror-symmetric curly quotes at `0xA2`/`0xA3`), stored as a pinned `ByteArray`
-literal in `Screen>>flush` (`5549`).
+literal shared by `Screen>>flush` (`5549`) and `Screen>>setTitleWindow:` (`9464`).
 
-`tools/vwf_mips.py` hooks `drawFontWindow` (`0x801AED88`) at `0x801AEECC` for `MessageWindow` and `wide_select` rows
-(`vram_x == 0`, `cols == 56`, `fontSpace.x == 8`, `6 <= vram_y <= 11`), placing its code in the two unused half-height
-Kanji slots (`0x801AE948..0x801AEBC0` and `0x801AEC44..0x801AED10`, redirecting jump table entries 9 and 10 at
-`0x801AC06C` to `0x801AED10`). Rows containing 2-byte Shift-JIS (`flags & 0x0F >= 2`, e.g., memory card titles and
-Kanji player names) fall back seamlessly to the native renderer with dirty bits intact. Each dirty ASCII row is
-rasterized proportionally into a 448×16 4bpp strip with col-0 indent alignment (`widths[0xA2] = 8px`) and 2-space
-column snapping (`px = max(px, c * 8)` for two-column menus), uploaded via `LoadImage`, and drawn as 3 `SPRT`s across
-tpages 1 and 0. Fixed-grid windows (name plates, name entry, birthday, bio cards, epilogue results, disc errors) keep
-the native fixed-cell path using the matching hand-crafted 8×16 `A8X16RK.FN`.
+`tools/vwf_mips.py` hooks `drawFontWindow` (`0x801AED88`) at `0x801AEECC` for both:
+- `MessageWindow` and `wide_select` rows (`vram_x == 0`, `cols == 56`, `fontSpace.x == 8`, `6 <= vram_y <= 11`), rasterized proportionally into a 448×16 4bpp strip with col-0 indent alignment (`widths[0xA2] = 8px`) and 2-space column snapping (`px = max(px, c * 8)` for two-column menus), uploaded via `LoadImage`, and drawn as 3 `SPRT`s across tpages 1 and 0;
+- `TitleWindow` speaker name plates (`vram_x == 48`, `cols == 16`, `fontSpace.x == 8`, `vram_y == 14`, configured in `MsgWndParam[0]` `6510` at `origin 12@140`, `vram 48@14`, `extent 16@1` so it sits cleanly past `InfoWindow`'s `0..47@14` on tpage 1 `u=128..255`), sized to `TitleBase` sprites `127..131` (inner widths `56..120` px) by `Screen>>setTitleWindow:` (`9464`), pixel-centered inside the selected plate (`S7 = max(0, (box_w - ink_w) >> 1)`), and drawn as a single 128×16 `SPRT`.
+
+Its code fits in the four unused half-height Kanji slots (`0x801AE728..0x801AE7B8`, `0x801AE948..0x801AEBC0`,
+`0x801AEC44..0x801AED10`, and `0x801AF06C..0x801AF140`, redirecting jump table entries 9–11 at `0x801AC068..0x801AC073`
+to `0x801AED10` and `drawFontWindow` flag 9 at `0x801AC098` to `0x801AF4C4`). Rows containing 2-byte Shift-JIS
+(`flags & 0x0F >= 2`, e.g., memory card titles and Kanji player names) fall back seamlessly to the native renderer with
+dirty bits intact. Fixed-grid windows (name entry, birthday, bio cards, epilogue results, disc errors) keep the native
+fixed-cell path using the matching hand-crafted 8×16 `A8X16RK.FN`.
 
 `Screen>>flush` (`5549`) and `Screen>>leftMargin` (`5547`) wrap dialogue by both VWF pixel width (`<= 432px`) and cell
 count (`<= 54` via the added `VwfCol` `Association`), matching `tools/pages.py`.

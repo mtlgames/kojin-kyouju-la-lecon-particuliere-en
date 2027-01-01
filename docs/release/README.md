@@ -34,7 +34,7 @@ are included. You need your own clean dump of the Japanese PlayStation disc.
 
 | Part | Status |
 |---|---|
-| Dialogue & story (all 6 pupils, 2 girlfriends, prologue, epilogues) | Translated (100% of 11,484 strings) |
+| Dialogue & story (all 6 pupils, 2 girlfriends, prologue, epilogues) | Translated faithfully (100% of 11,484 strings), with a custom hand-crafted proportional wide VWF font for dialogue, choices, and speaker name plates |
 | Menus, weekly schedule, shops, items, memory card & disc errors | Translated |
 | Quizzes (admission & lessons) | Translated (Japanese wordplay adapted; factual errors corrected) |
 | Graphics with text (menus, status plates, shop/karaoke lists, movie marquees) | Translated (31 sprite sheets); main calligraphy logo (`個人教授`) and photographed signage kept |
@@ -49,7 +49,6 @@ are included. You need your own clean dump of the Japanese PlayStation disc.
 - Memory card save titles show the player's given name in full-width Shift-JIS (PS1 BIOS requirement).
 - Birthday month picker uses `Feb.`, `Sept.`, and `Nov.` to fit its 8-cell columns; admission quiz uses `No. 1`–`No. 11`.
 - In the Matsuda bad ending, the epilogue results cards fade over black instead of white (original Japanese game bug).
-- 139 lines that sexualised high-school pupils were replaced with harmless lines that preserve scene flow.
 
 ## Credits & licence
 

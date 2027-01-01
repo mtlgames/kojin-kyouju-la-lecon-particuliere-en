@@ -135,9 +135,16 @@ def run(method, objects, temps, sends, ivs=(), start=0, stop=None, this='self'):
             stack.pop()
         elif op == 0x88:
             stack.append(stack[-1])
+        elif op == 0xbb:
+            y = stack.pop()
+            stack.append((stack.pop(), y))
         elif op == 0xc0:
             index = stack.pop()
             stack.append(stack.pop()[index - 1])
+        elif op == 0xc1:
+            val = stack.pop()
+            key = stack.pop()
+            stack.append(sends['at:put:'](stack.pop(), key, val))
         elif op == 0xc2:
             stack.append(len(stack.pop()))
         elif op in arith:
@@ -274,9 +281,11 @@ def test_the_speech_indent_outlives_a_wait():
 
 
 def test_vwf_mips_assembles_without_hazards():
-    block_a, block_b = vwf_mips.build_blocks(9800)
+    block_a, block_b, block_c, block_d = vwf_mips.build_blocks(9800)
     assert len(block_a) <= vwf_mips.BLOCK_A_MAX - vwf_mips.BLOCK_A_ADDR
     assert len(block_b) <= vwf_mips.BLOCK_B_MAX - vwf_mips.BLOCK_B_ADDR
+    assert len(block_c) <= vwf_mips.BLOCK_C_MAX - vwf_mips.BLOCK_C_ADDR
+    assert len(block_d) <= vwf_mips.BLOCK_D_MAX - vwf_mips.BLOCK_D_ADDR
     assert len(font_vwf.vwf_table()) == font_vwf.VWF_TABLE_SIZE
 
 
@@ -330,6 +339,45 @@ def test_vwf_flush_and_left_margin_bytecode_matches_pages():
     assert rows[0].startswith('\xa2Hello')
     assert rows[1].startswith(' ')
     assert all(len(r) <= 54 and font_vwf.row_width(r.replace('\xa2', '\uff62')) <= 432 for r in rows)
+
+
+@needs_dump
+def test_set_title_window_sizes_plate_by_vwf_width():
+    src = extract.Source()
+    objs = list(src.image.objects)
+    patched = engine.methods(objs)
+    # MsgWndParam[0] (6510) places TitleWindow at origin 12@140, vram 48@14, extent 16@1.
+    assert patched[engine.TITLE_PARAM] == struct.pack('<4I', 0x00180232, 0x0060003a, 0x00200006, 0x000000ff)
+    method = patched[engine.SET_TITLE_WINDOW]
+    _, lits, _ = stpatch.split(method)
+    vars_map = {lits[0]: 'TitleBase', lits[1]: 'TitleWindow', lits[2]: 'DrawnSem', lits[3]: 'Player'}
+    for name, expected_sprite in (
+        (b'', None),
+        (b'Sae', 127),
+        (b'Haruka', 128),
+        (b'Yamamoto', 129),
+        (b'Worried Man', 130),
+        (b'Mystery Woman', 131),
+    ):
+        calls = []
+        sends = {
+            '__var_get__': lambda oop: vars_map[oop],
+            'clear': lambda recv: calls.append(('clear', recv)),
+            'changeWith:': lambda recv, sp: calls.append(('changeWith:', recv, sp)),
+            'at:put:': lambda recv, pt, val: calls.append(('at:put:', recv, pt, val)),
+            'NOSTAT': lambda recv: calls.append(('NOSTAT', recv)),
+            'show': lambda recv: calls.append(('show', recv)),
+            'initSignals': lambda recv: calls.append(('initSignals', recv)),
+            'wait': lambda recv: calls.append(('wait', recv)),
+        }
+        run(method, objs, [name, None, None, None], sends)
+        if expected_sprite is None:
+            assert ('changeWith:', 'TitleBase', 127) not in calls
+            assert not any(c[0] == 'at:put:' for c in calls)
+        else:
+            assert ('changeWith:', 'TitleBase', expected_sprite) in calls, (name, font_vwf.row_width(name.decode()), calls)
+            assert ('at:put:', 'TitleWindow', (0, 0), name) in calls
+        assert ('wait', 'DrawnSem') in calls
 
 
 def test_long_stretch_gets_an_extra_wait():
